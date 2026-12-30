@@ -3,10 +3,8 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 
-const WORLD_IMG =
-  "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261219_064058_ca23f418-4a3a-4240-9dec-aa42c3b03f8e.png";
-const COBALT_IMG =
-  "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261219_064057_afe92c50-a1db-4478-8a75-fb5ac826c368.png";
+const WORLD_IMG = "/images/home/cometa-vuelo-libre.svg";
+const COBALT_IMG = "/images/home/cometa-acrobatica-cobalto.svg";
 
 export default function RavelKiteShowcaseSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -86,6 +84,8 @@ export default function RavelKiteShowcaseSection() {
     };
 
     rebuild();
+    im1.addEventListener("load", rebuild);
+    im2.addEventListener("load", rebuild);
     window.addEventListener("resize", rebuild);
     window.addEventListener("load", rebuild);
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -95,6 +95,8 @@ export default function RavelKiteShowcaseSection() {
 
     return () => {
       if (raf) window.cancelAnimationFrame(raf);
+      im1.removeEventListener("load", rebuild);
+      im2.removeEventListener("load", rebuild);
       window.removeEventListener("resize", rebuild);
       window.removeEventListener("load", rebuild);
       window.removeEventListener("scroll", onScroll);
@@ -124,7 +126,7 @@ export default function RavelKiteShowcaseSection() {
           <img
             ref={img1Ref}
             src={WORLD_IMG}
-            alt="Universo recreativo de colinas, mar cobalto y dunas doradas unido por una línea roja de vuelo"
+            alt="Cometa delta recreativa de vela ripstop multicolor con quilla estabilizadora y colas largas para brisa suave"
             width={1000}
             height={1000}
             loading="lazy"
@@ -166,7 +168,7 @@ export default function RavelKiteShowcaseSection() {
             ref={img2Ref}
             className="ravel-cobalt-img"
             src={COBALT_IMG}
-            alt="Indumentaria cobalto de viento costero para sesiones de vuelo acrobático y tracción"
+            alt="Cometa acrobática deportiva cobalto de dos líneas con varillas de carbono, standoffs y brida Dyneema de precisión"
             width={1000}
             height={1000}
             loading="lazy"

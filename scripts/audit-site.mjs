@@ -65,13 +65,37 @@ const hasCharlieHeading = /<h2[^>]*>[^<]*Charlie Lingan[^<]*<\/h2>/i.test(ownerS
 const footerHasExactPhrase = footerSrc.includes("Esta web es Propiedad de");
 const footerHasExternalCharlie = footerSrc.includes("https://charlielingan.com");
 
+// Check Home components contain zero knitwear/CloudFront references
+const homeFiles = [
+  "src/components/home/RavelKiteScrollFilm.tsx",
+  "src/components/home/RavelKiteShowcaseSection.tsx",
+];
+const forbiddenHomePattern = /d8j0ntlcm91z4|cloudfront\.net|Indumentaria|jumper|knitwear/i;
+let homeAssetErrors = 0;
+for (const hf of homeFiles) {
+  const txt = fs.readFileSync(path.join(ROOT, hf), "utf8");
+  const match = txt.match(forbiddenHomePattern);
+  if (match) {
+    console.error(`ERROR: Forbidden knitwear/CloudFront reference "${match[0]}" in ${hf}`);
+    homeAssetErrors++;
+  }
+}
+
 console.log(`Client bundle data leaks: ${leaks}`);
+console.log(`Home knitwear/CloudFront errors: ${homeAssetErrors}`);
 console.log(`Image errors: ${imgErrors}`);
 console.log(`Owner page H2 contains "Charlie Lingan": ${hasCharlieHeading}`);
 console.log(`Footer exact ownership text: ${footerHasExactPhrase}`);
 console.log(`Footer external charlielingan.com links (must be false): ${footerHasExternalCharlie}`);
 
-if (leaks > 0 || imgErrors > 0 || !hasCharlieHeading || !footerHasExactPhrase || footerHasExternalCharlie) {
+if (
+  leaks > 0 ||
+  homeAssetErrors > 0 ||
+  imgErrors > 0 ||
+  !hasCharlieHeading ||
+  !footerHasExactPhrase ||
+  footerHasExternalCharlie
+) {
   process.exit(1);
 }
 console.log("SITE AUDIT PASSED");

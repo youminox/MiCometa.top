@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" fill="none" role="img" aria-labelledby="delta-title">
+  <title id="delta-title">Cometa delta recreativa de vela ripstop multicolor</title>
+  <defs>
+    <!-- Micro-ripstop nylon woven grid texture -->
+    <pattern id="ripstop-cream" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M18 0H0V18" stroke="#c8b5a4" stroke-width="0.65" stroke-opacity="0.45"/>
+      <path d="M9 0V18M0 9H18" stroke="#dfd0c3" stroke-width="0.45" stroke-opacity="0.35"/>
+    </pattern>
+    <pattern id="ripstop-light" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.16"/>
+    </pattern>
+
+    <!-- Ambient ground/air shadow behind sail -->
+    <filter id="kite-shadow" x="-12%" y="-12%" width="128%" height="128%">
+      <feDropShadow dx="14" dy="26" stdDeviation="20" flood-color="#100d0c" flood-opacity="0.16"/>
+    </filter>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#100d0c" flood-opacity="0.18"/>
+    </filter>
+
+    <!-- Backlit sail panel gradients -->
+    <linearGradient id="creamPanel" x1="220" y1="120" x2="620" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fcf8f4"/>
+      <stop offset="60%" stop-color="#efe3d8"/>
+      <stop offset="100%" stop-color="#d8c3b0"/>
+    </linearGradient>
+    <linearGradient id="cobaltPanel" x1="150" y1="220" x2="540" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2555dc"/>
+      <stop offset="55%" stop-color="#0e34b4"/>
+      <stop offset="100%" stop-color="#082076"/>
+    </linearGradient>
+    <linearGradient id="ochrePanel" x1="480" y1="160" x2="870" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2c45a"/>
+      <stop offset="55%" stop-color="#dfa22e"/>
+      <stop offset="100%" stop-color="#b87611"/>
+    </linearGradient>
+    <linearGradient id="crimsonPanel" x1="400" y1="110" x2="680" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#df222d"/>
+      <stop offset="65%" stop-color="#c8101a"/>
+      <stop offset="100%" stop-color="#8b0910"/>
+    </linearGradient>
+    <linearGradient id="keelGrad" x1="490" y1="300" x2="515" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4ebe3"/>
+      <stop offset="100%" stop-color="#d5bfac"/>
+    </linearGradient>
+    <linearGradient id="carbonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3c3735"/>
+      <stop offset="45%" stop-color="#191514"/>
+      <stop offset="100%" stop-color="#0f0c0b"/>
+    </linearGradient>
+    <linearGradient id="reelGrad" x1="170" y1="740" x2="290" y2="870" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e3222d"/>
+      <stop offset="60%" stop-color="#c8101a"/>
+      <stop offset="100%" stop-color="#7f080e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle architectural flight arc cues -->
+  <path d="M90 610 C190 480, 290 420, 405 390" stroke="#c8101a" stroke-width="1.6" stroke-dasharray="6 9" stroke-opacity="0.32" stroke-linecap="round"/>
+  <path d="M620 205 C730 165, 835 160, 920 190" stroke="#0a2a9c" stroke-width="1.5" stroke-dasharray="5 9" stroke-opacity="0.24" stroke-linecap="round"/>
+
+  <!-- Flowing sinusoidal ribbon tails (trailing behind trailing edge) -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Ochre left-side tail -->
+    <path d="M236 532 C228 606, 305 636, 292 710 C282 770, 344 795, 368 852" stroke="#dfa22e" stroke-width="15" stroke-opacity="0.92"/>
+    <path d="M236 532 C228 606, 305 636, 292 710 C282 770, 344 795, 368 852" stroke="#fff3d2" stroke-width="3" stroke-opacity="0.4"/>
+    <!-- Crimson center-left long tail -->
+    <path d="M474 522 C442 604, 526 654, 492 738 C466 802, 536 842, 578 906" stroke="#c8101a" stroke-width="17"/>
+    <path d="M474 522 C442 604, 526 654, 492 738 C466 802, 536 842, 578 906" stroke="#ff9aa0" stroke-width="2.5" stroke-opacity="0.35"/>
+    <!-- Cobalt right tail -->
+    <path d="M778 492 C742 572, 816 626, 772 706 C736 772, 796 814, 834 868" stroke="#0a2a9c" stroke-width="15"/>
+    <path d="M778 492 C742 572, 816 626, 772 706 C736 772, 796 814, 834 868" stroke="#99b6ff" stroke-width="2.5" stroke-opacity="0.35"/>
+    <!-- Subtle cream streamer tail -->
+    <path d="M622 508 C590 578, 668 632, 646 710 C630 765, 678 806, 708 852" stroke="#e4d2c2" stroke-width="10"/>
+    <path d="M622 508 C590 578, 668 632, 646 710 C630 765, 678 806, 708 852" stroke="#100d0c" stroke-width="1" stroke-opacity="0.16"/>
+  </g>
+
+  <!-- Main 3/4-Perspective Grand Delta Kite -->
+  <g transform="rotate(-7 500 390)" filter="url(#kite-shadow)">
+    <!-- Outer sail silhouette -->
+    <!-- Nose (500, 96), Left tip (84, 540), Left scallop inner (240, 520), Center tail (500, 496), Right scallop (778, 522), Right tip (918, 540) -->
+
+    <!-- Left outer wing — Deep Cobalt wave panel -->
+    <path d="M500 96 L84 540 Q168 504 252 526 L360 326 Z" fill="url(#cobaltPanel)"/>
+    <path d="M500 96 L84 540 Q168 504 252 526 L360 326 Z" fill="url(#ripstop-light)"/>
+
+    <!-- Left mid wing — Warm Cream cable panel -->
+    <path d="M500 96 L360 326 L252 526 Q356 492 436 510 L460 220 Z" fill="url(#creamPanel)"/>
+    <path d="M500 96 L360 326 L252 526 Q356 492 436 510 L460 220 Z" fill="url(#ripstop-cream)"/>
+
+    <!-- Left center band — Crimson flash -->
+    <path d="M500 96 L460 220 L436 510 Q468 498 500 500 Z" fill="url(#crimsonPanel)"/>
+    <path d="M500 96 L460 220 L436 510 Q468 498 500 500 Z" fill="url(#ripstop-light)"/>
+
+    <!-- Right center band — Cream sunlit panel -->
+    <path d="M500 96 L500 500 Q540 498 584 514 L568 232 Z" fill="url(#creamPanel)"/>
+    <path d="M500 96 L500 500 Q540 498 584 514 L568 232 Z" fill="url(#ripstop-cream)"/>
+
+    <!-- Right mid wing — Butter Ochre dune panel -->
+    <path d="M500 96 L568 232 L584 514 Q676 492 762 526 L678 332 Z" fill="url(#ochrePanel)"/>
+    <path d="M500 96 L568 232 L584 514 Q676 492 762 526 L678 332 Z" fill="url(#ripstop-light)"/>
+
+    <!-- Right outer wing — Crimson tip accent -->
+    <path d="M500 96 L678 332 L762 526 Q842 504 918 540 Z" fill="url(#crimsonPanel)"/>
+    <path d="M500 96 L678 332 L762 526 Q842 504 918 540 Z" fill="url(#ripstop-light)"/>
+
+    <!-- Diagonal sail-curve highlight chevrons (double-stitched graphic arcs) -->
+    <path d="M398 258 Q442 292 500 286 Q560 292 612 252" stroke="#fcf8f4" stroke-width="5" stroke-opacity="0.88" fill="none"/>
+    <path d="M266 426 Q388 386 500 400 Q618 386 742 426" stroke="#100d0c" stroke-width="2" stroke-opacity="0.22" stroke-dasharray="6 5" fill="none"/>
+
+    <!-- Double-stitched seam lines between ripstop panels -->
+    <g stroke="#100d0c" stroke-opacity="0.26" stroke-width="2.2" fill="none">
+      <path d="M500 96 L360 326 L252 526"/>
+      <path d="M500 96 L460 220 L436 510"/>
+      <path d="M500 96 L568 232 L584 514"/>
+      <path d="M500 96 L678 332 L762 526"/>
+    </g>
+
+    <!-- Hemmed trailing edge binding -->
+    <path d="M84 540 Q168 504 252 526 Q356 492 436 510 Q468 498 500 500 Q540 498 584 514 Q676 492 762 526 Q842 504 918 540" stroke="#181413" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Reinforced Charcoal Dacron Leading-Edge Sleeves -->
+    <path d="M500 96 L84 540" stroke="#181413" stroke-width="18" stroke-linecap="round"/>
+    <path d="M500 96 L918 540" stroke="#181413" stroke-width="18" stroke-linecap="round"/>
+    <path d="M500 96 L84 540" stroke="#3c3532" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7" transform="translate(2, -3)"/>
+    <path d="M500 96 L918 540" stroke="#3c3532" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7" transform="translate(-2, -3)"/>
+
+    <!-- Carbon-fiber spine & spreader bar visible inside sleeves/pockets -->
+    <line x1="500" y1="104" x2="500" y2="502" stroke="url(#carbonGrad)" stroke-width="9" stroke-linecap="round"/>
+    <line x1="252" y1="364" x2="748" y2="364" stroke="url(#carbonGrad)" stroke-width="8" stroke-linecap="round"/>
+    <!-- T-fitting center connector & leading-edge APA fittings -->
+    <rect x="488" y="354" width="24" height="20" rx="5" fill="#181413" stroke="#5b534f" stroke-width="1.6"/>
+    <circle cx="252" cy="364" r="9.5" fill="#181413" stroke="#5b534f" stroke-width="1.6"/>
+    <circle cx="748" cy="364" r="9.5" fill="#181413" stroke="#5b534f" stroke-width="1.6"/>
+
+    <!-- Dacron Reinforced Nose Cone -->
+    <path d="M500 76 L530 132 Q500 144 470 132 Z" fill="#181413"/>
+    <path d="M500 84 L518 122 Q500 130 482 122 Z" fill="#3a3330" fill-opacity="0.5"/>
+    <!-- Wingtip rubber caps -->
+    <circle cx="84" cy="540" r="10" fill="#181413"/>
+    <circle cx="918" cy="540" r="10" fill="#181413"/>
+
+    <!-- Central Triangular Stabilizer Keel (converging cleanly at bridle ring ~ 500,520) -->
+    <path d="M500 264 L500 500 L500 578 L478 552 Z" fill="#c7b2a0" opacity="0.55"/>
+    <path d="M500 256 L500 498 L516 588 Z" fill="url(#keelGrad)" stroke="#181413" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Keel crimson reinforcement patch -->
+    <path d="M504 532 L515 584 L500 574 Z" fill="#c8101a"/>
+
+    <!-- Stitched MiCometa wing patch badge (subtle, graphic) -->
+    <rect x="330" y="394" width="66" height="14" rx="7" fill="#100d0c" fill-opacity="0.82" transform="rotate(-14 363 401)"/>
+    <rect x="338" y="399" width="22" height="4" rx="2" fill="#ece0d8" transform="rotate(-14 363 401)"/>
+  </g>
+
+  <!-- Metal Bridle Tow Ring & Red Flight Line Connection right at center (500, 510) -->
+  <g>
+    <!-- Continuous flight line from tow point down to red ABS bearing reel -->
+    <path d="M502 522 C490 620, 355 690, 266 774" stroke="#c8101a" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="502" cy="518" r="13" fill="#ece0d8" stroke="#181413" stroke-width="4.5"/>
+    <circle cx="502" cy="518" r="5" fill="#c8101a"/>
+  </g>
+
+  <!-- Red ABS Bearing Kite Reel Emblem in lower-left foreground -->
+  <g transform="translate(226 806)" filter="url(#soft-shadow)">
+    <!-- Outer wheel rim -->
+    <circle cx="0" cy="0" r="66" fill="url(#reelGrad)"/>
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#ece0d8" stroke-width="3" stroke-opacity="0.45"/>
+    <!-- Inner spool cutouts -->
+    <circle cx="0" cy="0" r="46" fill="#7c070d"/>
+    <path d="M-28 -18 A34 34 0 0 1 -6 -33 L-2 -14 A15 15 0 0 0 -13 -8 Z" fill="#ece0d8"/>
+    <path d="M6 -33 A34 34 0 0 1 28 -18 L13 -8 A15 15 0 0 0 2 -14 Z" fill="#ece0d8"/>
+    <path d="M33 4 A34 34 0 0 1 18 28 L8 13 A15 15 0 0 0 14 2 Z" fill="#ece0d8"/>
+    <path d="M-18 28 A34 34 0 0 1 -33 4 L-14 2 A15 15 0 0 0 -8 13 Z" fill="#ece0d8"/>
+    <!-- Stainless steel ball bearing hub -->
+    <circle cx="0" cy="0" r="16" fill="#ece0d8" stroke="#181413" stroke-width="3"/>
+    <circle cx="0" cy="0" r="6" fill="#181413"/>
+    <!-- Ergonomic winding handle knob -->
+    <rect x="34" y="-8" width="22" height="16" rx="8" fill="#181413"/>
+    <circle cx="48" cy="0" r="4.5" fill="#d9cfc7"/>
+  </g>
+</svg>
