@@ -111,43 +111,50 @@ async function compressUnderLimit(inputBuf, outPath) {
 }
 
 async function fetchImageB64(slug, prompt) {
-  if (OPENAI_API_KEY) {
-    const res = await fetch("https://api.openai.com/v1/images/generations", {
+  try {
+    const res = await fetch(SUPABASE_ENDPOINT, {
       method: "POST",
       headers: {
-        Authorization: `Bearer ${OPENAI_API_KEY}`,
         "Content-Type": "application/json",
+        "x-micometa-token": IMG_TOKEN,
       },
-      body: JSON.stringify({
-        model: "gpt-image-2.5-flare",
-        prompt,
-        size: "1536x1024",
-        quality: "low",
-        output_format: "webp",
-        output_compression: 80,
-        n: 1,
-      }),
+      body: JSON.stringify({ slug, prompt, size: "landscape" }),
+      signal: AbortSignal.timeout(90000),
     });
     const data = await res.json().catch(() => ({}));
-    if (!res.ok || !data?.data?.[0]?.b64_json) {
-      throw new Error(`OpenAI API error for ${slug}: ${JSON.stringify(data)}`);
+    if (res.ok && data?.ok && data?.b64_json) {
+      return data.b64_json;
     }
-    return data.data[0].b64_json;
+    const errMsg = `Supabase image endpoint error for ${slug}: HTTP ${res.status} ${JSON.stringify(data)}`;
+    if (!OPENAI_API_KEY) throw new Error(errMsg);
+    console.warn(`[FALLBACK] ${errMsg}`);
+  } catch (err) {
+    if (!OPENAI_API_KEY) throw err;
+    console.warn(`[FALLBACK] Supabase endpoint exception for ${slug}: ${err.message || err}`);
   }
 
-  const res = await fetch(SUPABASE_ENDPOINT, {
+  const res = await fetch("https://api.openai.com/v1/images/generations", {
     method: "POST",
     headers: {
+      Authorization: `Bearer ${OPENAI_API_KEY}`,
       "Content-Type": "application/json",
-      "x-micometa-token": IMG_TOKEN,
     },
-    body: JSON.stringify({ slug, prompt, size: "landscape" }),
+    body: JSON.stringify({
+      model: "gpt-image-2.5-flare",
+      prompt,
+      size: "1536x1024",
+      quality: "low",
+      output_format: "webp",
+      output_compression: 80,
+      n: 1,
+    }),
+    signal: AbortSignal.timeout(90000),
   });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok || !data?.ok || !data?.b64_json) {
-    throw new Error(`Supabase image endpoint error for ${slug}: ${JSON.stringify(data)}`);
+  if (!res.ok || !data?.data?.[0]?.b64_json) {
+    throw new Error(`OpenAI API error for ${slug}: ${JSON.stringify(data)}`);
   }
-  return data.b64_json;
+  return data.data[0].b64_json;
 }
 
 async function generateOne(item, idx, usedList) {
