@@ -1,0 +1,213 @@
+{
+  "id": "info-2",
+  "slug": "mejor-edad-cometa-ninos-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "A Qué Edad Pueden Volar una Cometa los Niños con Seguridad",
+  "metaDescription": "Edad ideal para volar cometas con niños de 3 a 12 años: tabla de viento, tipo de hilo seguro, prevención de cortes y modelos recomendados.",
+  "primaryKeyword": "edad recomendada cometa ninos",
+  "secondaryKeywords": [
+    "edad recomendada cometa ninos guia",
+    "consejos cometas infantiles y familiares",
+    "edad recomendada cometa ninos paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre edad recomendada cometa ninos.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "6 – 20 km/h",
+    "lines": "1 línea Dacron / poliéster",
+    "skillLevel": "Niños de 3 a 12+ años"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los niños pueden sostener una cometa ligera de un hilo desde los 3 años con supervisión constante de un adulto, siempre usando viento suave de 6 a 14 km/h e hilo grueso de poliéster o Dacron. A partir de los 6 años ganan coordinación para despegar y recoger solos, y recién desde los 10 años conviene probar modelos acrobáticos pequeños.",
+  "products": [
+    {
+      "name": "Mint's Colorful Life Delta Rainbow",
+      "badge": "Ideal 4 a 9 años",
+      "bestFor": "Primeras tardes familiares en parques con brisa suave y muy poca tracción",
+      "wingspanSpec": "160 × 76 cm (63\")",
+      "windRangeSpec": "6 – 24 km/h",
+      "lineSpec": "Poliéster trenzado · 90 m con winder",
+      "priceRange": "15 – 22 €/$",
+      "keySpecs": [
+        "Poliéster ripstop 210T duradero",
+        "Seis cintas largas que estabilizan el vuelo",
+        "Montaje en menos de dos minutos"
+      ],
+      "pros": [
+        "Despega sin esfuerzo desde 6 km/h evitando frustración infantil",
+        "Muy visible en altura por sus colores arcoíris"
+      ],
+      "cons": [
+        "Con rachas de 22 km/h conviene que sujete la bobina un adulto"
+      ],
+      "analysis": "Para niños entre 4 y 9 años una delta de 160 cm con seis cintas estabilizadoras resulta mucho más segura y divertida que un diamante pequeño de plástico que cae y gira sin control.",
+      "queryES": "Mint's Colorful Life cometa delta arcoiris",
+      "queryUS": "Mint's Colorful Life Delta Rainbow Kite 63 inch"
+    },
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Más Compacta 5+",
+      "bestFor": "Niños que quieren menos tiro en playas con viento moderado",
+      "wingspanSpec": "136 × 77 cm (54\")",
+      "windRangeSpec": "6 – 28 km/h",
+      "lineSpec": "Poliéster · 90 m con empuñadura",
+      "priceRange": "16 – 24 €/$",
+      "keySpecs": [
+        "Menor área alar para manos pequeñas",
+        "Morro reforzado contra impactos en arena",
+        "Empuñadura práctica para ir recogiendo poco a poco"
+      ],
+      "pros": [
+        "Fuerza de arrastre contenida cuando soplan rachas de 20 km/h",
+        "Muy resistente a golpes frecuentes al aterrizar"
+      ],
+      "cons": [
+        "En días de muy poca brisa pide algo de ayuda adulta para despegar"
+      ],
+      "analysis": "Su menor tamaño reduce el empuje en las muñecas infantiles durante días de playa con viento vivo, ayudando a que los pequeños mantengan el control sin miedo.",
+      "queryES": "HONBO cometa delta facil volar",
+      "queryUS": "HONBO Large Delta Kite Easy Flyer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "edad-tipo-cometa-tabla",
+      "heading": "1. Qué cometa y qué viento corresponden a cada edad",
+      "paragraphs": [
+        "La edad recomendada en la etiqueta de una cometa no depende solo de la fuerza física, sino de la motricidad para reaccionar ante una racha sin enrollar el hilo alrededor de los dedos o correr hacia un obstáculo. Entre los 3 y los 5 años la experiencia óptima consiste en que el adulto lance y ajuste la altura mientras el niño sostiene un carrete con poca cuerda fuera.",
+        "Hacia los 6 a 8 años los menores comprenden cómo caminar de espaldas al viento y sienten cuándo tirar suavemente o soltar hilo. A partir de los 10 años, si ya dominan un hilo, pueden iniciarse con cometas acrobáticas compactas de dos líneas siempre bajo supervisión."
+      ],
+      "table": {
+        "caption": "Guía orientativa de seguridad y equipo según la edad del niño",
+        "headers": [
+          "Franja de edad",
+          "Tipo de cometa seguro",
+          "Viento máximo",
+          "Longitud de línea",
+          "Supervisión"
+        ],
+        "rows": [
+          [
+            "3 – 5 años",
+            "Delta ligera o mini parafoil (1 hilo)",
+            "6 – 14 km/h",
+            "10 – 20 m",
+            "Contacto directo continuo"
+          ],
+          [
+            "6 – 8 años",
+            "Delta familiar 130 – 160 cm (1 hilo)",
+            "8 – 20 km/h",
+            "20 – 35 m",
+            "Adulto al lado"
+          ],
+          [
+            "9 – 11 años",
+            "Delta grande o foil compacta 2 líneas (<140 cm)",
+            "10 – 22 km/h",
+            "18 – 40 m",
+            "Supervisión visual cercana"
+          ],
+          [
+            "12+ años",
+            "Acrobática iniciación rígida o foil 140 – 180 cm",
+            "10 – 28 km/h",
+            "18 – 45 m",
+            "Explicación previa y distancia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prevencion-cortes-y-quemaduras",
+      "heading": "2. Riesgo de cortes en manos, hilo seguro y distancia de otras personas",
+      "paragraphs": [
+        "El accidente más habitual con niños no es el golpe de una varilla, sino la quemadura por fricción cuando una ráfaga arranca el hilo entre los dedos desnudos. Nunca permitas que un menor enrolle la cuerda directamente en su muñeca ni en sus dedos para sujetar mejor la cometa.",
+        "Utiliza exclusivamente cordel trenzado de poliéster o Dacron de 30 a 50 lb en cometas infantiles: su diámetro cercano a 1 mm y textura suave resultan seguros para la piel. Evita por completo sedales de pesca de nailon transparente, Dyneema ultrafino o hilo de Kevlar en edades escolares."
+      ],
+      "callout": {
+        "label": "Regla de oro con niños",
+        "text": "Si una racha inesperada tira demasiado fuerte, enséñale a soltar el carrete plano o pasárselo inmediatamente al adulto, nunca a frenar la cuerda cerrando el puño sobre el hilo en movimiento."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas para niños por edad",
+          "href": "/mejores-cometas-para-ninos/"
+        },
+        {
+          "label": "Mint's Colorful Life Delta vs HONBO Large Delta",
+          "href": "/mints-delta-vs-honbo-large-delta/"
+        }
+      ]
+    },
+    {
+      "id": "reglas-entorno-y-clima",
+      "heading": "3. Zonas prohibidas, cables eléctricos y límite de viento",
+      "paragraphs": [
+        "Antes de sacar la cometa de la bolsa conviene revisar el entorno en 360 grados. La distancia de seguridad mínima a cualquier línea eléctrica, poste, carretera o farola debe superar al menos tres veces la longitud total de cuerda desplegada; si el niño usa 25 metros de hilo, no te acerques a menos de 75 metros de cables aéreos.",
+        "Vigila también el cielo y la fuerza del viento. Si escuchas truenos lejanos, ves nubes oscuras acercándose o percibes que las ramas medianas se doblan y vuela arena seca (más de 24 km/h en escala Beaufort), recoge la sesión enseguida: el aire húmedo y las líneas largas actúan como conductor ante tormentas eléctricas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "checklist-supervision-adulta",
+      "heading": "4. Lista rápida de comprobación antes de entregar el carrete al niño",
+      "paragraphs": [
+        "Preparar la sesión en dos minutos evita sustos y asegura que el recuerdo sea positivo. Los niños pequeños pierden interés rápido si el adulto tarda veinte minutos desenredando cuerdas o si la cometa cae tres veces seguidas en el suelo.",
+        "Cuando termines, utiliza siempre el método mano sobre mano para bajar la cometa despacio sin correr hacia ella y mantén al pequeño fuera del camino de la línea recogida para evitar tropiezos."
+      ],
+      "bullets": [
+        "Comprueba que el nudo de la brida está firme antes de entregar el mando.",
+        "Limita la cuerda desenrollada usando una marca de cinta adhesiva a los 25 metros.",
+        "Añade un calzado cerrado en campo o playa con conchas antes de caminar mirando hacia arriba.",
+        "Usa gafas de sol con protección UV y gorra para evitar deslumbramientos mirando al cielo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puede volar una cometa de dos líneas un niño de 7 años?",
+      "answer": "En general no es lo más adecuado porque coordinar tracción izquierda y derecha con viento real suele generar frustración antes de los 9 o 10 años. A los 7 años disfrutan mucho más con una delta estable de un solo hilo."
+    },
+    {
+      "question": "¿Qué hago si el hilo se enreda o se engancha cerca de un cable eléctrico?",
+      "answer": "Indica al niño que suelte el carrete y se aleje inmediatamente. Nunca tires de la cuerda ni uses palos metálicos o de madera húmeda para intentar bajarla; avisa al servicio eléctrico local."
+    },
+    {
+      "question": "¿Conviene usar guantes para volar una cometa infantil?",
+      "answer": "Con un hilo trenzado de poliéster o Dacron y viento inferior a 18 km/h no son imprescindibles, aunque unos guantes ligeros de tela aportan tranquilidad en niños muy pequeños si el viento empieza a apretar."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-delta-vs-diamante-diferencias",
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejores-cometas-adultos-principiantes",
+    "mejores-cometas-calidad-precio"
+  ]
+}

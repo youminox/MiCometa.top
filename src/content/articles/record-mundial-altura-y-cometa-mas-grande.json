@@ -1,0 +1,213 @@
+{
+  "id": "info-80",
+  "slug": "record-mundial-altura-y-cometa-mas-grande",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Récords Mundiales de Cometas: Mayor Altura y Mayor Superficie Volada",
+  "metaDescription": "Récords Mundiales de Cometas: Mayor Altura y Mayor Superficie Volada. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "record mundial cometa mas alta grande",
+  "secondaryKeywords": [
+    "record mundial cometa mas alta grande guia",
+    "consejos cometas gigantes y parafoil",
+    "record mundial cometa mas alta grande paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre record mundial cometa mas alta grande.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Récord 43,6 × 27,7 m (The Hope)",
+    "windRange": "Viento constante controlado",
+    "lines": "1 línea de alta carga (Dyneema/cuerda)",
+    "skillLevel": "Cultura / Historia / Exhibición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min",
+  "wordCount": 1049,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El récord Guinness oficial de mayor altura con una sola cometa pertenece a Robert Moore, que alcanzó 4.879,54 metros en 2014 con una delta de 12,34 m² y 12,4 km de línea. La cometa más grande volada oficialmente es The Hope, fabricada por Peter Lynn Kites para Al-Farsi, con 1.210 m² en Francia en 2018.",
+  "products": [
+    {
+      "name": "Hengda Soft Octopus 4m",
+      "badge": "Gigante Doméstica",
+      "bestFor": "Sentir la escala de los parafoils sin varillas en la playa a precio mínimo",
+      "wingspanSpec": "Cabeza ~80 cm · Largo total 4 m",
+      "windRangeSpec": "12 – 35 km/h (3 – 5 Bft)",
+      "lineSpec": "Recomendada 60 – 90 lb Dacron",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Diseño inflable 3D inspirado en los gigantes de festival",
+        "Sin varillas ni montaje previo",
+        "Compacta en mochila de playa"
+      ],
+      "pros": [
+        "Gran efecto visual sin necesitar cabrestantes ni anclajes industriales"
+      ],
+      "cons": [
+        "Pide añadir carrete con freno para vientos superiores a 20 km/h"
+      ],
+      "analysis": "La ingeniería ram-air de los récords de tamaño es la misma que hace volar a este pequeño pulpo de 4 metros: presión de aire en lugar de tubos rígidos pesados.",
+      "queryES": "Hengda cometa pulpo 4m sin varillas",
+      "queryUS": "Hengda Soft Octopus 4m Kite"
+    },
+    {
+      "name": "Prism Bora 7",
+      "badge": "Parafoil Clásica",
+      "bestFor": "Volar una parafoil de una línea de alta estabilidad en casi cualquier playa o parque",
+      "wingspanSpec": "81 × 125 cm + cola tubular",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster 80 lb · 90 m con carrete",
+      "priceRange": "32 – 45 €/$",
+      "keySpecs": [
+        "Construcción ram-air ultraligera y muy estable",
+        "Incluye cola tubular larga de gran presencia",
+        "Lista para volar sin montar piezas"
+      ],
+      "pros": [
+        "Sube muy vertical y aguanta ráfagas sin girar de lado"
+      ],
+      "cons": [
+        "Precio superior a parafoils genéricas económicas"
+      ],
+      "analysis": "La Prism Bora 7 resume en formato doméstico el principio de los récords de resistencia y sustentación: estabilidad vertical sin varillas y gran facilidad de recogida.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-records-mundiales-cometas",
+      "heading": "1. Los grandes récords oficiales Guinness en el mundo de las cometas",
+      "paragraphs": [
+        "Las cometas superan los límites domésticos de la playa cuando se unen ingeniería textil, cabrestantes industriales y permisos especiales de espacio aéreo. La siguiente tabla resume los hitos oficiales más relevantes verificados por Guinness World Records."
+      ],
+      "table": {
+        "headers": [
+          "Categoría",
+          "Marca oficial",
+          "Protagonista / equipo",
+          "Fecha y lugar"
+        ],
+        "rows": [
+          [
+            "Mayor altura (1 cometa)",
+            "4.879,54 m (16.009 ft)",
+            "Robert Moore (DT Delta 12,34 m²)",
+            "23 sep 2014 · Cobar, Australia"
+          ],
+          [
+            "Mayor altura (tren de 8)",
+            "9.740 m (31.955 ft)",
+            "Observatorio de Lindenberg",
+            "1 ago 1919 · Alemania"
+          ],
+          [
+            "Cometa más grande volada",
+            "1.210 / 1.128 m² (The Hope)",
+            "Al-Farsi Team & Peter Lynn Kites",
+            "17 abr 2018 · Berck-sur-Mer, Francia"
+          ],
+          [
+            "Récord tamaño previo",
+            "1.019 m² / 950 m² inflada",
+            "Kuwait Flag (Al-Farsi & Peter Lynn)",
+            "15 feb 2005 · Ciudad de Kuwait"
+          ],
+          [
+            "Mayor velocidad",
+            "193 km/h (120 mph)",
+            "Pete DiGiacomo",
+            "Sep 1989 · Ocean City, EE. UU."
+          ],
+          [
+            "Vuelo continuo (equipo)",
+            "180 h 17 min",
+            "Edmunds Community College",
+            "Ago 1982 · EE. UU."
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica básica: sustentación y arrastre",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Cometas pulpo gigantes sin varillas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "record-altura-robert-moore-2014",
+      "heading": "2. Cómo se lograron casi 5 km de altura con una sola cometa",
+      "paragraphs": [
+        "El desafío de Robert Moore en Cable Downs —una enorme finca ganadera cerca de Cobar, en Nueva Gales del Sur (Australia)— requirió cerca de 50 vuelos a lo largo de varios años y un permiso específico de la autoridad de aviación civil que reservaba el espacio aéreo hasta los 18.000 pies. Su cometa no era un parafoil comercial, sino una enorme DT Delta de 12,34 m² optimizada para subir vertical con viento débil en altura.",
+        "Para llegar a los 4.879,54 metros sobre el suelo necesitaron soltar 12.400 metros de línea trenzada con la ayuda de un cabrestante motorizado. El mayor obstáculo no fue romper la cuerda, sino atravesar capas intermedias sin viento que obligaban a rebobinar y esperar corrientes más limpias. Curiosamente, los archivos del observatorio meteorológico alemán de Lindenberg recogen un vuelo de 1938 supuestamente cercano a 7.358 m, pero sin pruebas independientes suficientes para validarlo; en cambio, su tren de ocho cometas de 1919 sí permanece reconocido con 9.740 metros."
+      ],
+      "bullets": [
+        "Altitud alcanzada: más de la mitad del techo de crucero de un avión comercial.",
+        "A escala recreativa, la mayoría de países limitan el vuelo doméstico a 60–100 m sin permiso aéreo."
+      ]
+    },
+    {
+      "id": "record-tamano-the-hope-y-kuwait-flag",
+      "heading": "3. De los 950 m² de la bandera de Kuwait a los 1.210 m² de The Hope",
+      "paragraphs": [
+        "Antes de la invención de las cometas blandas (ram-air) inspiradas en el trabajo de Domina Jalbert en los años cincuenta, las cometas gigantes tenían que cargar toneladas de bambú y madera. El taller neozelandés Peter Lynn Kites revolucionó la ingeniería de exhibición fabricando alas huecas infladas únicamente por el propio viento, diseñadas para generar la mínima tracción posible por metro cuadrado.",
+        "En febrero de 2005, el equipo Al-Farsi de Kuwait voló junto a Peter Lynn la célebre bandera gigante de Kuwait (1.019 m² extendida y 950 m² de área de sustentación inflada). Trece años después, el 17 de abril de 2018 en el festival internacional de Berck-sur-Mer (Francia), ambos volvieron a romper el registro oficial con The Hope: una monumental vela de 43,6 × 27,7 metros, unos 1.800 metros lineales de tejido y casi 2,2 kilómetros de cordaje, certificada por Guinness en 1.210 m² (1.128 m² inflada)."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo anclar cometas gigantes con estaca o sacos",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        },
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    },
+    {
+      "id": "por-que-es-peligroso-superar-los-limites-legales",
+      "heading": "4. Por qué nunca debes imitar un récord de altura por tu cuenta",
+      "paragraphs": [
+        "Superar los 100 metros con una cometa corriente no solo reduce la visibilidad del ala: convierte cientos de metros de cuerda tensada en un peligro invisible para avionetas agrícolas, helicópteros de rescate y drones autorizados. Además, el propio peso y arrastre lateral del hilo multiplican la fuerza necesaria para recogerla si cambia el tiempo.",
+        "Disfrutar a 30 o 60 metros en playa o parque abierto ya ofrece perspectiva espectacular sin invadir espacio aéreo ni necesitar equipos industriales de anclaje."
+      ],
+      "callout": {
+        "label": "Normativa aérea y sentido común",
+        "text": "Respeta siempre el límite local de altura (suele oscilar entre 60 y 100 metros en Europa y América) y mantente a varios kilómetros de aeródromos, líneas eléctricas de alta tensión y corredores de helicópteros."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el récord mundial actual de altura con una sola cometa?",
+      "answer": "El registro oficial Guinness pertenece al australiano Robert Moore desde el 23 de septiembre de 2014: alcanzó 4.879,54 metros (16.009 pies) en Cobar, Australia, usando una cometa delta de 12,34 m² y 12,4 kilómetros de línea."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la bandera de Kuwait de 2005 y The Hope de 2018?",
+      "answer": "Ambas fueron encargadas por el equipo Al-Farsi y construidas por Peter Lynn Kites. La bandera de Kuwait medía 1.019 m² extendida (950 m² inflada), mientras que The Hope elevó el listón Guinness a 1.210 m² (1.128 m² inflada) en Berck-sur-Mer, Francia."
+    },
+    {
+      "question": "¿A qué altura máxima puedo volar una cometa normal en la playa?",
+      "answer": "Salvo autorización expresa de aviación civil, la normativa general en la mayoría de países fija el techo seguro entre 60 y 100 metros sobre el suelo, siempre lejos de aeropuertos y tendidos eléctricos."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

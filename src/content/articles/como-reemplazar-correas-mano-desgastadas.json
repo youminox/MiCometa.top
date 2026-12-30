@@ -1,0 +1,230 @@
+{
+  "id": "info-115",
+  "slug": "como-reemplazar-correas-mano-desgastadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Cuándo Cambiar las Correas de Muñeca y Cómo Ajustar el Agarre",
+  "metaDescription": "Cuándo Cambiar las Correas de Muñeca y Cómo Ajustar el Agarre. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "correas muneca cometa acrobatica",
+  "secondaryKeywords": [
+    "correas muneca cometa acrobatica guia",
+    "consejos carretes, líneas y accesorios",
+    "correas muneca cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre correas muneca cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Cargas de 20 a 200+ lb según vela",
+    "lines": "Acople con nudo cabeza de alondra en pig-tail",
+    "skillLevel": "Acrobática 2/4 hilos y foils recreativas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min",
+  "wordCount": 1109,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes reemplazar las correas de muñeca cuando la cinta se deshilacha cerca del anillo, el acolchado pierde forma o las costuras del nudo ceden bajo tensión. Para instalar unas nuevas, enlaza cada cabo con un nudo cabeza de alondra, iguala la longitud total de ambas líneas y ajusta la lazada firme pero deslizable.",
+  "products": [
+    {
+      "name": "Emma Kites ABS Reel (Carrete con Freno)",
+      "badge": "Alternativa Segura en 1 Hilo",
+      "bestFor": "Quienes vuelan cometas de un hilo con tiro firme y prefieren un carrete con rodamientos y bloqueo en vez de atar el cabo a la muñeca",
+      "wingspanSpec": "Diámetro 18 – 27 cm (7\" – 10,6\")",
+      "windRangeSpec": "Brisa suave a viento fuerte (2 – 5 Bft)",
+      "lineSpec": "Compatible con Dacron 60 – 250 lb",
+      "priceRange": "18 – 35 €/$",
+      "keySpecs": [
+        "Cuerpo ABS grueso resistente a golpes y arena costera",
+        "Rodamiento de bolas de giro suave al recoger hilo largo",
+        "Sistema de bloqueo integrado para evitar rozaduras en la mano"
+      ],
+      "pros": [
+        "Elimina cortes y quemaduras frente a bobinas pequeñas básicas",
+        "Mucho más cómodo en sesiones largas de cometas grandes"
+      ],
+      "cons": [
+        "No sustituye a las correas dobles en acrobáticas de 2 líneas",
+        "Conviene limpiarlo con agua dulce si entra arena en el eje"
+      ],
+      "analysis": "En cometas estáticas o deltas grandes jamás conviene atar el hilo a la muñeca. Un carrete ABS con freno de Emma Kites ofrece el agarre seguro y el control de bobinado necesarios para no depender de lazadas improvisadas.",
+      "queryES": "Emma Kites carrete cometa ABS freno",
+      "queryUS": "Emma Kites ABS kite reel winder lock"
+    },
+    {
+      "name": "Emma Kites Dyneema Line",
+      "badge": "Hilo y Líneas de Recambio",
+      "bestFor": "Pilotos que cambian correas gastadas y aprovechan para renovar los pig-tails o líneas de control con baja elasticidad",
+      "wingspanSpec": "Rollos / sets de 100 – 500 lb",
+      "windRangeSpec": "Cualquier rango según calibre",
+      "lineSpec": "Fibra UHMWPE (Dyneema) trenzada",
+      "priceRange": "16 – 32 €/$",
+      "keySpecs": [
+        "Muy bajo estiramiento para una respuesta precisa en giros",
+        "Alta resistencia a la tracción con diámetro reducido",
+        "Ideal para fabricar pig-tails de acople en correas de muñeca"
+      ],
+      "pros": [
+        "Mantiene la simetría entre línea izquierda y derecha durante años",
+        "Menor arrastre aerodinámico que el poliéster grueso"
+      ],
+      "cons": [
+        "Requiere fundas (sleeving) en los extremos para proteger los nudos",
+        "Su roce directo contra la piel desnuda puede cortar en ráfagas"
+      ],
+      "analysis": "Renovar correas sobre hilos estirados deja el problema a medias. Contar con línea Dyneema de Emma Kites o cabos con funda te permite rehacer los extremos (leaders) de las correas con longitud idéntica al milímetro.",
+      "queryES": "Emma Kites linea Dyneema cometa",
+      "queryUS": "Emma Kites Dyneema kite flying line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "senales-de-desgaste-y-cuando-jubilar-correas",
+      "heading": "1. Cinco señales claras de que tus correas ya no son seguras",
+      "paragraphs": [
+        "Las correas de muñeca soportan la carga directa de las ráfagas, el sudor, la sal marina y la abrasión de la arena. Como suelen durar varias temporadas sin dar problemas, es fácil olvidar su inspección hasta que una costura cede en el peor momento y la cometa sale disparada hacia sotavento.",
+        "Utiliza la tabla siguiente para revisar tus mandos antes de cada salida de viento medio o fuerte y decidir cuándo basta un ajuste de pig-tail y cuándo toca sustituir el par completo."
+      ],
+      "table": {
+        "headers": [
+          "Síntoma observado",
+          "Zona crítica",
+          "Nivel de riesgo",
+          "Acción recomendada",
+          "Frecuencia de revisión"
+        ],
+        "rows": [
+          [
+            "Cinta deshilachada o peluda",
+            "Bucle junto al pig-tail",
+            "Alto (rotura súbita)",
+            "Reemplazar el par completo",
+            "Cada 5 sesiones"
+          ],
+          [
+            "Costura de refuerzo abierta",
+            "Unión nylon / acolchado",
+            "Alto (suelta bajo tiro)",
+            "Retirar y sustituir ya",
+            "Antes de F4+"
+          ],
+          [
+            "Acolchado rígido o salado",
+            "Interior en contacto con piel",
+            "Medio (rozaduras graves)",
+            "Lavar en agua dulce o cambiar",
+            "Tras volar en playa"
+          ],
+          [
+            "Nudo o leader estirado",
+            "Extremo de conexión a línea",
+            "Bajo (cometa vira sola)",
+            "Rehacer ambos leaders iguales",
+            "Trimestral"
+          ],
+          [
+            "Bucle demasiado grande",
+            "Cierre sobre muñeca",
+            "Medio (pérdida de control)",
+            "Acortar ajuste para zafe rápido",
+            "En cada cambio de piloto"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra en cometas",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Qué significan lb, kp y daN en líneas de vuelo",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "como-instalar-correas-nuevas-paso-a-paso",
+      "heading": "2. Cómo cambiar las correas e igualar la simetría en cinco minutos",
+      "paragraphs": [
+        "Cambia siempre las dos correas a la vez aunque solo una muestre desgaste visible. Mezclar una cinta nueva rígida con otra vieja estirada suele introducir una diferencia de longitud de 2 a 4 centímetros que obliga a volar con las manos desalineadas.",
+        "Para enlazarlas correctamente, prepara un lazo con nudo corredizo (cabeza de alondra) en el extremo de la línea principal provista de funda protectora y abrázalo sobre el nudo tope del pig-tail de la correa. Antes de despegar, clava una piqueta en el suelo, engancha ambos extremos juntos y tensa las dos asas para comprobar que quedan exactamente a la par."
+      ],
+      "bullets": [
+        "Nunca conectes Dyneema desnudo directamente sobre una anilla metálica abrasiva: usa siempre funda o lazo textil.",
+        "Verifica que el nudo cabeza de alondra quede bien apretado antes de recibir la primera racha fuerte.",
+        "Si cambias de bobinas básicas a correas acolchadas, deja una holgura cómoda para sacar la mano al instante."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Dyneema vs Dacron vs Kevlar: comparativa técnica",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "ajuste-ergonomico-muneca-vs-dedos",
+      "heading": "3. Cómo ajustar el agarre: técnica de muñeca, dedos y trucos",
+      "paragraphs": [
+        "Las correas no deben estrangular la muñeca ni impedirte soltar el mando en caso de caída o racha inesperada. En acrobáticas de dos líneas y foils pequeñas, coloca la cinta justo detrás de la palma con los dedos índice y medio cerrando con naturalidad sobre la cuerda de unión para transmitir microcorrecciones rápidas.",
+        "En trucos de slackline algunos pilotos avanzados emplean correas de dedos (finger straps) sin acolchado grueso, pero para sesiones largas en playa o con viento fuerza 4 conviene cinta ancha de 25 a 40 mm que reparta la presión sin cortar la circulación."
+      ],
+      "callout": {
+        "label": "Regla de zafe rápido",
+        "text": "En cometas de tracción de más de 1,8 m² no ates jamás el hilo a tu muñeca mediante vueltas fijas. Sujeta mandos liberables o sistemas con kite killer específico para poder descargar potencia en una emergencia."
+      },
+      "inlineLinks": [
+        {
+          "label": "Tabla maestra: qué grosor de línea usar según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Escala Beaufort explicada para vuelo de cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento-para-duplicar-vida-util",
+      "heading": "4. Limpieza y guardado para que las nuevas correas duren años",
+      "paragraphs": [
+        "La sal cristalizada y la arena de playa actúan como una lija fina entre las fibras de nailon cada vez que tensas la línea. Al llegar a casa después de una jornada costera, sumerge las correas cinco minutos en agua tibia limpia, aclara el interior del acolchado y cuélgalas a la sombra lejos de radiadores.",
+        "Cuando las guardes dentro de la bolsa de vuelo, enróllalas por separado del filo de las varillas y evita pisarlas junto a los conectores plásticos. Un par bien cuidado conserva su suavidad y simetría durante cientos de horas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Carretes ABS con freno y rodamientos Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo reemplazar una sola correa rota y conservar la otra?",
+      "answer": "Técnicamente puedes si mides exactamente la longitud hasta el nudo del pig-tail, pero lo más recomendable es sustituir ambas a la vez. Las correas usadas se estiran y endurecen con la sal, generando diferencias de simetría que afectan al vuelo recto."
+    },
+    {
+      "question": "¿Qué ancho de cinta es más cómodo para sesiones de más de una hora?",
+      "answer": "Para acrobáticas ligeras de 130 a 200 cm basta una cinta acolchada de 25 mm. Si vuelas cometas rápidas o foils de tracción con viento firme, unas correas de 35 a 45 mm reparten mucho mejor la presión sobre el dorso de la mano."
+    },
+    {
+      "question": "¿Las correas de muñeca valen también para cometas de un solo hilo?",
+      "answer": "No se aconseja atar un único hilo fuerte a la muñeca. Para cometas estáticas, deltas grandes o pulpos resulta más seguro y ergonómico usar un carrete con freno, guantes ligeros o un anclaje de suelo en días de viento moderado a alto."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

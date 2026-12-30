@@ -1,0 +1,295 @@
+{
+  "id": "tx-78",
+  "slug": "cometas-rokkaku-japonesas-amazon",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Cometas Rokkaku Japonesas: Estables para Brisas y KAP",
+  "metaDescription": "Comparativa de Rokkaku hexagonales plegables ideales por su elevación vertical para fotografía aérea y exhibiciones.",
+  "primaryKeyword": "cometas rokkaku japonesas",
+  "secondaryKeywords": [
+    "cometas rokkaku japonesas amazon",
+    "premier kites rokkaku",
+    "cometas gigantes y parafoil",
+    "opiniones cometas rokkaku japonesas"
+  ],
+  "searchIntentSummary": "Comparativa comercial de la subcategoría cometas rokkaku japonesas con modelos reales.",
+  "amazonBrandsModels": [
+    "Premier Kites Rokkaku",
+    "In the Breeze Rokkaku",
+    "9KM DWLIFE Rokkaku"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "120 – 160 cm ancho (142 – 198 cm alto)",
+    "windRange": "6 – 29 km/h (4 – 18 mph)",
+    "lines": "1 línea · Dacron 100 – 150 lb recomendado",
+    "skillLevel": "Principiante avanzado / Intermedio",
+    "frame": "Carbono enrollado o fibra (hexagonal curvada)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min",
+  "wordCount": 1432,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cometas Rokkaku japonesas destacan por su perfil hexagonal con doble arqueo que proporciona elevación casi vertical, gran estabilidad y tracción limpia en brisas ligeras. Para fotografía aérea (KAP) y exhibición seria, la Premier Kites Rokkaku 63\" (160 × 198 cm) es la referencia por su carbono y tensado con velcro; la versión de 56\" y las opciones hexagonales de marketplace resultan más contenidas para ocio.",
+  "comparisonTable": {
+    "caption": "Comparativa de cometas Rokkaku y hexagonales plegables",
+    "headers": [
+      "Modelo / Gama",
+      "Medidas (ancho × alto)",
+      "Varillas / Vela",
+      "Viento aprox.",
+      "Línea recomendada",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Premier Kites Rokkaku 63\"",
+        "160 × 198 cm (63\" × 78\")",
+        "Carbono · ripstop nylon/poliéster",
+        "6 – 29 km/h (4 – 18 mph)",
+        "Dacron 150 lb (no incluida)",
+        "160 – 185 €/$"
+      ],
+      [
+        "Premier Kites Rokkaku 56\"",
+        "120 × 142 cm (46\" × 56\")",
+        "Carbono · ripstop poliéster",
+        "8 – 29 km/h (5 – 18 mph)",
+        "Dacron 80 – 100 lb (verificar pack)",
+        "75 – 95 €/$"
+      ],
+      [
+        "In the Breeze Rokkaku",
+        "Según variante (verificar ficha)",
+        "Fibra/carbono · ripstop",
+        "Brisa suave a media",
+        "Dacron 50 – 100 lb según talla",
+        "35 – 75 €/$"
+      ],
+      [
+        "9KM DWLIFE Rokkaku",
+        "Formato hexagonal (según lote)",
+        "Varillas desmontables · ripstop",
+        "Brisa suave a media",
+        "Dacron 100 – 150 lb según talla",
+        "30 – 70 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Premier Kites Rokkaku 63\"",
+      "badge": "Referencia para KAP",
+      "bestFor": "Fotografía aérea (KAP), exhibiciones en festivales y levantar pequeños adornos con brisa constante de 6 a 25 km/h",
+      "wingspanSpec": "160 × 198 cm (63\" × 78\")",
+      "windRangeSpec": "6 – 29 km/h (4 – 18 mph)",
+      "lineSpec": "Recomendada Dacron 150 lb (no incluida)",
+      "priceRange": "160 – 185 €/$",
+      "keySpecs": [
+        "Armazón en carbono enrollado (wrapped carbon) de bajo peso y alta rigidez",
+        "Sistema de tensado con velcro en la vela para afinar el arqueo",
+        "Gráficos aplicados de corte inverso muy visibles a 60 – 100 m de altura",
+        "Funda ripstop alargada incluida para transporte"
+      ],
+      "pros": [
+        "Ángulo de vuelo altísimo y estabilidad sobresaliente sin necesidad de cola",
+        "Calidad de costuras y tensión pensada para durar años de uso frecuente",
+        "Despega con apenas 6 – 8 km/h en aire limpio"
+      ],
+      "cons": [
+        "No incluye línea ni carrete: exige comprar Dacron de 150 lb aparte",
+        "Precio elevado frente a cometas recreativas de delta"
+      ],
+      "analysis": "La serie 63\" de Premier Kites es el estándar moderno occidental de la Rokkaku tradicional japonesa. Su arqueo doble y sus tres varillas de carbono mantienen un tiro limpio incluso cuando el viento baja, motivo por el que fotógrafos aéreos y clubes la eligen sobre modelos más baratos.",
+      "queryES": "Premier Kites Rokkaku 63 cometa",
+      "queryUS": "Premier Kites 63 inch Rokkaku Kite"
+    },
+    {
+      "name": "Premier Kites Rokkaku 56\"",
+      "badge": "Talla Más Manejable",
+      "bestFor": "Adultos que buscan la nobleza geométrica de Premier en un formato más fácil de controlar y transportar",
+      "wingspanSpec": "120 × 142 cm (46\" × 56\")",
+      "windRangeSpec": "8 – 29 km/h (5 – 18 mph)",
+      "lineSpec": "Dacron 80 – 100 lb recomendado",
+      "priceRange": "75 – 95 €/$",
+      "keySpecs": [
+        "Misma silueta hexagonal de doble arco en escala reducida",
+        "Tejido ripstop ligero de alta visibilidad",
+        "Pliegue compacto más apto para escapadas de fin de semana"
+      ],
+      "pros": [
+        "Cuesta cerca de la mitad que la versión de 63\"",
+        "Tracción bastante más fácil de manejar en mano sin anclaje pesado"
+      ],
+      "cons": [
+        "Menor capacidad de carga si deseas colgar cámaras o adornos grandes"
+      ],
+      "analysis": "Para vuelo placentero en parques amplios o playas sin necesidad de colgar peso extra, la 56\" conserva el carácter sereno de la Rokkaku grande con mucha menor exigencia de línea y carrete.",
+      "queryES": "Premier Kites Rokkaku 56 cometa",
+      "queryUS": "Premier Kites 56 inch Rokkaku Kite"
+    },
+    {
+      "name": "In the Breeze Rokkaku",
+      "badge": "Opción Ocio Familiar",
+      "bestFor": "Aficionados que buscan diseños llamativos de un solo hilo para parques y festivales en Amazon",
+      "wingspanSpec": "Variable según variante (consultar ficha del vendedor)",
+      "windRangeSpec": "Brisa suave a moderada",
+      "lineSpec": "Verificar si incluye línea y bobina o requiere compra aparte",
+      "priceRange": "35 – 75 €/$",
+      "keySpecs": [
+        "Diseño hexagonal clásico sin cola obligatoria",
+        "Disponible en distintas estampaciones y tamaños según stock",
+        "Montaje sencillo de una varilla vertical y dos horizontales arqueadas"
+      ],
+      "pros": [
+        "Enfoque práctico y colorido para volar en días tranquilos",
+        "Buena alternativa cuando la Premier 63\" se sale de presupuesto"
+      ],
+      "cons": [
+        "La disponibilidad en Europa y las especificaciones exactas varían por lote",
+        "Conviene comprobar siempre el material de las varillas (fibra vs carbono)"
+      ],
+      "analysis": "La disponibilidad de modelos hexagonales de In the Breeze cambia según temporada en Amazon. Si encuentras una unidad con dimensiones y línea declaradas claramente, es una entrada agradable al vuelo vertical clásico.",
+      "queryES": "In the Breeze Rokkaku cometa hexagonal",
+      "queryUS": "In the Breeze Rokkaku Kite"
+    },
+    {
+      "name": "9KM DWLIFE Rokkaku",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados que quieren experimentar el vuelo hexagonal y personalizar brida o línea",
+      "wingspanSpec": "Formato hexagonal plegable (revisar medidas en ficha)",
+      "windRangeSpec": "Brisa suave a moderada",
+      "lineSpec": "Recomendable mejorar a Dacron 100 – 150 lb si el vendedor trae hilo básico",
+      "priceRange": "30 – 70 €/$",
+      "keySpecs": [
+        "Marca habitual en Amazon de líneas, accesorios y cometas de un hilo",
+        "Vela en poliéster o nylon ripstop ligera",
+        "Estructura plegable con funda de transporte"
+      ],
+      "pros": [
+        "Precio competitivo para probar la geometría antes de dar el salto a carbono premium",
+        "Fácil combinarla con carretes ABS y líneas Dacron de la propia marca"
+      ],
+      "cons": [
+        "Acabados y ajuste de tensores más sencillos que una Premier Kites",
+        "No todas las fichas detallan con exactitud el rango de viento o el grosor de varillas"
+      ],
+      "analysis": "9KM DWLIFE destaca sobre todo por líneas Dacron, Kevlar y cometas grandes económicas. Sus modelos hexagonales cumplen bien como plataforma económica siempre que compruebes la longitud de las varillas y uses una línea con margen suficiente.",
+      "queryES": "9KM DWLIFE cometa rokkaku hexagonal",
+      "queryUS": "9KM DWLIFE Rokkaku Hexagonal Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-rokkaku-vuela-casi-vertical",
+      "heading": "El secreto japonés: doble arqueo y estabilidad sin cola",
+      "paragraphs": [
+        "Originaria de la región de Sanjo (prefectura de Niigata) para competiciones de combate aéreo, la Rokkaku («seis lados») es una de las cometas de un solo hilo más eficientes jamás diseñadas. Su secreto está en las dos varillas horizontales curvadas hacia atrás mediante cuerdas tensoras: ese diedro progresivo endereza la vela automáticamente cada vez que una racha intenta ladearla.",
+        "Mientras una delta convencional necesita viento más horizontal o una cola en días turbulentos, una Rokkaku bien reglada trepa casi sobre tu cabeza con ángulos de 55° a 70° y apenas necesita aire para quedarse suspendida como una cometa estática."
+      ],
+      "bullets": [
+        "Mayor curvatura (bow) en las varillas horizontales = más estabilidad direccional en rachas.",
+        "Arqueo más plano = mayor sustentación y ángulo más vertical en brisas suaves.",
+        "Brida de 4 puntos ajustable para adaptar el centro de ataque sin añadir colas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica básica: cómo vuela una cometa",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    },
+    {
+      "id": "kap-fotografia-y-adornos-de-linea",
+      "heading": "Uso en fotografía aérea (KAP) y como elevadora ligera",
+      "paragraphs": [
+        "En fotografía aérea con cometa (Kite Aerial Photography), los pilotos buscan una plataforma firme que suba alto, no oscile de lado a lado y no tire de golpe en rachas leves. La Rokkaku de 160 × 198 cm con carbono enrollado ofrece exactamente esa calma: se comporta como un trípode colgado del cielo.",
+        "También permite elevar pequeños adornos textiles (line laundry) ligeros, siempre por debajo del límite de empuje de sus varillas. Si tu objetivo exclusivo es levantar mangas gigantes o figuras hinchables grandes en vientos de 20 a 35 km/h, una lifter parafoil sin varillas soporta mejor las sobrecargas."
+      ],
+      "callout": {
+        "label": "Cuidado con el techo de viento",
+        "text": "Una Rokkaku de gran superficie tiene mucha resistencia frontal plana: no la fuerces por encima de 25 a 29 km/h porque las varillas arqueadas pueden sobreflexionar y partirse en una racha súbita."
+      },
+      "inlineLinks": [
+        {
+          "label": "Qué es una cometa piloto (lifter) y cómo eleva adornos",
+          "href": "/que-es-una-cometa-piloto-lifter/"
+        },
+        {
+          "label": "Cómo anclar cometas gigantes en arena y césped",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "que-linea-y-carrete-necesita",
+      "heading": "Línea y carrete recomendados: por qué no vale hilo escolar",
+      "paragraphs": [
+        "Un error frecuente al comprar una Premier Kites Rokkaku es olvidar que suele entregarse sin línea. Dado que la superficie de la versión de 63\" supera los 2 m² efectivos, un hilo fino de 30 o 50 lb puede cortarse en cuanto entre una racha limpia de 20 km/h.",
+        "Para la versión de 63\" utiliza Dacron trenzado de 150 lb (al menos 100 lb en vientos muy suaves) sobre un carrete ABS de 22 a 27 cm con freno y guantes ligeros al recoger. En la talla de 56\", Dacron de 80 a 100 lb ofrece un margen cómodo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Tabla maestra: qué resistencia de línea usar según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Dyneema vs Dacron vs Kevlar en cometas",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "rokkaku-vs-pulpo-o-delta",
+      "heading": "Rokkaku frente a delta gigante o pulpo sin varillas",
+      "paragraphs": [
+        "El pulpo blando gana si solo quieres sacar la bolsa en una playa ventosa sin montar ninguna varilla. La delta grande ofrece mayor facilidad de transporte sin tensores y vuela bien en rango amplio.",
+        "La Rokkaku supera a ambos formatos cuando disfrutas ajustando la tensión de los arcos y la brida para exprimir tardes de aire suave (6 a 16 km/h) con un porte geométrico inconfundible."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometas pulpo gigantes sin varillas para playa",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué Rokkaku elegir según tu plan",
+    "paragraphs": [
+      "Si buscas precisión artesanal, rigidez de carbono y fiabilidad para fotografía aérea o festivales, invierte en la Premier Kites Rokkaku 63\" añadiendo un carrete ABS y línea Dacron de 150 lb desde el primer día.",
+      "Para ocio relajado en parques con menos tirón y presupuesto más contenido, la Premier 56\" mantiene la esencia hexagonal de la marca. Si solo encuentras stock económico de In the Breeze o 9KM DWLIFE en Amazon, verifica siempre medidas exactas, material de las varillas y si la línea viene incluida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesita cola una cometa Rokkaku para mantenerse recta?",
+      "answer": "No. Bien arqueadas las dos varillas horizontales y equilibrada la brida de 4 puntos, la Rokkaku se autoestabiliza sin cola. Solo en turbulencia extrema se añade una cinta muy ligera."
+    },
+    {
+      "question": "¿Las Rokkaku de Amazon incluyen hilo y carrete?",
+      "answer": "Los modelos de gama alta como Premier Kites Rokkaku 63\" suelen venderse sin línea ni carrete para que el piloto elija Dacron de 150 lb a su gusto. Conviene leer la ficha antes de finalizar el pedido."
+    },
+    {
+      "question": "¿Qué hago si la cometa se inclina y da vueltas en círculo?",
+      "answer": "Revisa primero que las dos varillas horizontales estén igual de arqueadas y que los nudos laterales de la brida no estén desfasados. Ajustar el arco trasero ligeramente más tenso suele eliminar el giro."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

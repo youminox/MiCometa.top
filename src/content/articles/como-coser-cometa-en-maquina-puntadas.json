@@ -1,0 +1,208 @@
+{
+  "id": "info-132",
+  "slug": "como-coser-cometa-en-maquina-puntadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Puntadas y Costura Francesa (Flat-Felled) para Fabricar Cometas en Casa",
+  "metaDescription": "Puntadas y Costura Francesa (Flat-Felled) para Fabricar Cometas en Casa. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como coser cometa maquina coser",
+  "secondaryKeywords": [
+    "como coser cometa maquina coser guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "como coser cometa maquina coser paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como coser cometa maquina coser.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Taller de confección ripstop",
+    "lines": "Costura de velas 30–70 g/m²",
+    "skillLevel": "Intermedio (máquina doméstica)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para coser una cometa de ripstop en máquina doméstica usa hilo de poliéster 100 % continuo, aguja Microtex de calibre 70/10 o 80/12 y cinta de doble cara de 6 mm para fijar paneles antes de pasar la aguja. Emplea costura francesa (flat-felled) con puntada recta o zigzag de tres pasos en zonas de alta carga para evitar desgarros.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Ripstop Tape",
+      "badge": "Apoyo y Refuerzo",
+      "bestFor": "Pre-fijar refuerzos temporales y proteger esquinas sometidas a tensión de varillas",
+      "wingspanSpec": "5 cm × 10 m (versión 10 cm opcional)",
+      "windRangeSpec": "Impermeable y estable al sol UV",
+      "lineSpec": "Compatible Ripstop, Dacron y Mylar",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Tela autoadhesiva fina apta para zonas de esquina y parche rápido",
+        "Evita deshilachado en cortes sin cauterización previa",
+        "Adherencia estable tras exposiciones repetidas al viento y sol"
+      ],
+      "pros": [
+        "Muy útil para reparar perforaciones cerca de una costura sin desarmar el panel",
+        "Acabado limpio en múltiples colores"
+      ],
+      "cons": [
+        "Coser directamente sobre adhesivo grueso ensucia la aguja (limpiar con alcohol)"
+      ],
+      "analysis": "En el taller de cometas, la cinta Ripstop de 9KM resuelve tanto pequeños parches provisionales como refuerzos discretos bajo los ojales de Dacron antes del pespunte definitivo.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Kite Repair Tape"
+    },
+    {
+      "name": "9KM DWLIFE Carbon Tubes",
+      "badge": "Ajuste de Bolsillos",
+      "bestFor": "Verificar en seco la holgura exacta de los dobladillos para mástil y bordes de ataque",
+      "wingspanSpec": "4 mm / 5 mm OD · Longitud 1000 mm",
+      "windRangeSpec": "Viento moderado a fuerte (12 – 38 km/h)",
+      "lineSpec": "Para diseñar fundas de Dacron con 10–14 mm planos de paso",
+      "priceRange": "14 – 28 €/$",
+      "keySpecs": [
+        "Tolerancia precisa en diámetro exterior de 4 o 5 mm",
+        "Permite probar la fricción real dentro del túnel de Dacron antes de rematar",
+        "Fácil corte con sierra fina tras encintar la zona"
+      ],
+      "pros": [
+        "Garantiza que no tendrás que descoser bolsillos demasiado estrechos",
+        "Aporta ligereza en prototipos delta o acrobáticos"
+      ],
+      "cons": [
+        "Evita lijar o cortar en interior sin mascarilla ni aspiración"
+      ],
+      "analysis": "Tener la varilla definitiva encima de la mesa mientras marcas el ancho del túnel de Dacron te ahorra el fallo más clásico del principiante: costuras tan justas que bloquean el carbono.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometa varillas",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Spars"
+    }
+  ],
+  "sections": [
+    {
+      "id": "agujas-hilo-y-preparacion-ripstop",
+      "heading": "1. Aguja, hilo y preparación del tejido sin alfileres",
+      "paragraphs": [
+        "El nylon o poliéster ripstop (30 a 48 g/m²) es extraordinariamente resbaladizo y no perdona los agujeros inútiles. Nunca uses alfileres metálicos tradicionales para sujetar los paneles: perforan las fibras de refuerzo, dejan fugas de aire y enganchan la tela durante el arrastre. En su lugar emplea cinta acrílica de doble cara de 6 mm (basting tape) a lo largo del margen de costura.",
+        "También conviene desterrar el hilo de algodón: absorbe humedad, se pudre con el sol marino y se parte antes que la tela. Trabaja siempre con hilo de poliéster 100 % continuo (como Serafil, Gütermann de poliéster o similares calibre 40–60 para velas ligeras) y aguja Microtex (punta aguda fina) 70/10 o 80/12, que penetra el recubrimiento de poliuretano sin fruncir la cuadrícula."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Planos para hacer una cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        },
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-puntadas-tension-longitudes",
+      "heading": "2. Configuración de puntadas según la zona de la cometa",
+      "paragraphs": [
+        "Un pespunte excesivamente apretado (inferior a 2 mm) perfora la tela como una línea de puntos de sello postal y provoca que la vela se raje justo junto al hilo en la primera racha fuerte. Ajusta la longitud al rango correcto de cada unión."
+      ],
+      "table": {
+        "headers": [
+          "Zona de costura",
+          "Tipo de puntada",
+          "Longitud / Ancho",
+          "Hilo / Nota clave"
+        ],
+        "rows": [
+          [
+            "Unión entre paneles (vela)",
+            "Costura francesa o flat-felled",
+            "Recta 3,0 – 3,5 mm",
+            "Dos líneas paralelas separadas 5 mm"
+          ],
+          [
+            "Aplicaciones y curvas cerradas",
+            "Zigzag 3 pasos (triple)",
+            "Largo 1,2–1,5 · Ancho 3–4 mm",
+            "Evita el efecto sello en curvas"
+          ],
+          [
+            "Bolsillos de Dacron (leading edge)",
+            "Recta doble pasada",
+            "3,0 – 3,5 mm",
+            "Aguja 80/12–90/14 en zonas gruesas"
+          ],
+          [
+            "Dobladillo del borde de fuga",
+            "Zigzag simple o doble doblez",
+            "Largo 2,5–3,0 mm",
+            "Cinta de borde (binding) opcional"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-hacer-costura-francesa-flat-felled",
+      "heading": "3. Cómo coser la unión flat-felled (francesa cerrada) paso a paso",
+      "paragraphs": [
+        "La costura flat-felled (cerrada y abatida) es el estándar en cometas comerciales de calidad porque esconde los bordes cortados para que no se deshilachen y reparte la tensión de la ráfaga entre dos hileras de hilo paralelas. Para ejecutarla, añade un margen de 12 mm a uno de los paneles y de 6 mm al panel contiguo (o 10 mm a ambos y recorta después).",
+        "Primero une las dos piezas cara con cara usando cinta de doble cara de 6 mm y pasa una puntada recta de 3 mm a 4 mm del borde más corto. Despliega los paneles, pliega el margen ancho envolviendo el canto corto, pega con una segunda tira fina de doble cara hacia el lado plano y realiza la segunda costura recta por el exterior a unos 5 mm de la primera. El resultado queda completamente liso, simétrico y casi imposible de abrir a mano."
+      ],
+      "callout": {
+        "label": "Evita saltos de puntada por pegamento",
+        "text": "Si notas que la aguja salta puntadas al atravesar la cinta de doble cara, párate y limpia la punta con un algodón humedecido en alcohol isopropílico. Reducir levemente la tensión superior también evita que el ripstop se arrugue."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una rasgadura en vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Mejores accesorios y kits de reparación de cometas",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "consejos-corte-caliente-y-remates",
+      "heading": "4. Corte sellado, arrastre parejo y remates seguros",
+      "paragraphs": [
+        "Los paneles de poliéster y nylon deben cortarse con cuchilla rotativa bien afilada sobre base de corte o con soldador de punta fina (hot knife) guiado sobre regla metálica para cauterizar las fibras. El corte en caliente elimina el deshilachado antes incluso de sentarte frente a la máquina, siempre en una sala ventilada."
+      ],
+      "bullets": [
+        "Acompaña la tela con ambas manos por delante y por detrás del prensatelas sin tirar de ella: deja que los dientes inferiores arrastren ambos paneles al mismo ritmo.",
+        "Empieza y termina cada línea de carga haciendo tres puntadas atrás (remate) y quema suavemente las puntas sobrantes del hilo con un mechero a milímetros.",
+        "Deja al menos 3–4 mm de holgura extra al plegar los bolsillos de Dacron para insertar fácilmente varillas y conectores."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una máquina de coser doméstica sencilla para hacer una cometa delta o acrobática?",
+      "answer": "Sí. Cualquier máquina doméstica que ofrezca puntada recta y zigzag (preferiblemente también zigzag de tres pasos) cose ripstop y dos capas de Dacron sin problemas utilizando aguja Microtex 80/12 y avanzando despacio en las esquinas reforzadas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre costura francesa (flat-felled) y zigzag simple?",
+      "answer": "La puntada flat-felled pliega ambos cantos hacia el interior y fija la unión con dos pespuntes paralelos, ofreciendo mayor resistencia al desgarro y un perfil más limpio en paneles principales. El zigzag de tres pasos se usa mejor en curvas cerradas, parches planos y uniones superpuestas de diseño gráfico."
+    },
+    {
+      "question": "¿Por qué se frunce mi tela ripstop al coser una costura recta?",
+      "answer": "Ocurre habitualmente por usar una aguja gastada o demasiado gruesa, una tensión superior excesiva o tirar del tejido con las manos. Cambia a aguja Microtex 70/10 nueva, alarga la puntada a 3,2 mm, baja ligeramente la tensión del hilo superior y fija siempre los paneles con cinta de doble cara."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

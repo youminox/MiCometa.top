@@ -1,0 +1,233 @@
+{
+  "id": "info-46",
+  "slug": "por-que-zumba-mi-cometa-acrobatica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Por Qué Vibra o Zumba el Borde de Fuga de una Cometa y Cómo Silenciarlo",
+  "metaDescription": "Por Qué Vibra o Zumba el Borde de Fuga de una Cometa y Cómo Silenciarlo. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "por que vibra zumba cometa",
+  "secondaryKeywords": [
+    "por que vibra zumba cometa guia",
+    "consejos cometas acrobáticas",
+    "por que vibra zumba cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre por que vibra zumba cometa.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Más frecuente: 18 – 40 km/h (F4 – F6)",
+    "lines": "2 líneas (rígida o foil) · Leech line",
+    "skillLevel": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "5 min",
+  "wordCount": 1016,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El zumbido de una cometa acrobática suele producirse cuando el borde de fuga trasero ondea rápidamente por falta de tensión en la cuerda de baluma (leech line), ráfagas fuertes o líneas desiguales. En muchos modelos el ruido busca frenar la cometa y mejorar su precisión, pero si vibra en exceso conviene tensar suavemente la baluma o revisar varillas.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Foil Sin Varillas",
+      "bestFor": "Vuelos rápidos de playa donde una foil compacta evita vibraciones de armazón rígido",
+      "wingspanSpec": "135 – 140 cm (53\")",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Estructura blanda ram-air sin mástil ni separadores que vibren",
+        "Vela en poliéster ripstop de celdas presurizadas",
+        "Bolsa compacta lista para llevar en cualquier mochila"
+      ],
+      "pros": [
+        "Sin varillas sueltas ni conectores que generen golpeteos secos",
+        "Vuelo muy silencioso en brisa media de 15 a 25 km/h"
+      ],
+      "cons": [
+        "En rachas muy fuertes sus bocas y bridas producen un silbido agudo normal",
+        "No incorpora cuerda de baluma ajustable como una delta de trucos"
+      ],
+      "analysis": "Al carecer de bordón trasero rígido y standoffs, la Synapse 140 evita el típico bramido de vela floja; si notas zumbido agudo, casi siempre proviene del aire atravesando las líneas tensas de 80 lb.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Delta Rígida de Entrada",
+      "bestFor": "Aprender lectura del viento, ajuste básico de bridas y diferencias entre ruido normal y sobrepresión",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Armazón híbrido de carbono y fibra de vidrio",
+        "Morro reforzado que resiste impactos frontales de aprendizaje",
+        "Vela compacta fácil de revisar en busca de varillas desplazadas"
+      ],
+      "pros": [
+        "Su zumbido moderado en viento firme sirve de aviso auditivo de velocidad",
+        "Mantenimiento sencillo de conectores, puntas y separadores"
+      ],
+      "cons": [
+        "El poliéster de fábrica puede vibrar más con humedad o ráfagas de 35 km/h",
+        "No trae un regulador profesional de baluma como modelos de 150 €/$"
+      ],
+      "analysis": "La Jazz 2.0 enseña enseguida qué suena bien y qué pide revisión: un ronroneo grave continuo en el centro de la ventana es habitual al acelerar, mientras que un traqueteo irregular suele delatar líneas asimétricas o un conector fuera de sitio.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-zumbido-cometa-acrobatica",
+      "heading": "1. Diagnóstico rápido: por qué suena tu cometa en el aire",
+      "paragraphs": [
+        "No todo ruido es una avería. Al atravesar el centro de la ventana con brisa de más de 20 km/h, la tela trasera de muchas deltas deportivas vibra a alta frecuencia creando un zumbido grave parecido al de una avioneta lejana. Ese fenómeno, conocido como flutter del borde de fuga, actúa como freno aerodinámico natural y ayuda a mantener trazadas rectas.",
+        "El problema aparece cuando el sonido se vuelve áspero, metálico o sacude las manos a través de las correas. Antes de modificar nada, escucha qué tipo de vibración tienes y compruébalo con esta tabla de diagnóstico."
+      ],
+      "table": {
+        "caption": "Guía de síntomas para identificar el origen del ruido en cometas de 2 hilos",
+        "headers": [
+          "Tipo de sonido",
+          "Origen más probable",
+          "¿Es normal o requiere ajuste?",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Ronroneo grave y constante en giros",
+            "Borde de fuga vibrando por velocidad o diseño",
+            "Normal en muchos modelos RTF",
+            "Solo tensar leech line si frena demasiado"
+          ],
+          [
+            "Silbido agudo tipo cuerda de guitarra",
+            "Aire cortando líneas finas de Dyneema tensas",
+            "Normal con viento fuerte (>25 km/h)",
+            "Ninguna; revisar que las líneas no estén rozadas"
+          ],
+          [
+            "Aleteo irregular en un solo lado",
+            "Líneas de distinta longitud o brida corrida",
+            "Requiere corrección inmediata",
+            "Igualar líneas al milímetro y centrar nudos"
+          ],
+          [
+            "Chasquido o temblor seco",
+            "Standoff fuera de su tope o varilla fisurada",
+            "Riesgo de rotura de vela",
+            "Aterrizar, revisar conectores y encajar varillas"
+          ],
+          [
+            "Bramido fuerte en ráfagas altas",
+            "Sobrepresión por encima del rango óptimo",
+            "Límite del modelo",
+            "Cambiar a vela ventilada o esperar menos viento"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Ventana de viento en cometas acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        },
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "como-ajustar-leech-line-silenciar-vela",
+      "heading": "2. Cómo ajustar la cuerda de baluma (leech line) sin estropear el vuelo",
+      "paragraphs": [
+        "Muchas deltas intermedias y avanzadas incorporan un fino cordino dentro del dobladillo del borde trasero llamado cuerda de baluma o leech line. Normalmente se anuda en las puntas de las alas mediante un pequeño nudo corredizo o tapón plástico. Si se afloja con el tiempo o tras volar en arena húmeda, la tela flamea y chilla.",
+        "Para silenciarla, suelta un lado, recoge solo 5 a 10 mm de tensión, repite la medida en el ala opuesta y prueba el vuelo. Tensar de más quita el ruido, pero acelera demasiado la cometa y reduce la estabilidad en rectas."
+      ],
+      "callout": {
+        "label": "Antes de tocar la baluma",
+        "text": "Si tu cometa básica no incluye cuerda regulable, el zumbido está calibrado de fábrica para frenarla. Evita añadir tensores caseros que deformen el perfil."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Varillas de fibra de carbono vs vidrio",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "revision-lineas-bridas-y-standoffs",
+      "heading": "3. Comprobar líneas desiguales, humedad y separadores traseros",
+      "paragraphs": [
+        "A menudo el ruido asimétrico nace fuera de la vela: unas líneas nuevas se estiran distinto o un lazo se enganchó mal. Fija ambas asas en una estaca y verifica que coincidan al milímetro.",
+        "Revisa también los standoffs (varillas traseras). Si uno salió de su tope plástico, el panel trasero flamea y produce un golpeteo claro junto con giros desiguales."
+      ],
+      "bullets": [
+        "Confirma que las fundas de los separadores encajen sin holgura.",
+        "Seca el ripstop a la sombra tras volar bajo bruma salina.",
+        "Cambia el poliéster elástico por Dyneema para lograr mayor precisión."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Comparativa Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        },
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "cuando-el-zumbido-es-beneficioso",
+      "heading": "4. Cuándo conviene dejar el zumbido en paz",
+      "paragraphs": [
+        "En vuelo de precisión, muchos pilotos conservan a propósito un ligero ronroneo para frenar la cometa en la zona de potencia, clavar esquinas cuadradas y oír si una racha sube sin mirar el anemómetro.",
+        "Silencia tu cometa únicamente cuando vibre en las muñecas, pierda simetría o se frene demasiado con viento flojo. Si dibuja rectas limpias, el sonido indica que el borde trasero está trabajando bien."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una vela ripstop rasgada sin coser",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El zumbido puede romper la vela de mi cometa acrobática?",
+      "answer": "Un ronroneo suave en su rango de viento normal no daña la tela. Sin embargo, si el borde trasero golpea violentamente durante horas con vientos superiores al máximo recomendado, acaba debilitando el dobladillo y aflojando las costuras."
+    },
+    {
+      "question": "¿Por qué mi cometa vibra mucho más después de un golpe en la arena?",
+      "answer": "Un aterrizaje brusco suele sacar un standoff de su posición, correr un conector de goma o incluso rajar el extremo de una varilla. Revisa toda la estructura antes de volver a despegar para evitar desgarrar la vela."
+    },
+    {
+      "question": "¿Las cometas foil de dos hilos también zumban?",
+      "answer": "No tienen un borde de fuga rígido que aletee como las deltas de varillas, pero con viento fuerte las líneas tensas y las bridas sí pueden producir un silbido agudo muy característico y completamente normal."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

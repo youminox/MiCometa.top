@@ -1,0 +1,215 @@
+{
+  "id": "info-17",
+  "slug": "que-hacer-si-cometa-cae-al-agua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Qué Hacer si Tu Cometa Cae al Agua de Mar y Cómo Enjuagarla",
+  "metaDescription": "Qué Hacer si Tu Cometa Cae al Agua de Mar y Cómo Enjuagarla. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "cometa cae al agua que hacer",
+  "secondaryKeywords": [
+    "cometa cae al agua que hacer guia",
+    "consejos cometas infantiles y familiares",
+    "cometa cae al agua que hacer paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre cometa cae al agua que hacer.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Mantenimiento y rescate en playa",
+    "windRange": "Viento de mar / agua salada",
+    "lines": "Dacron, Dyneema y conectores metálicos",
+    "skillLevel": "Familiar / Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu cometa cae al agua salada, recupérala sin tirones bruscos cuando rompa la ola para evitar partir varillas o rasgar la tela. Al llegar a casa enjuaga vela, varillas, brida y carrete con agua dulce tibia (sin jabones abrasivos), seca completamente a la sombra y comprueba los conectores metálicos antes de guardarla.",
+  "products": [
+    {
+      "name": "Mint's Colorful Life Delta Rainbow",
+      "badge": "Secado Rápido",
+      "bestFor": "Familias que vuelan en la orilla y quieren poliéster resistente fácil de aclarar con manguera",
+      "wingspanSpec": "160 × 76 cm (63\")",
+      "windRangeSpec": "6 – 24 km/h",
+      "lineSpec": "Poliéster trenzado · 90 m con winder",
+      "priceRange": "15 – 22 €/$",
+      "keySpecs": [
+        "Poliéster ripstop que apenas retiene agua",
+        "Estructura ligera desmontable en minutos",
+        "Bolsa práctica para transportar sin manchar el coche"
+      ],
+      "pros": [
+        "Se aclara fácilmente en ducha exterior o bañera y seca en menos de una hora",
+        "Buen margen de repuestos y precio accesible"
+      ],
+      "cons": [
+        "Las colas largas pueden empaparse si caen justo en la rompiente"
+      ],
+      "analysis": "A diferencia del papel o de velas con bastidor de madera, una delta moderna de poliéster ripstop soporta perfectamente un chapuzón accidental en el mar siempre que retires la sal después.",
+      "queryES": "Mint's Colorful Life cometa delta arcoiris",
+      "queryUS": "Mint's Colorful Life Delta Rainbow Kite 63 inch"
+    },
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Muy Tolerante en Playa",
+      "bestFor": "Recuperar la confianza en la costa con un diseño sencillo que perdona arena y salpicaduras",
+      "wingspanSpec": "152 × 76 cm (aprox. 60\")",
+      "windRangeSpec": "8 – 29 km/h (2 – 4 Beaufort)",
+      "lineSpec": "Carrete con línea de 100 m incluida",
+      "priceRange": "16 – 26 €/$",
+      "keySpecs": [
+        "Tejido ripstop impermeable al agua dulce y salada",
+        "Cintas de cola extraíbles para lavar por separado",
+        "Carrete compacto fácil de enjuagar por fuera"
+      ],
+      "pros": [
+        "Sin espuma interna compleja ni cámaras difíciles de vaciar",
+        "Soporta muy bien el uso frecuente junto al mar"
+      ],
+      "cons": [
+        "Conviene aclarar el esmerillón metálico tras cada baño salino"
+      ],
+      "analysis": "Si vuelas con niños cerca de la orilla, elegir una delta robusta de poliéster como la HONBO evita disgustos: incluso tras caer en la espuma, vuelve a estar lista para la siguiente tarde tras un enjuague rápido.",
+      "queryES": "HONBO cometa delta grande facil volar",
+      "queryUS": "HONBO Large Delta Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rescate-inmediato-en-la-orilla",
+      "heading": "1. Rescate inmediato en la rompiente sin romper la cometa",
+      "paragraphs": [
+        "Cuando una cometa cae al mar lo primero es conservar la calma y priorizar siempre la seguridad personal: ninguna cometa familiar vale adentrarse en una corriente fuerte ni dejar a niños solos en la arena. Acércate hasta la línea de agua solo si cubre poco y es seguro caminar.",
+        "El error más destructivo ocurre al tirar con fuerza desde lejos justo cuando una ola llena de arena y agua atrapa la vela. El peso del agua multiplicado por la resaca parte en segundos las varillas transversales de fibra o carbono y desgarra las costuras de la bolsa de punta. Recoge línea sin tensión excesiva acompañando el movimiento de la ola y saca la cometa agarrándola por la espina o el borde de ataque, no por la cola."
+      ],
+      "table": {
+        "headers": [
+          "Componente afectado",
+          "Daño si se guarda con sal",
+          "Limpieza correcta en casa",
+          "Tiempo de secado"
+        ],
+        "rows": [
+          [
+            "Vela de ripstop (nylon/poliéster)",
+            "Rigidez, moho y desgaste de costuras",
+            "Ducha agua dulce fría o tibia sin detergente",
+            "1 – 2 h a la sombra"
+          ],
+          [
+            "Varillas y casquillos (ferrules)",
+            "Arena incrustada que agrieta el tubo",
+            "Desmontar, aclarar y pasar paño limpio",
+            "Secado rápido con trapo"
+          ],
+          [
+            "Línea y carrete ABS",
+            "Cristales de sal que lijan y corroen rodamientos",
+            "Enjuagar bobina entera en agua dulce y airear",
+            "12 – 24 h desplegado"
+          ],
+          [
+            "Giratorios y mosquetones",
+            "Óxido y bloqueo en una sola tarde",
+            "Aclarar, secar y una gota de aceite ligero",
+            "Inmediato con paño"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        },
+        {
+          "label": "Cometa delta vs diamante: diferencias en viento",
+          "href": "/cometa-delta-vs-diamante-diferencias/"
+        }
+      ]
+    },
+    {
+      "id": "que-hacer-con-una-parafoil-llena-de-agua",
+      "heading": "2. Caso especial: cometas blandas (parafoil) llenas de agua",
+      "paragraphs": [
+        "Si el chapuzón le ocurre a una cometa inflable tipo pulpo o parafoil sin varillas, nunca tires por los cabos para sacarla de la rompiente: sus celdas interiores actúan como cubos y retienen fácilmente entre diez y treinta kilos de agua. Tirar de la línea solo reventará la brida o los tabiques internos de costura.",
+        "Sujeta directamente la boca de entrada o busca los pequeños velcros o drenajes de salida situados en las puntas traseras (muchas foils deportivas y de tracción los incluyen) para vaciar primero el agua y la arena antes de arrastrarla suavemente hacia la toalla."
+      ],
+      "bullets": [
+        "Jamás intentes secar una cometa mojada volándola de nuevo si sigue pesada o llena de arena húmeda.",
+        "No metas velas de ripstop en la lavadora ni uses secadora, lejía ni detergentes agresivos: degradan el recubrimiento impermeable.",
+        "Para quitar arena seca pegada dentro de los tubos, sacude suavemente antes de enjuagar con agua corriente."
+      ],
+      "inlineLinks": [
+        {
+          "label": "A qué edad pueden volar cometa los niños con seguridad",
+          "href": "/mejor-edad-cometa-ninos-seguridad/"
+        }
+      ]
+    },
+    {
+      "id": "protocolo-enjuague-y-secado-en-casa",
+      "heading": "3. Paso a paso para enjuagarla en casa y evitar la salitre",
+      "paragraphs": [
+        "Si no tienes ducha exterior junto a la playa, mete la cometa húmeda en una bolsa abierta de basura o bolsa estanca para no empapar el coche, pero sácala en cuanto llegues a casa. La sal marina no destruye el poliéster en una hora, pero cuando se evapora deja microcristales duros que actúan como papel de lija en cada doblez y bloquean los rodamientos de acero del carrete.",
+        "En la bañera o con una manguera suave de jardín, rocía toda la tela por ambas caras con agua dulce fría o ligeramente tibia. Abre las puntas de las varillas, retira la espina si lleva casquillos desmontables y deja correr agua por la brida, las colas y el carrete. Al terminar, cuelga la cometa abierta en un sitio ventilado y siempre a la sombra: el sol directo combinado con humedad acelera la pérdida de color y debilita el nylon con los años."
+      ],
+      "callout": {
+        "label": "Cuidado oculto en los carretes con rodamientos",
+        "text": "Si el agua salada entró dentro de un carrete ABS con rodamiento metálico, gíralo bajo el grifo de agua dulce, déjalo escurrir toda la noche de lado y comprueba que gira suave al día siguiente. Si cruje ligeramente, una gota mínima de lubricante ligero en el eje evita que se gripe por óxido."
+      }
+    },
+    {
+      "id": "prevencion-en-playa-para-no-repetir",
+      "heading": "4. Cómo evitar que vuelva a caer al mar",
+      "paragraphs": [
+        "Casi todas las caídas ocurren volando cerca de la orilla con viento lateral o offshore. Mantén siempre la longitud de tu línea como colchón lejos de la espuma.",
+        "Una delta amplia como la Mint's o la HONBO vuela más estable con brisa marina directa de mar a tierra."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis de la Mint's Colorful Life Delta Rainbow",
+          "href": "/mints-colorful-life-delta-rainbow-analisis/"
+        },
+        {
+          "label": "Comparativa Mint's Delta vs HONBO Large Delta",
+          "href": "/mints-delta-vs-honbo-large-delta/"
+        },
+        {
+          "label": "Mejores cometas para adultos principiantes",
+          "href": "/mejores-cometas-adultos-principiantes/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea definitivamente una cometa si cae al mar?",
+      "answer": "No si es de ripstop moderno con fibra o carbono. Recupérala sin tirones, enjuaga con agua dulce el mismo día y seca a la sombra."
+    },
+    {
+      "question": "¿Puedo usar jabón o detergente al limpiarla?",
+      "answer": "No conviene: eliminan el acabado protector de la tela. Agua dulce fría o tibia y un paño bastan para disolver la sal."
+    },
+    {
+      "question": "¿Y si cae en un lago o río de agua dulce?",
+      "answer": "Retira barro o algas y sécala abierta a la sombra para evitar manchas de moho u olor en la bolsa."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-delta-vs-diamante-diferencias",
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejor-edad-cometa-ninos-seguridad",
+    "mejores-cometas-adultos-principiantes"
+  ]
+}

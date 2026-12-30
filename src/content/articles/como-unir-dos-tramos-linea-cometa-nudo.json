@@ -1,0 +1,230 @@
+{
+  "id": "info-113",
+  "slug": "como-unir-dos-tramos-linea-cometa-nudo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Cómo Unir Dos Tramos de Línea de Cometa sin Perder Resistencia",
+  "metaDescription": "Cómo Unir Dos Tramos de Línea de Cometa sin Perder Resistencia. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como unir dos hilos cometa",
+  "secondaryKeywords": [
+    "como unir dos hilos cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "como unir dos hilos cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como unir dos hilos cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Todos los rangos (F1 – F6)",
+    "lines": "Dacron, poliéster y Dyneema/UHMWPE",
+    "skillLevel": "Básico a intermedio (mantenimiento)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min",
+  "wordCount": 1001,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para unir dos tramos de línea de cometa sin perder resistencia evita el nudo llano o simple y emplea empalmes de alta eficiencia: el nudo de sangre o pescador doble para Dacron trenzado, y la unión bucle con bucle (cabeza de alondra) con extremos enfundados en Dyneema resbaladizo, que preserva entre el 80 y el 95 % de la carga.",
+  "products": [
+    {
+      "name": "Emma Kites ABS Reel (8\" / 8.7\")",
+      "badge": "Carrete para Líneas Largas",
+      "bestFor": "Almacenar y recoger 150 a 300 m de línea continua sin necesidad de añadir empalmes innecesarios",
+      "wingspanSpec": "20 – 22 cm (~414 g en 8.7\")",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Vacío o con 155 m Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Cuerpo en ABS robusto con rodamiento de acero y freno lateral",
+        "Guía de hilo giratoria que evita rozaduras en empalmes finos",
+        "Permite cargar bobinas enteras de 150 a 300 metros"
+      ],
+      "pros": [
+        "Buen control al frenar cometas grandes en rachas fuertes",
+        "Precio contenido frente a carretes de aluminio CNC"
+      ],
+      "cons": [
+        "Un nudo demasiado abultado puede atascarse en la guía metálica",
+        "Peso superior para niños menores de 8 años"
+      ],
+      "analysis": "La mejor forma de evitar problemas con nudos es cargar un solo tramo continuo desde el principio. Si necesitas unir un segundo rollo, asegúrate de usar un empalme de perfil bajo que pase limpio por la guía del carrete.",
+      "queryES": "Emma Kites carrete ABS cometa freno rodamientos",
+      "queryUS": "Emma Kites ABS Kite Reel Winder with Lock"
+    },
+    {
+      "name": "Emma Kites Dyneema Spectra",
+      "badge": "Ideal para Gazas y Sleeving",
+      "bestFor": "Fabricar juegos de líneas acrobáticas o extensiones de alta resistencia y mínima elasticidad",
+      "wingspanSpec": "Bobinas 30 – 305 m",
+      "windRangeSpec": "Todos los rangos según calibre",
+      "lineSpec": "UHMWPE trenzado · 45 – 300 lb",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Estiramiento casi nulo y diámetro muy fino frente al viento",
+        "Trenzado compacto apto para colocar fundas protectoras (sleeving)",
+        "Excelente relación resistencia-peso para acrobacia y tracción"
+      ],
+      "pros": [
+        "No se degrada con la humedad ni el salitre marino",
+        "Ideal para montar bucles simétricos intercambiables"
+      ],
+      "cons": [
+        "Superficie cerosa que hace resbalar los nudos simples",
+        "Nunca debe unirse a mano descubierta sin funda protectora"
+      ],
+      "analysis": "Al trabajar con Dyneema o Spectra, los nudos directos pierden resistencia drásticamente. Invertir unos minutos en añadir funda trenzada y unir los tramos mediante bucle a bucle mantiene el juego seguro y desmontable.",
+      "queryES": "Emma Kites linea Dyneema Spectra cometa",
+      "queryUS": "Emma Kites Braided Dyneema Spectra Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-nudos-para-unir-lineas",
+      "heading": "1. Comparativa de nudos y empalmes para unir dos hilos",
+      "paragraphs": [
+        "Cuando una línea se corta por abrasión o necesitas alargar un carrete corto de 30 metros, la tentación habitual es atar ambos cabos con un nudo llano o un par de nudos simples. En una cometa bajo tensión real, esos nudos actúan como un punto de estrangulamiento que desliza o se parte con la mitad de la carga nominal.",
+        "La elección correcta depende directamente del material: el Dacron o poliéster trenzado agarra bien gracias a su fricción superficial, mientras que las fibras de polietileno de ultra alto peso molecular (Dyneema/UHMWPE) son tan resbaladizas que exigen gazas enfundadas o múltiples vueltas."
+      ],
+      "table": {
+        "headers": [
+          "Unión / empalme",
+          "Material compatible",
+          "Retención aprox.",
+          "Perfil / paso por guía",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Pescador doble (Double Fisherman's)",
+            "Dacron y poliéster trenzado",
+            "65 – 75 %",
+            "Compacto y cilíndrico",
+            "Reparaciones rápidas en monohilo"
+          ],
+          [
+            "Nudo de sangre (Blood knot)",
+            "Poliéster fino y nylon",
+            "65 – 75 %",
+            "Muy fino y liso",
+            "Unión de hilos de igual grosor"
+          ],
+          [
+            "Bucle a bucle (con funda sleeving)",
+            "Dyneema / Spectra / Dacron",
+            "80 – 95 %",
+            "Algo más grueso (desmontable)",
+            "Extensiones en 2 y 4 líneas"
+          ],
+          [
+            "Costura / empalme hueco (Brummel)",
+            "Dyneema hueco trenzado",
+            "90 – 98 %",
+            "Ultra suave sin escalón",
+            "Líneas de tracción y competición"
+          ],
+          [
+            "Nudo llano o simple (NO recomendado)",
+            "Cualquier fibra",
+            "40 – 55 %",
+            "Se desliza bajo carga",
+            "Evitar siempre en vuelo"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Qué significan lb, kp y daN en hilos",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "paso-a-paso-pescador-doble-y-bucle",
+      "heading": "2. Paso a paso: pescador doble (Dacron) y bucle a bucle (Dyneema)",
+      "paragraphs": [
+        "Para unir dos tramos de Dacron en monohilo, cruza los cabos 20 cm en paralelo. Con cada extremo da dos o tres vueltas sobre el contrario formando un tonel, pasa la punta por dentro, humedece y tensa hasta bloquear ambos barriles.",
+        "En 2 o 4 hilos nunca hagas nudos fijos en Dyneema: enfunda extremos con sleeving, forma una gaza en ocho doble y une bucle con bucle para conservar simetría."
+      ],
+      "bullets": [
+        "Deja 1 cm de sobrante en el pescador doble.",
+        "No quemes en exceso las puntas cerca de la zona portante.",
+        "En 2 y 4 líneas, añade idéntica extensión a cada hilo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        },
+        {
+          "label": "Cómo elegir grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    },
+    {
+      "id": "como-igualar-grosores-distintos",
+      "heading": "3. Errores al mezclar hilos de distinto material o resistencia",
+      "paragraphs": [
+        "Atar Dyneema fino directamente a poliéster grueso es un error grave: bajo ráfaga, la fibra dura corta la cuerda más blanda dentro del nudo.",
+        "Si debes combinar diámetros, usa dos bucles enfundados; la carga máxima quedará marcada siempre por el tramo más débil."
+      ],
+      "callout": {
+        "label": "Atención a la guía del carrete",
+        "text": "Un nudo abultado roza al pasar por el ojal metálico del carrete ABS. Recorta sobrantes o evita enrollarlo a presión."
+      },
+      "inlineLinks": [
+        {
+          "label": "Análisis de carretes ABS con freno Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "cuando-reemplazar-toda-la-bobina",
+      "heading": "4. Cuándo merece más la pena cambiar la bobina entera",
+      "paragraphs": [
+        "Si la línea presenta rozaduras peludas en varios puntos por haber volado cerca de árboles, grava o muros de cemento, encadenar dos o tres nudos solo multiplica los puntos débiles y aumenta la probabilidad de enredo en pleno aire. En un carrete infantil o recreativo de Dacron de 50 a 100 lb, una bobina nueva cuesta muy poco frente al riesgo de perder la cometa.",
+        "Reserva los empalmes para reparaciones de emergencia en la playa o para juegos desmontables de extensiones (por ejemplo, pasar de 20 a 30 metros con viento suave) fabricados con fundas y gazas calibradas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores líneas e hilos para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo unir dos hilos de cometa con un nudo llano o zapato?",
+      "answer": "No es recomendable. El nudo llano pierde gran parte de la resistencia nominal y tiende a deslizarse o soltarse bajo tirones alternos, sobre todo en líneas trenzadas modernas de poliéster liso o Dyneema."
+    },
+    {
+      "question": "¿El nudo pasa bien por el agujero guía de un carrete con freno?",
+      "answer": "Un pescador doble en Dacron fino suele pasar con cuidado, aunque siempre genera un leve enganche que acelera el desgaste por fricción. En líneas gruesas o uniones de bucle a bucle es preferible no enrollar el empalme repetidamente a presión sobre la guía metálica."
+    },
+    {
+      "question": "¿Cómo uno un tramo de línea rota en una cometa acrobática de 2 hilos?",
+      "answer": "No ates solo el cabo roto: esa línea quedaría más corta y la cometa giraría sola hacia ese lado. Lo correcto es reparar mediante bucle enfundado y recortar exactamente la misma longitud en la otra línea (y volver a comprobar simetría atando ambos extremos a una estaca)."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

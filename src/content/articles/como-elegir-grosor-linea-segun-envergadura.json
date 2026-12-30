@@ -1,0 +1,232 @@
+{
+  "id": "info-103",
+  "slug": "como-elegir-grosor-linea-segun-envergadura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Tabla Maestra: Qué Resistencia de Línea Usar Según Envergadura y Viento",
+  "metaDescription": "Tabla Maestra: Qué Resistencia de Línea Usar Según Envergadura y Viento. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "que resistencia hilo necesito cometa",
+  "secondaryKeywords": [
+    "que resistencia hilo necesito cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "que resistencia hilo necesito cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre que resistencia hilo necesito cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "6 – 45 km/h (F2 – F6)",
+    "lines": "15 – 500 lb (6,8 – 226,8 kp)",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min",
+  "wordCount": 1021,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir la resistencia correcta usa 30 lb (13,6 kp) en cometas familiares de hasta 160 cm con brisa moderada, entre 50 y 100 lb (22,7–45,4 kp) en deltas grandes o acrobáticas estándar, y de 150 a 350 lb (68–158,8 kp) en pulpos o tracción. Duplica el calibre si prevés rachas fuertes o nudos sin funda.",
+  "products": [
+    {
+      "name": "Emma Kites UHMWPE / Dyneema Braided Line",
+      "badge": "Máxima resistencia fina",
+      "bestFor": "Ajustar calibre exacto con mínimo peso y comba",
+      "wingspanSpec": "220 – 1000 lb · 0,8 – 2,0 mm",
+      "windRangeSpec": "8 – 50 km/h",
+      "lineSpec": "UHMWPE trenzado < 1% elongación",
+      "priceRange": "13 – 32 €/$",
+      "keySpecs": [
+        "0,8 mm / 220 lb (99,8 kp)",
+        "1,0 mm / 350 lb (158,8 kp)",
+        "No absorbe agua"
+      ],
+      "pros": [
+        "Diámetro mínimo que reduce el arrastre",
+        "Admite empalmes huecos en calibres altos"
+      ],
+      "cons": [
+        "Sin winder ni correas incluidos",
+        "Requiere funda para que no resbale"
+      ],
+      "analysis": "Sobre 180 cm o en viento F4–F5, pasar a UHMWPE de Emma Kites baja el diámetro a la mitad y mejora el ángulo vertical de vuelo.",
+      "queryES": "Emma Kites linea Dyneema UHMWPE cometa",
+      "queryUS": "Emma Kites Dyneema Spectra Kite Line"
+    },
+    {
+      "name": "Emma Kites ABS 8.7 inch (22 cm)",
+      "badge": "Carrete equilibrado",
+      "bestFor": "Deltas XL, parafoils medianos y líneas 60–150 lb",
+      "wingspanSpec": "22 cm (8.7\") · ~414 g",
+      "windRangeSpec": "F2 – F5",
+      "lineSpec": "Aloja 155 m de Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Rodamiento de bolas sellado",
+        "Freno de 3 posiciones",
+        "Anillo cerámico antidesgaste"
+      ],
+      "pros": [
+        "Evita quemaduras al recoger en ráfaga",
+        "Protege trenzados finos bajo carga"
+      ],
+      "cons": [
+        "Justo para más de 250 m en 200 lb",
+        "Grande para menores de 8 años"
+      ],
+      "analysis": "Desde 80 lb (36,3 kp) una bobina plana castiga la muñeca. Este carrete ABS de 22 cm reparte la carga en el eje y bobina parejo.",
+      "queryES": "Emma Kites carrete ABS 8.7 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-maestra-resistencia-envergadura",
+      "heading": "1. Tabla maestra por envergadura, tipo de cometa y fuerza del viento",
+      "paragraphs": [
+        "Dimensionar mal el hilo tiene dos riesgos opuestos: un calibre débil revienta en la primera racha intensa y un cordel excesivo pesa demasiado y hunde la cometa con brisa suave. La referencia fiable consiste en cruzar envergadura o área de vela con la velocidad real del viento.",
+        "Esta tabla aplica un margen de seguridad de 2,5 a 3 veces la tracción estática media, previendo conexiones habituales con nudo cabeza de alondra."
+      ],
+      "table": {
+        "headers": [
+          "Envergadura / Tipo",
+          "Brisa (8–20 km/h)",
+          "Fuerte (21–38 km/h)",
+          "Equivalencia y grosor"
+        ],
+        "rows": [
+          [
+            "Infantil / Mini (< 100 cm)",
+            "15–20 lb",
+            "30 lb",
+            "6,8–13,6 kp · 0,4–0,6 mm"
+          ],
+          [
+            "Delta / Diamante (100–160 cm)",
+            "30 lb",
+            "50 lb",
+            "13,6–22,7 kp · 0,6–0,8 mm"
+          ],
+          [
+            "Delta XL / Estática (160–240 cm)",
+            "50–60 lb",
+            "90–100 lb",
+            "22,7–45,4 kp · 0,8–1,1 mm"
+          ],
+          [
+            "Acrobática 2 líneas (130–180 cm)",
+            "50–90 lb (×2)",
+            "90–150 lb (×2)",
+            "22,7–68,0 kp · 0,4–0,7 mm"
+          ],
+          [
+            "Acrobática grande (190–250 cm)",
+            "90–120 lb (×2)",
+            "150–200 lb (×2)",
+            "40,8–90,7 kp · 0,6–0,9 mm"
+          ],
+          [
+            "Pulpos y lifters (3–8 m)",
+            "120–150 lb",
+            "220–350 lb",
+            "54,4–158,8 kp · 0,8–1,0 mm"
+          ],
+          [
+            "Power kite / Trainer (2–4 m²)",
+            "200–350 lb",
+            "350–520 lb",
+            "90,7–235,9 kp · 1,0–1,3 mm"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Equivalencia exacta lb, kp y daN",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        },
+        {
+          "label": "Escala Beaufort para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "factores-que-multiplican-la-tension",
+      "heading": "2. Por qué la fuerza real se dispara en ráfagas y nudos mal hechos",
+      "paragraphs": [
+        "La resistencia rotulada en la bobina mide tracción lenta en laboratorio, nunca un tirón brusco en la playa. La carga aerodinámica crece con el cuadrado del viento: si pasa de 15 km/h a 30 km/h, la tensión se multiplica por cuatro.",
+        "Cada nudo también resta fuerza. Un nudo simple en poliéster pierde entre un 25% y un 40% nominal; un bucle con funda (sleeving) sobre Dyneema retiene entre el 80% y el 90%."
+      ],
+      "bullets": [
+        "Superficie real: un parafoil de 2 m² tira mucho más que una delta con varillas de 200 cm.",
+        "Más de 100 m sueltos: el aire en altura corre un 20% a 40% más rápido que en suelo.",
+        "Acrobáticas de 2 líneas: los giros cerrados en zona de potencia generan picos repentinos.",
+        "Desgaste costero: arena y sal degradan una línea de 100 lb por debajo de 65 lb (29,5 kp)."
+      ]
+    },
+    {
+      "id": "elegir-material-y-diametro-real",
+      "heading": "3. Diámetro real y peso según material: Dacron, Dyneema y Kevlar",
+      "paragraphs": [
+        "Dos líneas de 150 lb (68 kp) difieren mucho en grosor. En Dacron trenzado ronda 1,3–1,6 mm, aporta elasticidad y amortigua tirones infantiles. En UHMWPE (Dyneema o Spectra) baja a 0,6–0,8 mm con menos del 1% de elongación bajo carga.",
+        "En brisas de 6 a 12 km/h el grosor pesa tanto como la rotura: restar medio milímetro en 100 metros reduce la comba y permite que las cometas pequeñas respondan mucho mejor."
+      ],
+      "callout": {
+        "label": "Regla práctica de seguridad",
+        "text": "Busca un punto de rotura al menos 2,5 veces mayor que el tirón máximo esperado. Si un pulpo te obliga a hincar los talones en la arena, sube a 220 lb (99,8 kp), usa guantes y carrete con freno."
+      },
+      "inlineLinks": [
+        {
+          "label": "Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        },
+        {
+          "label": "Análisis carretes ABS Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "errores-comunes-y-margen-de-seguridad",
+      "heading": "4. Errores habituales al comprar hilos de repuesto y cómo evitarlos",
+      "paragraphs": [
+        "Evita sustituir un cordón roto por sedal de pesca monofilamento o hilo de algodón. El monofilamento corta la piel, resulta invisible para peatones y se degrada con los rayos UV; el algodón absorbe humedad, lastra la cometa y pudre los nudos rápido.",
+        "Inspecciona los primeros 10 metros próximos a la brida antes de lanzar, donde rozan hierba, conchas o piedras. Si ves pelusa abierta, hilos rotos o rigidez por salitre cristalizado, corta el tramo dañado y rehaz el lazo con un nudo cabeza de alondra limpio sobre funda protectora.",
+        "Si vuelas con frecuencia en playa, enjuaga la bobina en agua dulce al volver a casa y déjala secar a la sombra antes de guardarla. La sal retenida en el trenzado aumenta la fricción interna cada vez que la línea se tensa y acorta sensiblemente la vida útil tanto del cordel como del anillo guía del carrete. Como referencia rápida de conversión en tienda, multiplica los kilopondios (kp) por 2,2 para pasar a libras (lb) y redondea 1 kp ≈ 0,98 daN."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores líneas e hilos para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner línea de 150 lb en una cometa delta pequeña de 130 cm?",
+      "answer": "No conviene. Un poliéster de 150 lb (unos 1,5 mm) pesa demasiado para 130 cm de envergadura, crea comba y tumba la cometa con brisas de 8 a 14 km/h. Usa 30–50 lb (13,6–22,7 kp)."
+    },
+    {
+      "question": "¿Cómo convierto rápido libras (lb) a kilopondios (kp) o daN?",
+      "answer": "Divide las libras entre 2,2 para calcular kilopondios (100 lb ≈ 45,4 kp). Como 1 kp equivale casi a 1 daN (0,98 daN), 90 lb equivalen aproximadamente a 40 daN."
+    },
+    {
+      "question": "¿A partir de qué resistencia conviene llevar guantes y carrete con freno?",
+      "answer": "Desde 80–100 lb (36,3–45,4 kp), sobre todo con Dyneema o Kevlar finos, un tirón rápido quema los dedos al instante. Un carrete con freno y guantes de palma reforzada evita cortes."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas",
+    "linea-dyneema-vs-dacron-vs-kevlar"
+  ]
+}

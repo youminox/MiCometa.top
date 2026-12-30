@@ -1,0 +1,232 @@
+{
+  "id": "info-14",
+  "slug": "seguridad-cables-electricos-tormentas-cometas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Seguridad al Volar Cometas: Cables Eléctricos, Tormentas y Playas",
+  "metaDescription": "Seguridad al Volar Cometas: Cables Eléctricos, Tormentas y Playas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "seguridad volar cometas cables electricos",
+  "secondaryKeywords": [
+    "seguridad volar cometas cables electricos guia",
+    "consejos cometas infantiles y familiares",
+    "seguridad volar cometas cables electricos paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre seguridad volar cometas cables electricos.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Seguro recreativo: 6 – 28 km/h (F2 – F4)",
+    "lines": "Dacron / poliéster seco (nunca metal o mylar)",
+    "skillLevel": "Todos los niveles (regla obligatoria)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "5 min",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La seguridad al volar cometas depende de tres reglas innegociables: alejarse por completo de cables eléctricos y carreteras, recoger el equipo al primer indicio de tormenta eléctrica y mantener perímetros libres sobre personas en playa o parque. Usar líneas secas de poliéster, evitar varillas metálicas y nunca rescatar una cometa atrapada en tendidos salva vidas.",
+  "products": [
+    {
+      "name": "Mint's Colorful Life Delta Rainbow",
+      "badge": "Segura Para Familia",
+      "bestFor": "Iniciación recreativa segura en parques amplios o playas despejadas con viento suave a moderado",
+      "wingspanSpec": "160 × 76 cm (63\") + colas largas",
+      "windRangeSpec": "6 – 24 km/h (2 – 4 Bft)",
+      "lineSpec": "Poliéster trenzado seco · 90 m (~50 lb)",
+      "priceRange": "15 – 22 €/$",
+      "keySpecs": [
+        "Varillas de fibra de vidrio no metálicas y poliéster ripstop",
+        "Hilo de poliéster suave fácil de controlar para niños mayores",
+        "Alta visibilidad cromática que ayuda a localizarla en el aire"
+      ],
+      "pros": [
+        "Tiro moderado y predecible sin sacudidas bruscas",
+        "Despega con brisa floja evitando carreras peligrosas hacia atrás"
+      ],
+      "cons": [
+        "No apta para vientos fuertes sobre 28 km/h",
+        "Las colas largas deben vigilarse lejos de árboles bajos"
+      ],
+      "analysis": "Un diseño delta bien visible con varillas de fibra de vidrio y línea de poliéster reduce drásticamente el riesgo frente a cometas con film metalizado o hilos abrasivos.",
+      "queryES": "Mint's Colorful Life cometa delta arcoiris",
+      "queryUS": "Mint's Colorful Life Rainbow Delta Kite 63 inch"
+    },
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Control Predecible",
+      "bestFor": "Salidas familiares buscando vuelo tranquilo con buena estabilidad en brisas de parque",
+      "wingspanSpec": "136 × 77 cm (54\") + 2 colas",
+      "windRangeSpec": "6 – 28 km/h (F2 – F4)",
+      "lineSpec": "Poliéster · 90 m con empuñadura",
+      "priceRange": "16 – 24 €/$",
+      "keySpecs": [
+        "Poliéster ripstop 210T sin láminas conductoras ni alambres",
+        "Armazón flexible de fibra de vidrio que amortigua golpes",
+        "Clips simples que permiten acortar línea en parques pequeños"
+      ],
+      "pros": [
+        "Muy noble para niños supervisados desde los 5–6 años",
+        "No exige correr mirando al cielo para remontar"
+      ],
+      "cons": [
+        "Recoger cuando las rachas superen 28 km/h",
+        "Conviene sustituir el asa si los niños crecen y usan más línea"
+      ],
+      "analysis": "Su tamaño contenido genera menor tracción que cometas grandes de exhibición, convirtiéndola en una herramienta idónea para enseñar normas básicas de distancia y lectura del cielo.",
+      "queryES": "HONBO Large Delta cometa facil volar",
+      "queryUS": "HONBO Large Delta Kite 54x31 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "riesgos-principales-y-distancias-seguras",
+      "heading": "1. Distancias de seguridad frente a cables eléctricos, vías y aeropuertos",
+      "paragraphs": [
+        "El accidente más grave en el vuelo de cometas sigue siendo el contacto con líneas eléctricas aéreas. Un error habitual es creer que un hilo sintético «no conduce»: cuando el poliéster o el nylon están húmedos por rocío, salitre o lluvia —o si la vela incluye papel metalizado, cinta mylar o varillas de fibra de carbono— la corriente de media o alta tensión puede descargarse directo hacia las manos del piloto.",
+        "La regla práctica es sencilla: calcula el largo total de tu hilo y mantente a más del doble de esa distancia respecto a cualquier poste, transformador, carretera o vía férrea. Además, respeta la normativa aérea local cerca de aeródromos y helipuertos, donde suele prohibirse elevar cometas en varios kilómetros a la redonda o por encima de 60–100 metros de altura."
+      ],
+      "table": {
+        "headers": [
+          "Escenario de riesgo",
+          "Distancia o umbral mínimo",
+          "Por qué es peligroso",
+          "Acción correcta"
+        ],
+        "rows": [
+          [
+            "Cables y torres eléctricas",
+            "Mín. 2× longitud de línea (ideal +200 m)",
+            "Electrocución incluso con hilo húmedo o carbono",
+            "Cambiar de zona y jamás recuperar cometa enredada"
+          ],
+          [
+            "Tormenta eléctrica",
+            "Recoger con nubes oscuras / truenos lejanos",
+            "La línea húmeda actúa como pararrayos improvisado",
+            "Aterrizar, enrollar y refugiarse en lugar cerrado"
+          ],
+          [
+            "Carreteras y vías de tren",
+            "Mín. 1,5–2× largo de hilo",
+            "Distracción de conductores o cuerda cruzada",
+            "Volar siempre a barlovento lejos del tráfico"
+          ],
+          [
+            "Aeropuertos / helipuertos",
+            "Seguir radio legal local (habitual 3–8 km)",
+            "Interferencia grave con aproximaciones aéreas",
+            "Consultar mapas de espacio aéreo antes de volar"
+          ],
+          [
+            "Bañistas y arena concurrida",
+            "Corredor libre de 30–50 m a sotavento",
+            "Cortes por línea tensa o golpes en caída",
+            "Desplazarse al extremo vacío de la playa"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejor edad para cometas en niños y seguridad",
+          "href": "/mejor-edad-cometa-ninos-seguridad/"
+        },
+        {
+          "label": "Cómo volar cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "tormentas-y-electricidad-atmosferica",
+      "heading": "2. Tormentas y lluvia: por qué debes recoger antes del primer rayo",
+      "paragraphs": [
+        "No hace falta lluvia encima para sufrir una descarga. Las nubes de tormenta cargan el aire a kilómetros; incluso con hilo seco, una cometa a 80 metros aumenta el potencial eléctrico en tus manos.",
+        "Si oyes un trueno, ves lluvia acercándose o notas electricidad estática, baja la cometa de inmediato y refúgiate en un edificio cerrado o coche con techo metálico."
+      ],
+      "callout": {
+        "label": "Si se queda en cables",
+        "text": "Nunca bajes una cometa atrapada en cables eléctricos con palos ni tirando del hilo. Aléjate y avisa a emergencias o a la eléctrica local."
+      },
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Cometa delta vs diamante: diferencias de control",
+          "href": "/cometa-delta-vs-diamante-diferencias/"
+        }
+      ]
+    },
+    {
+      "id": "seguridad-en-playas-y-parques-urbanos",
+      "heading": "3. Playas y parques: cómo evitar cortes, golpes y correr sin mirar",
+      "paragraphs": [
+        "En la costa el viento suele entrar de mar a tierra (onshore), por lo que volar junto a la orilla con gente coloca el hilo sobre bañistas. Desplázate a un tramo libre, evita zonas de kitesurf y usa gafas UV.",
+        "En parques, el accidente infantil más frecuente ocurre al correr de espaldas mirando arriba y tropezar. Enseña a caminar de lado o despegar con ayuda de dos personas."
+      ],
+      "bullets": [
+        "Usa guantes ligeros si la cometa supera 1,8 m en F4.",
+        "Descarta hilos metálicos o tratados con vidrio (prohibidos y letales).",
+        "Recoge toda cuerda sobrante al irte para proteger aves y ciclistas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas para adultos principiantes",
+          "href": "/mejores-cometas-adultos-principiantes/"
+        },
+        {
+          "label": "Mejores cometas para niños evaluadas",
+          "href": "/mejores-cometas-para-ninos/"
+        }
+      ]
+    },
+    {
+      "id": "inspeccion-previa-de-materiales",
+      "heading": "4. Qué revisar en tu cometa antes de salir de casa",
+      "paragraphs": [
+        "Comprueba que no haya nudos gastados cerca del asa, varillas astilladas ni eslabones giratorios flojos o abiertos.",
+        "Recuerda que la fibra de vidrio es aislante en seco, mientras la fibra de carbono conduce electricidad: reserva el carbono para descampados y cielo estable."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Varillas de fibra de carbono vs fibra de vidrio",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        },
+        {
+          "label": "Mejores líneas e hilos de vuelo seguros",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El hilo de poliéster o nylon normal es completamente aislante frente a cables?",
+      "answer": "No puedes confiar en ello. En cuanto la cuerda absorbe humedad ambiental, salitre de playa o suciedad, puede conducir suficiente corriente de media o alta tensión para causar quemaduras graves o la muerte. Mantén siempre distancia absoluta respecto al tendido eléctrico."
+    },
+    {
+      "question": "¿Puedo volar mi cometa si hay nubes grises pero todavía no llueve?",
+      "answer": "Es arriesgado si las nubes muestran desarrollo vertical (tipo tormenta) o escuchas truenos en la distancia. Los rayos y la carga estática se generan incluso kilómetros antes del frente de lluvia, así que lo más seguro es recoger y esperar a que el cielo despeje."
+    },
+    {
+      "question": "¿Qué hago si mi cometa queda enredada en un árbol alto?",
+      "answer": "Si no hay cables eléctricos cerca, tira con suavidad del hilo hacia ángulos bajos o pide ayuda a una persona adulta con precaución. Si existe cualquier duda de proximidad a cables eléctricos o alumbrado público, abandónala y avisa a los servicios municipales."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-delta-vs-diamante-diferencias",
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejor-edad-cometa-ninos-seguridad",
+    "mejores-cometas-adultos-principiantes"
+  ]
+}

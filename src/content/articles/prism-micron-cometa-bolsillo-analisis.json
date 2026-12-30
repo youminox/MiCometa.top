@@ -1,0 +1,259 @@
+{
+  "id": "tx-29",
+  "slug": "prism-micron-cometa-bolsillo-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Prism Micron: Análisis de la Mini Acrobática de Bolsillo",
+  "metaDescription": "Velocidad endiablada y apenas 94 cm de envergadura: opiniones reales de la Prism Micron para rachas fuertes en la playa.",
+  "primaryKeyword": "prism micron analisis",
+  "secondaryKeywords": [
+    "prism micron analisis amazon",
+    "prism micron",
+    "cometas acrobáticas",
+    "opiniones prism micron analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de Prism Micron en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "Prism Micron",
+    "Prism Neutrino",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "94 – 99 cm (37\" – 39\")",
+    "windRange": "8 – 40 km/h (5–25 mph)",
+    "lines": "2 líneas · Spectra/Dyneema 50 lb (15 m)",
+    "skillLevel": "Intermedio a Avanzado",
+    "frame": "Carbono pultruido ultracorto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min",
+  "wordCount": 1224,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Prism Micron es la mítica mini acrobática de bolsillo que puso a prueba los reflejos de toda una generación de pilotos con menos de un metro de envergadura, apenas 180 g de peso de paquete y un ritmo de giro frenético en rachas costeras. Hoy resulta difícil de encontrar nueva porque Prism Kite Technology la relevó con la Prism Neutrino (100 cm, líneas de 23 m y diseño apilable). Si ves stock real de la Micron merece valorarse como pieza ágil y compacta; para comprar sin sobreprecio, la Neutrino o la Jazz 2.0 son las opciones vigentes.",
+  "comparisonTable": {
+    "caption": "Prism Micron frente a su sucesora directa Prism Neutrino y la polivalente Jazz 2.0",
+    "headers": [
+      "Especificación",
+      "Prism Micron",
+      "Prism Neutrino",
+      "Prism Jazz 2.0"
+    ],
+    "rows": [
+      [
+        "Envergadura",
+        "94 – 99 cm (37\" – 39\") × 52 cm",
+        "100 cm (39\") × 55 cm",
+        "157,5 cm (62\")"
+      ],
+      [
+        "Rango de viento",
+        "8 – 40 km/h (5–25 mph)",
+        "8 – 40 km/h (5–25 mph)",
+        "8 – 40 km/h (5–25 mph)"
+      ],
+      [
+        "Líneas incluidas",
+        "Spectra/Dyneema 50 lb · 2 × 15 m",
+        "Dyneema 50 lb · 2 × 23 m",
+        "Poliéster 55 lb · 2 × 25,9 m"
+      ],
+      [
+        "Varillas",
+        "Carbono pultruido resistente",
+        "Carbono pultruido 1 pieza",
+        "Carbono e híbrido fibra de vidrio"
+      ],
+      [
+        "Cola y extras",
+        "Cola de cinta y correas de dedos",
+        "Cola de cinta 9–12 m y apilable",
+        "Sin cola · orientada a aprendizaje"
+      ],
+      [
+        "Disponibilidad / Precio",
+        "Stock limitado · 55 – 80 €/$",
+        "Activa · 65 – 85 €/$",
+        "Activa · 58 – 74 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Micron",
+      "badge": "Modelo Analizado",
+      "bestFor": "Pilotos con reflejos rápidos que buscan velocidad pura en viento fuerte y equipaje mínimo",
+      "wingspanSpec": "94 – 99 cm (37\" – 39\") × 52 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Spectra/Dyneema 50 lb · 2 × 15 m (50 ft)",
+      "priceRange": "55 – 80 €/$ (según stock)",
+      "keySpecs": [
+        "Vela en nylon ripstop con paneles laminados en Mylar",
+        "Armazón en carbono pultruido pensado para sobrevivir a golpes secos",
+        "Plegada ocupa unos 71 × 13 × 5 cm con un peso muy ligero",
+        "Incluye correas de dedo (finger straps) y cola de cinta a juego"
+      ],
+      "pros": [
+        "Giros instantáneos y loops rapidísimos con un simple giro de muñeca",
+        "Apenas tira de los brazos incluso con rachas de 35 km/h",
+        "Excelente resistencia estructural frente a picados contra la arena"
+      ],
+      "cons": [
+        "Exige experiencia previa: un tirón exagerado la manda al suelo en medio segundo",
+        "Modelo reemplazado en catálogo; puede aparecer cara o sin stock en Amazon ES"
+      ],
+      "analysis": "La Prism Micron nació como una cometa de viaje concebida para desatar adrenalina sin llenar el maletero. Con líneas cortas de 15 metros (50 pies) y un peso mínimo en el aire, cruza la ventana en un parpadeo y obliga a leer el vuelo casi con la yema de los dedos. Su problema actual no es de rendimiento sino de catálogo: Prism la retiró en favor de la Neutrino, por lo que conviene no pagar precios inflados si solo aparece en vendedores externos.",
+      "queryES": "Prism Micron cometa acrobatica",
+      "queryUS": "Prism Micron dual line stunt kite"
+    },
+    {
+      "name": "Prism Neutrino",
+      "badge": "Sucesora Oficial",
+      "bestFor": "Quienes quieren la misma sensación micro de alta velocidad con recambios y líneas más largas",
+      "wingspanSpec": "100 cm (39\") × 55 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Dyneema 50 lb · 2 × 23 m (75 ft)",
+      "priceRange": "65 – 85 €/$",
+      "keySpecs": [
+        "Diseño apilable (stacker) para volar varias cometas en tren",
+        "Winder dual que permite pilotar con una sola mano",
+        "Cola de cinta de 9 a 12 metros con mosquetón rápido desmontable"
+      ],
+      "pros": [
+        "Líneas de 23 m que amplían la ventana frente a los 15 m de la Micron",
+        "Fácil acceso a repuestos oficiales de varillas y conectores"
+      ],
+      "cons": [
+        "Sigue siendo demasiado nerviosa para un debutante absoluto en dos líneas",
+        "Necesita al menos 12–14 km/h de viento limpio para brillar"
+      ],
+      "analysis": "La Prism Neutrino recoge literalmente el testigo de la Micron, conservando el tamaño de un metro y el nervio de carreras, pero añadiendo líneas Dyneema de 23 metros y un sistema de apilado para unir dos o tres unidades en cadena. Si buscabas comprar una Micron nueva hoy en día, la Neutrino es la sustituta lógica.",
+      "queryES": "Prism Neutrino cometa acrobatica",
+      "queryUS": "Prism Neutrino dual line stunt kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Mejor para Iniciarse",
+      "bestFor": "Principiantes que desean aprender giros precisos y aterrizajes controlados sin frustración",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m (85 ft)",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Mayor envergadura para lograr trayectorias legibles y nobles",
+        "Plegado compacto de 66 cm ideal para mochilas de viaje",
+        "Construcción preparada para absorber impactos de aprendizaje"
+      ],
+      "pros": [
+        "Curva de aprendizaje mucho más amable que la Micron y la Neutrino",
+        "Excelente relación calidad-precio dentro del catálogo de Prism"
+      ],
+      "cons": [
+        "No transmite la sensación de velocidad vertiginosa de una mini de 100 cm",
+        "Las líneas de poliéster ceden ligeramente con ráfagas fuertes"
+      ],
+      "analysis": "Muchos compradores se sienten tentados por la Micron por su tamaño reducido, pensando que una cometa pequeña es más fácil de volar. En acrobáticas rígidas ocurre justo lo contrario: la Prism Jazz 2.0, con 157,5 cm, vuela más despacio y te concede décimas de segundo extra vitales para corregir cada curva.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 stunt kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-tan-rapida",
+      "heading": "Por qué una cometa de menos de un metro vuela más rápido de lo que esperas",
+      "paragraphs": [
+        "Sus 94 a 99 cm de envergadura (37\"–39\" según generación) engañan a simple vista. Con un perfil delta de bajo arrastre, paneles de Mylar rígido y líneas Spectra/Dyneema de 15 metros, la Micron acelera muy rápido en cuanto supera los 16 km/h.",
+        "Se pilota con los dedos, no con los brazos: un toque corto en la correa dibuja un giro cerrado casi sobre su eje. Con fuerza 4 en playa encadena hélices vertiginosas."
+      ],
+      "bullets": [
+        "Mínimo esfuerzo en brazos incluso con 25–35 km/h.",
+        "La cola de cinta incluida frena ligeramente la punta y facilita ver la trayectoria.",
+        "Carbono pultruido resistente a golpes iniciales."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Qué es la ventana de viento en cometas acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "rango-viento-y-curva-aprendizaje",
+      "heading": "Rango real de viento y el mito de que es más fácil por ser pequeña",
+      "paragraphs": [
+        "Aunque la ficha marca 8 km/h (5 mph), por debajo de 12 km/h se descuelga pronto en el borde de ventana. Brilla entre 18 y 35 km/h, donde corta el aire con firmeza y zumbido característico.",
+        "No conviene como primera acrobática: al sobrecorregir se clava antes de que dé tiempo a soltar. Aprender antes en una 150–200 cm o en una foil noble evita frustraciones."
+      ],
+      "callout": {
+        "label": "Consejo para el estreno",
+        "text": "Pon siempre la cola de cinta incluida en tus primeras sesiones: da estabilidad visual y amortigua los giros bruscos."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil sin varillas",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "stock-y-relevo-neutrino",
+      "heading": "Stock en Amazon y por qué conviene mirar la Prism Neutrino",
+      "paragraphs": [
+        "Retirada de la línea actual de Prism, la Micron aparece solo de forma intermitente y a veces con sobreprecio. La Prism Neutrino conserva el tamaño de un metro y el nervio veloz, pero alarga las líneas a 23 m y permite volar con una mano o apilar varias en tren.",
+        "Además, los repuestos de varillas y conectores de la Neutrino y la Jazz 2.0 siguen activos en catálogo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis de la Prism Jazz 2.0",
+          "href": "/prism-jazz-2-0-cometa-acrobatica-analisis/"
+        },
+        {
+          "label": "Mejores cometas de Prism Kite Technology",
+          "href": "/mejores-cometas-prism-kite-technology/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿vale la pena buscar la Prism Micron o elegir otra?",
+    "paragraphs": [
+      "Busca la Micron solo si ya controlas dos líneas y encuentras stock por debajo de 65–70 €/$ para viento costero fuerte.",
+      "Para comprar nueva hoy en Amazon sin complicaciones, elige la Prism Neutrino por velocidad y repuestos activos, o la Prism Jazz 2.0 si aún estás perfeccionando giros y ochos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Prism Micron es una buena primera cometa acrobática?",
+      "answer": "No es la más recomendable. Su envergadura menor de un metro la vuelve muy rápida y exigente en reflejos; para dar los primeros pasos resulta mucho más agradecida la Prism Jazz 2.0 o una foil tipo Prism Synapse 140."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Prism Micron y la Prism Neutrino?",
+      "answer": "La Neutrino es la sucesora directa. Mantiene un tamaño casi idéntico (100 cm) y la misma velocidad, pero añade líneas Dyneema de 23 m (frente a los 15 m de la Micron), diseño apilable en tren y repuestos activos en catálogo."
+    },
+    {
+      "question": "¿Qué viento necesita realmente para volar divertida?",
+      "answer": "Despega desde unos 8–10 km/h en manos experimentadas, aunque ofrece su mejor versión entre 18 y 35 km/h con viento laminar de playa, donde mantiene velocidad constante sin apenas tirar de los brazos."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

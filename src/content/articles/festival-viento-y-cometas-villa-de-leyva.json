@@ -1,0 +1,238 @@
+{
+  "id": "info-136",
+  "slug": "festival-viento-y-cometas-villa-de-leyva",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Festival del Viento y las Cometas en Villa de Leyva: Cuándo Ir y Qué Llevar",
+  "metaDescription": "Festival del Viento y las Cometas en Villa de Leyva: Cuándo Ir y Qué Llevar. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "festival del viento y las cometas villa de leyva",
+  "secondaryKeywords": [
+    "festival del viento y las cometas villa de leyva guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "festival del viento y las cometas villa de leyva paso a"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre festival del viento y las cometas villa de leyva.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Viento de agosto: 12 – 32 km/h (variable)",
+    "lines": "50 – 150 lb Dacron o Dyneema según categoría",
+    "skillLevel": "Todos los niveles (público y clubes)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min",
+  "wordCount": 1007,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Festival del Viento y las Cometas de Villa de Leyva se celebra cada mes de agosto en Boyacá, Colombia, aprovechando el puente festivo y la temporada de vientos del valle. Reúne competencias oficiales en Plaza Mayor y el cometódromo —desde cometas artesanales y delta hasta acrobáticas y trenes—, talleres infantiles gratuitos y exhibiciones nocturnas.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Tubes (Pack de varillas)",
+      "badge": "Repuesto Para Viaje",
+      "bestFor": "Pilotar o competir fuera de casa llevando varillas ligeras de repuesto en caso de colisión en el cometódromo",
+      "wingspanSpec": "Tubos de carbono 100 cm · varios diámetros (3–8 mm)",
+      "windRangeSpec": "Compatible con brisa ligera a viento fuerte de montaña",
+      "lineSpec": "No aplica (armazón estructural DIY)",
+      "priceRange": "14 – 28 €/$",
+      "keySpecs": [
+        "Fibra de carbono rígida con gran relación ligereza-resistencia",
+        "Útil para construir o reparar deltas artesanales y acrobáticas",
+        "Se corta fácilmente al largo necesario con sierra fina"
+      ],
+      "pros": [
+        "Salva un fin de semana de festival si rompes un larguero",
+        "Mucho más ligero que la fibra de vidrio para vuelo vertical"
+      ],
+      "cons": [
+        "Conviene llevar conectores y topes de silicona del mismo diámetro",
+        "Nunca debes volarlo cerca de cables eléctricos (material conductor)"
+      ],
+      "analysis": "En un encuentro multitudinario donde se cruzan decenas de líneas en el aire, las caídas son parte del juego. Llevar un par de tubos de carbono de repuesto en la funda evita quedarte mirando desde la grada el resto del puente festivo.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometas",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Spars"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Tape",
+      "badge": "Kit De Campo",
+      "bestFor": "Reparar rasgaduras en velas de nylon o poliéster al instante sin aguja ni máquina de coser",
+      "wingspanSpec": "Cinta adhesiva 5 cm × varios metros (varios colores)",
+      "windRangeSpec": "Adherencia pensada para tela tensa y viento exterior",
+      "lineSpec": "No aplica (parcheo de vela)",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Adhesivo resistente a la humedad y tracción sobre ripstop",
+        "Aplicación directa recortando esquinas redondeadas",
+        "Peso mínimo para llevar siempre en la mochila del festival"
+      ],
+      "pros": [
+        "Repara cortes de 2 a 15 cm en menos de dos minutos",
+        "Refuerza puntos de rozamiento antes de que cedan"
+      ],
+      "cons": [
+        "Exige limpiar y secar el polvo o tierra antes de pegar",
+        "No sustituye un parche cosido en roturas junto al borde de ataque"
+      ],
+      "analysis": "Entre el terreno seco de Boyacá, las ráfagas de tarde y los roces accidentales con otras líneas, un pequeño corte se abre rápido. Una tira de cinta ripstop bien pegada por ambas caras devuelve la cometa al aire enseguida.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometas",
+      "queryUS": "9KM DWLIFE Ripstop Repair Tape Nylon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fechas-historia-y-sede-del-festival",
+      "heading": "1. Cuándo se celebra y por qué agosto manda en Villa de Leyva",
+      "paragraphs": [
+        "Nacido en la década de los setenta, el Festival del Viento y las Cometas se ha consolidado como el encuentro cometero más célebre de Colombia. Su fecha fija en agosto no es casual: en esa época los vientos alisios cruzan con más fuerza el valle boyacense y levantan con facilidad desde pequeñas cometas infantiles hasta enormes estructuras tridimensionales.",
+        "La programación oficial suele concentrarse en el puente festivo de mediados de agosto (por ejemplo, la XLIX edición se celebró del 14 al 17 de agosto de 2026 con Guatemala y sus barriletes gigantes de ASOSDEC como invitados). La Plaza Mayor acoge la apertura, exhibiciones especiales y vuelos nocturnos, mientras el cometódromo concentra el grueso de pruebas técnicas y vuelo libre."
+      ],
+      "table": {
+        "headers": [
+          "Modalidad habitual",
+          "Enfoque de evaluación",
+          "Perfil recomendado",
+          "Material / Formato clave"
+        ],
+        "rows": [
+          [
+            "Artesanal",
+            "Originalidad, diseño y vuelo hecho por el piloto",
+            "Constructores y clubes",
+            "Papel, ripstop, bambú o carbono"
+          ],
+          [
+            "Delta (infantil / adultos)",
+            "Estabilidad, elevación y desempeño en su categoría",
+            "Familias y aficionados",
+            "Triangular con una o más quillas"
+          ],
+          [
+            "Vuelo vertical y lejano",
+            "Máximo ángulo sobre el suelo o alcance de línea",
+            "Pilotos técnicos",
+            "Hilo fino de bajo arrastre (Dyneema)"
+          ],
+          [
+            "Tridimensional y trenes",
+            "Volumen estructural y estabilidad en cadena",
+            "Clubes y exhibición",
+            "Cubos, faroles o varias velas unidas"
+          ],
+          [
+            "Acrobática (ind. / equipos)",
+            "Coreografía, control y precisión de figuras",
+            "Intermedio / Avanzado",
+            "2 o 4 líneas con ritmo musical"
+          ],
+          [
+            "Miniatura y pandero",
+            "Construcción delicada y vuelo tradicional",
+            "Artesanos y niños",
+            "Escala reducida o cola clásica"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo paso a paso",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        },
+        {
+          "label": "Nombres de la cometa en España y Latinoamérica",
+          "href": "/nombres-cometa-espana-latinoamerica/"
+        }
+      ]
+    },
+    {
+      "id": "que-llevar-en-la-mochila-del-cometero",
+      "heading": "2. Qué equipo de vuelo y protección conviene llevar en la maleta",
+      "paragraphs": [
+        "La altitud de Villa de Leyva (unos 2.150 m) exige preparar capas: el sol del mediodía quema rápido y la tarde refresca. Lleva gorra sujeta, gafas UV, protector solar y calzado cómodo para piedra o tierra.",
+        "En agosto el aire puede pasar de calma matutina a rachas sostenidas tras el mediodía. Conviene llevar una delta ligera junto con una mediana resistente, carrete con bloqueo, guantes finos y kit de reparación."
+      ],
+      "bullets": [
+        "Cometa de respaldo y 80–120 m de Dacron en carrete.",
+        "Cinta ripstop, tubo de repuesto y tijeras pequeñas.",
+        "Agua, cortaviento y bolsa para recoger residuos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una rasgadura en vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Cómo reemplazar una varilla rota en cometas",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "consejos-de-movilidad-y-horarios",
+      "heading": "3. Logística del viaje: reservas, sentidos viales y mejores horas",
+      "paragraphs": [
+        "Durante el puente festivo la ocupación urbana casi se llena semanas antes. Reservar pronto en Villa de Leyva, Sáchica, Sutamarchán o Ráquira ahorra dinero y tiempo.",
+        "La Alcaldía activa cierres peatonales cerca de Plaza Mayor y sentidos únicos de entrada y salida. Llegar temprano facilita encontrar espacio en el cometódromo antes de que se sature."
+      ],
+      "callout": {
+        "label": "Nota de programación",
+        "text": "Fechas exactas, país invitado e inscripciones varían cada año. Revisa siempre el cronograma oficial de la Secretaría de Turismo semanas antes."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer una cometa delta casera con planos",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        },
+        {
+          "label": "Mejores accesorios de reparación de cometas",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "etiqueta-y-seguridad-en-vuelo-libre",
+      "heading": "4. Convivencia y normas básicas al elevar cometas entre multitudes",
+      "paragraphs": [
+        "Con cientos de velas compartiendo cielo, evita hilos cortantes o de Kevlar en zonas familiares y usa Dacron visible. Si se cruzan dos líneas, mantén calma, camina de lado y desenreda antes de recoger.",
+        "Las cometas acrobáticas y de tracción requieren perímetro separado del área infantil y lejos de la plaza adoquinada. En el vuelo nocturno deja espacio a los clubes autorizados con LED."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de viaje y plegables",
+          "href": "/mejores-cometas-viaje-plegables/"
+        },
+        {
+          "label": "Cómo volar cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se cobra entrada para asistir al Festival del Viento y las Cometas?",
+      "answer": "El acceso a la Plaza Mayor, los desfiles, los talleres infantiles y las zonas de vuelo libre suele ser gratuito y abierto al público. Únicamente las categorías oficiales de concurso exigen inscripción previa dentro de los plazos fijados por la Alcaldía."
+    },
+    {
+      "question": "¿Puedo llevar mi propia cometa o comprarla allá?",
+      "answer": "Ambas opciones son habituales. En los alrededores y puestos locales abundan cometas artesanales y comerciales económicas, aunque si quieres buen desempeño en rachas fuertes o competir en delta o vuelo lejano conviene llevar tu propia vela ya probada y un carrete de calidad."
+    },
+    {
+      "question": "¿Qué viento hace normalmente en Villa de Leyva durante agosto?",
+      "answer": "Predominan brisas moderadas a frescas entre 12 y 30 km/h, más constantes desde media mañana hasta el final de la tarde. En las primeras horas del día suele haber aire más suave ideal para miniaturas y talleres infantiles."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "info-36",
+  "slug": "como-recuperar-cometa-acrobatica-lineas-cruzadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cuántas Vueltas Soportan 2 Líneas Cruzadas y Cómo Destorcerlas",
+  "metaDescription": "Cuántas Vueltas Soportan 2 Líneas Cruzadas y Cómo Destorcerlas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "lineas torcidas cometa acrobatica",
+  "secondaryKeywords": [
+    "lineas torcidas cometa acrobatica guia",
+    "consejos cometas acrobáticas",
+    "lineas torcidas cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre lineas torcidas cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Vuelo acrobático 2 líneas",
+    "lines": "Dyneema / Spectra vs poliéster",
+    "skillLevel": "Control básico e intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min",
+  "wordCount": 1126,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Con líneas Dyneema o Spectra de baja fricción, una cometa acrobática suele seguir respondiendo con 3 a 5 vueltas cruzadas en viento suave o moderado, aunque pierde precisión en cada giro. Con poliéster o dacron básico, a partir de 2 o 3 cruces el rozamiento frena los mandos. Destuércelas siempre girando en sentido contrario antes de perder control.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Sin Varillas · Tolerante",
+      "bestFor": "Practicar giros, ochos y recuperación de líneas cruzadas sin miedo a romper carbono al aterrizar",
+      "wingspanSpec": "135 × 51 cm (53\")",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 2 × 18 m (60 pies)",
+      "priceRange": "42 – 55 €/$",
+      "keySpecs": [
+        "Foil acrobática compacta y lista para volar desde la bolsa",
+        "Líneas de poliéster resistentes y fáciles de desenredar en tierra",
+        "Permite aterrizar de emergencia con vueltas sin dañar varillas"
+      ],
+      "pros": [
+        "Ideal para equivocarse contando giros durante las primeras sesiones",
+        "Excelente visibilidad y tamaño perfecto para llevar de viaje"
+      ],
+      "cons": [
+        "Sus líneas de poliéster generan más fricción que Dyneema tras tres vueltas"
+      ],
+      "analysis": "La Prism Synapse 140 enseña muy rápido cómo se comporta el tacto de los mandos cuando empiezas a encadenar giros hacia el mismo lado. Si notas que las muñecas se sienten pesadas al tirar, bastan dos o tres giros opuestos para sentir cómo recupera agilidad al instante.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Iniciación con Varillas",
+      "bestFor": "Pilotos que pasan a armazón rígido y quieren mejorar precisión con posibilidad de montar Dyneema",
+      "wingspanSpec": "137 × 66 cm (54\")",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 2 × 23 m (50 lb / 75 pies)",
+      "priceRange": "55 – 70 €/$",
+      "keySpecs": [
+        "Estructura híbrida carbono/vidrio ligera y ágil",
+        "Incluye juego de líneas codificadas en winder compacto",
+        "Respuesta directa para aprender giros simétricos y paradas limpias"
+      ],
+      "pros": [
+        "Trazado más limpio y rápido que una parafoil económica",
+        "Fácil mejora posterior a líneas Dyneema de 25 m para reducir fricción"
+      ],
+      "cons": [
+        "Un impacto frontal con líneas bloqueadas puede soltar o partir un separador"
+      ],
+      "analysis": "En la Jazz 2.0 resulta evidente el cambio de tacto al pasar de líneas de poliéster de serie a Dyneema encerado: cada vuelta cruzada roba mucha menos señal, lo que ayuda a no perder la cometa cuando empiezas a enlazar tirabuzones o loops cerrados.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-ocurre-fisicamente-cuando-cruzas-dos-lineas",
+      "heading": "1. Qué ocurre físicamente en las líneas al acumular giros",
+      "paragraphs": [
+        "Cada vez que haces un giro completo de 360 grados (un loop) siempre en el mismo sentido, las dos líneas se enrollan media o una vuelta alrededor entre sí. Las primeras dos vueltas apenas se notan desde tierra, porque el ángulo de cruce es suave. Sin embargo, al sumar cruces la fricción crece de forma exponencial siguiendo el efecto cabrestante: el roce entre cabos atrapa la línea que tiras y roba recorrido efectivo al ala.",
+        "Además del tacto esponjoso o duro en las correas, la fricción intensa en viento fuerte genera calor localizado. En líneas baratas de poliéster o nylon sin recubrimiento, diez vueltas continuas bajo tensión pueden cristalizar o fundir ligeramente la funda superficial, debilitando su carga de rotura justo en el tramo central donde más se tocan."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Comparativa de líneas Dyneema, Dacron y Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "cuantas-vueltas-soportan-segun-material",
+      "heading": "2. Cuántas vueltas tolera cada tipo de línea antes de bloquearse",
+      "paragraphs": [
+        "El número exacto depende del coeficiente de fricción del material, la longitud de las líneas, su grosor y cuánta tracción entrega el viento en ese momento. Esta tabla recoge referencias prácticas reales de campo."
+      ],
+      "table": {
+        "headers": [
+          "Material de la línea",
+          "Vueltas cómodas",
+          "Límite práctico de mando",
+          "Síntoma claro de saturación"
+        ],
+        "rows": [
+          [
+            "Dyneema / Spectra trenzado fino",
+            "3 – 5 vueltas",
+            "Hasta 7 – 10 en viento suave",
+            "Pequeño retraso al nivelar y más fuerza en el tirón"
+          ],
+          [
+            "Dyneema grueso (>100 kg)",
+            "2 – 4 vueltas",
+            "5 – 7 vueltas",
+            "Arrastre notable y pérdida de rectitud en trazos largos"
+          ],
+          [
+            "Poliéster o Dacron trenzado",
+            "1 – 2 vueltas",
+            "3 – 4 vueltas",
+            "Mando trabado casi de golpe y zumbido áspero"
+          ],
+          [
+            "Nylon básico (no recomendado)",
+            "1 vuelta",
+            "2 – 3 vueltas",
+            "Estiramiento elástico + riesgo de quemadura por roce"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-destorcerlas-en-el-aire-y-en-tierra",
+      "heading": "3. Cómo destorcer las líneas en vuelo y recuperar un nudo bloqueado",
+      "paragraphs": [
+        "El truco de cualquier piloto experimentado es mantener un contador mental (o visual) del sentido de cada giro. Si hiciste dos loops hacia la derecha, haz dos hacia la izquierda en el centro alto de la ventana o dibuja ochos horizontales donde cada curva compensa automáticamente a la anterior. Incluso con 3 o 4 vueltas cruzadas en Dyneema, una ligera pérdida de tensión mientras subes hacia el cenit permite que los cabos deslicen al iniciar el giro contrario.",
+        "Si perdiste la cuenta y sientes que la cometa ya no obedece con fluidez, no sigas probando giros al azar. Lleva el ala suavemente hacia el borde lateral de la ventana, da un paso adelante para aflojar la tracción y pósala de pie sobre el césped o la arena. Para destorcer en tierra, sujeta una correa con el pie o engánchala en una estaca, camina manteniendo ligera tensión hasta la cometa y hazla girar en el aire en sentido inverso —o pasa una manija alrededor de la otra— hasta que ambas líneas corran completamente paralelas."
+      ],
+      "callout": {
+        "label": "No confundas mando invertido con líneas bloqueadas",
+        "text": "Con una o varias vueltas completas el mando izquierdo sigue yendo a la izquierda y el derecho a la derecha; solo con media vuelta se invierte temporalmente si cruzas brazos. Antes de corregir, mira las dos líneas cerca de tus manos y comprueba qué lado corre libre."
+      }
+    },
+    {
+      "id": "habitos-para-no-volver-a-enredarte",
+      "heading": "4. Cuatro hábitos de vuelo para alargar tus líneas y volar limpio",
+      "paragraphs": [
+        "Más allá de salvar un susto ocasional, acostumbrarte a volar simétrico te abre las puertas a figuras mucho más limpias y evita tener que desmontar la sesión para desenredar treinta metros de cabo en la arena."
+      ],
+      "bullets": [
+        "Practica la figura del ocho infinito desde el primer día: te obliga a alternar giros horarios y antihorarios sin contar nada.",
+        "Usa siempre líneas de longitud idéntica emparejadas y revisa sus extremos cada pocas sesiones.",
+        "Al recoger, enrolla las dos líneas juntas en forma de ocho sobre el winder para que no cojan memoria en espiral.",
+        "Lleva guantes finos si vuelas en rachas fuertes con líneas trenzadas finas, evitando cortes al manipular cruces bajo tensión."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores líneas e hilos de vuelo para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        },
+        {
+          "label": "La ventana de viento en cometas acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si sigo dando vueltas a la derecha se rompe la cometa o solo se bloquea?",
+      "answer": "Primero aumenta la fricción hasta que apenas consigues girar y la cometa queda atrapada rumbo a tierra, donde puede estrellarse de morro. Si además las líneas son de poliéster barato y hay viento fuerte, el calor de fricción puede debilitarlas y llegar a partirlas."
+    },
+    {
+      "question": "¿Las líneas Dyneema permiten invertir la cometa y volar normalmente con 3 vueltas?",
+      "answer": "Sí. En un giro limpio en el borde alto, una cometa acrobática con Dyneema o Spectra sigue siendo totalmente pilotable con tres o cuatro vueltas, aunque los pilotos de precisión procuran despejarlas cuanto antes para no perder suavidad."
+    },
+    {
+      "question": "¿Cómo sé hacia qué lado girar si ya perdí la cuenta en el aire?",
+      "answer": "Observa el trenzado cerca de las correas o directamente sobre tu cabeza: verás si la línea derecha pasa por delante de la izquierda en el primer cruce. También puedes aterrizar, estirar las correas en la mano y ver inmediatamente el sentido de la espiral para deshacerla en tierra."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

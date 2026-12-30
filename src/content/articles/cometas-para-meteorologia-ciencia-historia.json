@@ -1,0 +1,224 @@
+{
+  "id": "info-91",
+  "slug": "cometas-para-meteorologia-ciencia-historia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "De Benjamin Franklin a la Energía Eólica: Historia Científica de las Cometas",
+  "metaDescription": "De Benjamin Franklin a la Energía Eólica: Historia Científica de las Cometas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "uso cientifico meteorologia cometas",
+  "secondaryKeywords": [
+    "uso cientifico meteorologia cometas guia",
+    "consejos cometas gigantes y parafoil",
+    "uso cientifico meteorologia cometas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre uso cientifico meteorologia cometas.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "9,5 – 40 km/h (referencia actual)",
+    "lines": "1 línea de poliéster / Dacron",
+    "skillLevel": "Todos los niveles (divulgación técnica)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "5 min",
+  "wordCount": 1056,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Durante más de dos siglos las cometas fueron laboratorios voladores esenciales: midieron la temperatura en altura desde 1749, inspiraron los principios aerodinámicos de los primeros aviones con la cometa celular de Hargrave, elevaron antenas transatlánticas para Marconi y abrieron paso tanto al parafoil moderno como a los actuales generadores de energía eólica aerotransportada.",
+  "products": [
+    {
+      "name": "Prism Bora 7",
+      "badge": "Herencia de Domina Jalbert",
+      "bestFor": "Disfrutar en persona del principio de celdas presurizadas (ram-air) nacido en los años sesenta con el parafoil",
+      "wingspanSpec": "124 × 81 cm (49\" × 32\") + cola larga",
+      "windRangeSpec": "9,5 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 80 lb · 91,5 m",
+      "priceRange": "45 – 65 €/$",
+      "keySpecs": [
+        "Ala blanda ram-air descendiente directa del diseño Jalbert",
+        "Estabilidad aerodinámica sobresaliente sin varillas",
+        "Incluye carrete circular ergonómico y 91,5 metros de línea"
+      ],
+      "pros": [
+        "Vuelo constante y gran ángulo de elevación incluso en rachas",
+        "Cabida de bolsillo y cero riesgo de rotura estructural"
+      ],
+      "cons": [
+        "Menor espectacularidad dimensional que un pulpo de 4 metros",
+        "Con 40 km/h conviene sostener el carrete con firmeza o guante"
+      ],
+      "analysis": "Perfecta para explicar a niños o estudiantes cómo el aire que entra por la boca frontal presuriza un perfil curvo y produce sustentación sin necesidad de esqueletos rígidos.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    },
+    {
+      "name": "Hengda Soft Octopus 4 m",
+      "badge": "Demostración Visual de Arrastre",
+      "bestFor": "Observar de forma intuitiva el flujo turbulento, la estabilidad por colas largas y la presión del aire",
+      "wingspanSpec": "71 × 400 cm (28\" × 157\")",
+      "windRangeSpec": "12 – 35 km/h",
+      "lineSpec": "Hilo básico incluido (ideal Dacron 60–90 lb)",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Cuerpo hinchable con ocho tentáculos estabilizadores",
+        "Construcción textil ligera en poliéster ripstop",
+        "Se guarda en bolsa compacta sin varillas"
+      ],
+      "pros": [
+        "Gran presencia visual para clases al aire libre y playas",
+        "Muestra claramente cómo las colas alinean la cometa con el viento"
+      ],
+      "cons": [
+        "Requiere viento algo más firme que una Bora 7 para inflarse bien",
+        "Conviene sustituir el carrete básico si hay rachas fuertes"
+      ],
+      "analysis": "Su contraste entre cabeza inflable y ocho largas colas facilita ver en tiempo real las diferencias de flujo y estabilidad entre una cometa de alto ángulo y una pieza de exhibición.",
+      "queryES": "Hengda Soft Octopus cometa pulpo 4m",
+      "queryUS": "Hengda Soft Octopus Kite 4m"
+    }
+  ],
+  "sections": [
+    {
+      "id": "termometros-en-el-cielo-y-electricidad",
+      "heading": "1. 1749 y 1752: los primeros sondeos atmosféricos con cometas",
+      "paragraphs": [
+        "Tres años antes del célebre experimento eléctrico de Benjamin Franklin, en 1749 los escoceses Alexander Wilson y Thomas Melvill enlazaron seis cometas de papel en tándem cerca de Glasgow para elevar termómetros. Fue el primer registro instrumental que demostró cómo desciende la temperatura del aire con la altitud.",
+        "En 1752 Franklin popularizó el experimento de la cometa en tormenta para demostrar la naturaleza eléctrica del rayo cargando una botella de Leyden desde la cuerda húmeda. Hoy sabemos que aquel ensayo fue extraordinariamente arriesgado: jamás debe volarse una cometa con tormentas cerca ni utilizar líneas conductoras."
+      ],
+      "table": {
+        "headers": [
+          "Año / Periodo",
+          "Pionero / Institución",
+          "Tipo de cometa",
+          "Aporte científico o técnico"
+        ],
+        "rows": [
+          [
+            "1749",
+            "Wilson y Melvill (Glasgow)",
+            "Tren de 6 cometas planas",
+            "Medición de temperatura en distintas capas"
+          ],
+          [
+            "1752",
+            "Benjamin Franklin",
+            "Diamante de seda con llave",
+            "Identificación eléctrica de las nubes de tormenta"
+          ],
+          [
+            "1893",
+            "Lawrence Hargrave",
+            "Cometa celular (box kite)",
+            "Alta estabilidad y base de las alas biplano"
+          ],
+          [
+            "1898 – 1933",
+            "U.S. Weather Bureau",
+            "Box kites con cable de acero",
+            "Meteorógrafos hasta 4–7 km de altura"
+          ],
+          [
+            "1901",
+            "Guglielmo Marconi",
+            "Levitor hexagonal",
+            "Antena para primera señal de radio transatlántica"
+          ],
+          [
+            "1964",
+            "Domina Jalbert",
+            "Parafoil ram-air",
+            "Nacimiento de parapentes y alas blandas modernas"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica básica: sustentación, arrastre y ángulo de vuelo",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        }
+      ]
+    },
+    {
+      "id": "la-era-de-las-estaciones-meteorologicas",
+      "heading": "2. Blue Hill y el Weather Bureau: trenes de cometas contra el viento",
+      "paragraphs": [
+        "Entre 1894 y los años treinta, la cometa se convirtió en la principal herramienta meteorológica del mundo. En el Observatorio de Blue Hill (Massachusetts) se emplearon cometas sin cola de William Eddy y celdas rectangulares diseñadas por Lawrence Hargrave capaces de elevar meteorógrafos de tambor con registros continuos de presión, humedad, viento y temperatura.",
+        "La oficina meteorológica estadounidense operó hasta diecisiete estaciones de cometas usando cabrestantes de motor y kilómetros de alambre fino de acero. El peligro de rotura del cable y la llegada de globos sonda equipados con pequeños radiotransmisores (radiosondas) retiraron oficialmente las últimas estaciones en 1933."
+      ],
+      "bullets": [
+        "Las cometas box de Hargrave inspiraron directamente los estabilizadores y alas dobles de los primeros aeroplanos.",
+        "Un solo cable roto de acero en una tormenta podía extender kilómetros de hilo conductor sobre vías férreas y tendidos eléctricos.",
+        "Las radiosondas en globo permitieron medir incluso con viento nulo, superando la mayor limitación de la cometa meteorológica."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué es una cometa piloto (lifter) y cómo eleva carga",
+          "href": "/que-es-una-cometa-piloto-lifter/"
+        },
+        {
+          "label": "Escala Beaufort explicada para el vuelo de cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "de-marconi-a-las-alas-blandas-ram-air",
+      "heading": "3. Telecomunicaciones, rescate aéreo y el revolucionario parafoil",
+      "paragraphs": [
+        "En diciembre de 1901, tras un vendaval que derribó su mástil costero en Terranova, Guglielmo Marconi elevó una antena receptora de más de 150 metros mediante una cometa hexagonal Levitor de Baden-Powell para captar las famosas tres pulsaciones de la letra S en morse enviadas desde Cornualles.",
+        "Sesenta años después, el inventor franco-estadounidense Domina Jalbert concibió el parafoil ram-air: un ala sin varillas cuyas celdas se hinchan con la presión dinámica del propio viento. Ese avance transformó la ingeniería de paracaídas, permitió el nacimiento del parapente y dio vida a las cometas blandas de playa y tracción que volamos hoy."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo anclar cometas gigantes en arena y césped con seguridad",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        },
+        {
+          "label": "Guía de cometas pulpo gigantes sin varillas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "legado-actual-energia-y-aerodinamica",
+      "heading": "4. De los cuadernos de campo a la energía eólica de altura",
+      "paragraphs": [
+        "Lejos de haber desaparecido de la ingeniería moderna, la cometa vive un renacimiento técnico en las centrales eólicas aerotransportadas (AWE). Sustituir decenas de toneladas de hormigón y acero por un ala controlada por software permite explorar vientos más constantes por encima de los 200 metros.",
+        "También las técnicas de control automático de trenes de cometas y cometas piloto ayudan en fotografía aérea de bajo impacto, mediciones de capa límite atmosférica en zonas polares y proyectos educativos de física aplicada en escuelas."
+      ],
+      "callout": {
+        "label": "Nota de seguridad histórica",
+        "text": "Ni en divulgación escolar ni en experimentos caseros debe repetirse el ensayo de Franklin ni utilizar hilo metálico o húmedo cerca de nubes de tormenta: los rayos descargan sin previo aviso incluso antes de que empiece a llover."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Realmente alcanzó una cometa meteorológica más de cinco kilómetros de altura?",
+      "answer": "Sí. A finales del siglo XIX y principios del XX los trenes de cometas celulares unidos a cabrestantes con alambre de acero superaron los 7.000 metros en pruebas meteorológicas alemanas y estadounidenses, aunque eran maniobras complejas que podían durar varias horas."
+    },
+    {
+      "question": "¿Qué diferencia hubo entre las cometas de Eddy y las box de Hargrave en los observatorios?",
+      "answer": "La cometa diamante de Eddy destacaba en brisas ligeras y no necesitaba cola, mientras que la caja celular de Hargrave soportaba vientos mucho más duros con un ángulo de tiro alto y gran estabilidad para levantar instrumentos pesados."
+    },
+    {
+      "question": "¿Por qué hoy siguen usando cometas para medir viento en algunos estudios científicos?",
+      "answer": "En expediciones polares o costas remotas resultan mucho más baratas y reutilizables que soltar decenas de globos de helio. Un solo lifters portátil puede sostener sensores ligeros a una altura constante durante horas."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

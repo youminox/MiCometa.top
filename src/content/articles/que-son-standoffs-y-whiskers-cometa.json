@@ -1,0 +1,205 @@
+{
+  "id": "info-38",
+  "slug": "que-son-standoffs-y-whiskers-cometa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Qué Son los Standoffs y Whiskers y Cómo Cambian el Vuelo",
+  "metaDescription": "Qué Son los Standoffs y Whiskers y Cómo Cambian el Vuelo. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "standoffs whiskers cometa",
+  "secondaryKeywords": [
+    "standoffs whiskers cometa guia",
+    "consejos cometas acrobáticas",
+    "standoffs whiskers cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre standoffs whiskers cometa.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 40 km/h (según geometría del ala)",
+    "lines": "2 líneas Dyneema / Poliéster",
+    "skillLevel": "Intermedio / Acrobático"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "6 min",
+  "wordCount": 945,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los standoffs y whiskers son varillas cortas y delgadas que separan la vela trasera del separador horizontal en una cometa acrobática rígida. Crean curvatura tridimensional (bolsa o billow) para capturar viento en brisas suaves, estabilizar el planeo y permitir trucos en línea floja; los standoffs nacen del spreader y los whiskers del borde de ataque.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Standoffs fáciles de aprender",
+      "bestFor": "Pasar de cometas blandas a una acrobática rígida resistente con armazón híbrido",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Armazón híbrido pultruido de carbono y fibra de vidrio",
+        "Morro reforzado con Vectran/Kevlar",
+        "Correas Equalizer y funda compacta incluidas"
+      ],
+      "pros": [
+        "Excelente escuela para comprobar el efecto real de los standoffs",
+        "Muy tolerante a impactos frontales de aprendizaje"
+      ],
+      "cons": [
+        "Líneas de poliéster menos directas que el Dyneema"
+      ],
+      "analysis": "La Jazz 2.0 es ideal para observar cómo unas finas varillas separan el borde de fuga del spreader inferior, evitando que la vela se aplaste y logrando arranques limpios desde apenas 8 km/h.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Alternativa sin varillas",
+      "bestFor": "Quien prefiere cero standoffs ni repuestos que perder en la arena",
+      "wingspanSpec": "135 – 140 cm (53\")",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Construcción ram-air en poliéster ripstop sin armazón",
+        "Bolsa compacta de unos 270 gramos",
+        "Bridas cosidas listas para despegar"
+      ],
+      "pros": [
+        "Imposible romper standoffs o perder tapones en la playa",
+        "Despliegue en menos de dos minutos"
+      ],
+      "cons": [
+        "No permite la precisión ni los trucos slackline de un ala rígida"
+      ],
+      "analysis": "Comparar la Synapse 140 con la Jazz 2.0 resume el dilema de la acrobacia inicial: una foil prescinde por completo de varillas y standoffs a cambio de perder respuesta seca en maniobras técnicas.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-standoffs-y-whiskers",
+      "heading": "1. Diferencia exacta entre standoffs y whiskers",
+      "paragraphs": [
+        "En una cometa delta acrobática de dos líneas verás pequeñas varillas rígidas —de 2 a 3 mm en fibra de vidrio o carbono— que no forman parte del marco principal, sino que se plantan casi perpendiculares a la tela en la parte posterior. Aunque a menudo se confunden, cumplen papeles geométricos distintos.",
+        "Un standoff parte siempre del separador inferior (lower spreader) hacia un ojal de la vela cerca del borde de fuga, empujando la tela hacia delante para crear profundidad. Un whisker (bigote), en cambio, arranca desde el borde de ataque lateral o una varilla auxiliar y se abre hacia el borde de fuga en ángulo diagonal para evitar que el ala vibre."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Varillas de fibra de carbono y vidrio para cometas",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-efectos-geometria-vuelo",
+      "heading": "2. Cómo cambia el vuelo según longitud y posición",
+      "paragraphs": [
+        "Variar apenas uno o dos centímetros un standoff modifica el carácter de la cometa. Esta tabla recoge el efecto práctico en precisión, velocidad y trucos."
+      ],
+      "table": {
+        "headers": [
+          "Elemento / Ajuste",
+          "Dónde ancla",
+          "Efecto en la vela",
+          "Impacto en vuelo real"
+        ],
+        "rows": [
+          [
+            "Standoffs largos / rectos",
+            "Lower spreader → borde de fuga",
+            "Más profundidad o bolsa (billow)",
+            "Más empuje en brisa floja y giros más cerrados"
+          ],
+          [
+            "Standoffs cortos / retraídos",
+            "Lower spreader → borde de fuga",
+            "Vela más plana y tensa",
+            "Mayor velocidad, trazado recto y mejor viento fuerte"
+          ],
+          [
+            "Standoff inclinado hacia el centro",
+            "Spreader interior cerca de la T",
+            "Desplaza la presión al eje central",
+            "Facilita fades, axels y recuperación en trucos"
+          ],
+          [
+            "Whiskers (laterales)",
+            "Borde de ataque → borde de fuga",
+            "Tensa las puntas de ala",
+            "Elimina aleteo ruidoso y mejora precisión lateral"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "que-pasa-si-falta-un-standoff",
+      "heading": "3. Por qué nunca debes volar con un standoff suelto o perdido",
+      "paragraphs": [
+        "Perder uno de estos palitos finos en la arena es la avería tonta más habitual de las cometas deportivas. Si falta un standoff en un solo lado, la tela de ese ala queda plana mientras el lado opuesto mantiene forma de bolsa aerodinámica.",
+        "El resultado se nota al instante: la cometa empieza a vibrar con un zumbido irregular, gira en redondo hacia el lado dañado y pierde tracción en las esquinas de la ventana. Reponer el par completo o llevar una varilla de 3 mm de repuesto en la funda soluciona el problema en minutos."
+      ],
+      "bullets": [
+        "Antes de guardar la cometa, comprueba que los tapones de goma (sail grabbers) sigan fijados firmemente.",
+        "Nunca dobles la funda forzando los standoffs en ángulo agudo: se quiebran o deforman la tela cercana.",
+        "Si un standoff se desliza sobre el spreader con las rachas, añade un pequeño anillo de goma (C-clip) a cada lado."
+      ]
+    },
+    {
+      "id": "montaje-y-mantenimiento-rapido",
+      "heading": "4. Revisión rápida antes de cada lanzamiento deportivo",
+      "paragraphs": [
+        "Acostúmbrate a pasar la mano por los dos standoffs (o los cuatro si es modelo freestyle de doble standoff por ala) justo después de insertar los spreaders inferiores. Verifica que ambas distancias desde el centro en cruz sean simétricas al milímetro.",
+        "En vuelos costeros conviene enjuagar o limpiar el polvo salino de los conectores de plástico: el salitre endurece la goma y hace más probable partir el soporte al desmontar con frío. Revisa también que los tapones terminales no estén rajados, porque una punta metálica o de carbono al aire perfora rápidamente el bolsillo de la vela."
+      ],
+      "callout": {
+        "label": "Consejo para principiantes con Jazz 2.0",
+        "text": "Si estrenas una acrobática rígida, haz una foto de cerca del spreader inferior el primer día. Así siempre recordarás en qué posición exacta iban colocados los standoffs al volver a armarla."
+      },
+      "inlineLinks": [
+        {
+          "label": "Análisis técnico de la Prism Jazz 2.0",
+          "href": "/prism-jazz-2-0-cometa-acrobatica-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las cometas acrobáticas llevan standoffs?",
+      "answer": "No. Las foils blandas como la Prism Synapse no llevan armazón ni standoffs. Entre las rígidas, casi todas las deltas deportivas modernas incluyen al menos uno o dos standoffs por ala para formar el perfil curvo."
+    },
+    {
+      "question": "¿Se puede improvisar un standoff roto en el campo?",
+      "answer": "Como solución temporal sirve cualquier varilla de fibra de vidrio o tubo fino del mismo diámetro y longitud exacta (con cinta en el extremo para no perforar el ojal de la vela). Recuerda que debe igualar la medida del lado sano."
+    },
+    {
+      "question": "¿Para qué sirven los whiskers curvos en cometas antiguas o de velocidad?",
+      "answer": "Mantienen tensas las zonas exteriores del ala sin necesitar una barra central rígida más pesada, reduciendo el aleteo y permitiendo que la cometa responda con nitidez en rachas intensas."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

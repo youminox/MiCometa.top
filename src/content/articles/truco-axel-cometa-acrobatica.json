@@ -1,0 +1,219 @@
+{
+  "id": "info-29",
+  "slug": "truco-axel-cometa-acrobatica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Hacer el Truco Axel Paso a Paso con Línea Floja (Slackline)",
+  "metaDescription": "Cómo Hacer el Truco Axel Paso a Paso con Línea Floja (Slackline). Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como hacer axel cometa acrobatica",
+  "secondaryKeywords": [
+    "como hacer axel cometa acrobatica guia",
+    "consejos cometas acrobáticas",
+    "como hacer axel cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como hacer axel cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 22 km/h (viento suave-medio)",
+    "lines": "2 líneas · Dyneema 90–150 lb (25 m)",
+    "skillLevel": "Intermedio (vuelo rígido)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "5 min",
+  "wordCount": 944,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El truco Axel hace girar la cometa acrobática 360° en plano horizontal como una peonza. Para lograrlo se entra en vuelo vertical hacia arriba en el borde de la ventana, se provoca una pérdida suave (stall), se da un tirón seco con una sola mano y se cede inmediatamente mucha línea floja para que gire libre antes de retomar tensión.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Rígida para empezar trucos",
+      "bestFor": "Practicar stalls, aterrizajes en punta y tus primeros Axels con armazón duradero",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m (85 ft)",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Estructura rígida indispensable para mantener el morro en plano horizontal",
+        "Plegado corto de 66 cm y buena tolerancia a golpes contra la hierba",
+        "Recomendable cambiar a Dyneema de 90 lb para trucos más limpios"
+      ],
+      "pros": [
+        "Permite dar tus primeros pasos en vuelo de línea floja con bajo presupuesto",
+        "El tamaño compacto gira rápido tras el toque de muñeca"
+      ],
+      "cons": [
+        "Las cometas más grandes de 2,1–2,3 m realizan Axels más lentos y vistosos",
+        "El poliéster de serie absorbe parte del tirón seco (pop)"
+      ],
+      "analysis": "El Axel es un truco exclusivo de cometas con varillas. La Prism Jazz 2.0 no es una máquina profesional de competición, pero combinada con viento suave de 10–14 km/h y líneas de bajo estiramiento te permite entender el ritmo de parada y línea floja sin miedo a romper una vela de 300 €.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 stunt kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Base de coordinación previa",
+      "bestFor": "Dominar giros, paradas y ventana de viento antes de pasar a una rígida de trucos",
+      "wingspanSpec": "140 cm (aprox. 55\")",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Dyneema 80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Foil blanda sin varillas imposible de romper en choques de aprendizaje",
+        "Incluye líneas Dyneema de 80 lb con cero estiramiento",
+        "Ideal para automatizar reflejos y lectura del borde de la ventana"
+      ],
+      "pros": [
+        "Cero estrés mientras memorizas el control de dos líneas",
+        "Ocupa muy poco espacio y vuela en casi cualquier playa"
+      ],
+      "cons": [
+        "Al carecer de varillas rígidas NO permite ejecutar el Axel plano",
+        "Solo sirve como escalón previo antes de comprar una delta rígida"
+      ],
+      "analysis": "Conviene ser claro: una cometa foil como la Synapse 140 no hace Axels porque se pliega al perder presión. Sin embargo, si todavía no dominas la zona neutra del borde de la ventana, practicar primero con ella ahorra decenas de varillas rotas.",
+      "queryES": "Prism Synapse 140 cometa",
+      "queryUS": "Prism Synapse 140 foil kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-previos-cometa-y-viento",
+      "heading": "1. Qué necesitas antes de intentar el primer Axel",
+      "paragraphs": [
+        "El Axel es la puerta al freestyle moderno: enseña que la cometa obedece cuando regalas línea floja (slack), no solo al tirar. Requiere varillas rígidas —las foils se pliegan sin tensión— y líneas Dyneema o Spectra para transmitir el impulso seco.",
+        "El viento decide medio truco: con 28 km/h el empuje impide dejar el ala plana. Busca una brisa limpia de 8 a 15 km/h y trabaja en el borde lateral de la ventana."
+      ],
+      "table": {
+        "headers": [
+          "Fase del Axel",
+          "Posición de la cometa",
+          "Acción de tus manos",
+          "Error más frecuente"
+        ],
+        "rows": [
+          [
+            "1. Aproximación",
+            "Vuelo vertical ascendente en borde",
+            "Ambas manos igualadas, paso firme",
+            "Subir demasiado rápido en el centro"
+          ],
+          [
+            "2. Parada (Stall)",
+            "Morro apuntando arriba, vela frenada",
+            "Pasos cortos hacia delante para quitar tiro",
+            "No dar slack suficiente y seguir tirando"
+          ],
+          [
+            "3. Impulso (Pop)",
+            "Ala horizontalizada ligeramente",
+            "Tirón seco de 15–20 cm con UNA sola mano",
+            "Tirar con los dos brazos o con demasiada fuerza"
+          ],
+          [
+            "4. Giro (Slack)",
+            "Rotación 360° plana tipo helicóptero",
+            "Adelantar ambos brazos y dar 1–2 pasos",
+            "Mantener la mano atrás y cortar el giro"
+          ],
+          [
+            "5. Recuperación",
+            "Punta vuelve hacia delante / abajo",
+            "Recoger tensión suave y salir en recto",
+            "Dar un tirón brusco que la clave en el suelo"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "secuencia-paso-a-paso-axel",
+      "heading": "2. La secuencia exacta paso a paso (Axel clásico)",
+      "paragraphs": [
+        "Sube casi en vertical en el borde de ventana a altura cómoda. Da uno o dos pasos hacia delante adelantando ambas muñecas para frenar hasta lograr el stall con morro arriba.",
+        "En ese instante da un golpe seco (pop) de muñeca con una sola mano y lanza inmediatamente ambos brazos hacia delante dando un paso. El tirón asimétrico y la línea floja hacen girar la cometa 360° plana; después retrocede un paso para retomar presión."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué es la ventana de viento en acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "el-secreto-del-slack-y-los-fallos-tipicos",
+      "heading": "3. Por qué falla el 90 % de los primeros intentos",
+      "paragraphs": [
+        "Si la mano que dio el pop sigue tensa medio segundo de más, se corta la rotación y la cometa acaba en loop normal o clavada en el suelo.",
+        "Exagera la entrega de cuerda empujando ambas muñecas al frente para formar una panza clara en las líneas: cuanto más amplia, más plano y lento gira el Axel."
+      ],
+      "callout": {
+        "label": "Atajo: Axel desde el suelo",
+        "text": "Empieza con la cometa posada en el suelo en brisa suave. Al estar parada solo te concentras en el tirón único y en regalar línea floja inmediata."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "de-axel-simple-a-medio-axel-y-cascada",
+      "heading": "4. De Axel simple a medio Axel y cascada",
+      "paragraphs": [
+        "Cuando completes cinco de diez intentos hacia un lado, repítelo con la mano contraria. Esa simetría te abre el camino al Half Axel y la cascada (giros alternos en descenso).",
+        "Pasar a Dyneema de 90–150 lb y a una acrobática de 2,1–2,3 m ralentiza la rotación y vuelve la figura mucho más elegante."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis de la Prism Quantum 2.0",
+          "href": "/prism-quantum-2-0-analisis-opiniones/"
+        },
+        {
+          "label": "Diferencia entre Dyneema, Dacron y Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer el truco Axel con una cometa foil sin varillas?",
+      "answer": "No con la técnica plana clásica. Al regalar línea floja, las cámaras de aire de una foil pierden presión y se pliegan. Necesitas una cometa acrobática con varillas rígidas de carbono o fibra híbrida."
+    },
+    {
+      "question": "¿Cuánto influye usar líneas Dyneema o Spectra en vez de poliéster?",
+      "answer": "Muchísimo. El poliéster estira y absorbe gran parte del golpe seco (pop), obligándote a exagerar el movimiento de brazo. El Dyneema transmite el impulso instantáneo con la muñeca y hace mucho más fácil el timing."
+    },
+    {
+      "question": "¿Qué viento es mejor para aprender a hacer el Axel?",
+      "answer": "Entre 8 y 15 km/h (fuerza 2 a 3 Beaufort) de viento limpio y constante. Con más de 22 km/h la cometa retiene demasiada presión y cuesta mucho mantenerla en parada (stall) antes de girar."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

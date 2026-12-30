@@ -1,0 +1,232 @@
+{
+  "id": "info-83",
+  "slug": "diferencia-rokkaku-vs-delta-gigante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Rokkaku Japonesa vs Delta Gigante: Cuál Sube Más Vertical",
+  "metaDescription": "Rokkaku Japonesa vs Delta Gigante: Cuál Sube Más Vertical. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "rokkaku vs delta gigante",
+  "secondaryKeywords": [
+    "rokkaku vs delta gigante guia",
+    "consejos cometas gigantes y parafoil",
+    "rokkaku vs delta gigante paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre rokkaku vs delta gigante.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Rokkaku: 5 – 22 km/h · Delta: 6 – 30 km/h",
+    "lines": "Dacron o Dyneema 80 – 250 lb según tamaño",
+    "skillLevel": "Principiante (Delta) / Intermedio (Rokkaku)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "6 min",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En brisa suave y constante, una rokkaku japonesa bien trimada suele subir más vertical (60° a 75°) y levantar más peso por metro cuadrado que una delta gigante gracias a su gran vela hexagonal arqueada. En cambio, la delta gigante domina un rango de viento más amplio, perdona ráfagas y planea con nobleza si cae el viento.",
+  "products": [
+    {
+      "name": "Prism Bora 7",
+      "badge": "Estabilidad Sin Varillas",
+      "bestFor": "Alternativa compacta de viaje cuando prefieres olvidarte del arqueo de varillas en brisas constantes",
+      "wingspanSpec": "213 × 107 cm (7 ft / 2,1 m) con cola",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 50–80 lb · 90 m incl.",
+      "priceRange": "55 – 75 €/$",
+      "keySpecs": [
+        "Parafoil blando con perfil alar y larga cola de cinta",
+        "Listo para volar en segundos sin montar varillas ni brida",
+        "Bolsa compacta ideal para mochila o viaje costero"
+      ],
+      "pros": [
+        "Aguanta vientos más altos que una rokkaku de luz sin romperse",
+        "No sufre fracturas de largueros al aterrizar o transportarse"
+      ],
+      "cons": [
+        "Ángulo de vuelo ligeramente más tendido en brisa muy floja",
+        "Genera menos sustentación de elevación pura (KAP) que una rokkaku grande"
+      ],
+      "analysis": "Si comparas una delta y una rokkaku por comodidad de viaje, conviene contemplar también un parafoil de calidad como el Bora 7: menos montaje, más rango alto y cero varillas que partir.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    },
+    {
+      "name": "Hengda Soft Octopus",
+      "badge": "Ocio Costero Gigante",
+      "bestFor": "Exhibición visual sencilla en la playa cuando buscas tamaño llamativo sin preocuparte del trimado",
+      "wingspanSpec": "4 – 5 m largo total (según variante)",
+      "windRangeSpec": "12 – 32 km/h (3 – 5 Bft)",
+      "lineSpec": "Recomendado 100 – 150 lb en carrete robusto",
+      "priceRange": "20 – 38 €/$",
+      "keySpecs": [
+        "Cuerpo inflable con largos tentáculos estabilizadores",
+        "Construcción textil ligera sin varillas estructurales",
+        "Estética llamativa muy fotografiada en festivales"
+      ],
+      "pros": [
+        "Cero ajustes previos de brida o tensores",
+        "Gran efecto visual para vuelos familiares en costa"
+      ],
+      "cons": [
+        "Ángulo bastante más bajo que una rokkaku o delta vertical",
+        "Poco útil en brisas por debajo de 10 km/h"
+      ],
+      "analysis": "Representa el polo opuesto al rigor vertical de la rokkaku: prima la espectacularidad relajada de sus colas frente al ángulo máximo de subida o la capacidad de carga.",
+      "queryES": "Hengda cometa pulpo gigante sin varillas",
+      "queryUS": "Hengda Soft Octopus Giant Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-y-angulo-de-vuelo-vertical",
+      "heading": "1. Comparativa técnica: ángulo vertical, sustentación y rango de viento",
+      "paragraphs": [
+        "La rokkaku hexagonal japonesa nació para dos fines muy exigentes: batallas tradicionales (donde el piloto gobierna altura y empuje con precisión) y vuelos estables de alta elevación. Su diseño presenta dos traviesas horizontales arqueadas mediante tensores traseros; al curvar la vela creas un diedro natural que mantiene la cometa literalmente «clavada en el cielo» en ángulos de 60° a 75° cuando la brisa es limpia.",
+        "La delta gigante apuesta por un triángulo con quilla central flexible. Su ángulo también es alto en viento flojo (50° a 65° en diseños de competición o con ángulo de morro estrecho), pero destaca sobre todo por su estabilidad autorregulable: cuando entra una ráfaga, la quilla y las puntas de ala ceden hacia atrás derramando exceso de presión."
+      ],
+      "table": {
+        "headers": [
+          "Característica",
+          "Rokkaku japonesa (2 – 2,4 m)",
+          "Delta gigante (2,7 – 3,5 m)",
+          "Parafoil / Pulpo blando"
+        ],
+        "rows": [
+          [
+            "Ángulo típico (brisa suave)",
+            "60° – 75° (muy vertical)",
+            "50° – 65° (alto)",
+            "35° – 55° (medio)"
+          ],
+          [
+            "Sustentación por área",
+            "Muy alta (ideal KAP ligero)",
+            "Media-alta y progresiva",
+            "Variable según cámara"
+          ],
+          [
+            "Tolerancia a ráfagas fuertes",
+            "Media (pide ajustar comba/brida)",
+            "Alta (derrama aire en puntas)",
+            "Muy alta (sin varillas)"
+          ],
+          [
+            "Comportamiento sin viento",
+            "Cae de forma vertical o ladeada",
+            "Planea suavemente hacia abajo",
+            "Desciende plegándose blanda"
+          ],
+          [
+            "Facilidad de montaje / trimado",
+            "Media (arcos + brida 4–6 puntos)",
+            "Rápida (1 espina + 2 alas + 1 separador)",
+            "Inmediata (sin armar)"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica de cometas: cómo vuelan y sustentación",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    },
+    {
+      "id": "por-que-la-rokkaku-sube-tanto-con-poca-brisa",
+      "heading": "2. Por qué la rokkaku exige más atención pero premia con altura",
+      "paragraphs": [
+        "El secreto vertical de la rokkaku está en sus traviesas: puedes tensar más el arco superior que el inferior para ganar estabilidad, o aflojar ligeramente el punto de tiro de la brida para cambiar su ángulo de ataque en función del viento del día. Con apenas 6 a 12 km/h una rokkaku de 2,4 m genera un empuje sereno muy apreciado en fotografía aérea (KAP).",
+        "La contrapartida aparece en cuanto supera su rango de comodidad. Si el viento arrecia por encima de 20–24 km/h y la cometa es grande, una rokkaku tira con bastante violencia porque toda su tela rectangular ofrece resistencia directa; en esa franja resulta imprescindible bajar la línea con guantes, reducir el ángulo en la brida o cambiar de modelo."
+      ],
+      "bullets": [
+        "Revisa simetría exacta entre nudos izquierdos y derechos de la brida: 1 cm de desfase la hace derivar.",
+        "No requiere cola en viento constante, aunque una cinta corta ayuda si entra aire turbulento de interior.",
+        "Una buena bolsa de tubo rígido protege sus largas traviesas y conectores en maletero."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué es una cometa piloto o lifter",
+          "href": "/que-es-una-cometa-piloto-lifter/"
+        },
+        {
+          "label": "Cometas pulpo gigantes sin varillas comparadas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "ventajas-practicas-de-la-delta-gigante",
+      "heading": "3. Dónde gana la delta gigante en uso recreativo y playa",
+      "paragraphs": [
+        "Para la mayoría de aficionados que quieren elevar una pieza llamativa sin calibrar arcos ni bridas de seis cabos, la delta gigante resulta mucho más agradecida. Su geometría triangular con un único separador se monta en un minuto y perdona tanto rachas bruscas como pequeños errores de lanzamiento en solitario.",
+        "Además, si el viento cae de golpe mientras vuela a 100 metros de altura, la delta planea hacia ti de forma controlada en lugar de precipitarse de golpe. Y si deseas ampliar su rango alto en una tarde ventosa de playa, basta con añadir una cola tubular (drogue) que frene oscilaciones laterales."
+      ],
+      "callout": {
+        "label": "Regla para concursos de altura",
+        "text": "Si compites en pruebas de vuelo vertical con poca brisa, recuerda que la línea pesa tanto como la vela: usa Dyneema ultrafino en lugar de Dacron grueso para reducir la panza de la cuerda y ganar varios grados de ángulo."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar cometas gigantes con anclaje y estaca",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        },
+        {
+          "label": "Línea Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-tu-objetivo",
+      "heading": "4. Cómo decidir entre rokkaku, delta gigante o blanda",
+      "paragraphs": [
+        "Elige una rokkaku si buscas estética japonesa artesanal, te gusta ajustar bridas y arcos según el viento y quieres máxima elevación vertical en días suaves (o colgar una cámara ligera). Opta por una delta gigante si prefieres polivalencia real de brisa a viento moderado, planeo seguro y cero mantenimiento de trimado.",
+        "Y si el plan familiar es puramente visual en una costa ventosa con niños cerca, una cometa blanda o parafoil compacto evita la preocupación de romper varillas y se guarda en cualquier mochila."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas gigantes 3D para playa",
+          "href": "/mejores-cometas-gigantes-3d-playa/"
+        },
+        {
+          "label": "Cómo elegir grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál necesita menos viento para mantenerse arriba: rokkaku o delta?",
+      "answer": "En modelos ligeros bien construidos ambas vuelan desde apenas 5–8 km/h. La rokkaku de tela ligera y varillas de carbono suele sostenerse más vertical con brisas mínimas y cargar más peso relativo, mientras la delta planea mejor ante pausas de viento."
+    },
+    {
+      "question": "¿La rokkaku japonesa necesita cola para no girar?",
+      "answer": "En viento laminar no necesita cola: la estabilidad la aportan la curvatura (diedro) de sus dos traviesas y la simetría de su brida de varios puntos. Solo suele añadirse cola corta decorativa cuando el viento entra muy racheado o inestable."
+    },
+    {
+      "question": "¿Puedo usar el mismo carrete y cuerda en una rokkaku y en una delta gigante?",
+      "answer": "Sí, siempre que la línea esté dimensionada para la cometa que más tire en viento fuerte (por ejemplo, Dacron o Dyneema de 100 a 200 lb para formatos de 2 a 3 m) y uses guantes al recoger."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

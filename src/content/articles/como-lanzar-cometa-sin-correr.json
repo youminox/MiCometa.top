@@ -1,0 +1,138 @@
+{
+  "id": "info-3",
+  "slug": "como-lanzar-cometa-sin-correr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Cómo Lanzar una Cometa sin Correr Usando la Tensión del Viento",
+  "metaDescription": "Cómo Lanzar una Cometa sin Correr Usando la Tensión del Viento. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "lanzar cometa sin correr",
+  "secondaryKeywords": [
+    "lanzar cometa sin correr guia",
+    "consejos cometas infantiles y familiares",
+    "lanzar cometa sin correr paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre lanzar cometa sin correr.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 24 km/h",
+    "lines": "1 línea (lanzamiento estático)",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min",
+  "wordCount": 940,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí es posible lanzar una cometa sin correr gracias al método de lanzamiento a mano alta o con línea larga: colócate de espaldas al viento, libera entre 15 y 25 metros de hilo sin holgura y realiza dos tirones rítmicos hacia ti para generar viento aparente sobre la vela hasta que la cometa alcance la capa de aire más limpia.",
+  "products": [
+    {
+      "name": "HONBO Large Delta Easy Flyer",
+      "badge": "Gran sustentación",
+      "bestFor": "Despegues limpios sin correr en parques con brisa irregular",
+      "wingspanSpec": "136 × 77 cm (54\")",
+      "windRangeSpec": "6 – 28 km/h",
+      "lineSpec": "Poliéster trenzado · 90 m",
+      "priceRange": "16 – 24 €/$",
+      "keySpecs": ["Vela delta ancha", "Fibra de vidrio flexible", "Bobina cómoda"],
+      "pros": ["Aprovecha rachas cortas para subir rápido", "Fácil montaje en tres pasos"],
+      "cons": ["En calma absoluta ninguna cometa estándar despega"],
+      "analysis": "Cuanto menor es la carga alar (peso por metro cuadrado de vela), más sencillo resulta despegar desde parado con apenas dos tirones de muñeca. Una delta de 136 a 160 cm supera con creces en este apartado a los diamantes infantiles pesados.",
+      "queryES": "HONBO cometa delta grande facil volar",
+      "queryUS": "HONBO Large Delta Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-correr-no-es-la-solucion",
+      "heading": "Por qué correr solo genera un vuelo artificial de pocos segundos",
+      "paragraphs": [
+        "La escena clásica de correr por la playa arrastrando una cometa detrás funciona únicamente mientras mantienes la velocidad de carrera. Al acelerar creas un viento aparente que empuja la vela hacia arriba, pero en cuanto te detienes sin aire suficiente en altura la cometa se desploma de inmediato.",
+        "Además, correr mirando hacia atrás multiplica los tropiezos y hace perder el sentido del ángulo del hilo. Cuando aplicas la técnica de lanzamiento estático, dejas que el viento real del lugar haga el trabajo y aprendes mucho antes a detectar cuándo la atmósfera está lista para volar."
+      ],
+      "inlineLinks": [
+        { "label": "Cómo volar una cometa por primera vez", "href": "/como-volar-cometa-primera-vez-paso-a-paso/" },
+        { "label": "Mejores cometas calidad-precio", "href": "/mejores-cometas-calidad-precio/" }
+      ]
+    },
+    {
+      "id": "tres-metodos-estaticos",
+      "heading": "Tres técnicas para despegar quieto en el sitio",
+      "paragraphs": [
+        "Dependiendo de si estás solo o acompañado, existen tres variantes fiables para elevar una cometa de una línea sin dar carreras largas. Todas comparten un principio idéntico: la línea debe partir recta, sin curvas tocando el césped ni holgura acumulada en la mano."
+      ],
+      "table": {
+        "headers": ["Método", "Cuándo usarlo", "Distancia de línea", "Dificultad"],
+        "rows": [
+          ["Lanzamiento de mano (tossing)", "Brisa constante > 12 km/h, solo", "1.5 a 3 m inicial", "Baja"],
+          ["Línea larga con bombeo", "Brisa irregular de 7 a 12 km/h", "15 a 25 m apoyada", "Media"],
+          ["Con ayudante a favor del viento", "Cualquier primera sesión o cometa grande", "15 a 30 m tensada", "Muy baja"]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-bombeo-ritmico",
+      "heading": "Paso a paso de la técnica de bombeo para ganar altura",
+      "paragraphs": [
+        "Si tu cometa descansa en el suelo a 20 metros y la brisa apenas alcanza 8 km/h, recógela ligeramente para despegar el morro y realiza tirones firmes de unos 40 a 60 centímetros seguidos de una pausa corta. Cada tirón crea sustentación instantánea y empuja la cometa hacia arriba, donde el viento siempre corre más rápido que a ras de hierba.",
+        "En cuanto veas que la vela se inclina hacia atrás y se mantiene tensa sin ayuda durante dos o tres segundos, deja de bombear y controla únicamente la tensión general. Ese es el momento exacto en que puedes ceder un par de metros de hilo si la tracción se siente sólida."
+      ],
+      "callout": {
+        "label": "Ajuste rápido de brida",
+        "text": "Si en brisa suave la cometa sube medio metro y se acuesta hacia atrás sin fuerza, adelanta el punto de unión de la brida un centímetro hacia el morro para reducir el ángulo de ataque."
+      }
+    },
+    {
+      "id": "equipo-favorece-despegue",
+      "heading": "Qué detalles del equipo facilitan despegar sin esfuerzo",
+      "paragraphs": [
+        "Un hilo grueso de algodón retiene humedad, pesa mucho y hace comba hacia el suelo antes de que la cometa logre levantar vuelo. Sustituirlo por poliéster trenzado ligero de 30 lb o Spectra fino reduce esa resistencia drásticamente.",
+        "Del mismo modo, quitar colas pesadas en días de ventolina permite que el morro apunte con mayor facilidad hacia el cielo. Recuerda volver a colocar la cola en cuanto suba el viento por encima de 14 km/h para conservar la estabilidad lateral.",
+        "También conviene comprobar que la varilla transversal esté bien asentada en sus dos terminales y que el tejido no presente arrugas pronunciadas en el borde de fuga. Una cometa guardada dentro de una funda doblada a la fuerza puede adquirir memoria plástica en las costuras y perder simetría en los primeros cinco minutos de vuelo, obligando a dar tirones más fuertes para compensar su tendencia a caer hacia un costado."
+      ],
+      "bullets": [
+        "Usa un carrete con giro suave: al poder soltar dos metros en décimas de segundo mantienes la cometa en la capa laminar.",
+        "Evita obstáculos altos a barlovento: los setos de dos metros ya crean remolinos de hasta catorce metros de alcance.",
+        "Prueba a girar la espalda exactamente al ángulo de las nubes bajas o de la hierba inclinada, no al rumbo aparente del edificio más cercano.",
+        "En cometas delta infantiles de 130 a 160 cm, retirar un metro de cola adicional marca la diferencia entre arrastrarse y despegar en dos segundos."
+      ]
+    },
+    {
+      "id": "diagnostico-fallos-lanzamiento",
+      "heading": "Diagnóstico rápido si la cometa no remonta desde parado",
+      "paragraphs": [
+        "Cuando aplicas el método de línea larga y la cometa apenas se despega medio metro del suelo, presta atención a la trayectoria de los dos primeros segundos. Si cae directamente hacia la izquierda o la derecha de forma repetitiva, casi siempre existe un problema de asimetría en la varilla superior, en la unión de la cola o en la brida mal centrada.",
+        "Por el contrario, si se eleva recta y de pronto se inclina hacia delante clavando el morro, el tiro de línea es insuficiente frente al ángulo de ataque. Acércate dos metros mientras recoges despacio, espera la siguiente ráfaga limpia —se percibe antes en los árboles del fondo— y repite dos bombeos firmes. Con apenas diez minutos de práctica en parque abierto o playa despejada lograrás despegar casi cualquier cometa de una línea sin dar una sola carrera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es posible despegar una cometa sin ayuda cuando no hay nadie más?",
+      "answer": "Sí. En brisa firme basta sujetar el morro con una mano, la bobina con la otra y soltar la cometa justo al sentir el empuje del viento. Con aire ligero utiliza la técnica de línea larga apoyando la cometa erguida contra un pequeño apoyo."
+    },
+    {
+      "question": "¿Por qué se queda mi cometa arrastrando el morro sobre la hierba?",
+      "answer": "Normalmente porque el hilo está flojo o la brida tiene el ángulo demasiado plano. Camina dos pasos hacia atrás, quita peso de la cola y da un tirón seco pero corto hacia ti."
+    },
+    {
+      "question": "¿Qué viento mínimo hace falta para lanzar sin correr?",
+      "answer": "Con una delta ultraligera bastan 6 a 8 km/h constantes; para parafoils o modelos infantiles de plástico suelen hacer falta entre 12 y 16 km/h."
+    }
+  ],
+  "relatedSlugs": [
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejores-cometas-calidad-precio",
+    "mejor-edad-cometa-ninos-seguridad",
+    "cometa-delta-vs-diamante-diferencias"
+  ]
+}

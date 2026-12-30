@@ -1,0 +1,226 @@
+{
+  "id": "info-130",
+  "slug": "como-reemplazar-varilla-rota-cometa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Cómo Medir y Reemplazar una Varilla Rota de Fibra de Vidrio o Carbono",
+  "metaDescription": "Cómo Medir y Reemplazar una Varilla Rota de Fibra de Vidrio o Carbono. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como cambiar varilla rota cometa",
+  "secondaryKeywords": [
+    "como cambiar varilla rota cometa guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "como cambiar varilla rota cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como cambiar varilla rota cometa.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Reparación estructural F2 – F6",
+    "lines": "Calibre 2 – 8 mm OD (fibra/carbono)",
+    "skillLevel": "Bricolaje sencillo (20 min)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min",
+  "wordCount": 1116,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sustituir una varilla rota mide con calibre el diámetro exterior (OD) e interior (ID) y toma la longitud exacta de la pieza sana simétrica en milímetros. Corta el tubo nuevo con sierra fina tras envolver la marca con cinta, lija el borde, añade casquillo o tapón y reemplaza siempre el par si cambias material.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Fiber Tubes",
+      "badge": "Repuesto universal",
+      "bestFor": "Sustituir espinas, bordes de ataque y travesaños entre 2 y 10 mm",
+      "wingspanSpec": "2 / 3 / 4 / 5 / 6 / 8 mm OD · 500–1000 mm",
+      "windRangeSpec": "Desde ultraligeras F2 hasta acrobáticas F6",
+      "lineSpec": "Tubo hueco pultruido de alta rigidez",
+      "priceRange": "12 – 28 €/$",
+      "keySpecs": [
+        "Múltiples diámetros exteriores de 2 a 10 mm",
+        "Pared uniforme para acoplar casquillos (ferrules)",
+        "Cerca de un 40% más ligero que fibra maciza"
+      ],
+      "pros": [
+        "Se corta limpio a la medida exacta de la cometa",
+        "Recupera respuesta rápida en giros acrobáticos",
+        "Muy estable frente a deformación térmica y salitre"
+      ],
+      "cons": [
+        "Exige medir ID real antes de pedir casquillo interno",
+        "Menos elástico a impactos secos que fibra maciza"
+      ],
+      "analysis": "Casi todas las cometas usan calibres métricos estándar (3, 4, 5 o 6 mm). Los tubos de 9KM DWLIFE mantienen el peso original e incluso aligeran deltas básicas.",
+      "queryES": "9KM DWLIFE tubos fibra carbono repuesto cometa",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Spar"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Repair Tape",
+      "badge": "Cuidado de bolsillos",
+      "bestFor": "Sellar cortes en el túnel causados por astillas",
+      "wingspanSpec": "Ancho 5 cm × 10 m",
+      "windRangeSpec": "Impermeable y flexible",
+      "lineSpec": "Protección de morros y puntas",
+      "priceRange": "9 – 18 €/$",
+      "keySpecs": [
+        "Refuerza extremos de tapón",
+        "Frena microcortes por fibra",
+        "Fija cinta guía temporal"
+      ],
+      "pros": [
+        "Repara el túnel en minutos",
+        "No añade rigidez al ala"
+      ],
+      "cons": [
+        "No sustituye un tapón perdido",
+        "Pide retirar polvo antes"
+      ],
+      "analysis": "Al partirse una varilla, las astillas suelen perforar el bolsillo. Sellar esa zona con cinta ripstop impide que el tubo nuevo atraviese la vela.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Repair Tape Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-exactamente-con-calibre",
+      "heading": "1. Cómo medir diámetro, pared y longitud sin equivocarte de calibre",
+      "paragraphs": [
+        "El error más caro al pedir repuestos es medir con regla escolar: entre 5 mm y 6 mm apenas se nota a ojo, pero no entra en el conector ni en el casquillo. Usa un calibre para anotar en milímetros el diámetro exterior (OD), el interior (ID) y la longitud total.",
+        "Si la pieza se astilló, mide la varilla sana opuesta sobre mesa plana. Identifica si es fibra de vidrio maciza (blanca o gris, muy flexible), carbono pultruido (fibras rectas) o enrollado (trama helicoidal más resistente)."
+      ],
+      "callout": {
+        "label": "Seguridad con astillas de fibra",
+        "text": "Nunca deslices los dedos desnudos sobre una varilla partida ni intentes arrancarla a la fuerza del bolsillo. Envuelve la zona rota con cinta adhesiva, ponte guantes de nitrilo y usa mascarilla antipolvo si vas a cortar o lijar carbono en interior."
+      }
+    },
+    {
+      "id": "tabla-equivalencias-diametros-por-cometa",
+      "heading": "2. Tabla orientativa de diámetros y pesos según tipo de cometa",
+      "paragraphs": [
+        "Si perdiste la varilla completa en la playa o construyes un repuesto desde cero, esta tabla recoge las medidas más habituales del mercado europeo y americano, junto al peso aproximado por metro para conservar el equilibrio de vuelo."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de cometa y envergadura",
+          "Material típico",
+          "OD / ID habitual",
+          "Peso aprox. (g/m)",
+          "Uso habitual"
+        ],
+        "rows": [
+          [
+            "Rombo / Delta pequeña (70–120 cm)",
+            "Fibra maciza o carbono",
+            "2 – 3 mm macizo",
+            "10 – 16 g/m",
+            "Viento F2 – F3"
+          ],
+          [
+            "Delta familiar (130–160 cm)",
+            "Fibra maciza / carbono",
+            "4 mm OD (2 mm ID)",
+            "14 – 25 g/m",
+            "Viento F2 – F4"
+          ],
+          [
+            "Delta XL / Estática (180–240 cm)",
+            "Carbono hueco",
+            "5 mm OD (3 mm ID)",
+            "18 – 22 g/m",
+            "Viento F2 – F5"
+          ],
+          [
+            "Acrobática 2 líneas (140–175 cm)",
+            "Carbono pultruido",
+            "4 – 5,5 mm OD",
+            "14 – 26 g/m",
+            "Bordes y espina"
+          ],
+          [
+            "Acrobática grande (200–240 cm)",
+            "Carbono hueco / enrollado",
+            "6 mm OD (4 mm ID)",
+            "24 – 30 g/m",
+            "Carga alta F3 – F5"
+          ],
+          [
+            "Travesaño inferior acrobática XL",
+            "Carbono enrollado (cónico)",
+            "6 – 8 mm OD",
+            "26 – 42 g/m",
+            "Máxima rigidez"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Carbono vs fibra de vidrio en detalle",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        },
+        {
+          "label": "Accesorios y kits de reparación",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "corte-limpio-y-casquillos-ferrules",
+      "heading": "3. Cómo cortar carbono y montar casquillos (ferrules) sin astillar",
+      "paragraphs": [
+        "Jamás utilices alicates de corte, tijeras ni cizallas sobre un tubo de fibra de vidrio o carbono: aplastan las paredes y generan fisuras longitudinales invisibles que parten en el primer lanzamiento. Rodea exactamente la marca de corte con dos vueltas de cinta de carrocero para evitar el deshilachado exterior y corta girando el tubo con una sierra de arco de diente fino (32 dientes por pulgada) o un disco abrasivo fino.",
+        "Después, mata el filo con lija de agua de grano 400 humedecida para no rasgar las gomas ni los conectores. Si la varilla original se divide en dos tramos para plegarse, instala un casquillo (ferrule) interno macizo de diámetro exterior igual al ID del tubo —por ejemplo, varilla de 4 mm en tubo 6 × 4 mm— o un casquillo metálico externo de 70 a 100 mm totales (35 a 50 mm insertados en cada lado) fijado con cianoacrilato o epoxi solo en una de las mitades."
+      ],
+      "bullets": [
+        "Pega el casquillo únicamente en un lado para poder desmontar y plegar la cometa al guardarla.",
+        "Aplica una gota de aceite o jabón muy ligero antes de deslizar conectores de goma ajustados.",
+        "Coloca siempre tapón de vinilo en ambos extremos antes de meter el tubo en la vela.",
+        "Revisa el interior del bolsillo con una linterna o sacudiéndolo boca abajo para eliminar restos de astillas."
+      ]
+    },
+    {
+      "id": "montaje-simetrico-y-comprobacion-de-vuelo",
+      "heading": "4. Regla de simetría y prueba final antes de volver al viento",
+      "paragraphs": [
+        "En una cometa de una sola línea, cambiar la espina central afecta poco al balance lateral. Sin embargo, si se rompe uno de los bordes de ataque o medio travesaño y decides sustituir fibra de vidrio por carbono más ligero y rígido, debes cambiar obligatoriamente las dos mitades a la vez. Mezclar materiales distintos crea un ala más dura que otra y obliga a la cometa a girar en espiral constante.",
+        "Antes de acudir a la playa, monta la cometa en suelo plano y empuja suavemente con las palmas ambas puntas del ala hacia atrás para confirmar una curvatura idéntica. Aprovecha para inspeccionar que los stand-offs (separadores traseros en acrobáticas) queden perpendiculares y que la cinta de la brida no presente rozaduras."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar rasgadura en ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Elegir grosor de línea adecuado",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una varilla de carbono en un lado y dejar la de fibra de vidrio en el otro?",
+      "answer": "No. Tienen distinto peso y flexión bajo viento: la cometa girará sin remedio hacia el lado más pesado o blando. Si cambias de material o de diámetro exterior, sustituye siempre la pareja simétrica."
+    },
+    {
+      "question": "¿Conviene reparar un tubo partido con casquillo o comprar la varilla entera?",
+      "answer": "Si la fractura está limpia en medio de un tramo recto y no hay grietas longitudinales, un casquillo interno o externo de 80 mm funciona muy bien. Si está astillada más de 3 cm o partida junto a un conector en T, cambia la varilla completa."
+    },
+    {
+      "question": "¿Qué casquillo interno necesito para un tubo de 6 mm exterior y 4 mm interior?",
+      "answer": "Necesitas un casquillo macizo de carbono o fibra de vidrio de 4 mm OD (de unos 80 a 100 mm de largo), o alternativamente un casquillo metálico externo de 6 mm ID si el tubo pasa por una zona despejada sin rozar el conector."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reparar-rasgadura-vela-ripstop",
+    "mejores-accesorios-reparacion-cometas"
+  ]
+}

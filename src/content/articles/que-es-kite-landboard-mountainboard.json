@@ -1,0 +1,211 @@
+{
+  "id": "info-56",
+  "slug": "que-es-kite-landboard-mountainboard",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Kite Landboard (Mountainboard): Cómo Funciona y Qué Tracción Requiere",
+  "metaDescription": "Kite Landboard (Mountainboard): Cómo Funciona y Qué Tracción Requiere. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "que es kite landboard",
+  "secondaryKeywords": [
+    "que es kite landboard guia",
+    "consejos cometas de tracción",
+    "que es kite landboard paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre que es kite landboard.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Foil 3 – 6 m² (depower 6 – 10 m²)",
+    "windRange": "15 – 38 km/h (F3 – F5)",
+    "lines": "4 líneas o barra depower + arnés",
+    "skillLevel": "Intermedio (requiere casco y protecciones)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min",
+  "wordCount": 1043,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El kite landboard consiste en desplazarse sobre arena dura o césped usando una tabla tipo mountainboard (ruedas neumáticas todoterreno y cinchas de pie) impulsada por una cometa de tracción de 3 a 6 m² o depower. Antes de subir a la tabla conviene dominar estáticamente una trainer kite de dos líneas con seguridad.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Primer escalón",
+      "bestFor": "Aprender control estático y giros de potencia antes de comprar una foil grande con arnés",
+      "wingspanSpec": "180 cm · Alt. ~60–64 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Foil blanda de 2 líneas lista para volar",
+        "Tracción progresiva muy legible en 15–30 km/h",
+        "Indestructible ante caídas contra césped o arena"
+      ],
+      "pros": [
+        "Ideal para entender la ventana de viento sin riesgo",
+        "Coste muy bajo frente a un equipo completo de landboard"
+      ],
+      "cons": [
+        "Insuficiente por tamaño para arrastrar un adulto en tabla",
+        "Sin frenos ni sistema depower para arnés"
+      ],
+      "analysis": "Nadie debería estrenar un mountainboard conectado directamente a una cometa de 5 m². Practicar antes durante varias tardes con la HQ Symphony Beach III 1.8 te enseña a generar potencia en ocho sin mirar el ala.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa traccion",
+      "queryUS": "HQ Symphony Beach III 1.8 Power Kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 1.5",
+      "badge": "Entrenamiento con barra",
+      "bestFor": "Acostumbrarse a la barra de control antes de saltar a foils depower o kitesurf",
+      "wingspanSpec": "237 cm (1.5 m²)",
+      "windRangeSpec": "11 – 50 km/h (6 – 27 nudos)",
+      "lineSpec": "Dyneema 18 m + barra fija de 2 líneas",
+      "priceRange": "95 – 130 €/$",
+      "keySpecs": [
+        "Perfil monocapa de altísima estabilidad",
+        "Incluye barra de control similar a modalidades de arrastre",
+        "Vuelve a despegar muy fácil tras caídas frontales"
+      ],
+      "pros": [
+        "Entrenamiento realista de dirección con barra",
+        "Baja deformación y gran resistencia al viento fuerte"
+      ],
+      "cons": [
+        "Pensada para iniciación, no como motor definitivo de landboard",
+        "Precio superior a una foil de 2 líneas con correas"
+      ],
+      "analysis": "La Peter Lynn Uniq Trainer 1.5 reproduce las sensaciones de mando de barra sobre tierra firme antes de invertir en un arnés, casco integral y cometa depower de celda abierta.",
+      "queryES": "Peter Lynn Uniq Trainer cometa barra",
+      "queryUS": "Peter Lynn Uniq Trainer Kite 1.5m"
+    }
+  ],
+  "sections": [
+    {
+      "id": "componentes-de-un-mountainboard-de-kite",
+      "heading": "1. Cómo es un kite landboard y en qué se diferencia de un skate",
+      "paragraphs": [
+        "Un kite landboard toma la base de un mountainboard de descenso y la adapta al tiro lateral constante. Su tabla suele medir entre 90 y 100 cm de largo con madera laminada o compuesto ligero, ejes reforzados (channel trucks o skate trucks largos) y cuatro ruedas neumáticas de 8 a 9 pulgadas capaces de rodar sobre hierba corta o arena compacta húmeda.",
+        "A diferencia de un monopatín urbano, incorpora fijaciones regulables en el empeine (straps) y en muchos casos correa de talón para no perder el contacto al absorber baches o pequeños saltos. El rider se sitúa transversal al rumbo, igual que en kitesurf o snowboard, y utiliza el talón de la tabla como canto de freno contra la tracción lateral."
+      ],
+      "bullets": [
+        "Ruedas neumáticas de 20–23 cm: absorben irregularidades del césped y evitan hundirse en arena.",
+        "Ejes con muelles/elastómeros duros: impiden el temblor (speed wobble) al rodar rápido.",
+        "Protecciones obligatorias: casco, rodilleras, coderas y muñequeras; las caídas ocurren en suelo duro."
+      ]
+    },
+    {
+      "id": "tabla-tamano-cometa-landboard",
+      "heading": "2. Qué tamaño de cometa hace falta para mover la tabla",
+      "paragraphs": [
+        "Para empezar a rodar con un piloto adulto de unos 70 a 80 kg sobre hierba seca o playa dura hace falta bastante más superficie que en un vuelo recreativo. La elección varía según si usas una foil fija de 4 líneas o una depower con barra."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de cometa",
+          "Superficie habitual (75 kg)",
+          "Viento óptimo",
+          "Ventaja principal",
+          "Nivel sugerido"
+        ],
+        "rows": [
+          [
+            "Trainer / 2 líneas",
+            "1,5 – 2,5 m²",
+            "18 – 35 km/h",
+            "Aprender sin tabla ni arnés",
+            "Principiante total"
+          ],
+          [
+            "Foil fija 4 líneas (manijas)",
+            "3,0 – 4,5 m²",
+            "14 – 28 km/h",
+            "Freno instantáneo y bajo coste",
+            "Iniciación landboard"
+          ],
+          [
+            "Foil depower celda abierta",
+            "6,0 – 10,0 m²",
+            "14 – 32 km/h",
+            "Regular potencia con la barra y saltos",
+            "Intermedio / Avanzado"
+          ],
+          [
+            "Foil celda cerrada / LEI",
+            "7,0 – 12,0 m²",
+            "14 – 30 km/h",
+            "Sirve también para agua (kitesurf)",
+            "Avanzado"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir el tamaño de cometa de tracción según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Diferencia entre foil de celdas abiertas y cerradas",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        }
+      ]
+    },
+    {
+      "id": "superficie-viento-y-seguridad",
+      "heading": "3. Dónde rodar y por qué el suelo manda más que la potencia",
+      "paragraphs": [
+        "El terreno óptimo es una playa larga de marea baja con arena húmeda y lisa, donde la resistencia de las ruedas baja drásticamente y el viento entra limpio desde el mar. En parques de césped seco hace falta más viento o un metro cuadrado extra de cometa porque la hierba frena el avance y los pequeños hoyos pueden frenar una rueda en seco.",
+        "Empieza siempre rodando ligeramente a favor del viento (downwind) con trazados cortos de 15 metros y la cometa alta cerca del borde de la ventana. Nunca ates una cometa de tracción directamente al cuerpo sin sistema de liberación rápida (quick release) funcional y aprende a activar el kite killer en las muñecas o el leash de seguridad."
+      ],
+      "callout": {
+        "label": "Regla de progresión segura",
+        "text": "Debes ser capaz de pilotar la cometa mirando solo hacia delante, subirla al cenit y aterrizarla con una mano antes de meter los dos pies en las fijaciones de un landboard."
+      }
+    },
+    {
+      "id": "relacion-con-kitesurf-y-buggy",
+      "heading": "4. Diferencias frente al kite buggy y utilidad para el kitesurf",
+      "paragraphs": [
+        "El kite landboard comparte postura lateral, canteo de talones y técnica de ceñida con el kitesurf, por lo que muchos practicantes de interior lo utilizan durante el invierno para no perder tacto. En comparación con un kite buggy (triciclo sentado con bajo centro de gravedad), la tabla exige más equilibrio físico y ofrece mayor facilidad para saltar, pero castiga algo más las articulaciones en caídas.",
+        "Además, el mantenimiento del equipo en tierra resulta sencillo: basta sacudir la arena de los rodamientos sellados de las ruedas, secar la tela de la cometa y revisar que los nudos de las bridas no hayan sufrido rozamiento con el césped."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Iniciación al power kiting: qué esperar",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        },
+        {
+          "label": "HQ Symphony Beach III 1.8: análisis en playa",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer kite landboard con una cometa de 2 líneas de 1,8 m²?",
+      "answer": "En la práctica no para avanzar de forma fluida salvo con vientos muy fuertes poco recomendables para aprender. Sirve para practicar el manejo de la ventana a pie firme; para rodar con seguridad en viento moderado hacen falta al menos 3 a 4 m² en 4 líneas."
+    },
+    {
+      "question": "¿Qué protecciones son imprescindibles al empezar?",
+      "answer": "Casco homologado para deportes de ruedas (nunca salgas sin él), rodilleras rígidas, coderas y preferiblemente muñequeras o guantes. Al ir sujeto a las fijaciones, las caídas laterales sobre arena dura o césped son habituales al principio."
+    },
+    {
+      "question": "¿Necesito arnés para mis primeras sesiones en la tabla?",
+      "answer": "Con foils fijas de 3 a 4 m² puedes empezar sujetando las manijas sin arnés para soltar de inmediato en caso de susto. Al pasar a cometas depower de 6 m² o más, sí es obligatorio un arnés con liberación rápida certificada."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

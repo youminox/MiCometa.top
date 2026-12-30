@@ -1,0 +1,212 @@
+{
+  "id": "info-104",
+  "slug": "mosquetones-giratorios-swivels-cometas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Mosquetones y Giratorios (Swivels): Cuál Usar para Evitar Nudos",
+  "metaDescription": "Mosquetones y Giratorios (Swivels): Cuál Usar para Evitar Nudos. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "mosqueton giratorio swivel cometa",
+  "secondaryKeywords": [
+    "mosqueton giratorio swivel cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "mosqueton giratorio swivel cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre mosqueton giratorio swivel cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Vuelos estáticos y adornos (2–6 Bft)",
+    "lines": "1 línea o line laundry (no acrobáticas)",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que una cometa de una línea o una cola giratoria retuerzan tu hilo, elige un giratorio (swivel) de rodamiento de bolas en acero inoxidable o latón niquelado dimensionado al doble de la resistencia de tu línea. Usa clips coastlock en cargas ligeras y mosquetones de seguro en portadoras grandes; nunca los emplees en acrobáticas de dos líneas.",
+  "products": [
+    {
+      "name": "Emma Kites ABS Reel 8\"",
+      "badge": "Conjunto con Clip",
+      "bestFor": "Vuelo recreativo de deltas y parafoils medianas con enganche rápido en punta",
+      "wingspanSpec": "20 cm (8\") ABS reforzado",
+      "windRangeSpec": "8 – 38 km/h (F2 – F5)",
+      "lineSpec": "Vacío o Dacron 120 lb · 155 m",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Tambor de ABS de alto impacto con freno y carraca",
+        "Incluye línea prebobinada con conector giratorio metálico en la versión completa",
+        "Rodamientos sellados suaves frente a arena costera"
+      ],
+      "pros": [
+        "Listo para enganchar a la brida sin hacer nudos complejos",
+        "Cierre rápido cómodo incluso para dedos fríos"
+      ],
+      "cons": [
+        "Conviene sustituir el clip de serie por acero inox si cuelgas turbinas pesadas"
+      ],
+      "analysis": "La versión prebobinada del carrete Emma Kites de 8 pulgadas resuelve de golpe la unión básica entre línea madre y cometa. Para cometas estáticas hasta 2,5 metros ofrece giro limpio y seguridad de cierre durante toda la jornada.",
+      "queryES": "Emma Kites carrete cometa ABS freno rodamientos 8 pulgadas",
+      "queryUS": "Emma Kites ABS Kite Reel 8 inch Bearing Lock"
+    },
+    {
+      "name": "Emma Kites Dyneema Spectra",
+      "badge": "Línea Compatible",
+      "bestFor": "Uniones de alta carga con nudo cabeza de alondra y giratorios de rodamiento",
+      "wingspanSpec": "50 – 300 m · Ø 0,6 – 1,5 mm",
+      "windRangeSpec": "Ligero a fuerte (6 – 45 km/h)",
+      "lineSpec": "UHMWPE trenzado 45 – 300 lb",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Mínima elongación bajo ráfagas de playa",
+        "Alta resistencia a la tracción con poco diámetro",
+        "Admite empalmes (splicing) y gaza reforzada para mosquetón"
+      ],
+      "pros": [
+        "No absorbe agua ni pierde resistencia al sol marino",
+        "Ideal para montar lazos prusik sobre la línea principal"
+      ],
+      "cons": [
+        "Resbala en nudos simples: usa siempre lazada de ocho o cabeza de alondra doble"
+      ],
+      "analysis": "Combinar un buen esmerillón de bolas con Dyneema o Dacron trenzado te garantiza que el giro se disipe en el metal en vez de debilitar la fibra. Recuerda proteger la gaza de contacto con una funda (sleeving) si la carga es continua.",
+      "queryES": "Emma Kites linea Dyneema Spectra cometa",
+      "queryUS": "Emma Kites Braided Dyneema Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-retuerce-la-linea",
+      "heading": "1. Por qué necesitas un giratorio (y por qué el barrido de pesca no basta)",
+      "paragraphs": [
+        "Cada vez que una cometa delta gira en espiral durante un descenso o que una turbina helicoidal da cientos de vueltas por minuto, transmite torsión mecánica directamente al cordel. Sin un quitavueltas (swivel), la línea acumula energía hasta formar rizos rígidos, perder suavidad al enrollar en el carrete y rozar la guía hasta deshilacharse.",
+        "Un giratorio de barril (barrel swivel) barato funciona bien mientras la carga es mínima, pero bajo diez o veinte kilos de tracción sus dos argollas se clavan contra el cilindro y dejan de rotar. Para cometas medianas, grandes colas tubulares o line laundry necesitas un giratorio con rodamiento de bolas (ball bearing swivel) que mantenga el giro suave incluso bajo tensión fuerte."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir el grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Diferencia entre libras (lb), kp y daN",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-tipos-swivels-cargas-materiales",
+      "heading": "2. Tipos de mosquetones y giratorios según resistencia de línea",
+      "paragraphs": [
+        "La regla de oro en ferretería aeronáutica recreativa consiste en sobredimensionar el herraje entre un 1,5× y un 2× respecto a la carga de rotura de la línea principal, ya que los tirones dinámicos y el cierre del clip sufren fatiga prematura con arena y salitre."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de herraje",
+          "Carga recomendada",
+          "Aplicación ideal",
+          "Material aconsejado"
+        ],
+        "rows": [
+          [
+            "Clip rápido simple + barril",
+            "15 – 45 lb",
+            "Cometas infantiles y colas ligeras",
+            "Latón niquelado"
+          ],
+          [
+            "Coastlock Snap + rodamiento",
+            "50 – 150 lb",
+            "Deltas 1,6–2,5 m y colas tubulares 6 m",
+            "Acero inoxidable 304/316"
+          ],
+          [
+            "Giratorio bola + mosquetón rosca",
+            "150 – 350 lb",
+            "Pulpos 4–8 m y line laundry pesado",
+            "Acero inoxidable forjado"
+          ],
+          [
+            "Grillete inox + swivel pesado",
+            "350 – 1000+ lb",
+            "Lifters y festivales con estaca acero",
+            "Acero marino 316"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-colocar-y-donde-prohibir-metal",
+      "heading": "3. Dónde sí instalar metal y cuándo quitarlo por seguridad",
+      "paragraphs": [
+        "Los mosquetones tipo coastlock (con arco continuo de doble bloqueo) sobresalen en el extremo superior de una línea única, entre la gaza terminal de la cuerda y el aro de la brida. Para colas largas y adornos de línea, conviene añadir un segundo swivel independiente justo en la boca del adorno, acoplado al cable madre mediante un lazo prusik textil.",
+        "Por el contrario, jamás instales mosquetones ni giratorios metálicos en cometas acrobáticas de 2 o 4 líneas. La masa extra en los extremos arruina el equilibrio en trucos de holgura, puede engancharse al cruzar cuerdas y genera un efecto péndulo peligroso en un impacto contra otra persona. En acrobáticas y cometas de tracción se utiliza exclusivamente el nudo cabeza de alondra sobre funda textil."
+      ],
+      "callout": {
+        "label": "Alerta ante cierres de chapa estampada",
+        "text": "Evita los ganchos baratos de chapa doblada sin seguro en cualquier cometa superior a 1,5 metros: en una racha súbita el alambre se abre lateralmente y libera la cometa entera en cuestión de segundos."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Análisis del carrete Emma Kites ABS con rodamientos",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento-arena-salitre",
+      "heading": "4. Cuidado y verificación de herrajes en entornos costeros",
+      "paragraphs": [
+        "Aunque el envase indique acero inoxidable, la arena fina de playa combinada con humedad salada acaba agarrotando las diminutas bolas internas del rodamiento. Una vez bloqueado, el metal ya no protege el cordel y empieza a actuar como una arandela rígida."
+      ],
+      "bullets": [
+        "Aclara los giratorios con agua dulce tibia tras cada día de playa y sécalos sobre un paño antes de guardarlos.",
+        "Aplica una microgota de aceite seco con PTFE en la unión giratoria; evita grasas densas que actúan como imán para la arena.",
+        "Revisa visualmente antes de lanzar que el cierre recupere su posición con un chasquido limpio y no muestre deformación ni óxido rojizo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores líneas e hilos de vuelo para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        },
+        {
+          "label": "Comparativa de líneas Dyneema, Dacron y Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven los giratorios de pesca marítima para volar cometas?",
+      "answer": "Sí, especialmente los modelos ball bearing coastlock de pesca de altura (big game) fabricados en acero inoxidable. Soportan cargas continuas elevadas y giran mucho mejor bajo tensión que los ganchos genéricos incluidos en cometas económicas de juguete."
+    },
+    {
+      "question": "¿Por qué no debo atar el mosquetón directamente al punto de brida sin funda?",
+      "answer": "Los bordes cortados del ojal metálico o las rebabas del cierre rozan fibra contra acero en cada cabeceo de la cometa. Utiliza siempre una argolla soldada o una pequeña funda textil (sleeving) en la gaza donde apoya el metal para prolongar la vida del cordel."
+    },
+    {
+      "question": "¿Cuánto peso de más perjudica a una cometa pequeña en viento suave?",
+      "answer": "En deltas infantiles o diamantes ligeros bajo 8 km/h, un mosquetón sobredimensionado de 20 gramos cae la nariz hacia abajo y dificulta el despegue. Usa siempre un clip mínimo de 20–40 lb o prescinde del metal utilizando directamente el nudo cabeza de alondra."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

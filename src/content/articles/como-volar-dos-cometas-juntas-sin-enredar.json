@@ -1,0 +1,210 @@
+{
+  "id": "info-19",
+  "slug": "como-volar-dos-cometas-juntas-sin-enredar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Cómo Volar Varias Cometas a la Vez en Familia sin Cruzar Líneas",
+  "metaDescription": "Cómo Volar Varias Cometas a la Vez en Familia sin Cruzar Líneas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "volar varias cometas juntas",
+  "secondaryKeywords": [
+    "volar varias cometas juntas guia",
+    "consejos cometas infantiles y familiares",
+    "volar varias cometas juntas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre volar varias cometas juntas.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 24 km/h (brisa constante)",
+    "lines": "1 línea por cometa en alturas escalonadas",
+    "skillLevel": "Principiante / Familiar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min",
+  "wordCount": 924,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para volar varias cometas a la vez en familia sin cruzar líneas sitúense en abanico perpendicular al viento con al menos 15 a 20 metros entre pilotos y escalonen la longitud del hilo (25 m, 45 m y 70 m). Usar modelos estables y colas largas evita cabeceos laterales y facilita distinguir cada cuerda.",
+  "products": [
+    {
+      "name": "Mint's Colorful Life Delta Rainbow",
+      "badge": "Estabilidad en grupo",
+      "bestFor": "Vuelos familiares simultáneos gracias a sus seis cintas traseras que minimizan derrapes laterales",
+      "wingspanSpec": "160 × 76 cm (63\")",
+      "windRangeSpec": "6 – 24 km/h",
+      "lineSpec": "Poliéster trenzado · 90 m con winder",
+      "priceRange": "15 – 22 €/$",
+      "keySpecs": [
+        "Poliéster ripstop 210T de alta visibilidad",
+        "Seis cintas estabilizadoras de 3 metros",
+        "Funda plegada compacta para varias unidades"
+      ],
+      "pros": [
+        "Mantiene una trazada vertical muy predecible cerca de otras velas",
+        "Sube sola desde 6 km/h sin cruzar corriendo delante de nadie"
+      ],
+      "cons": [
+        "La bobina de serie pide algo de atención si se sueltan los 90 m enteros"
+      ],
+      "analysis": "Al volar en grupo con niños, una cometa que se planta quieta en el cielo como la Mint's Delta evita la mitad de los choques aéreos.",
+      "queryES": "Mint's Colorful Life cometa delta arcoiris",
+      "queryUS": "Mint's Colorful Life Delta Rainbow Kite 63 inch"
+    },
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Fácil de distinguir",
+      "bestFor": "Combinar junto a otra delta en días de brisa viva y diferenciar alturas claramente",
+      "wingspanSpec": "136 × 77 cm (54\")",
+      "windRangeSpec": "6 – 28 km/h",
+      "lineSpec": "Poliéster · 90 m con empuñadura",
+      "priceRange": "16 – 24 €/$",
+      "keySpecs": [
+        "Morro reforzado frente a choques accidentales",
+        "Quilla centrada de gran equilibrio",
+        "Empuñadura lista con 90 m de hilo"
+      ],
+      "pros": [
+        "Tamaño algo más contenido que aguanta mejor rachas cercanas a 28 km/h",
+        "Ideal para asignar a un niño mayor en un segundo nivel de altura"
+      ],
+      "cons": [
+        "Visualmente algo más discreta a gran distancia que la Mint's de 160 cm"
+      ],
+      "analysis": "Combinar una delta de 160 cm arriba con una HONBO más ágil a media altura crea un conjunto visual precioso y fácil de vigilar desde la arena.",
+      "queryES": "HONBO cometa delta facil volar",
+      "queryUS": "HONBO Large Delta Kite Easy Flyer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "separacion-lateral-y-alturas",
+      "heading": "1. La regla de la doble separación: distancia lateral y pisos de altura",
+      "paragraphs": [
+        "Casi todos los enredos familiares ocurren porque dos personas lanzan sus cometas hombro con hombro y sueltan exactamente la misma cantidad de cuerda. Basta un giro leve del viento para que dos velas a la misma altura se abracen en segundos.",
+        "La solución es sencilla: sepárense en una línea perpendicular al viento (hombro con hombro pero a 15–20 metros de distancia como mínimo) y asignen pisos de vuelo distintos. La primera cometa se queda a 25 m de hilo, la segunda sube a 45 m y una tercera puede pasar de 70 m."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        },
+        {
+          "label": "Mejor edad para volar cometas con niños y seguridad",
+          "href": "/mejor-edad-cometa-ninos-seguridad/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-espaciado-familia-y-playa",
+      "heading": "2. Esquema de distancias y orden de lanzamiento según el grupo",
+      "paragraphs": [
+        "Organizar quién despega primero y cuántos metros soltar ahorra desenredos durante toda la tarde."
+      ],
+      "table": {
+        "headers": [
+          "Número de cometas",
+          "Separación lateral mínima",
+          "Longitudes escalonadas",
+          "Orden de lanzamiento",
+          "Modelos recomendados"
+        ],
+        "rows": [
+          [
+            "2 cometas",
+            "15 metros",
+            "25 m y 50 m",
+            "Primero la más alta (50 m)",
+            "Dos deltas o delta + parafoil"
+          ],
+          [
+            "3 cometas",
+            "18 – 20 metros",
+            "25 m, 45 m y 70 m",
+            "De la más lejana a la más corta",
+            "Deltas con colas largas"
+          ],
+          [
+            "4 cometas en grupo",
+            "20 – 25 metros",
+            "Alternar 30 m y 60 m",
+            "Por turnos de uno en uno",
+            "Evitar acrobáticas rápidas cerca"
+          ],
+          [
+            "1 acrobática + 1 infantil",
+            "Mínimo 40 metros",
+            "Acrobática 25 m aislada",
+            "En zonas claramente separadas",
+            "Nunca compartir mismo corredor"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Diferencias entre cometa delta y diamante",
+          "href": "/cometa-delta-vs-diamante-diferencias/"
+        }
+      ]
+    },
+    {
+      "id": "desenredar-y-evitar-cortes-de-hilo",
+      "heading": "3. Qué hacer si dos líneas llegan a cruzarse en el aire",
+      "paragraphs": [
+        "Si un cambio brusco de racha cruza dos hilos, el peor impulso es tirar fuerte o correr en direcciones opuestas: la fricción del poliéster o el Dyneema actúa literalmente como un cuchillo y puede partir la cuerda más fina en un segundo.",
+        "La maniobra correcta consiste en detenerse, avisarse en voz alta y caminar el uno hacia el otro mientras la cometa que está a barlovento (más cerca del viento) baja suavemente hacia la mano. Al quitar tensión casi todos los cruces simples se deshacen solos antes de formar un nudo real."
+      ],
+      "bullets": [
+        "Usen hilos de colores distintos o marquen el carrete para saber de inmediato qué cuerda pertenece a cada niño.",
+        "Eviten combinar cometas con ángulos de vuelo muy opuestos (por ejemplo una diamante inquieta al lado de una delta muy vertical).",
+        "Para recoger, empiecen siempre por la cometa más cercana y baja para que nunca caiga sobre las líneas traseras."
+      ]
+    },
+    {
+      "id": "elegir-cometas-compatibles-en-familia",
+      "heading": "4. Por qué las deltas y parafoils estables facilitan el vuelo conjunto",
+      "paragraphs": [
+        "Cuando vuelan varios niños pequeños a la vez, la estabilidad vale más que la velocidad. Las cometas delta con varias cintas largas y las parafoils blandas tienden a flotar en un ángulo alto y predecible sin lanzarse en picado hacia los vecinos.",
+        "Si uno de los adultos quiere practicar con una acrobática de dos líneas o una foil rápida, conviene alejarse al menos cuarenta metros a un lado: sus barridos horizontales abarcan casi todo el ancho de la línea."
+      ],
+      "callout": {
+        "label": "Truco visual para familias",
+        "text": "Si el viento cambia de dirección veinte grados, todos los pilotos deben rotar lentamente manteniendo el mismo ángulo de separación lateral en vez de quedarse plantados mirando al punto inicial."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores packs familiares de cometas",
+          "href": "/mejores-packs-familiares-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la distancia mínima segura entre dos niños volando cometas?",
+      "answer": "Al menos 15 metros en lateral si usan cometas estables de una línea con viento constante, y escalonando la longitud de cuerda en 25 m y 45–50 m para que nunca compartan la misma altura."
+    },
+    {
+      "question": "¿Se pueden volar dos cometas distintas unidas al mismo hilo en tren?",
+      "answer": "Solo modelos diseñados específicamente para apilarse (train/stack kites) o acoplando una cometa pequeña ligera a la línea principal de una lifter potente. Con deltas infantiles baratas suele desequilibrar la principal y provocar picados."
+    },
+    {
+      "question": "¿Qué hago si el viento gira de golpe y las líneas quedan cruzadas?",
+      "answer": "No tiren ni corran en sentidos contrarios. Mantengan calma, bajen tensión caminando hacia el centro y aterricen primero la cometa que quede más cerca del suelo para soltar el cruce sin fricción ni cortes."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-delta-vs-diamante-diferencias",
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejor-edad-cometa-ninos-seguridad",
+    "mejores-cometas-adultos-principiantes"
+  ]
+}

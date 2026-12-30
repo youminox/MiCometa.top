@@ -1,0 +1,223 @@
+{
+  "id": "info-39",
+  "slug": "cometa-acrobatica-rigida-vs-foil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cometa Acrobática Rígida (Varillas) vs Foil Blanda: Cuál Conviene",
+  "metaDescription": "Cometa Acrobática Rígida (Varillas) vs Foil Blanda: Cuál Conviene. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "cometa acrobatica rigida vs foil",
+  "secondaryKeywords": [
+    "cometa acrobatica rigida vs foil guia",
+    "consejos cometas acrobáticas",
+    "cometa acrobatica rigida vs foil paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre cometa acrobatica rigida vs foil.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 40 km/h",
+    "lines": "2 líneas (rígida y parafoil)",
+    "skillLevel": "Principiante a Intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min",
+  "wordCount": 997,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige una cometa acrobática foil blanda si priorizas portabilidad total, cero riesgo de romper varillas y empuje suave constante para divertirte en la playa. Elige una acrobática rígida con varillas de carbono o fibra si buscas precisión geométrica, vuelo con menos viento y la capacidad de ejecutar trucos modernos como giros bruscos, axels o paradas en punta.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Referencia en foil blanda",
+      "bestFor": "Viajeros, mochileros y principiantes que no quieren preocuparse por varillas",
+      "wingspanSpec": "135–140 cm (53\") · Bolsa 28 × 13 × 8 cm",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Celdas de presión sin esqueleto rígido",
+        "Lista para despegar en segundos",
+        "Bulto mínimo para maleta de cabina"
+      ],
+      "pros": [
+        "Prácticamente indestructible ante choques directos",
+        "Tracción divertida y estable en vientos medios de playa"
+      ],
+      "cons": [
+        "No permite ejecutar trucos técnicos de slackline"
+      ],
+      "analysis": "Representa la fórmula más práctica cuando solo quieres abrir la bolsa, estirar las dos líneas y sentir el empuje del viento. A cambio de renunciar a figuras angulosas y trucos en vuelo libre, te ahorra cualquier reparación de tubos durante las vacaciones.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Referencia rígida accesible",
+      "bestFor": "Pilotos que desean precisión, curvas nítidas y progresión hacia freestyle",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Esqueleto híbrido de carbono y fibra",
+        "Líneas de 25,9 m para mayor ventana",
+        "Buena respuesta incluso con viento ligero"
+      ],
+      "pros": [
+        "Traza rectas y esquinas muy superiores a una foil blanda",
+        "Arranca con menos brisa y enseña control fino de muñeca"
+      ],
+      "cons": [
+        "Funda de 66 cm que no cabe en mochilas pequeñas"
+      ],
+      "analysis": "Cuando das el paso a un bastidor rígido notas una sensación inmediata de conexión directa entre tu muñeca y la punta del ala. Permite progresar en vuelo de precisión y maniobras controladas con un rango de viento sorprendentemente amplio.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-estructural-real",
+      "heading": "1. Cómo vuela cada una: esqueleto tensado frente a ala inflada",
+      "paragraphs": [
+        "Una cometa acrobática rígida —habitualmente con silueta delta afilada— mantiene su forma gracias a tubos de fibra de vidrio o carbono repartidos en los bordes de ataque, la espina central y las crucetas inferiores. Esa rigidez permite que la vela corte el viento con mucha precisión, conserve la geometría en los bordes laterales de la ventana y reaccione al instante ante cualquier descarga rápida de línea.",
+        "La foil blanda (parafoil de dos líneas) carece por completo de varillas. Funciona como un colchón aerodinámico de doble tela dividido en celdas que se inflan con el aire que entra por el borde frontal. Es más simple, ligera de transportar y tolera impactos violentos contra la arena sin riesgo de astillar un solo tubo; en contrapartida, necesita presión continua para no doblarse en las puntas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis a fondo de Prism Synapse 140",
+          "href": "/prism-synapse-140-analisis-opiniones/"
+        },
+        {
+          "label": "Análisis técnico de Prism Jazz 2.0",
+          "href": "/prism-jazz-2-0-cometa-acrobatica-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-rigida-foil",
+      "heading": "2. Tabla comparativa: precisión, portabilidad, viento y durabilidad",
+      "paragraphs": [
+        "Esta tabla contrapone los parámetros que realmente definen el disfrute en el campo entre dos modelos equivalentes de iniciación-intermedio."
+      ],
+      "table": {
+        "headers": [
+          "Criterio",
+          "Acrobática rígida (varillas)",
+          "Foil blanda (parafoil 2 líneas)"
+        ],
+        "rows": [
+          [
+            "Precisión en rectas y esquinas",
+            "Alta (corte limpio de ala)",
+            "Media (giros redondeados)"
+          ],
+          [
+            "Trucos slackline (axel, fade)",
+            "Sí (depende del modelo)",
+            "No diseñada para ello"
+          ],
+          [
+            "Resistencia a golpes fuertes",
+            "Media (varillas sustituibles)",
+            "Muy alta (sin piezas rígidas)"
+          ],
+          [
+            "Viento mínimo útil",
+            "6 – 8 km/h en modelos ligeros",
+            "10 – 12 km/h para inflar celdas"
+          ],
+          [
+            "Tracción en brazos",
+            "Baja a moderada",
+            "Moderada a viva según área"
+          ],
+          [
+            "Tamaño plegado y transporte",
+            "Funda rígida larga (65 – 105 cm)",
+            "Bolsa blanda de bolsillo (25 – 35 cm)"
+          ],
+          [
+            "Tiempo de montaje",
+            "2 – 4 minutos",
+            "Menos de 1 minuto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "traccion-freestyle-y-mantenimiento",
+      "heading": "3. Sensaciones en la mano, trucos y reparaciones reales",
+      "paragraphs": [
+        "Si tu objetivo es aprender figuras coreografiadas, vuelos rasantes exactos o dar el salto más adelante a maniobras de cuerda destensada, una rígida te abrirá un recorrido mucho mayor. Las foils blandas de 1,4 a 2,0 m no están pensadas para flotar de espaldas ni rotar sobre su eje; su terreno natural es dibujar ochos enérgicos, sentir la fuerza del viento en los brazos y servir como antesala segura a cometas de tracción.",
+        "En mantenimiento también existen matices. En una rígida conviene revisar gomas, conectores y saber sustituir una varilla tras un impacto desafortunado en el suelo; en una foil basta con vaciar la arena de las celdas sacudiendo las aberturas traseras y dejarla secar a la sombra si se moja con agua salada."
+      ],
+      "callout": {
+        "label": "Dato útil para viajeros",
+        "text": "Una foil doblada ocupa menos que una botella de agua de litro y entra en cualquier mochila de senderismo o equipaje de mano, evitando el coste o la incomodidad de facturar una funda de más de 70 cm en un vuelo comercial."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de trucos freestyle",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        },
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "guia-decision-rapida",
+      "heading": "4. Qué comprar primero según tu lugar de vuelo y objetivo",
+      "paragraphs": [
+        "No existe una ganadora universal; de hecho, muchos pilotos terminan llevando ambas en el maletero para adaptarse al viento de cada jornada."
+      ],
+      "bullets": [
+        "Elige foil blanda si vuelas en vacaciones, prestas la cometa a amigos sin experiencia o buscas adrenalina simple en la playa sin miedo a roturas.",
+        "Elige rígida si tu parque habitual tiene brisa suave de 8 a 15 km/h donde las celdas de una foil se quedarían desinfladas.",
+        "Elige rígida si disfrutas perfeccionando la técnica, haciendo paradas precisas en el borde y evolucionando hacia acrobacias de dos líneas.",
+        "Si vas a combinar ambas en el futuro, empieza aprendiendo control de simetría y lectura de bordes con cualquiera de nuestras guías de iniciación."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de viaje plegables",
+          "href": "/mejores-cometas-viaje-plegables/"
+        },
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con cuál es más fácil empezar desde cero en dos líneas?",
+      "answer": "En la playa con viento constante de 14 a 25 km/h, la foil blanda elimina el estrés de romper varillas en los primeros choques. Si en cambio vuelas en parques de interior con brisa suave, una rígida ligera despega antes y te deja aprender más despacio."
+    },
+    {
+      "question": "¿Tiran más fuerte las foil que las acrobáticas rígidas del mismo tamaño?",
+      "answer": "Por regla general sí. La foil aprovecha casi toda su superficie como perfil inflado de doble tela y genera más presión y tracción sostenida que una delta rígida de envergadura similar, pensada para cortar rápido el aire y reducir arrastre."
+    },
+    {
+      "question": "¿Puedo convertir una cometa rígida en apta para viajar en avión?",
+      "answer": "Existen modelos de viaje con varillas desmontables en tres tramos cuya funda baja de 50 cm, aunque siguen ocupando más que una foil. Verifica la longitud plegada antes de comprarla si la quieres meter en una maleta de cabina."
+    }
+  ],
+  "relatedSlugs": [
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad",
+    "mejores-cometas-prism-kite-technology"
+  ]
+}

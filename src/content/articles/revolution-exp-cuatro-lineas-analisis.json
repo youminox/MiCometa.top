@@ -1,0 +1,249 @@
+{
+  "id": "tx-56",
+  "slug": "revolution-exp-cuatro-lineas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Revolution EXP: Análisis del Clásico de 4 Líneas",
+  "metaDescription": "Por qué la Revolution EXP sigue siendo el estándar para aprender vuelo inverso, hover y vuelos sincronizados en equipo.",
+  "primaryKeyword": "revolution exp analisis",
+  "secondaryKeywords": [
+    "revolution exp analisis amazon",
+    "revolution exp",
+    "cometas acrobáticas",
+    "opiniones revolution exp analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de Revolution EXP en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "Revolution EXP",
+    "Revolution Reflex",
+    "HQ4 Mojo"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "233 – 236 cm (93\")",
+    "windRange": "5 – 25 km/h (6 – 18 mph)",
+    "lines": "4 líneas · Spectra/Dyneema 90 lb (20 – 24 m)",
+    "skillLevel": "Iniciación a intermedio (4 líneas)",
+    "frame": "Carbono grafito 8 mm (3 wraps) · ripstop nylon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min",
+  "wordCount": 1318,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Revolution EXP sigue siendo el estándar mundial para entrar en el vuelo acrobático de cuatro líneas: con 233–236 cm de envergadura, carbono grafito de 3 wraps y vela de nylon ripstop, permite detenerse en hover, volar marcha atrás y aterrizar de punta con una nobleza difícil de igualar. Vigila siempre al comprar si el pack incluye las cuatro líneas de Spectra/Dyneema.",
+  "comparisonTable": {
+    "caption": "Revolution EXP frente a la gama Reflex y al clásico europeo HQ4 Mojo",
+    "headers": [
+      "Especificación",
+      "Revolution EXP",
+      "Revolution Reflex RX",
+      "HQ4 Mojo"
+    ],
+    "rows": [
+      [
+        "Envergadura",
+        "233 – 236 cm (93\")",
+        "236 cm (93\") · XX: 249 cm",
+        "222 × 75 cm"
+      ],
+      [
+        "Rango de viento",
+        "5 – 25 km/h (6 – 18 mph)",
+        "6 – 32 km/h (4 – 20 mph)",
+        "8 – 30 km/h"
+      ],
+      [
+        "Armazón / tecnología",
+        "Carbono 8 mm (3 wraps)",
+        "Carbono 5/16\" + sistema Reflex",
+        "Carbono/grafito estándar"
+      ],
+      [
+        "Pack habitual",
+        "Manetas 13\" (líneas aparte o RTF 65 ft)",
+        "Kite only o RTF completo",
+        "RTF completo con 4 líneas"
+      ],
+      [
+        "Precio orientativo",
+        "210 – 260 €/$",
+        "310 – 420 €/$",
+        "150 – 195 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Revolution EXP",
+      "badge": "Modelo Analizado",
+      "bestFor": "Dominar paradas en seco, vuelo estático (hover), marcha atrás y formación en equipo",
+      "wingspanSpec": "233 – 236 cm (93\")",
+      "windRangeSpec": "5 – 25 km/h (6 – 18 mph)",
+      "lineSpec": "Spectra/Dyneema 90 lb · 4 × 20 – 24 m (según pack)",
+      "priceRange": "210 – 260 €/$",
+      "keySpecs": [
+        "Armazón de carbono grafito 8 mm (3 wraps) compatible con repuestos Rev",
+        "Vela en nylon ripstop con borde de ataque reforzado",
+        "Manetas quad de acero inoxidable/espuma de 13\"",
+        "Versiones estándar y pack de viaje de 10 piezas"
+      ],
+      "pros": [
+        "Curva de aprendizaje muy predecible para clavar el primer hover y la reversa",
+        "Comunidad inmensa de tutoriales, recambios y equipos sincronizados",
+        "Mismo tamaño y filosofía que los modelos Rev clásicos de precisión"
+      ],
+      "cons": [
+        "Algunas ediciones en tienda se venden sin juego de 4 líneas incluido",
+        "Por encima de 25 km/h pide pasar a una versión ventilada (vented)"
+      ],
+      "analysis": "La Revolution EXP recorta acabados de lujo y varillas ultraligeras de competición para mantener lo esencial del diseño Rev a un precio alcanzable. El resultado es un ala dócil que perdona las imprecisiones de muñeca iniciales y responde al instante cuando activas los frenos inferiores.",
+      "queryES": "Revolution EXP cometa 4 lineas",
+      "queryUS": "Revolution EXP 4-Line Quad Stunt Kite"
+    },
+    {
+      "name": "Revolution Reflex RX",
+      "badge": "Salto de Gama",
+      "bestFor": "Pilotos que vuelan con rachas irregulares o buscan máxima estabilidad de recuperación",
+      "wingspanSpec": "236 cm (93\") · 79 cm de alto · ~230 g",
+      "windRangeSpec": "6 – 32 km/h (4 – 20 mph)",
+      "lineSpec": "Spectra/Dyneema 90 lb · 4 × 24 m",
+      "priceRange": "310 – 420 €/$",
+      "keySpecs": [
+        "Sistema patentado Reflex que recupera el perfil tras perder tensión",
+        "Carbono rígido Revolution 5/16\"",
+        "Versiones RX estándar, Extreme y XX de mayor superficie",
+        "Manetas acolchadas de gama superior"
+      ],
+      "pros": [
+        "Aumenta la estabilidad en viento turbulento o al límite de la ventana",
+        "Rango de viento algo más amplio y tacto más fino en figuras lentas"
+      ],
+      "cons": [
+        "Sobrecoste de 100 a 160 €/$ respecto a la EXP",
+        "Varillas específicas que conviene cuidar en aterrizajes fuertes"
+      ],
+      "analysis": "La Reflex RX (junto a la hermana mayor XX de 249 cm) evoluciona el chasis clásico añadiendo flexibilidad trasera controlada que ayuda a que la cometa vuelva a inflarse sola cuando se afloja el viento. Tiene sentido si ya sabes que vas a dedicar muchas horas a la precisión.",
+      "queryES": "Revolution Reflex RX cometa 4 lineas",
+      "queryUS": "Revolution Reflex RX 4-Line Quad Stunt Kite"
+    },
+    {
+      "name": "HQ4 Mojo",
+      "badge": "Alternativa Económica RTF",
+      "bestFor": "Empezar en 4 líneas en Europa recibiendo cometa, manetas y líneas iguales en un solo paquete",
+      "wingspanSpec": "222 × 75 cm",
+      "windRangeSpec": "8 – 30 km/h",
+      "lineSpec": "Pack RTF con manetas y 4 líneas incluidas",
+      "priceRange": "150 – 195 €/$",
+      "keySpecs": [
+        "Vela en poliéster ripstop de alto contraste visual",
+        "Líneas de igual longitud listas para abrir y volar",
+        "Recambios económicos y muy fáciles de conseguir en Europa"
+      ],
+      "pros": [
+        "Ahorro notable frente a una Revolution equipada con líneas Spectra aparte",
+        "Entrega completa sin compras adicionales obligatorias"
+      ],
+      "cons": [
+        "Algo más nerviosa en rachas medias que la EXP",
+        "Menor sutileza en brisas suaves de menos de 10 km/h"
+      ],
+      "analysis": "Si tu prioridad absoluta es no superar los 200 euros en el estreno y tener disponibilidad europea sencilla, la HQ4 Mojo permite aprender paradas, giros en eje y aterrizajes de punta gastando bastante menos.",
+      "queryES": "HQ4 Mojo cometa 4 lineas",
+      "queryUS": "HQ4 Mojo Quad Line Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-revolution-exp-es-el-estandar",
+      "heading": "Por qué la Revolution EXP sigue siendo el clásico para aprender 4 líneas",
+      "paragraphs": [
+        "Desde hace décadas la palabra Revolution es sinónimo de cometa acrobática de cuatro hilos. A diferencia de una delta deportiva que debe avanzar sin detenerse para mantener presión en la vela, el diseño alar horizontal de la EXP convierte las dos líneas superiores en propulsión y las dos inferiores en frenos independientes. Basta llevar los pulgares atrás un centímetro para congelar el ala en el aire, posarla suavemente sobre una punta o deslizarla marcha atrás a ras de arena.",
+        "La EXP nació precisamente para eliminar la barrera de precio e intimidación de los modelos de competición. Monta varillas de carbono grafito de 8 mm (3 wraps) algo más tolerantes que los tubos ultraligeros, vela resistente en nylon ripstop con borde de ataque reforzado y manetas curvas de 13 pulgadas. Como la geometría coincide con el ecosistema clásico de la marca, casi cualquier tutorial en vídeo, coreografía en equipo o repuesto comercial de Revolution encaja directamente sobre ella."
+      ],
+      "callout": {
+        "label": "Ojo al comprar: revisa si incluye líneas",
+        "text": "Dependiendo del distribuidor y la versión (edición clásica o paquete EXP con Reflex / Travel Package), la caja puede llegar únicamente con cometa y manetas o como set Ready-to-Fly con cuatro líneas de 65 pies (~20 m). Si viene sin líneas, añade a tu presupuesto un juego emparejado de Spectra o Dyneema de 90 lb (4 × 20–24 m) medido exactamente al milímetro."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de cuatro líneas (quad)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        },
+        {
+          "label": "Ventana de viento explicada para acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "revolution-exp-vs-reflex-rx",
+      "heading": "Revolution EXP frente a la Revolution Reflex RX: ¿compensa pagar más?",
+      "paragraphs": [
+        "Una duda constante en Amazon y tiendas especializadas consiste en si saltar directamente a la Revolution Reflex RX (o a la XX de 249 cm) frente a la EXP. La principal innovación de la gama Reflex es el mecanismo trasero patentado que permite al borde de fuga ceder y recuperar curvatura por sí solo cuando el aire pierde fuerza o cambias de dirección bruscamente. Eso se traduce en mayor tolerancia en vientos racheados de interior y una sensación algo más elástica en el hover.",
+        "Ahora bien, en una playa con viento laminar de 10 a 22 km/h la EXP ya vuela de forma extraordinariamente noble. Muchos instructores prefieren incluso la respuesta directa de un armazón estándar de 3 wraps porque enseña al piloto a controlar la presión con las muñecas en vez de depender del resorte de la vela. Si vas a empezar y no sabes aún cuántas horas dedicarás al año, ahorrar esos 100 a 160 euros —o invertirlos en un segundo juego de líneas de calidad— suele ser la decisión más inteligente."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Comparativa técnica Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "revolution-exp-vs-hq4-mojo-y-vuelo-en-equipo",
+      "heading": "Frente a la HQ4 Mojo, rango de viento real y vuelo sincronizado",
+      "paragraphs": [
+        "En Europa la HQ4 Mojo es el rival directo por precio gracias a su pack completo Ready-to-Fly alrededor de 150–195 euros. Resulta compacta (222 cm), trae las cuatro líneas listas y tiene repuestos sencillos. Sin embargo, al comparar ambas hombro con hombro en brisas suaves de 8 a 12 km/h, la mayor envergadura y el nylon ripstop de la EXP ofrecen una flotabilidad más pausada y una marcha atrás más limpia, claves cuando empiezas a encadenar giros sobre el eje o paradas verticales.",
+        "También pesa su estatus dentro del vuelo sincronizado. Si sueñas con volar en pareja o en formación junto a otros pilotos en festivales costeros, llevar una Revolution EXP facilita muchísimo igualar velocidad, tamaño visual y comportamiento de giro con el resto del grupo. En vientos que superen los 25 km/h constantes conviene añadir una vela ventilada (vented) más adelante para no forzar las varillas ni cansar las muñecas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo elegir la Revolution EXP",
+    "paragraphs": [
+      "Compra la Revolution EXP si ya has volado dos hilos y quieres dominar hover, marcha atrás y aterrizajes de punta sobre un estándar con repuestos y tutoriales abundantes. Si viajas, el pack EXP Travel de 10 piezas reduce el bulto a medio metro.",
+      "Elige la Reflex RX solo con presupuesto holgado para viento racheado, o la HQ4 Mojo si buscas gastar lo mínimo en un pack europeo listo para volar sin compras aparte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito haber volado 2 líneas antes de la Revolution EXP?",
+      "answer": "No es obligatorio, pero dominar antes la ventana de viento ahorra frustración y protege el carbono de golpes iniciales."
+    },
+    {
+      "question": "¿Qué líneas conviene montar en la EXP?",
+      "answer": "Cuatro líneas iguales de Spectra o Dyneema de 90 lb (~40 daN) y 20–24 m (65–80 ft), emparejadas al centímetro."
+    },
+    {
+      "question": "¿Hasta qué viento aguanta la EXP estándar?",
+      "answer": "Rinde mejor entre 8 y 22 km/h (tope ~25 km/h). Con 25–40 km/h constantes conviene una vela ventilada."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

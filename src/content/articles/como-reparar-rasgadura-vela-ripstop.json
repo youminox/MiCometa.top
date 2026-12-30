@@ -1,0 +1,210 @@
+{
+  "id": "info-129",
+  "slug": "como-reparar-rasgadura-vela-ripstop",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Cómo Reparar una Vela de Ripstop Nylon o Poliéster Rasgada sin Coser",
+  "metaDescription": "Cómo Reparar una Vela de Ripstop Nylon o Poliéster Rasgada sin Coser. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como reparar vela rota cometa",
+  "secondaryKeywords": [
+    "como reparar vela rota cometa guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "como reparar vela rota cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como reparar vela rota cometa.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Válido hasta F5 (38 km/h)",
+    "lines": "Doble parche · Sin costuras",
+    "skillLevel": "Bricolaje rápido (15 min)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reparar una vela ripstop sin coser limpia la zona con alcohol isopropílico, alinea los cuadros del tejido sobre superficie dura y aplica dos parches autoadhesivos de cinta ripstop con esquinas redondeadas. Deja entre 15 y 20 mm de margen alrededor del corte, presiona del centro hacia fuera y respeta 24 horas antes de vientos fuertes.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Ripstop Repair Tape",
+      "badge": "Reparación rápida campo",
+      "bestFor": "Parchear cortes, pinchazos y desgarros en velas de poliéster o nylon ripstop",
+      "wingspanSpec": "Anchos 1,5 / 3 / 5 / 8 / 10 cm × 10 m",
+      "windRangeSpec": "Soporta agua, sol UV y rachas F5",
+      "lineSpec": "Translúcida · Impermeable de alta adhesión",
+      "priceRange": "9 – 18 €/$",
+      "keySpecs": [
+        "Respaldo reforzado que impide propagación del corte",
+        "Acabado translúcido válido para cualquier color de vela",
+        "Rollo de 10 m que cubre decenas de arreglos"
+      ],
+      "pros": [
+        "Permite reparar en la playa y volver a volar en 20 min",
+        "No altera de forma apreciable el peso de la cometa",
+        "Compatible también con tiendas y cometas foil"
+      ],
+      "cons": [
+        "Adhesivo acrílico no pega bien en silnylon puro",
+        "Un corte sobre costura exige cosido de refuerzo final"
+      ],
+      "analysis": "Contar con un rollo de 5 cm de cinta ripstop traslúcida en la bolsa salva fines de semana enteros. Frente a las cintas domésticas gruesas, mantiene flexibilidad al enrollar la vela y aguanta el sol y el salitre sin dejar residuos gomosos.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Sail Repair Tape Kite"
+    },
+    {
+      "name": "9KM DWLIFE Carbon Fiber Tubes",
+      "badge": "Revisión estructural",
+      "bestFor": "Reemplazar varillas astilladas que suelen perforar la vela al caer",
+      "wingspanSpec": "2 – 10 mm OD · 500 o 1000 mm",
+      "windRangeSpec": "Refuerzo de esqueleto F2 – F6",
+      "lineSpec": "Carbono hueco para reparación limpia",
+      "priceRange": "12 – 26 €/$",
+      "keySpecs": [
+        "Sustituye varillas dañadas con puntas abiertas",
+        "Evita repetir el mismo pinchazo tras parchear",
+        "Alineación uniforme en diamantes y deltas"
+      ],
+      "pros": [
+        "Soluciona el origen mecánico de muchas rasgaduras",
+        "Ligero y fácil de igualar en ambos lados"
+      ],
+      "cons": [
+        "Comprueba antes con calibre diámetro exterior exacto",
+        "Requiere tapones de goma en cada extremo"
+      ],
+      "analysis": "Un porcentaje alto de roturas de vela nace de un travesaño roto o una punta sin tapón que perfora la tela desde dentro del bolsillo. Revisar y cambiar el tubo afectado junto con el parche evita que el arreglo se abra al segundo aterrizaje.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometa",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Rod"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evaluar-dano-y-tabla-de-soluciones",
+      "heading": "1. Tipo de rotura y tamaño exacto de parche recomendado",
+      "paragraphs": [
+        "La cuadrícula de hilos gruesos del tejido ripstop está diseñada para frenar las rasgaduras, pero un golpe contra un arbusto o una varilla mal asentada puede romper varias celdas de golpe. Antes de cortar cinta, identifica la gravedad del corte y si afecta a una zona de tela libre o a un dobladillo de carga.",
+        "La siguiente tabla resume cómo dimensionar el parche en función del daño para que el arreglo sea discreto, ligero y capaz de aguantar rachas de hasta 38 km/h sin despegarse."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de daño",
+          "Tamaño de rotura",
+          "Margen mínimo de cinta",
+          "Método recomendado"
+        ],
+        "rows": [
+          [
+            "Pinchazo / micro-agujero",
+            "< 10 mm",
+            "15 mm por lado (disco 4 cm)",
+            "Parche simple cara trasera (o doble)"
+          ],
+          [
+            "Corte limpio recto",
+            "1 a 8 cm",
+            "15–20 mm en cada extremo",
+            "Doble parche contrapeado en ambas caras"
+          ],
+          [
+            "Rasgadura en L o en T",
+            "5 a 15 cm",
+            "20 mm perimetral en todo giro",
+            "Parche interior completo + tiras exteriores"
+          ],
+          [
+            "Corte en borde de fuga",
+            "2 a 10 cm",
+            "20 mm sobre la tela + vuelta",
+            "Cinta doblada abrazando el borde (U)"
+          ],
+          [
+            "Desgarro en costura/brida",
+            "> 15 cm o carga alta",
+            "25 mm temporal",
+            "Parche provisional + costura en zigzag"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Kits y accesorios de reparación",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "preparacion-de-la-superficie",
+      "heading": "2. Preparación de la vela: por qué se despega el 80% de los parches",
+      "paragraphs": [
+        "Ningún adhesivo agarra sobre salitre, arena fina ni protector solar transferido desde las manos. Antes de destapar la cinta, lava la zona afectada con agua dulce tibia si vienes de la playa, sécala bien y pasa un paño sin pelusa humedecido en alcohol isopropílico al 70%. Deja evaporar dos minutos por completo.",
+        "Extiende la vela completamente plana sobre una mesa lisa o cristal —nunca sobre las rodillas ni sobre hierba—, junta los dos labios del corte hasta que las líneas de la cuadrícula vuelvan a coincidir exactamente y recorta con tijeras pequeñas solo los hilos sueltos que queden levantados, sin agrandar el agujero."
+      ],
+      "callout": {
+        "label": "Atención con el silnylon (nylon siliconado)",
+        "text": "Si el agua forma gotas redondas muy escurridizas y la cinta no se fija ni al frotarla con fuerza, la tela lleva recubrimiento de silicona (silnylon) en vez de poliuretano (PU). En silnylon los adhesivos acrílicos se caen solos: necesitarás adhesivo sellador de silicona líquida con un retal de tela idéntica."
+      }
+    },
+    {
+      "id": "tecnica-doble-parche-esquinas-redondeadas",
+      "heading": "3. Paso a paso de la técnica de doble parche sin arrugas",
+      "paragraphs": [
+        "El método más resistente sin aguja ni hilo combina dos capas contrapeadas por ambas caras de la vela. Corta primero el parche de la cara trasera calculando entre 15 y 20 mm de margen por fuera de cada extremo de la rasgadura. Redondea siempre las cuatro esquinas con un radio de 5 a 8 mm: una esquina recta en ángulo de 90° se levanta en cuanto recibe aire o fricción en la funda.",
+        "Aplica la cinta empezando desde el centro del corte hacia los bordes con ayuda de una tarjeta plástica o el dorso de una cuchara lisa para expulsar cualquier burbuja de aire. Da la vuelta a la vela y repite por la cara delantera con un parche entre 3 y 5 mm más grande en cada lado: al escalonar los bordes impides que el parche se comporte como una bisagra rígida que acaba partiendo la tela contigua."
+      ],
+      "bullets": [
+        "Evita tocar el lado adhesivo con los dedos para no dejar grasa cutánea.",
+        "En reparaciones largas (> 10 cm), coloca primero dos tiras cortas transversales como puntos de alineación antes de fijar el parche largo.",
+        "No estires la cinta al colocarla: el estiramiento genera tensión interna y la hace encoger al sol.",
+        "Si reparas en casa, deja curar 24 horas bajo un libro plano antes de someterla a viento F4 o F5."
+      ]
+    },
+    {
+      "id": "reparar-borde-y-zonas-criticas",
+      "heading": "4. Cómo actuar en puntas, bolsillos y bordes de fuga",
+      "paragraphs": [
+        "Cuando la rasgadura se produce en el borde de fuga o en la boca de un bolsillo de varilla, no basta con pegar una tira plana. Corta un tramo de cinta de 5 cm de ancho, pégalo sobre la cara frontal y dóblalo envolviendo el borde hacia la cara trasera como una grapa en forma de U, presionando firme sobre el escalón de la costura.",
+        "Antes de volver a volar, mete la mano por el bolsillo cercano y revisa el extremo del tubo de fibra o carbono: si el tapón de goma desapareció o la varilla está astillada, arregla primero esa pieza para no rasgar el parche nuevo en el primer minuto de vuelo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Reemplazar varilla rota de cometa",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        },
+        {
+          "label": "Planos de cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la cinta americana o celo grueso para reparar una cometa?",
+      "answer": "Solo como solución de emergencia de una tarde. La cinta americana pesa demasiado, desequilibra el vuelo, deja pegamento viscoso con el calor y pierde adherencia con el agua salada. La cinta ripstop es mucho más ligera y limpia."
+    },
+    {
+      "question": "¿Aguanta la reparación con cinta ripstop en una playa húmeda?",
+      "answer": "Sí, siempre que hayas retirado el salitre con agua dulce y secado perfectamente antes de aplicarla. El adhesivo acrílico de las cintas náuticas y de cometas es impermeable una vez asentado y frotado con firmeza."
+    },
+    {
+      "question": "¿Funciona este método en cometas foil o parafoil sin varillas?",
+      "answer": "Sí, incluso mejor en rasgaduras de panel exterior. Si el daño afecta a una costilla interna o a una pestaña donde tira una brida, coloca doble parche sin cerrar las bocas de entrada de aire y cosela más adelante si el viento es fuerte."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "mejores-accesorios-reparacion-cometas"
+  ]
+}

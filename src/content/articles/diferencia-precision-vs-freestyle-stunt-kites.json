@@ -1,0 +1,227 @@
+{
+  "id": "info-44",
+  "slug": "diferencia-precision-vs-freestyle-stunt-kites",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Precisión vs Freestyle (Slackline): Qué Geometría de Vela Elegir",
+  "metaDescription": "Precisión vs Freestyle (Slackline): Qué Geometría de Vela Elegir. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "precision vs freestyle cometa",
+  "secondaryKeywords": [
+    "precision vs freestyle cometa guia",
+    "consejos cometas acrobáticas",
+    "precision vs freestyle cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre precision vs freestyle cometa.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "6 – 35 km/h (ideal 10 – 22 km/h para trucos)",
+    "lines": "2 líneas Dyneema · 20–25 m (freestyle) vs 30–38 m (precisión)",
+    "skillLevel": "Intermedio a Competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min",
+  "wordCount": 1100,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cometas de precisión priorizan gran envergadura (2,3 a 2,6 m), líneas largas de 30–38 m y vela tensa para dibujar rectas geométricas y ángulos secos sin rebotes. Las de freestyle o slackline apuestan por perfiles más profundos, lastre de cola y respuesta nerviosa para flotar y girar con líneas destensadas ejecutando trucos como axel, fade o backspin.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Base de Trazadas Sin Varillas",
+      "bestFor": "Dominar figuras geométricas básicas en el cielo y automatizar el control de dos líneas sin riesgo de roturas",
+      "wingspanSpec": "135 – 140 cm (53\") · Sin varillas",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Foil ram-air compacta ideal para practicar giros simétricos",
+        "Sin varillas ni conectores que reparar en los primeros meses",
+        "Despegue rapidísimo en playa o parque abierto"
+      ],
+      "pros": [
+        "Enseña a mantener líneas tensas y controlar el borde de ventana",
+        "Resistencia total ante caídas de morro aprendiendo"
+      ],
+      "cons": [
+        "No permite trucos slackline (axel, fade, turtle) al no tener esqueleto rígido",
+        "Sin la nitidez de esquina recta de una delta de carbono"
+      ],
+      "analysis": "Antes de decidirte por una vela técnica de precisión o freestyle de 250 euros, practicar trazadas limpias y giros en cuadrado con la Synapse 140 consolida los fundamentos de dirección sin penalizar cada fallo con una varilla rota.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Referencia Polivalente de Entrada",
+      "bestFor": "Dar los primeros pasos tanto en trazadas rectas como en giros suaves y paradas de borde con bajo presupuesto",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Delta acrobática rígida de formato all-around accesible",
+        "Bastidor híbrido de carbono y fibra de vidrio",
+        "Vuelo noble ideal para descubrir qué estilo te engancha más"
+      ],
+      "pros": [
+        "Permite probar rectas, aterrizajes limpios y primeros axels tímidos",
+        "Coste muy contenido frente a modelos de competición Icarex"
+      ],
+      "cons": [
+        "Más pequeña y nerviosa que una precisión pura de 2,4 m",
+        "Las líneas de poliéster restan nitidez en maniobras avanzadas"
+      ],
+      "analysis": "Una polivalente como la Jazz 2.0 te ayuda a descubrir qué disfrutas más antes de invertir fuerte: si te apasiona calcar figuras milimétricas a ritmo de música, irás a por precisión; si prefieres encadenar trucos rápidos en el aire, saltarás a freestyle.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-aspect-ratio-y-profundidad-de-vela",
+      "heading": "1. Geometría real: qué cambia entre precisión, freestyle y all-around",
+      "paragraphs": [
+        "Aunque ambas comparten forma delta con dos líneas y varillas de carbono, una cometa de precisión y una de freestyle reaccionan de manera opuesta en el aire. Las de precisión (o team/ballet) suelen superar los 2,35 metros de envergadura, emplean un perfil de vela relativamente plano con poca bolsa (billow) y varillas rígidas que mantienen la forma incluso en ráfagas fuertes.",
+        "Las de freestyle o trick kites incorporan más profundidad en el borde de fuga y a menudo lastre de entre 10 y 25 gramos en la cola (tail weight). Ese pequeño peso retrasa el centro de gravedad lo justo para que, al dar un toque seco de muñeca y soltar tensión (slack), la cometa bascule de espaldas o gire plana con facilidad."
+      ],
+      "table": {
+        "headers": [
+          "Estilo acrobático",
+          "Envergadura típica",
+          "Profundidad y lastre",
+          "Líneas recomendadas",
+          "Qué premia en vuelo"
+        ],
+        "rows": [
+          [
+            "Precisión / Team",
+            "2,30 – 2,60 m",
+            "Vela plana, sin peso cola",
+            "Dyneema 30 – 38 m",
+            "Rectas, ángulos 90° y constancia"
+          ],
+          [
+            "Freestyle / Slackline",
+            "2,00 – 2,35 m",
+            "Más bolsa + lastre 10–25 g",
+            "Dyneema 20 – 25 m",
+            "Axel, fade, turtle, backspin"
+          ],
+          [
+            "Polivalente (All-around)",
+            "1,55 – 2,20 m",
+            "Equilibrio intermedio",
+            "Dyneema/poliéster 22–26 m",
+            "Aprendizaje mixto versátil"
+          ],
+          [
+            "Speed (velocidad)",
+            "0,95 – 1,30 m",
+            "Muy plana y compacta",
+            "Dyneema 15 – 23 m",
+            "Aceleración y giros fulgurantes"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de trucos freestyle",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de 2 líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "lineas-largas-vs-cortas-y-papel-de-brida",
+      "heading": "2. Por qué cambian tanto las líneas, la brida y el ritmo de pilotaje",
+      "paragraphs": [
+        "En precisión se vuela con líneas largas de 30 a 38 metros. Ese recorrido extra amplía el cielo disponible para dibujar cuadrados gigantes, círculos concéntricos y paradas en cruz (ballet) frente a un jurado o al ritmo de una canción. La presión continua es tu guía: el ala nunca debe perder tensión.",
+        "En freestyle ocurre justo lo contrario. Líneas de 20 a 25 metros en Dyneema fino permiten adelantar las manos rápido (give slack) y ver con claridad cada volteo del morro y de las punteras a media distancia. Si usas hilos demasiado largos, el peso de la propia línea dificulta regalar la holgura instantánea que exige un backspin o un lazy susan."
+      ],
+      "bullets": [
+        "Standoffs rectos o muy retrasados dan rectas más limpias; separados favorecen estabilidad en fade.",
+        "El poliéster Icarex (31–37 g/m²) es favorito en ambas disciplinas por su elongación mínima.",
+        "Un lastre de cola extraíble permite acercar una freestyle ligera hacia un comportamiento más preciso."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Dyneema vs Dacron vs Kevlar en líneas",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "como-saber-que-estilo-te-motiva-mas",
+      "heading": "3. Cómo elegir tu siguiente salto tras una all-around",
+      "paragraphs": [
+        "Si sientes satisfacción dibujando trayectorias impecables, aterrizando con las dos puntas a la vez al milímetro y sintiendo la presión constante en un vuelo majestuoso y lento, el perfil de precisión encaja contigo. También suelen ser modelos más predecibles en vientos costeros firmes cuando añades versiones ventiladas (vented).",
+        "Si en cambio disfrutas haciendo que el ala flote boca abajo, gire como un helicóptero sobre sí misma o se enrede y desenrede en el aire con gestos cortos de muñeca, apuesta por una vela freestyle o polivalente orientada a trucos."
+      ],
+      "callout": {
+        "label": "Existe un punto medio real: las polyvalent / trick-precision",
+        "text": "Muchos pilotos recreativos evitan los extremos y eligen cometas modernas de 2,15 a 2,35 m capaces de clavar líneas rectas aceptables y ejecutar la mayoría de trucos slackline del repertorio actual sin pasar de un solo modelo."
+      },
+      "inlineLinks": [
+        {
+          "label": "Análisis de Prism Quantum 2.0",
+          "href": "/prism-quantum-2-0-analisis-opiniones/"
+        },
+        {
+          "label": "Ventana de viento explicada",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-cambiar-de-geometria",
+      "heading": "4. Errores típicos al pasar de vuelo recreativo a precisión o freestyle",
+      "paragraphs": [
+        "El tropiezo más común es intentar aprender trucos slackline en días de 30 km/h o con un modelo pequeño demasiado rápido. Las maniobras modernas requieren viento limpio de entre 10 y 20 km/h para darte tiempo a ceder línea y recoger el pulso antes de que el ala se hunda.",
+        "Otro error habitual es mezclar líneas de distinta longitud tras sustituir un trozo roto: dos centímetros de diferencia entre izquierda y derecha destruyen la simetría en un giro de precisión y vuelven errático cualquier vuelo invertido."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden hacer trucos freestyle con una cometa de precisión?",
+      "answer": "Algunos trucos clásicos como el axel o el media-axel sí salen con técnica fina, pero la falta de peso en la cola y la gran rigidez de la vela hacen mucho más exigentes maniobras modernas de espalda como el backspin o el jacob's ladder."
+    },
+    {
+      "question": "¿Qué viento es mejor para practicar trucos de freestyle?",
+      "answer": "La franja ideal suele situarse entre 10 y 18 km/h (2 a 3 Beaufort) con aire constante sin remolinos. Con menos viento hay que caminar atrás continuamente; con más de 22 km/h cuesta mucho destensar las líneas a tiempo."
+    },
+    {
+      "question": "¿Por qué las cometas de precisión suelen ser más grandes que las de velocidad?",
+      "answer": "Una mayor envergadura aporta inercia y estabilidad frente a ráfagas pequeñas, reduciendo la velocidad aparente para que el piloto trace rectas perfectamente paralelas al suelo y ángulos limpios sin sobrecorrecciones."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "info-139",
+  "slug": "festival-cometas-valencia-playa-malvarrosa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Festival del Viento de Valencia (Playa de la Malvarrosa) y Cachirulos",
+  "metaDescription": "Festival del Viento de Valencia (Playa de la Malvarrosa) y Cachirulos. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "festival cometas valencia malvarrosa",
+  "secondaryKeywords": [
+    "festival cometas valencia malvarrosa guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "festival cometas valencia malvarrosa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre festival cometas valencia malvarrosa.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Brisa térmica mediterránea (Garbí)",
+    "lines": "Estáticas gigantes, acrobáticas y catxirulos",
+    "skillLevel": "Evento público familiar y deportivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "6 min",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Festival Internacional del Viento «Ciudad de Valencia» llena cada primavera el cielo de la playa de la Malvarrosa (y en algunas ediciones el sector de Las Arenas) con cometas gigantes, acrobáticas y talleres. Junto a pilotos internacionales, conserva una tradición clave: el concurso popular de empinar el catxirulo o cachirulo valenciano de Pascua.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Tubes",
+      "badge": "Repuesto para Eventos",
+      "bestFor": "Llevar varillas ligeras de recambio al festival o construir cometas deportivas más rígidas",
+      "wingspanSpec": "Tubos de fibra de carbono en 4 – 8 mm (1 m)",
+      "windRangeSpec": "Apto para brisas suaves a frescas en playa",
+      "lineSpec": "Compatible con conectores estándar de caucho/PVC",
+      "priceRange": "15 – 28 €/$",
+      "keySpecs": [
+        "Tubos pultruidos de carbono de alta rigidez y peso mínimo",
+        "Fácil corte a medida con sierra fina enmascarando con cinta",
+        "Ideales para reparar separadores partidos en la arena"
+      ],
+      "pros": [
+        "Mejoran la respuesta de cometas de iniciación al sustituir fibra de vidrio",
+        "Ocupan poquísimo en el maletero durante una escapada de fin de semana"
+      ],
+      "cons": [
+        "Para cachirulos clásicos tradicionales se sigue prefiriendo caña ligera"
+      ],
+      "analysis": "Quien asiste a la Malvarrosa con su propia cometa acrobática o delta sabe que el viento cambiante de primavera pasa factura tras un picado. Llevar dos tubos de carbono y unos conectores ahorra perder toda la jornada.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometas",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Frame"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Tape",
+      "badge": "Botiquín de Playa",
+      "bestFor": "Reparaciones rápidas en la misma orilla de pequeños desgarros en velas de nylon o poliéster",
+      "wingspanSpec": "Rollos de 25 – 50 mm × 5 m (varios colores)",
+      "windRangeSpec": "Soporta humedad y brisa salina al instante",
+      "lineSpec": "Adhesivo acrílico translúcido o de color",
+      "priceRange": "9 – 16 €/$",
+      "keySpecs": [
+        "Sellado en frío inmediato sin aguja ni máquina de coser",
+        "Tejido ripstop ligero que no desequilibra la cometa",
+        "Aplicación por ambas caras para evitar que la grieta avance"
+      ],
+      "pros": [
+        "Indispensable en la mochila de cualquier festival o tarde ventosa",
+        "Adhiere bien incluso si el corte se limpia rápidamente con paño seco"
+      ],
+      "cons": [
+        "No sustituye un parche cosido en zonas de muy alta tensión de brida"
+      ],
+      "analysis": "Entre líneas cruzadas en la zona de vuelo libre y algún roce con estacas o conchas, un rollo de cinta ripstop en el bolsillo te devuelve al aire en menos de tres minutos.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Repair Tape Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "historia-y-sede-del-festival-del-viento",
+      "heading": "1. Qué es el Festival del Viento de Valencia y cuándo suele celebrarse",
+      "paragraphs": [
+        "Nacido a finales de los años noventa y consolidado durante más de dos décadas como uno de los grandes encuentros cometistas de España, el Festival Internacional del Viento «Ciudad de Valencia» convierte el frente marítimo de la playa de la Malvarrosa —habitualmente junto al inicio del Paseo Marítimo y, en algunas ediciones, extendido hacia la playa de Las Arenas— en un estadio de arena al aire libre.",
+        "La cita suele programarse en primavera, con frecuencia en fines de semana de abril alrededor de la época de Pascua, aprovechando las tardes soleadas y la llegada de la brisa marina mediterránea. El programa típico se desarrolla de 10:30 a 18:00 o 18:30 horas, con entrada gratuita para el público y áreas acotadas de seguridad: un campo principal para equipos internacionales de acrobacia coreografiada, una enorme franja de vuelo estático para cometas inflables de más de diez metros y zonas específicas de talleres infantiles."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Nombres de la cometa en España y Latinoamérica",
+          "href": "/nombres-cometa-espana-latinoamerica/"
+        },
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo paso a paso",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "areas-del-festival-y-catxirulo-valenciano",
+      "heading": "2. Zonas del evento y cómo es el cachirulo (catxirulo) tradicional",
+      "paragraphs": [
+        "Uno de los rasgos más queridos de Valencia es la convivencia entre los últimos diseños de competición en carbono y ripstop con el patrimonio popular del catxirulo o cachirulo valenciano, ligado históricamente a las tardes de Pascua en la huerta y la playa. La siguiente tabla resume qué encontrarás en el recinto y las claves del diseño local."
+      ],
+      "table": {
+        "headers": [
+          "Elemento / Zona",
+          "Qué se ve o construye",
+          "Material o formato típico",
+          "Consejo para visitantes"
+        ],
+        "rows": [
+          [
+            "Zona estática de gigantes",
+            "Pulpos, dragones, ballenas, trilobites y mantas",
+            "Nylon ripstop 30D sin varillas + estacas pesadas",
+            "Observa desde fuera de las cintas de anclaje"
+          ],
+          [
+            "Pista acrobática y ballet",
+            "Vuelos sincronizados con música (2 y 4 hilos)",
+            "Carbono, Dyneema y velas de precisión",
+            "Las mejores rachas suelen llegar entre 13:00 y 17:00"
+          ],
+          [
+            "Concurso del catxirulo",
+            "Cometas artesanales de familias y escolares",
+            "Armazón de caña (canya), papel de seda, cola y cáñamo",
+            "Revisa la simetría de los flecos antes de lanzar"
+          ],
+          [
+            "Área de vuelo libre",
+            "Aficionados y familias con sus propias cometas",
+            "Deltas, diamantes y foils recreativas",
+            "Usa siempre el pasillo alejado del campo principal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "viento-de-la-malvarrosa-y-consejos-practicos",
+      "heading": "3. Leer el viento en la Malvarrosa y preparar tu jornada",
+      "paragraphs": [
+        "La orientación abierta al este hace de la Malvarrosa un escenario agradecido en primavera: cuando el sol calienta la costa a media mañana, suele entrar el Garbí o brisa térmica del mar (aproximadamente entre 10 y 22 km/h, fuerza 2 a 4 Beaufort), laminar y muy agradable para casi cualquier cometa. En días de poniente o viento terral desde la ciudad la corriente llega más racheada y turbulenta tras los edificios del paseo, por lo que las deltas amplias y las foils ligeras rinden mucho mejor que las piezas pesadas.",
+        "Antes de desplazarte en un año concreto, verifica siempre en la agenda oficial de la Fundación Deportiva Municipal de Valencia o del ayuntamiento si la edición mantiene fechas y ubicación exacta, ya que las convocatorias pueden variar de fin de semana según calendario festivo y permisos de arena. Si vuelas tu propia cometa, lleva crema solar, gafas de sol, agua, una cometa para viento suave de reserva y una pequeña estaca de arena si vas a descansar un momento."
+      ],
+      "callout": {
+        "label": "Etiqueta de seguridad en playas llenas",
+        "text": "Respeta siempre el perímetro vallado de los pilotos invitados y mantén una distancia prudente respecto a otras líneas. En la arena repleta de público, utiliza líneas de colores visibles y no uses hilo cortante ni cuerdas de nylon finas invisibles."
+      }
+    },
+    {
+      "id": "como-construir-tu-cachirulo-para-participar",
+      "heading": "4. Claves rápidas para empinar tu propio catxirulo en familia",
+      "paragraphs": [
+        "El catxirulo clásico valenciano comparte esencia con la cometa de rombo o estrellada tradicional: simplicidad total, reparación con pegamento o cinta y la emoción de ajustar el tiro en cinco minutos con los niños."
+      ],
+      "bullets": [
+        "Elige cañas secas finas y flexibles, intentando que ambas mitades del travesaño pesen exactamente lo mismo.",
+        "Forra la estructura con papel de seda o plástico ligero dejando bordes doblados sobre un hilo perimetral.",
+        "Añade cola proporcionada (dos a cuatro veces el largo del cuerpo) y pequeños flecos laterales para frenar cabeceos.",
+        "Ata un hilo de algodón o Dacron fino y recuerda revisar el ángulo de la brida si la cometa cabecea hacia un lado."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una rasgadura en vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Cómo reemplazar una varilla rota en tu cometa",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Festival Internacional del Viento de Valencia es gratuito y para todas las edades?",
+      "answer": "Sí, tradicionalmente es un evento público de acceso gratuito sobre la arena de la Malvarrosa o Las Arenas, con exhibiciones aéreas, zonas de talleres infantiles y concursos abiertos para familias."
+    },
+    {
+      "question": "¿Se puede llevar tu propia cometa para volar durante el festival?",
+      "answer": "Sí, pero debes volar únicamente en la zona libre habilitada fuera del recinto vallado de exhibiciones internacionales y respetar el espacio entre líneas para evitar enredos con otros visitantes."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una cometa de rombo y el catxirulo valenciano?",
+      "answer": "El término catxirulo o cachirulo designa en la Comunidad Valenciana y otras zonas del este y sur de España a la cometa tradicional, a menudo hexagonal o estrellada de caña y papel de seda, estrechamente ligada al vuelo en días de Pascua."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

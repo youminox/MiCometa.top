@@ -1,0 +1,218 @@
+{
+  "id": "info-27",
+  "slug": "como-hacer-el-ocho-infinito-cometa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Trazar la Figura del Ocho Horizontal y Vertical con Precisión",
+  "metaDescription": "Cómo Trazar la Figura del Ocho Horizontal y Vertical con Precisión. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "figura ocho cometa acrobatica",
+  "secondaryKeywords": [
+    "figura ocho cometa acrobatica guia",
+    "consejos cometas acrobáticas",
+    "figura ocho cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre figura ocho cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "10 – 26 km/h (F3 – F4)",
+    "lines": "2 líneas · 18 a 26 m recomendados",
+    "skillLevel": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "5 min",
+  "wordCount": 948,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para trazar un ocho limpio con cometa acrobática gira siempre hacia arriba en los extremos exteriores para deshacer automáticamente los giros de línea, cruza el centro con ambos brazos nivelados y evita bajar del tercio inferior de la ventana al empezar. Domina primero el ocho horizontal alto antes de probar el vertical, más exigente por la gravedad.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Sin Varillas para Aprender Sin Miedo",
+      "bestFor": "Interiorizar giros, cruces y el ocho horizontal sin riesgo de romper tubos en el suelo",
+      "wingspanSpec": "135–140 cm (53\") · Sin armazón",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Diseño parafoil de dos líneas sin varillas rígidas",
+        "Tracción noble y controlada incluso en brisa media",
+        "Cabe doblada en cualquier mochila de viaje"
+      ],
+      "pros": [
+        "Perdona errores de giro en la parte baja del ocho",
+        "Muestra al instante cómo se compensan las vueltas en los hilos"
+      ],
+      "cons": [
+        "Líneas de 18 m hacen la ventana más estrecha",
+        "Menor precisión geométrica en esquinas rectas que una rígida"
+      ],
+      "analysis": "Antes de arriesgar un borde de ataque de carbono practicando picados verticales, una foil de 140 cm te deja equivocarte cien veces seguidas en la playa hasta automatizar los reflejos derecha-izquierda.",
+      "queryES": "Prism Synapse 140 cometa acrobatica foil",
+      "queryUS": "Prism Synapse 140 Dual-Line Parafoil Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Precisión Delta para Figuras Limpias",
+      "bestFor": "Dibujar ocho horizontal y vertical con rectas marcadas, arcos iguales y buen retorno",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Armazón híbrido diseñado para soportar aprendizaje",
+        "Líneas de casi 26 metros que amplían mucho la ventana",
+        "Trazado estable sin vibración excesiva en viento F3"
+      ],
+      "pros": [
+        "Rectas limpias y simétricas en los cruces del ocho",
+        "Excelente relación tamaño-respuesta como primera acrobática rígida"
+      ],
+      "cons": [
+        "El poliéster de serie estira algo si sopla por encima de 25 km/h",
+        "Aterrizajes secos de morro requieren vigilancia"
+      ],
+      "analysis": "Si quieres notar cuándo una línea está recta de verdad en el centro de la ventana, una delta rígida de 26 metros de hilo ofrece el doble de tiempo de reacción y mucha más nitidez que una foil corta.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica dos lineas",
+      "queryUS": "Prism Jazz 2.0 Dual-Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-ocho-horizontal-vs-vertical",
+      "heading": "1. Ocho horizontal frente a ocho vertical: diferencias de trazado y riesgo",
+      "paragraphs": [
+        "La figura del ocho (o infinito) es la maniobra fundacional del vuelo acrobático de dos líneas: enseña a controlar la velocidad, equilibrar las vueltas acumuladas en los hilos y dominar la transición entre la zona de potencia y el borde de la ventana de viento.",
+        "Aunque ambos trazados comparten un cruce simétrico en el centro, la gravedad y el empuje aerodinámico convierten al ocho vertical en un ejercicio bastante más técnico que el horizontal."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro",
+          "Ocho horizontal (∞)",
+          "Ocho vertical (8)",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "Zona del viento",
+            "Borde izq. ↔ centro ↔ borde dcho.",
+            "Suelo/bajo ↔ cenit",
+            "El horizontal frena solo en los lados"
+          ],
+          [
+            "Dificultad real",
+            "Baja (primera figura)",
+            "Media (control de altura)",
+            "En vertical la gravedad acelera el picado"
+          ],
+          [
+            "Tracción en el cruce",
+            "Firme pero constante",
+            "Alta en el bucle inferior",
+            "Obliga a flexionar rodillas en ráfagas"
+          ],
+          [
+            "Riesgo de impacto",
+            "Bajo si vuelas alto",
+            "Medio-alto si apuras suelo",
+            "Mantén margen de 1–2 envergaduras"
+          ],
+          [
+            "Vueltas en líneas",
+            "0 netas (se cancelan)",
+            "0 netas (si alternas sentido)",
+            "Siempre gira hacia fuera o alterna lado"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Entender la ventana de viento en acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        },
+        {
+          "label": "Guía básica: cómo volar una cometa de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "paso-a-paso-ocho-horizontal",
+      "heading": "2. Ocho horizontal paso a paso sin enredar los hilos",
+      "paragraphs": [
+        "Sitúa la cometa alta en el cenit con viento constante de 12 a 20 km/h. Imagina un ocho tumbado (∞) en la mitad superior de la ventana y dibuja los arcos con la nariz, sin correr ni dar sacudidas.",
+        "Lleva la cometa al borde izquierdo y tira suave con la mano derecha para hacerla subir por fuera en semicírculo. Regresa cruzando el centro con brazos nivelados. En el lado derecho repite en espejo tirando con la izquierda hacia arriba: así la media vuelta de un extremo se anula en el otro."
+      ],
+      "bullets": [
+        "Codos cerca del costado: dirige desde muñecas y antebrazos.",
+        "Nivela ambas manos al trazar cada recta central.",
+        "Si un lado queda corto, da un paso atrás para ganar tracción."
+      ]
+    },
+    {
+      "id": "paso-a-paso-ocho-vertical",
+      "heading": "3. Ocho vertical y control del picado inferior",
+      "paragraphs": [
+        "Al dominar diez ochos horizontales seguidos pasa al ocho vertical: dos círculos apilados frente a ti. Cuando la nariz apunta al suelo la gravedad acelera mucho el paso por la zona de potencia.",
+        "Inicia la curva de recuperación antes de lo que dicta el instinto: al bajar de la horizontal, tira con firmeza suave para devolver el morro hacia arriba y cruzar de nuevo al círculo superior. Da medio paso adelante si entra una racha fuerte."
+      ],
+      "callout": {
+        "label": "Altura mínima de seguridad",
+        "text": "Con cometa de varillas mantén la base del ocho vertical a dos envergaduras del suelo (3–4 metros) hasta dominar el radio de giro."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil de dos hilos",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-ajustes",
+      "heading": "4. Errores típicos y ajustes de equipo",
+      "paragraphs": [
+        "El fallo más común es sobrecorregir: llevar la mano a la cadera cuando bastan 10–15 cm de recorrido. Eso cierra el arco en espiral y retuerce los hilos si repites giros al mismo lado.",
+        "Revisa también que ambas líneas midan exactamente igual antes de despegar: 2 cm de diferencia tuercen cada cruce. Para precisión pura en brisa media, cambiar poliéster por Dyneema elimina el tacto gomoso."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        },
+        {
+          "label": "Mejores cometas de cuatro líneas (quad)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis hilos se retuercen aunque haga la figura del ocho?",
+      "answer": "Sucede si en ambos extremos giras en el mismo sentido o bajas en vez de subir en los lazos laterales. Al trazar el infinito clásico girando siempre hacia arriba por fuera (izquierda y derecha en espejo), las vueltas se anulan solas."
+    },
+    {
+      "question": "¿Cuántas vueltas aguanta una línea de acrobática antes de frenar el mando?",
+      "answer": "Con poliéster de serie puedes volar sin problemas con 4 o 5 vueltas, pero por encima de 8 el roce aumenta y notarás retardo en los giros. Con líneas Dyneema finas el mando dura limpio bastante más, aunque conviene desenrollar haciendo un giro contrario inmediato."
+    },
+    {
+      "question": "¿Qué longitud de líneas facilita más dibujar ochos precisos?",
+      "answer": "Para empezar, entre 20 y 26 metros ofrecen la ventana ideal: te dan segundos extra para corregir trayectorias y dibujar arcos amplios. Las líneas de 12 a 15 m vuelven la cometa demasiado nerviosa para un principiante."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

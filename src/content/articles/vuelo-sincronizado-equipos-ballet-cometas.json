@@ -1,0 +1,221 @@
+{
+  "id": "info-42",
+  "slug": "vuelo-sincronizado-equipos-ballet-cometas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Vuelo en Equipo y Ballet Acrobático con Cometas: Rutinas Básicas",
+  "metaDescription": "Vuelo en Equipo y Ballet Acrobático con Cometas: Rutinas Básicas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "vuelo sincronizado equipo cometas",
+  "secondaryKeywords": [
+    "vuelo sincronizado equipo cometas guia",
+    "consejos cometas acrobáticas",
+    "vuelo sincronizado equipo cometas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre vuelo sincronizado equipo cometas.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Parejas / equipos: 2 o más velas idénticas",
+    "windRange": "10 – 22 km/h constante (óptimo en playa)",
+    "lines": "Dyneema igualada al milímetro · 25 – 35 m",
+    "skillLevel": "Intermedio a avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min",
+  "wordCount": 940,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vuelo sincronizado en equipo reúne a dos o más pilotos con cometas idénticas y líneas exactamente emparejadas para trazar figuras geométricas al compás de la música. Para empezar, bastan dos acrobáticas de dos líneas, separación lateral de tres a cuatro metros, un líder que cante maniobras y velocidad de viento constante entre 10 y 22 km/h.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Pareja de Iniciación",
+      "bestFor": "Dos amigos que quieren practicar sincronización básica con cometas rígidas idénticas",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m (85 ft)",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Armazón híbrido carbono/fibra resistente a choques leves entre compañeros",
+        "Buena precisión de línea recta para empezar con seguimientos",
+        "Empaque compacto fácil de transportar en pareja"
+      ],
+      "pros": [
+        "Trazado suficientemente limpio para practicar espejos y círculos",
+        "Más barata de emparejar que dos velas de competición"
+      ],
+      "cons": [
+        "Para precisión estricta conviene cambiar sus cuerdas por Dyneema igualada"
+      ],
+      "analysis": "Comprar dos Prism Jazz 2.0 iguales garantiza velocidad de giro y tirón parejos, requisito clave antes de intentar los primeros pases en paralelo sin cruzarse.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Cero Roturas en Entrenos",
+      "bestFor": "Practicar seguimientos y giros en pareja cuando todavía hay riesgo de colisión",
+      "wingspanSpec": "135–140 cm (53\") · Bolsa 28 × 13 × 8 cm",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Foil blanda sin varillas que sobrevive a choques aéreos",
+        "Respuesta rápida en ventana compacta",
+        "Bolsa mínima para llevar dos unidades juntas"
+      ],
+      "pros": [
+        "Permite perder el miedo a volar cerca sin temor a partir varillas",
+        "Ideal para ensayos rápidos en brisa costera"
+      ],
+      "cons": [
+        "No dibuja ángulos tan vivos como una delta rígida de carbono"
+      ],
+      "analysis": "Aunque el ballet formal usa cometas de varillas (de 2 o 4 líneas), entrenar las voces de mando con dos Synapse 140 elimina el coste de las colisiones iniciales.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equipamiento-igualado-y-lineas",
+      "heading": "1. Por qué las cometas y las líneas deben ser idénticas",
+      "paragraphs": [
+        "El ballet acrobático de precisión (conocido en competiciones como «pairs» para 2 pilotos o «team» para 3 o más) exige que todas las cometas reaccionen igual ante el mismo mando. Si un piloto vuela una vela de 160 cm y otro una de 220 cm, la diferencia de velocidad y radio de giro rompe la simetría al primer segundo.",
+        "También conviene igualar la longitud de los juegos de líneas al centímetro, preferiblemente en Dyneema de bajo estiramiento entre 25 y 35 metros. Si un compañero va en poliéster elástico y otro en Dyneema, sus giros se desfasan continuamente."
+      ],
+      "table": {
+        "headers": [
+          "Figura básica",
+          "Dificultad",
+          "Formación",
+          "Canto de voz (Caller)"
+        ],
+        "rows": [
+          [
+            "Seguimiento (Follow)",
+            "Inicial",
+            "Una cometa detrás de la otra",
+            "«En 3, 2, 1… giro izquierda»"
+          ],
+          [
+            "Paralelo horizontal (Stack)",
+            "Inicial – Media",
+            "Una sobre la otra en línea",
+            "«Subimos en 3, 2, 1… arriba»"
+          ],
+          [
+            "Espejo (Mirror)",
+            "Media",
+            "Simetría opuesta izquierda/derecha",
+            "«Dentro en 3, 2, 1… cerramos»"
+          ],
+          [
+            "Cruces alternos (Weave)",
+            "Media – Alta",
+            "Entrecruzar sin chocar líneas",
+            "«Alto/bajo… cruce ya»"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de 2 líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        },
+        {
+          "label": "Dyneema vs Dacron vs Kevlar en cometas",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "comunicacion-y-rol-del-lider",
+      "heading": "2. El rol del «caller» y la coreografía de pies en tierra",
+      "paragraphs": [
+        "En un equipo nadie improvisa por libre. Un solo piloto asume el papel de «caller» o líder: canta la siguiente maniobra con antelación suficiente, cuenta un compás claro («tres, dos, uno, ¡ya!») y avisa de la dirección y de si el giro es cerrado o amplio. El resto obedece el tempo sin mirar las manos ni las cometas vecinas más allá de la visión periférica.",
+        "Al mismo tiempo, los pilotos también caminan juntos en la arena. Desplazarse lateralmente en bloque para cambiar de posición evita que las líneas se crucen en un nudo irrecuperable y crea ese baile fluido en tierra que acompaña las figuras del cielo."
+      ],
+      "bullets": [
+        "Usa órdenes cortas y siempre con el mismo significado: «arriba», «abajo», «cierra», «abre», «stop».",
+        "Empieza separando los pies tres o cuatro metros; con práctica podrás reducir la distancia.",
+        "Si las líneas llegan a tocarse, jamás tires a lo loco: el piloto que pasó por encima da dos pasos atrás y el de abajo cede tensión con calma."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Ventana de viento explicada: borde, potencia y cenit",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "rutina-de-tres-minutos-para-empezar",
+      "heading": "3. Estructura de una rutina básica de tres minutos",
+      "paragraphs": [
+        "Una vez que dominéis los despegues escalonados, preparad una secuencia breve sin música antes de añadir altavoz. Empezad con una pasada horizontal en formación de fila (un piloto detrás del otro manteniendo dos metros de aire entre puntera y nariz), seguid con un giro amplio hacia arriba y volved en línea paralela vertical.",
+        "Para cerrar con elegancia, separaos hacia ambos extremos de la ventana, girad en espejo hacia el centro a distintas alturas y aterrizad ambos simultáneamente en los extremos opuestos."
+      ],
+      "callout": {
+        "label": "Consejo de seguridad en cruces",
+        "text": "Asignad siempre de antemano qué piloto va «alto» y cuál va «bajo» en cada cruce frontal. Si dos líneas Dyneema rozan bajo tensión fuerte, la fricción puede cortar ambas en segundos."
+      },
+      "inlineLinks": [
+        {
+          "label": "Prism Jazz 2.0: análisis técnico y opiniones",
+          "href": "/prism-jazz-2-0-cometa-acrobatica-analisis/"
+        },
+        {
+          "label": "Prism Synapse 140: análisis y rango de viento",
+          "href": "/prism-synapse-140-analisis-opiniones/"
+        }
+      ]
+    },
+    {
+      "id": "equipos-de-4-lineas-quad",
+      "heading": "4. El salto al ballet de 4 líneas (quad)",
+      "paragraphs": [
+        "En festivales internacionales destacan las escuadras de cuatro líneas capaces de detenerse en el aire a diez centímetros unas de otras, retroceder en fila y girar sobre su propio eje. Aunque requieren dominio individual del freno y del vuelo en reversa, comparten la misma disciplina: voz única, ritmo constante y paciencia en las repeticiones.",
+        "Grabar vuestros ensayos en vídeo con un trípode os permitirá detectar al instante si una vela va medio segundo adelantada o si el espaciado entre alas se abre en las curvas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de 4 líneas (quad-line)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta ser profesional para empezar un dúo acrobático?",
+      "answer": "No. Dos aficionados que controlen líneas rectas, giros y aterrizaje limpio pueden aprender seguimiento, paralelo y figuras en espejo en un solo fin de semana de brisa constante."
+    },
+    {
+      "question": "¿Qué longitud de línea conviene en equipos pequeños?",
+      "answer": "Lo habitual en pareja o trío son 25 a 35 metros de Dyneema de bajo estiramiento. Las líneas más cortas reducen el margen de reacción cuando las velas se acercan en los cruces."
+    },
+    {
+      "question": "¿Qué pasa si dos líneas se enredan en pleno vuelo?",
+      "answer": "Mantened la calma, detened el avance y bajad ambas cometas juntas hacia tierra. Desenredar con suavidad caminando alrededor de las velas evita cortes y quemaduras en el Dyneema."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

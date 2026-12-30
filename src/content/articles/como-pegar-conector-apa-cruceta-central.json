@@ -1,0 +1,212 @@
+{
+  "id": "info-131",
+  "slug": "como-pegar-conector-apa-cruceta-central",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Cómo Reparar o Sustituir la Cruceta Central y Conectores APA/T",
+  "metaDescription": "Cómo Reparar o Sustituir la Cruceta Central y Conectores APA/T. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "cambiar conector central cruceta cometa",
+  "secondaryKeywords": [
+    "cambiar conector central cruceta cometa guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "cambiar conector central cruceta cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre cambiar conector central cruceta cometa.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Trabajo de taller (interior seco)",
+    "lines": "Reparación estructural de varillaje",
+    "skillLevel": "Bricolaje intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min",
+  "wordCount": 1071,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sustituir una cruceta central o un conector APA/T roto, mide el diámetro exterior de las varillas con pie de rey, corta la pieza dañada sin tocar la vela y desliza el recambio en seco. Fíjalo únicamente con topes C-clip pegados por fuera, jamás aplicando adhesivo directamente sobre la varilla principal.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Tubes",
+      "badge": "Repuesto Estructural",
+      "bestFor": "Sustituir mástiles centrales, bordes de ataque o crucetas agrietadas junto con los conectores",
+      "wingspanSpec": "4 mm / 5 mm OD · Longitud 1000 mm",
+      "windRangeSpec": "Viento moderado a fuerte (12 – 38 km/h)",
+      "lineSpec": "Compatible con conectores APA, T y topes C-clip estándar",
+      "priceRange": "14 – 28 €/$",
+      "keySpecs": [
+        "Tubos de fibra de carbono pultruida de diámetro exacto",
+        "Superficie lisa para ajuste firme en conectores de goma o nylon",
+        "Aptos para cortar a medida con sierra fina o Dremel"
+      ],
+      "pros": [
+        "Mucho más rígidos y ligeros que la fibra de vidrio básica",
+        "Diámetro exterior uniforme para un encaje sin holguras"
+      ],
+      "cons": [
+        "Exigen cinta adhesiva antes de cortar para evitar astillado"
+      ],
+      "analysis": "Cuando un conector APA o una cruceta T se rompe en un aterrizaje brusco, conviene revisar si el tubo de carbono sufrió una microfisura oculta. Tener tubos 9KM de 4 o 5 mm te permite sanear varilla y herraje en la misma sesión de taller.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometa varillas",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Spars"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Tape",
+      "badge": "Refuerzo de Bolsillo",
+      "bestFor": "Proteger la abertura recortada del borde de ataque donde asoma el conector APA",
+      "wingspanSpec": "5 cm × 10 m (versión 10 cm opcional)",
+      "windRangeSpec": "Impermeable y estable al sol UV",
+      "lineSpec": "Compatible Ripstop, Dacron y Mylar",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Adhesivo acrílico de alta tenacidad resistente al salitre",
+        "Evita que el recorte del tubo o el borde del conector rasguen la tela",
+        "Se aplica en frío sin máquina de coser ni plancha"
+      ],
+      "pros": [
+        "Rollo largo suficiente para decenas de reparaciones",
+        "Fácil de redondear en las esquinas para evitar despegues"
+      ],
+      "cons": [
+        "Necesita superficie limpia de arena y grasa antes de pegar"
+      ],
+      "analysis": "Al desmontar un conector lateral rígido suele forzarse el ojal de Dacron del borde de ataque. Un parche pequeño de cinta Ripstop 9KM por la cara interna refuerza la zona antes de devolver el spar a su posición.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Kite Repair Tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-conectores-apa-t-y-cruceta",
+      "heading": "1. Diferencia entre conector APA, pieza en T y cruceta central",
+      "paragraphs": [
+        "En las cometas acrobáticas y deltas rígidas, los herrajes de goma termoplástica o nylon moldeado transmiten la flexión desde las alas hacia el mástil central (spine) sin perforar las varillas. Llamamos conectores APA a las piezas anguladas situadas en el borde de ataque (leading edge) que reciben las transversales superiores e inferiores (spreaders).",
+        "La cruceta central (center-T) une el mástil vertical con los dos semilargueros inferiores. En modelos infantiles económicos suele ser una T simple de plástico duro; en cometas deportivas de carbono se emplean piezas en T blandas o conectores moldeados tipo Exel, HQ o Prism con un casquillo interno de refuerzo para absorber aterrizajes frontales."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        },
+        {
+          "label": "Comparativa de varillas de carbono y fibra de vidrio",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-diametros-adhesivos-y-topes",
+      "heading": "2. Compatibilidad de conectores, topes y adhesivos de taller",
+      "paragraphs": [
+        "El error más destructivo al reparar una cruceta consiste en llenar de pegamento instantáneo el interior del conector sobre una varilla desmontable. Si bloqueas el borde de ataque o la transversal inferior, la próxima vez que desmontes la cometa para guardarla o cambiar un tubo, tendrás que serrar el armazón entero."
+      ],
+      "table": {
+        "headers": [
+          "Elemento de unión",
+          "Diámetro habitual",
+          "Qué se pega",
+          "Adhesivo correcto"
+        ],
+        "rows": [
+          [
+            "Conector APA borde de ataque",
+            "4 – 6 mm OD",
+            "Solo el C-clip tope lateral",
+            "Cianoacrilato gel (1 gota)"
+          ],
+          [
+            "Cruceta central (Center-T)",
+            "5 – 6 mm OD",
+            "Topes arriba y abajo (mástil)",
+            "Cianoacrilato o junta tórica"
+          ],
+          [
+            "Casquillo interior (ferrule)",
+            "Seg. diámetro int.",
+            "Solo un extremo de la unión",
+            "Epoxi 2 componentes o CA"
+          ],
+          [
+            "Tapón de punta (end-cap)",
+            "3 – 6 mm OD",
+            "Fijación a presión en seco",
+            "Sin pegamento (cinta fina)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-sustitucion-segura",
+      "heading": "3. Proceso paso a paso para cambiar una cruceta o conector APA",
+      "paragraphs": [
+        "Antes de retirar la pieza vieja, marca con rotulador blanco o un trozo pequeño de cinta de carrocero su posición exacta sobre la varilla y mide la distancia desde la nariz de la cometa. Un desfase de solo 8 milímetros altera la simetría de la vela y hará que la cometa tire continuamente hacia un lado.",
+        "Desenfunda el borde de ataque o el mástil con cuidado, desliza el conector roto hacia el extremo inferior; si está pegado o reseco, córtalo lateralmente con un cúter apoyado en sentido opuesto a la tela para no morder el carbono. Limpia el resto de adhesivo con lija al agua de grano 600, coloca un tope C-clip nuevo, inserta el conector APA o la T nueva y cierra con el segundo tope. Solo cuando ambas alas queden simétricas aplica una gota mínima de cianoacrilato en los C-clips, jamás en el cuerpo elástico del conector."
+      ],
+      "callout": {
+        "label": "Evita vapores y grietas en la tela",
+        "text": "Deja curar el cianoacrilato completamente al aire durante 15 minutos antes de introducir la varilla en el bolsillo de Dacron. Los vapores atrapados endurecen el nylon ripstop y generan manchas blancas permanentes."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores accesorios y kits de reparación de cometas",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        },
+        {
+          "label": "Cómo reparar una rasgadura en vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        }
+      ]
+    },
+    {
+      "id": "ajustes-finales-y-comprobacion-vuelo",
+      "heading": "4. Comprobaciones de simetría antes de volver al campo",
+      "paragraphs": [
+        "Una vez armada la estructura completa con sus transversales y tensores de vela (standoffs), apoya la cometa boca abajo sobre una superficie plana y comprueba que la tensión de ambos paneles sea idéntica al tacto. Si un conector APA nuevo es ligeramente más ancho que el original, compénsalo ajustando el nudo del borde de fuga o utilizando un tope adicional de silicona."
+      ],
+      "bullets": [
+        "Verifica que los tubos entren hasta el fondo del conector en T: un encaje a medias rompe el borde del casquillo al primer tirón.",
+        "En conectores tipo goma blanda, humedece ligeramente la punta de la varilla con agua y jabón suave si cuesta deslizarla.",
+        "Lleva siempre en la funda un par de C-clips de repuesto y cinta Ripstop por si una racha desplaza el tope en plena playa."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Planos para hacer una cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        },
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pegar el conector APA directamente sobre la fibra de carbono con Loctite?",
+      "answer": "No es recomendable. El cianoacrilato cristaliza la goma del conector y bloquea la varilla impidiendo repararla después; además puede debilitar el borde de corte del tubo. Pega siempre solo un anillo C-clip de plástico duro por arriba y por abajo dejando que el conector apoye sin adherirse."
+    },
+    {
+      "question": "¿Qué hago si el conector nuevo baila ligeramente sobre la varilla?",
+      "answer": "Si la holgura es menor de 0,5 mm, rodea la zona de apoyo del tubo con media vuelta o una vuelta fina de cinta eléctrica o termorretráctil antes de deslizar la pieza. Si la diferencia es mayor, compra el diámetro exacto de 4, 5 o 6 mm para evitar torsiones en vuelo."
+    },
+    {
+      "question": "¿Es obligatorio desmontar la vela entera para cambiar la cruceta central?",
+      "answer": "No. En la mayoría de deltas y acrobáticas basta retirar los largueros inferiores, extraer el mástil central por el bolsillo inferior de la vela y deslizar la cruceta rota. Nunca intentes abrir el túnel central a la fuerza ni descoser el refuerzo de la nariz."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

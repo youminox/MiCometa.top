@@ -1,0 +1,217 @@
+{
+  "id": "info-45",
+  "slug": "longitud-ideal-lineas-acrobaticas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "¿Líneas de 18 m, 25 m o 35 m? Cómo Cambia la Ventana Acrobática",
+  "metaDescription": "¿Líneas de 18 m, 25 m o 35 m? Cómo Cambia la Ventana Acrobática. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "largo ideal lineas cometa acrobatica",
+  "secondaryKeywords": [
+    "largo ideal lineas cometa acrobatica guia",
+    "consejos cometas acrobáticas",
+    "largo ideal lineas cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre largo ideal lineas cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 40 km/h según longitud",
+    "lines": "2 líneas · 18 m, 25 m o 35 m",
+    "skillLevel": "Principiante a competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "5 min",
+  "wordCount": 1077,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las líneas de 18 metros crean una ventana pequeña ideal para parques estrechos y viento flojo, pero exigen reflejos rápidos. Con 25 metros logras el equilibrio universal para aprender giros y trucos sin perder respuesta. Los juegos de 30 a 35 metros amplían el arco geométrico para figuras precisas, vuelo en equipo y brisas limpias en playas.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Incluye 18 m Ágiles",
+      "bestFor": "Quienes buscan una cometa foil compacta y veloz para volar en parques medianos o llevar en la mochila",
+      "wingspanSpec": "135–140 cm (53\") · Bolsa compacta",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Líneas de 18 metros pensadas para reacción inmediata",
+        "Diseño foil sin varillas resistente a impactos",
+        "Peso ligero ideal para viaje"
+      ],
+      "pros": [
+        "Necesita menos espacio libre que un juego de 30 metros",
+        "Excelente agilidad para practicar ochos y bucles cerrados"
+      ],
+      "cons": [
+        "La ventana de vuelo se cruza muy rápido con rachas de 30 km/h",
+        "Cuesta más dar tiempo de corrección a manos principiantes"
+      ],
+      "analysis": "Un ejemplo práctico de cómo 18 metros potencian el nervio y la portabilidad en una foil de 140 cm, perfecta para espacios contenidos sin sacrificar diversión.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Foil Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Incluye 25,9 m Polivalentes",
+      "bestFor": "Principiantes e intermedios que desean tiempo de reacción equilibrado y trayectoria limpia de 2 líneas",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m (85 ft)",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Armazón híbrido de carbono y fibra de vidrio",
+        "Líneas largas de casi 26 metros listas para volar",
+        "Vela ripstop pensada para absorber errores de aprendizaje"
+      ],
+      "pros": [
+        "Ventana amplia que regala segundos extra antes de llegar al suelo",
+        "Mucho más noble para dominar figuras geométricas iniciales"
+      ],
+      "cons": [
+        "Con líneas de poliéster cede precisión frente a Dyneema",
+        "Requiere un campo o playa más despejada que la Synapse 140"
+      ],
+      "analysis": "La longitud de 25,9 m explica por qué la Jazz 2.0 resulta tan pedagógica en el primer día: te permite completar giros horizontales amplios antes de entrar en pánico cerca del borde.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-del-cuarto-de-esfera",
+      "heading": "1. Geometría de la ventana: cómo escala el espacio real de vuelo",
+      "paragraphs": [
+        "La ventana de viento forma un cuarto de esfera cuyo radio equivale exactamente a la longitud de tus líneas. Pasar de 18 a 35 metros casi duplica el radio y, al ser una superficie curva, multiplica por casi cuatro el área total disponible para trazar figuras y corregir errores.",
+        "También cambia la altura del cenit: con 35 metros la cometa alcanza capas de aire mucho más limpias y alejadas de las turbulencias que producen dunas, setos o bloques de apartamentos cerca del suelo."
+      ],
+      "table": {
+        "headers": [
+          "Longitud de línea",
+          "Radio / Anchura aprox.",
+          "Sensación de control",
+          "Arrastre del aire",
+          "Escenario óptimo"
+        ],
+        "rows": [
+          [
+            "15 – 18 m",
+            "Pequeña (~36 m de arco)",
+            "Muy nerviosa e instantánea",
+            "Mínimo (buena en brisa suave)",
+            "Parques urbanos, freestyle corto"
+          ],
+          [
+            "23 – 26 m",
+            "Estándar (~50 m de arco)",
+            "Equilibrada y predecible",
+            "Moderado y manejable",
+            "Aprendizaje y uso todoterreno"
+          ],
+          [
+            "30 – 35 m",
+            "Amplia (~65–70 m de arco)",
+            "Pausada, líneas rectas largas",
+            "Alto si la línea es gruesa",
+            "Playas abiertas, precisión y equipo"
+          ],
+          [
+            "40 m+",
+            "Muy amplia (>80 m)",
+            "Lenta, tacto más elástico",
+            "Exige Dyneema muy fino",
+            "Competición de figuras (ballet)"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Ventana de viento explicada para cometas acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        },
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "respuesta-en-trucos-y-arrastre",
+      "heading": "2. Arrastre aerodinámico, peso y el papel del grosor del hilo",
+      "paragraphs": [
+        "No todo es ventaja al añadir metros. Una línea más larga pesa más y presenta mayor sección frontal frente al viento, creando una curva o barriga (bowing) en el aire. Ese combeo absorbe parte del toque de muñeca y obliga a dar tirones más claros (pops) para iniciar trucos de línea floja como el Axel o el Fade.",
+        "Por eso los pilotos avanzados reducen la resistencia de la cuerda cuando estiran el metraje en viento suave: prefieren Dyneema fino de 35 a 50 kg en 25 metros antes que una cuerda gruesa de poliéster de 90 kg que hace caer el morro de la cometa en cuanto baja la brisa."
+      ],
+      "bullets": [
+        "18 m en viento flojo (< 10 km/h): menos peso suspendido, la cometa se mantiene arriba mucho mejor.",
+        "25 m en viento medio (12 – 25 km/h): estándar casi universal para disfrutar tanto de precisión como de trucos.",
+        "35 m en viento limpio (14 – 28 km/h): traza líneas horizontales de lado a lado con majestuosidad sin sensación de prisa."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de trucos freestyle (Axel, Fade y Backspin)",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        },
+        {
+          "label": "Mejores líneas e hilos para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "que-longitud-usar-en-equipo-y-quad-line",
+      "heading": "3. Longitud ideal en vuelos por parejas, equipos y cuatro líneas",
+      "paragraphs": [
+        "Cuando vuelan dos o cuatro pilotos en formación, el margen de separación resulta clave para realizar cruces sin enredar puntas ni colisionar. La gran mayoría de equipos acrobáticos internacionales utilizan líneas idénticas de 30 a 36 metros (100 a 120 pies) en dos líneas, lo que concede tiempo de reacción y un lienzo gigante para el espectador.",
+        "En cometas de cuatro líneas (quad-line) tipo Revolution ocurre lo contrario en vuelos indoor o viento urbano: se baja con frecuencia a 15–20 metros para sentir al instante el movimiento del borde de fuga, mientras que en playa se vuela normalmente con 24 a 36 metros (80 a 120 pies)."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de cuatro líneas (quad-line)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        }
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-cambiar-de-lineas",
+      "heading": "4. Cómo elegir tu segundo juego de líneas sin equivocarte",
+      "paragraphs": [
+        "Si tu cometa vino de serie con líneas de poliéster de 20 o 25 metros, el salto más agradecido no es alargar a 40 metros, sino mantener 25 metros pasando a un juego de Dyneema pre-estirado de 40 a 70 kg. Notarás una diferencia abismal en precisión desde el primer giro.",
+        "Recuerda verificar la normativa local de espacio aéreo y mantén siempre un pasillo de seguridad despejado detrás de la zona de vuelo: si montas 35 metros de línea, necesitas al menos 45 metros libres hacia sotavento sin árboles, farolas ni caminos peatonales."
+      ],
+      "callout": {
+        "label": "Consejo práctico de compra",
+        "text": "Si solo vas a llevar un único juego en tu bolsa de playa, 25 metros en Dyneema de 50–70 kp es la medida más polivalente para cometas acrobáticas rígidas de 1,6 a 2,3 metros de envergadura."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las cometas acrobáticas pequeñas de 140 cm suelen incluir 18 metros y no 30?",
+      "answer": "Porque una vela pequeña genera poca tracción y pierde sensibilidad si arrastra 30 metros de cuerda. Además, su hábitat natural son salidas rápidas en parques o viajes donde prima la agilidad."
+    },
+    {
+      "question": "¿Las líneas largas de 35 metros aumentan la tracción de la cometa?",
+      "answer": "No aumentan la superficie de la vela, pero permiten volar más alto donde el viento suele ser entre un 15 % y un 30 % más fuerte y laminar que a ras de suelo, y prolongan los recorridos de potencia."
+    },
+    {
+      "question": "¿Puedo recortar unas líneas de 35 metros para hacerlas de 20 metros?",
+      "answer": "Sí, siempre que vuelvas a colocar fundas protectoras (sleeving) en ambos extremos e iguales las dos líneas al milímetro fijándolas en una estaca. Muchos pilotos aprovechan el recorte sobrante como líneas de repuesto cortas para indoor o viento urbano."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

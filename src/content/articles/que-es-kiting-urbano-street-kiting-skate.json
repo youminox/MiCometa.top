@@ -1,0 +1,217 @@
+{
+  "id": "info-70",
+  "slug": "que-es-kiting-urbano-street-kiting-skate",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Street Kiting con Longboard o Patines: Viento Mínimo y Precauciones",
+  "metaDescription": "Street Kiting con Longboard o Patines: Viento Mínimo y Precauciones. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "street kiting longboard cometa",
+  "secondaryKeywords": [
+    "street kiting longboard cometa guia",
+    "consejos cometas de tracción",
+    "street kiting longboard cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre street kiting longboard cometa.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "12 – 28 km/h en asfalto liso",
+    "lines": "2 a 3 líneas · 15 a 20 m (cortas)",
+    "skillLevel": "Intermedio (requiere protecciones)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "5 min",
+  "wordCount": 1097,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El street kiting combina una cometa de tracción pequeña (1,5 a 3 m²) o un wing de mano con longboard, skate o patines sobre asfalto despejado. Al existir poquísimo rozamiento de las ruedas, basta una brisa de 12 a 18 km/h para rodar con fluidez, pero exige casco, protecciones completas y superficies cerradas sin tráfico ni farolas.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Inicio Económico en Asfalto",
+      "bestFor": "Probar el deslizamiento básico en longboard con vientos medios-fuertes en una explanada enorme y limpia",
+      "wingspanSpec": "180 cm · Alt. ~62 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m (recortable a 18 m)",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Vela foil de celdas abiertas resistente a roces ocasionales",
+        "Correas suaves que se pueden soltar rápidamente en caso de apuro",
+        "Empuje manejable para peso ligero o rodadura con ruedas rápidas"
+      ],
+      "pros": [
+        "Precio bajo para descubrir si la disciplina te engancha",
+        "No requiere inversión en arnés ni barra compleja"
+      ],
+      "cons": [
+        "En 25 m requiere mucho espacio libre sin obstáculos",
+        "Tira con menos linealidad que una cometa con barra y Dyneema"
+      ],
+      "analysis": "Ideal para una primera sesión con skate de eje ancho en un aparcamiento vacío junto al mar, manteniendo siempre el vuelo bajo control sin atarse nada al cuerpo.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa traccion",
+      "queryUS": "HQ Symphony Beach III 1.8 Parafoil Kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 2.0 (PLKB Uniq TR)",
+      "badge": "Control con Barra",
+      "bestFor": "Quienes ruedan con una mano sobre longboard buscando potencia constante desde brisa suave y seguridad real",
+      "wingspanSpec": "292 cm (2.0 m²)",
+      "windRangeSpec": "9 – 43 km/h (5 – 23 nudos)",
+      "lineSpec": "Dyneema 200 daN · 2 × 18 m + barra",
+      "priceRange": "135 – 160 €/$",
+      "keySpecs": [
+        "Líneas cortas de 18 metros idóneas para explanadas asfaltadas",
+        "Vela single skin con tiro muy noble desde apenas 5–7 nudos",
+        "Sistema de leash de muñeca para anular tracción al soltar la barra"
+      ],
+      "pros": [
+        "La barra de control permite guiar con una sola mano más fácilmente",
+        "Soporta caídas sobre asfalto mejor que una foil delicada de celdas"
+      ],
+      "cons": [
+        "El roce repetido sobre hormigón desgasta cualquier tela ripstop",
+        "Desembolso elevado si solo ruedas ocasionalmente"
+      ],
+      "analysis": "Los 18 metros de Dyneema y la barra compacta hacen de la Uniq TR 2.0 una opción mucho más segura y controlable que unas correas largas cuando vas sobre ruedas.",
+      "queryES": "Peter Lynn Uniq Trainer 2.0 cometa kitesurf",
+      "queryUS": "Peter Lynn UNIQ TR 2.0 Trainer Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-y-viento-minimo",
+      "heading": "1. Por qué hace falta menos viento que en arena o hierba",
+      "paragraphs": [
+        "Un longboard con ruedas blandas de uretano de 70 mm y rodamientos limpios apenas ofrece resistencia a la rodadura sobre asfalto fino. En comparación con un buggy o mountainboard en arena húmeda, puedes desplazarte con la mitad de superficie de vela y vientos mucho más moderados.",
+        "Cuando ruedas perpendicular al viento o de largo, el propio desplazamiento genera viento aparente adicional que multiplica la sustentación de la cometa. Por eso, en street kiting una foil de 1,8 a 2,5 m² resulta suficiente para alcanzar velocidades de 15 a 25 km/h antes de necesitar mayores tallas."
+      ],
+      "table": {
+        "headers": [
+          "Superficie y ruedas",
+          "Viento mínimo útil",
+          "Cometa / vela recomendada",
+          "Líneas recomendadas",
+          "Dificultad y riesgo"
+        ],
+        "rows": [
+          [
+            "Longboard (70 mm) · Asfalto liso",
+            "12 – 16 km/h (F3)",
+            "1,8 – 2,5 m² o wing 3 m²",
+            "15 – 18 m (o wing sin hilos)",
+            "Media (control de giro clave)"
+          ],
+          [
+            "Patines en línea · Explanada",
+            "10 – 15 km/h (F2–F3)",
+            "1,5 – 2,0 m² o paraguas wing",
+            "15 m o manejo directo",
+            "Media-alta (frenada en T/cuña)"
+          ],
+          [
+            "Skate urbano corto · Pista",
+            "14 – 20 km/h (F3–F4)",
+            "1,3 – 1,8 m²",
+            "Sin arnés, suelta rápida",
+            "Alta (base inestable en racha)"
+          ],
+          [
+            "Mountainboard · Playa dura",
+            "16 – 24 km/h (F3–F4)",
+            "3,0 – 4,5 m² de tracción",
+            "20 – 25 m con frenos",
+            "Baja en caídas vs asfalto"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo calcular el tamaño de una power kite según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "cometa-de-lineas-vs-wing-de-mano",
+      "heading": "2. Cometa de líneas frente a wing de mano en entornos urbanos",
+      "paragraphs": [
+        "En la práctica actual del kiting sobre asfalto conviven dos formatos. La cometa tradicional con líneas (15 a 18 metros) alcanza el aire más limpio y elevado por encima de los árboles, ofreciendo buena tracción incluso en brisas suaves. Su gran desventaja es el espacio enorme que requieren las líneas y el riesgo para transeúntes o vehículos.",
+        "El wing de mano (ala hinchable sin cuerdas, derivada del wingfoil acuático) ha ganado muchísimo terreno en paseos marítimos cerrados y pistas deportivas: no hay líneas que puedan cortar o enredarse, se desinfla y pliega rápido, y sueltas toda la potencia en medio segundo abriendo el brazo trasero."
+      ],
+      "bullets": [
+        "Usa cometa con líneas únicamente en explanadas gigantes y desiertas (estacionamientos vacíos, pistas de aeródromos en desuso).",
+        "Prefiere un wing sin líneas si hay mobiliario urbano, farolas, bancos o ciclistas en los alrededores.",
+        "Nunca uses un arnés fijo de cintura en street kiting con asfalto si no dominas la liberación rápida al 100 %."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Diferencia entre foil de celdas abiertas y cerradas",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        }
+      ]
+    },
+    {
+      "id": "protecciones-y-frenado-seguro",
+      "heading": "3. Equipo de protección obligatorio y cómo frenar sobre hormigón",
+      "paragraphs": [
+        "El error más grave de quienes vienen del vuelo en playa consiste en subestimar la dureza del asfalto. Una caída lateral arrastrado por una racha a 20 km/h sobre hormigón provoca abrasiones severas y golpes fuertes en muñecas, codos y cráneo.",
+        "Equípate siempre como si fueras a hacer descenso ligero: casco certificado de skate o bici, muñequeras rígidas, coderas, rodilleras de carcasa dura y pantalones largos resistentes. Para frenar, lleva la cometa suavemente hacia el cenit o el borde contrario de la ventana mientras realizas un giro amplio en dirección al viento (upwind) o un carve cerrado."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de tracción y power kites",
+          "href": "/mejores-cometas-traccion-power-kites/"
+        },
+        {
+          "label": "Cuánto sirve una trainer kite antes del curso",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        }
+      ]
+    },
+    {
+      "id": "spots-ideales-y-normativa",
+      "heading": "4. Dónde rodar legalmente y qué errores evitar el primer día",
+      "paragraphs": [
+        "Busca explanadas asfaltadas completamente abiertas, libres de tendidos eléctricos, vallas bajas, alcantarillas sueltas y tráfico rodado. Consulta las ordenanzas municipales de tu ciudad: en muchos paseos marítimos y plazas públicas está prohibido rodar con cometas de tracción durante el horario diurno de alta afluencia.",
+        "Comienza rodando sin cometa en la misma explanada para familiarizarte con las grietas y la dirección de los edificios que crean turbulencias de viento (efecto túnel). Después despega la cometa con los pies en el suelo hasta dominar el vuelo con una sola mano antes de subirte a la tabla."
+      ],
+      "callout": {
+        "label": "Regla básica de supervivencia en asfalto",
+        "text": "Ante una racha inesperada no luches contra la cometa apretando los brazos: llévala al borde alto, suelta una mano o el sistema de liberación y baja un pie para detener la tabla antes de perder el equilibrio."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una cometa acrobática de varillas para hacer street kiting con longboard?",
+      "answer": "No es recomendable. Una caída contra el hormigón rompería de inmediato las varillas de carbono o fibra de vidrio, y su tracción suele ser demasiado brusca y errática comparada con una foil blanda o un wing."
+    },
+    {
+      "question": "¿Qué tamaño de longboard funciona mejor con cometa?",
+      "answer": "Una tabla estable de entre 38 y 44 pulgadas (tipo carving o freeride con distancia entre ejes larga) y ruedas blandas de 65 a 75 mm facilita absorber irregularidades del suelo y mantener trayectorias limpias contra el tiro lateral."
+    },
+    {
+      "question": "¿Se puede rodar también con viento racheado entre edificios?",
+      "answer": "Evítalo siempre que sea posible. Los edificios producen rotores y rachas súbitas que pueden desplomar la vela y volver a llenarla violentamente en mitad de la ventana, multiplicando el riesgo de catapulta."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

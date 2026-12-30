@@ -1,0 +1,295 @@
+{
+  "id": "tx-82",
+  "slug": "cometas-acrobaticas-rapidas-speed-kites",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cometas Acrobáticas Rápidas (Speed Kites): Adrenalina Pura",
+  "metaDescription": "Cometas de pequeño tamaño y gran velocidad de paso en la ventana de viento para pilotos con buenos reflejos.",
+  "primaryKeyword": "cometas acrobaticas rapidas speed",
+  "secondaryKeywords": [
+    "cometas acrobaticas rapidas speed amazon",
+    "prism micron",
+    "cometas acrobáticas",
+    "opiniones cometas acrobaticas rapidas speed"
+  ],
+  "searchIntentSummary": "Comparativa comercial de la subcategoría cometas acrobaticas rapidas speed con modelos reales.",
+  "amazonBrandsModels": [
+    "Prism Micron",
+    "Prism Neutrino",
+    "HQ Calypso II",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "99 cm (Micron / Neutrino) a 157,5 cm (Jazz 2.0)",
+    "windRange": "6 – 40 km/h (óptimo 16 – 35 km/h)",
+    "lines": "2 líneas · 20–26 m (poliéster o Dyneema 50–55 lb)",
+    "skillLevel": "Principiante ágil a Intermedio / Experto",
+    "frame": "Carbono pultruido, fibra de vidrio o híbrido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "7 min",
+  "wordCount": 1223,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cometas acrobáticas rápidas (speed kites) sacrifican tamaño por velocidad de paso y giros fulgurantes: Prism Neutrino (99 cm, 50 g) lidera la gama actual con carbono y líneas Dyneema; Prism Micron comparte formato clásico pero tiene stock variable; HQ Calypso II destaca por precio económico; y Prism Jazz 2.0 ofrece una transición más noble si vienes desde cero.",
+  "comparisonTable": {
+    "caption": "Comparativa real de cometas acrobáticas rápidas y compactas",
+    "headers": [
+      "Modelo",
+      "Envergadura",
+      "Viento",
+      "Líneas incluidas",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Prism Micron*",
+        "99 cm (39\")",
+        "8 – 40 km/h",
+        "15 m × 50 lb Spectra",
+        "50 – 75 €/$"
+      ],
+      [
+        "Prism Neutrino",
+        "99 × 48 cm (50 g)",
+        "8 – 40 km/h",
+        "23 m × 50 lb Dyneema",
+        "55 – 75 €/$"
+      ],
+      [
+        "HQ Calypso II",
+        "105 × 59 cm",
+        "6 – 38 km/h",
+        "20 m × 20 kg poliéster",
+        "25 – 38 €/$"
+      ],
+      [
+        "Prism Jazz 2.0",
+        "157,5 cm (62\")",
+        "8 – 40 km/h",
+        "25,9 m × 55 lb poliéster",
+        "58 – 74 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Neutrino",
+      "badge": "Mejor Speed Kite Actual",
+      "bestFor": "Pilotos con algo de soltura que desean velocidad vertiginosa, tamaño minúsculo y opción de apilar en tren",
+      "wingspanSpec": "99 × 48 cm (39\" × 19\") · 50 g",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Dyneema 50 lb (22,7 kg) · 2 × 23 m (75 ft)",
+      "priceRange": "55 – 75 €/$",
+      "keySpecs": [
+        "Estructura íntegra en carbono pultruido de 2,5 y 3 mm",
+        "Vela en ripstop nylon con laminado Mylar de respuesta rápida",
+        "Apilable hasta en 12 unidades simultáneas (stackable)"
+      ],
+      "pros": [
+        "Aceleración eléctrica y giros instantáneos de muñeca",
+        "Incluye líneas Dyneema de calidad y cola de cinta de 9 metros",
+        "Soporta rachas fuertes sin deshacerse en la ventana"
+      ],
+      "cons": [
+        "Muy nerviosa para principiantes absolutos sin base previa",
+        "Exige reflejos rápidos cerca del suelo para evitar picados secos"
+      ],
+      "analysis": "Sucesora natural de la clásica Micron en el catálogo de Prism, la Neutrino combina apenas 50 gramos con un bastidor rígido de carbono capaz de convertir una brisa costera de 25 km/h en pura adrenalina. Si le añades la cola incluida ganas un respiro visual; sin ella vuela como un rayo.",
+      "queryES": "Prism Neutrino cometa acrobatica rapida",
+      "queryUS": "Prism Designs Neutrino Stunt Kite"
+    },
+    {
+      "name": "Prism Micron",
+      "badge": "Clásica / Stock Variable",
+      "bestFor": "Coleccionistas o pilotos que localicen unidades a buen precio de un icono de velocidad compacto",
+      "wingspanSpec": "99 cm (39\") · Formato mini",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Spectra 50 lb · 2 × 15 m (50 ft)",
+      "priceRange": "50 – 75 €/$",
+      "keySpecs": [
+        "Chasis de carbono pultruido de bajo perfil aerodinámico",
+        "Vela híbrida ripstop nylon y paneles Mylar",
+        "Líneas cortas de 15 metros para giros sumamente agresivos"
+      ],
+      "pros": [
+        "Sensación directa y nerviosa icónica dentro del mundillo",
+        "Cabe en cualquier mochila larga sin molestar"
+      ],
+      "cons": [
+        "Stock muy irregular en Amazon al haber dado paso a la Neutrino",
+        "Las líneas cortas de 15 m reducen el margen de error"
+      ],
+      "analysis": "Durante años la Micron fue sinónimo de cometa diminuta ultrarrápida. Hoy suele encontrarse agotada o a precios inflados en tiendas generales, mientras la Neutrino ofrece especificaciones equivalentes con líneas de 23 m más aprovechables y recambios activos en catálogo.",
+      "queryES": "Prism Micron cometa acrobatica",
+      "queryUS": "Prism Micron Sport Stunt Kite"
+    },
+    {
+      "name": "HQ Calypso II",
+      "badge": "Más Económica en Speed",
+      "bestFor": "Quienes desean probar una acrobática pequeña y vivaz sin superar los 35 euros de presupuesto",
+      "wingspanSpec": "105 × 59 cm · Fibra de vidrio 4 mm",
+      "windRangeSpec": "6 – 38 km/h (2 – 5+ Bft)",
+      "lineSpec": "Poliéster 20 kg · 2 × 20 m con asas",
+      "priceRange": "25 – 38 €/$",
+      "keySpecs": [
+        "Chasis completo en fibra de vidrio de 4 mm muy elástica",
+        "Vela ligera de poliéster ripstop de secado rápido",
+        "Empuñaduras Rondo compactas listas para volar"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que una speed kite de carbono",
+        "Aguanta mejor los primeros golpes contra arena o hierba"
+      ],
+      "cons": [
+        "Las líneas de poliéster estiran más y restan nitidez frente al Dyneema",
+        "Más lenta y menos rígida que la Neutrino en vientos fuertes"
+      ],
+      "analysis": "La HQ Calypso II funciona estupendamente como primer acercamiento al vuelo rápido con presupuesto reducido. Su estructura de fibra de vidrio absorbe golpes que partirían un carbono fino, aunque en cuanto progresas notarás la mejora de tacto al instalar un par de líneas Dyneema de 20 metros.",
+      "queryES": "HQ Calypso II cometa acrobatica",
+      "queryUS": "HQ Kites Calypso II Stunt Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Mejor Para Empezar Rápido",
+      "bestFor": "Principiantes que buscan sensaciones ágiles pero con mayor margen de reacción que una mini de 99 cm",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m (85 ft)",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Envergadura media que equilibra agilidad y lectura visual",
+        "Bastidor híbrido de carbono y fibra de vidrio",
+        "Plegado corto de viaje de solo 66 cm"
+      ],
+      "pros": [
+        "Mucho más fácil de controlar sin estrellarse en los primeros días",
+        "Excelente puente hacia speed kites puras como la Neutrino"
+      ],
+      "cons": [
+        "Más grande y menos extrema en velocidad angular que una 99 cm",
+        "Sus líneas de poliéster ceden ligeramente con rachas de 35 km/h"
+      ],
+      "analysis": "Aunque no es una mini de un metro, incluimos la Jazz 2.0 como referencia honesta: cerca de la mitad de quienes compran una speed kite de 99 cm como primera cometa acaban frustrados por la velocidad de picado. Con 157 cm conservas energía divertida y ganas tiempo valioso para corregir.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-las-cometas-pequenas-vuelan-tan-rapido",
+      "heading": "Física de una speed kite: por qué menos envergadura equivale a más nervio",
+      "paragraphs": [
+        "Un ala de un metro cruza el cielo más rápido que una de dos metros por su baja inercia y menor arrastre: con 50 gramos, tres centímetros de muñeca invierten su rumbo.",
+        "Además, los paneles planos con Mylar evitan embolsamientos de aire, transformando el viento en velocidad horizontal limpia y giros cerrados con zumbido."
+      ],
+      "bullets": [
+        "La velocidad despega a partir de 20 km/h constantes (3–4 Beaufort).",
+        "Unas líneas Dyneema finas evitan efecto muelle.",
+        "Una cola larga suaviza giros mientras mejoras reflejos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de 2 líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        },
+        {
+          "label": "Ventana de viento explicada",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "carbono-vs-fibra-y-importancia-del-dyneema",
+      "heading": "Carbono frente a fibra de vidrio y por qué mandan las líneas Dyneema",
+      "paragraphs": [
+        "Neutrino y Micron usan carbono pultruido de 2,5–3 mm para mantener rigidez en ráfagas de 35 km/h, a cambio de mayor fragilidad ante picados verticales sobre arena dura.",
+        "La HQ Calypso II monta fibra de vidrio de 4 mm, más flexible en golpes. En ambos casos, cambiar a Spectra o Dyneema elimina la elasticidad del poliéster."
+      ],
+      "callout": {
+        "label": "Cómo evitar romper puntas el primer día",
+        "text": "Vuela por encima de media ventana durante la primera hora: en una 99 cm el margen antes de clavar el morro dura medio segundo."
+      },
+      "inlineLinks": [
+        {
+          "label": "Varillas de carbono vs fibra de vidrio",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        },
+        {
+          "label": "Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "prism-micron-vs-neutrino-actual",
+      "heading": "Prism Micron frente a Prism Neutrino: qué comprar hoy",
+      "paragraphs": [
+        "La Prism Micron es un clásico, pero su stock actual es escaso frente a la Neutrino, que mantiene 39 pulgadas (99 cm) en carbono añadiendo líneas Dyneema de 23 m en vez de 15 m.",
+        "Esos ocho metros extra agrandan la ventana y permiten apilar varias Neutrinos en tren (stack) para multiplicar empuje."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas Prism Kite Technology",
+          "href": "/mejores-cometas-prism-kite-technology/"
+        },
+        {
+          "label": "Análisis completo de Prism Jazz 2.0",
+          "href": "/prism-jazz-2-0-cometa-acrobatica-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "cuando-preferir-freestyle-o-foil",
+      "heading": "Cuándo te conviene más una cometa lenta de trucos o una foil",
+      "paragraphs": [
+        "Una speed kite ofrece adrenalina, pero no sirve para trucos pausados de línea destensada como axels o fades. Para coreografías técnicas apunta a 2 metros o más.",
+        "Si buscas rapidez sin riesgo de partir carbono al caer, una foil como la Prism Synapse 140 responde de maravilla."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de trucos freestyle",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué speed kite elegir según tus reflejos",
+    "paragraphs": [
+      "Compra la Prism Neutrino si ya dominas dos líneas y quieres la mini de carbono actual con Dyneema de 23 m. Reserva la Micron para hallazgos a buen precio.",
+      "Elige HQ Calypso II para iniciarte gastando poco con fibra flexible, o Prism Jazz 2.0 si vienes desde cero y necesitas mayor margen de reacción."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una speed kite de 99 cm para aprender desde cero?",
+      "answer": "Es posible con mucha calma y viento moderado de 14–18 km/h, pero resulta bastante exigente porque reacciona al instante y pica rápido contra el suelo. Un piloto principiante suele progresar el doble de rápido empezando con un modelo de 150–160 cm como la Jazz 2.0."
+    },
+    {
+      "question": "¿Qué diferencia real aporta ponerle la cola de cinta incluida a una speed kite?",
+      "answer": "La cola añade un ligero arrastre en el centro que frena un poco la velocidad máxima, suaviza el nerviosismo de los giros y dibuja trazadas espectaculares en el cielo para seguir visualmente la orientación del morro."
+    },
+    {
+      "question": "¿Cómo se arregla una varilla de carbono partida tras un picado fuerte?",
+      "answer": "Debes medir con calibre el diámetro exterior (por ejemplo 2,5 o 3 mm en la Neutrino) y la longitud exacta del tramo dañado para sustituirlo por un tubo o varilla de carbono pultruido idéntico. Comprueba también el estado de los conectores de goma."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

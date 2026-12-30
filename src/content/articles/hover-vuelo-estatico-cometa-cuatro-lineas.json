@@ -1,0 +1,230 @@
+{
+  "id": "info-41",
+  "slug": "hover-vuelo-estatico-cometa-cuatro-lineas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Dominar el Hover y el Vuelo Marcha Atrás en 4 Hilos",
+  "metaDescription": "Cómo Dominar el Hover y el Vuelo Marcha Atrás en 4 Hilos. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "hover vuelo estatico 4 lineas",
+  "secondaryKeywords": [
+    "hover vuelo estatico 4 lineas guia",
+    "consejos cometas acrobáticas",
+    "hover vuelo estatico 4 lineas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre hover vuelo estatico 4 lineas.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "10 – 26 km/h (2 – 4 Bft ideal)",
+    "lines": "4 hilos Dyneema igualados (50 – 90 lb)",
+    "skillLevel": "Intermedio / Iniciación a quad line"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "5 min",
+  "wordCount": 976,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr el hover o vuelo estático en una cometa de cuatro líneas, equilibra la tensión entre las dos líneas superiores de empuje y las dos inferiores de freno inclinando ligeramente las muñecas hacia atrás. En cuanto las cuatro cuerdas trabajan en armonía y la vela pierde sustentación excesiva, queda suspendida inmóvil frente al viento.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Base de 2 Hilos Sin Varillas",
+      "bestFor": "Pilotos que aún perfeccionan la lectura de la ventana de viento y la coordinación de muñecas antes de dar el salto a 4 hilos",
+      "wingspanSpec": "140 cm (55\")",
+      "windRangeSpec": "13 – 40 km/h (8 – 25 mph)",
+      "lineSpec": "2 × 18 m poliéster (80 lb) + correas",
+      "priceRange": "32 – 45 €/$",
+      "keySpecs": [
+        "Foil deportiva de dos líneas sin varillas muy resistente a golpes",
+        "Vuelo vivo que enseña a dosificar giros sin pasarse de mando",
+        "Perfecta para interiorizar el borde y el centro de la ventana"
+      ],
+      "pros": [
+        "Muy económica y compacta para practicar horas sin miedo a roturas",
+        "Reacciona rápido con brisa costera de fuerza 3 a 5"
+      ],
+      "cons": [
+        "Al tener solo 2 hilos no permite hacer hover ni vuelo marcha atrás real",
+        "Exige pasar luego a una quad de 4 líneas para estas maniobras"
+      ],
+      "analysis": "Antes de invertir en una cometa de cuatro líneas como una Revolution, dominar la sensibilidad de los dedos con una Synapse 140 ahorra horas de frustración. Te enseña a anticipar las ráfagas y a moverte con suavidad en lugar de pegar tirones bruscos.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 dual line parafoil kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Entrenamiento Rígido Preciso",
+      "bestFor": "Quienes prefieren el tacto seco y directo de una delta con varillas de carbono como paso previo a una quad de competición",
+      "wingspanSpec": "140 cm (55\")",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "2 × 25 m Dyneema (85 lb) + correas",
+      "priceRange": "65 – 85 €/$",
+      "keySpecs": [
+        "Estructura híbrida carbono/fibra de vidrio de respuesta muy directa",
+        "Líneas Dyneema de serie con elasticidad casi nula",
+        "Rango amplio que permite volar en parques con brisa moderada"
+      ],
+      "pros": [
+        "Sensibilidad de control excelente para aprender microcorrecciones",
+        "Mucha mayor precisión angular que una foil básica"
+      ],
+      "cons": [
+        "Es una delta de dos hilos: el hover inmóvil y la marcha atrás requieren 4 líneas",
+        "Más delicada ante picados frontales contra suelo duro"
+      ],
+      "analysis": "Si tu objetivo final es el vuelo estático en quad line, el tacto de Dyneema y varilla rígida de la Jazz 2.0 te entrena en la sutileza que luego necesitarás para frenar y sostener la vela con solo milímetros de giro de muñeca.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica carbono",
+      "queryUS": "Prism Jazz 2.0 dual line stunt kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-de-los-cuatro-hilos-y-manos",
+      "heading": "1. Cómo actúan tus muñecas en una cometa de cuatro líneas",
+      "paragraphs": [
+        "Una cometa de cuatro líneas (quad) se controla con dos mandos verticales en forma de «L» curva: el cabo superior conecta con el borde de ataque (propulsión) y el cabo inferior con el borde de fuga (freno). Al girar los pulgares hacia ti frenas el ala; al adelantarlos aceleras.",
+        "La tabla resume la posición exacta de ambos mandos para ejecutar paradas limpias, vuelo estático (hover) en cualquier orientación y desplazamiento controlado marcha atrás."
+      ],
+      "table": {
+        "headers": [
+          "Maniobra",
+          "Mando izquierdo",
+          "Mando derecho",
+          "Ángulo de vela",
+          "Error más frecuente"
+        ],
+        "rows": [
+          [
+            "Vuelo recto hacia delante",
+            "Neutro / pulgar al frente",
+            "Neutro / pulgar al frente",
+            "Borde ataque líder",
+            "Frenar sin querer por agarre tenso"
+          ],
+          [
+            "Hover horizontal (panza arriba)",
+            "Pulgar hacia atrás 20°",
+            "Pulgar hacia atrás 20°",
+            "Fija, paralela al suelo",
+            "Corregir con brazos en vez de muñeca"
+          ],
+          [
+            "Marcha atrás recta",
+            "Pulgar atrás 35–45°",
+            "Pulgar atrás 35–45°",
+            "Borde fuga hacia abajo",
+            "Excederse y perder presión total"
+          ],
+          [
+            "Hover vertical (punta arriba)",
+            "Empuje leve arriba",
+            "Freno compensando giro",
+            "Canto lateral vertical",
+            "Descuidar racha que tumba la punta"
+          ],
+          [
+            "Aterrizaje suave de precisión",
+            "Freno progresivo atrás",
+            "Freno progresivo atrás",
+            "Apoyo sobre bordes traseros",
+            "Clavar de golpe en zona de potencia"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de cuatro líneas (quad)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        },
+        {
+          "label": "Ventana de viento explicada para acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "ejercicios-para-clavar-el-primer-hover",
+      "heading": "2. Tres ejercicios progresivos para lograr tu primer hover de 10 segundos",
+      "paragraphs": [
+        "No intentes frenar de golpe en el centro con viento fuerte. Practica en 12–20 km/h constantes y cerca del tercio superior o borde lateral, donde el tiro es más dócil.",
+        "Sube en vertical, inclina ambos pulgares igual hacia ti hasta frenar y aguanta tres segundos quieto. Para retroceder, gira apenas medio centímetro más."
+      ],
+      "bullets": [
+        "Imagina sostener dos tazas llenas: antebrazos quietos y solo giro de muñeca.",
+        "Domina primero el hover con borde de ataque arriba (upright).",
+        "Si cae una punta, adelanta suavemente esa muñeca en vez de tirar del brazo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "trimado-de-lineas-y-nudos-de-freno",
+      "heading": "3. Ajuste de la brida y los nudos de freno antes de practicar",
+      "paragraphs": [
+        "Un hover limpio exige cuatro líneas idénticas. Iguala los cuatro cabos clavados en una estaca y comprueba bajo tensión que no haya más de 1 cm de desfase.",
+        "Si cuesta frenar la vela, sube un nudo el freno en los mandos; si vuela pesada y retrocede sola, baja un nudo para soltar el borde de fuga."
+      ],
+      "callout": {
+        "label": "Truco para viento racheado",
+        "text": "Da un paso hacia la cometa en cada ráfaga fuerte para absorber el pico de presión y mantener el hover clavado."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "como-salir-del-hover-hacia-marcha-atras",
+      "heading": "4. De vuelo estático a deslizamiento marcha atrás y giros sobre eje",
+      "paragraphs": [
+        "Con diez segundos inmóviles controlados, la marcha atrás nace aumentando un poco el freno de forma simétrica para deslizar el borde de fuga.",
+        "Prueba después la parada en reloj (clock): gira 90 grados, frena la cometa vertical y aguanta cinco segundos antes de acelerar de nuevo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas Prism Kite Technology",
+          "href": "/mejores-cometas-prism-kite-technology/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer hover estático con una cometa de dos líneas?",
+      "answer": "No de forma sostenida y libre en medio de la ventana. Una delta acrobática de dos hilos puede detenerse brevemente en un stall o en el borde extremo, pero carece de líneas de freno independientes para frenar la sustentación y volar marcha atrás."
+    },
+    {
+      "question": "¿Qué viento es mejor para aprender el hover y la marcha atrás?",
+      "answer": "El rango ideal está entre 10 y 20 km/h constantes (costa o playa abierta con aire laminar). Con menos de 8 km/h la cometa exige caminar hacia atrás todo el rato, y con rachas de más de 25 km/h sobra presión y cuesta controlar el punto neutro."
+    },
+    {
+      "question": "¿Por qué mi cometa de 4 hilos siempre cae girando hacia el mismo lado al frenar?",
+      "answer": "En nueve de cada diez ocasiones se debe a una asimetría mínima en las cuatro líneas de vuelo o en el ajuste de los pig-tails. Revisa siempre la longitud igualando los cuatro cabos en una estaca antes de culpar a tu técnica de muñeca."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

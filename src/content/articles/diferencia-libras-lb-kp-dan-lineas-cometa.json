@@ -1,0 +1,239 @@
+{
+  "id": "info-96",
+  "slug": "diferencia-libras-lb-kp-dan-lineas-cometa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Qué Significan lb, kp y daN en los Hilos y Líneas de Vuelo",
+  "metaDescription": "Qué Significan lb, kp y daN en los Hilos y Líneas de Vuelo. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "diferencia lb kp dan lineas cometa",
+  "secondaryKeywords": [
+    "diferencia lb kp dan lineas cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "diferencia lb kp dan lineas cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre diferencia lb kp dan lineas cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Todos los rangos",
+    "lines": "30 – 500 lb (13 – 222 daN)",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min",
+  "wordCount": 1114,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las siglas lb, kp y daN miden la resistencia estática a la rotura de un hilo nuevo y sin nudos, expresada en sistemas distintos. Una libra (lb) equivale aproximadamente a 0,45 kp o 0,44 daN; por tanto, una línea europea de 50 daN corresponde casi exactamente a una estadounidense de 110 lb al comparar cometas sin equivocarse.",
+  "products": [
+    {
+      "name": "Emma Kites Dyneema Spectra",
+      "badge": "Alta resistencia por milímetro",
+      "bestFor": "Sustituir líneas blandas en acrobáticas y vuelos precisos",
+      "wingspanSpec": "50 – 300 m · 0,6–1,5 mm",
+      "windRangeSpec": "Ligero a fuerte (6–45 km/h)",
+      "lineSpec": "UHMWPE trenzado 45 – 300 lb",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Carga declarada en libras (lb)",
+        "Elongación mínima (<2 %)",
+        "Diámetro fino y bajo arrastre"
+      ],
+      "pros": [
+        "Muchísima resistencia sin añadir peso en el aire",
+        "Ideal para convertir fácilmente de lb a kp/daN"
+      ],
+      "cons": [
+        "Pierde resistencia en nudos simples si no se usan manguitos"
+      ],
+      "analysis": "Al comprar bobinas etiquetadas en libras como esta gama de Emma Kites, divide la cifra por 2,2 para saber al instante su equivalencia aproximada en kilopondios (kp) o decanewtons (daN). Un rollo de 100 lb equivale a unos 45 daN, suficiente para acrobáticas estándar en viento alegre.",
+      "queryES": "Emma Kites linea Dyneema UHMWPE cometa",
+      "queryUS": "Emma Kites Dyneema Spectra Kite Line"
+    },
+    {
+      "name": "Emma Kites ABS 8 inch (incluye versión 8.7\" / 22 cm)",
+      "badge": "Carrete compatible 80 – 150 lb",
+      "bestFor": "Alojar hilos trenzados de 35 a 68 daN con freno de bloqueo",
+      "wingspanSpec": "20 – 22 cm (~414 g en 8.7\")",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Vacío o con 155 m (500 ft) Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Capacidad para Dacron 120 lb (~53 daN)",
+        "Rodamiento suave",
+        "Bloqueo manual"
+      ],
+      "pros": [
+        "Aprovecha bien el diámetro grueso de las líneas de 100–150 lb",
+        "Manejo seguro para adultos y jóvenes"
+      ],
+      "cons": [
+        "El peso vacío se nota si buscas vuelo minimalista"
+      ],
+      "analysis": "La versión prebobinada de 120 lb (~54 kp / 53 daN) cubre cómodamente deltas grandes, parafoils medianas y pulpos de hasta cuatro metros sin necesidad de cambiar carrete cuando sube la brisa a fuerza 4.",
+      "queryES": "Emma Kites carrete ABS 8 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-mide-cada-unidad",
+      "heading": "1. Definición real de lb, kp y daN (sin confusiones de física)",
+      "paragraphs": [
+        "Cuando comparas una ficha europea de Invento HQ o Spiderkites con una estadounidense de Prism o Emma Kites, parece que hablaran idiomas incompatibles: una recomienda 50 daN, otra habla de 45 kp y una tercera ofrece 100 lb. En realidad las tres describen exactamente la misma magnitud: la fuerza estática máxima que resiste la línea antes de partirse.",
+        "La libra-fuerza (lb) pertenece al sistema anglosajón y equivale a 4,448 newtons. El kilopondio (kp), idéntico al kilogramo-fuerza (kgf), representa la fuerza que ejerce 1 kg bajo la gravedad estándar: 9,807 newtons. El decanewton (daN) vale exactamente 10 newtons, lo que significa que 1 daN y 1 kp coinciden en torno al 98 %, una diferencia irrelevante en el campo de vuelo."
+      ],
+      "callout": {
+        "label": "Fórmula mental en dos segundos",
+        "text": "1 daN ≈ 1 kp ≈ 2,2 lb. Para pasar de libras (lb) a kp o daN divide entre 2,2 (por ejemplo, 110 lb ÷ 2,2 = 50 kp). Para pasar de kp/daN a libras multiplica por 2,2."
+      }
+    },
+    {
+      "id": "tabla-conversion-lineas-cometa",
+      "heading": "2. Tabla maestra de equivalencia para líneas de cometa",
+      "paragraphs": [
+        "Los fabricantes suelen redondear ligeramente las etiquetas comerciales al número más redondo (por ejemplo, vender una cuerda de 45 daN como 100 lb o una de 50 daN como 110 lb). Usa esta tabla exacta para cruzar sin errores recomendaciones de manuales distintos y evitar comprar un hilo infradimensionado."
+      ],
+      "table": {
+        "headers": [
+          "Libras (lb)",
+          "Kilopondios (kp / kgf)",
+          "Decanewtons (daN)",
+          "Uso habitual en cometas"
+        ],
+        "rows": [
+          [
+            "30 lb",
+            "13,6 kp",
+            "13,3 daN",
+            "Infantiles, deltas pequeñas, vuelo ultraligero (F2)"
+          ],
+          [
+            "45 – 50 lb",
+            "20,4 – 22,7 kp",
+            "20,0 – 22,2 daN",
+            "Deltas medianas, acrobáticas ligeras, Prism Bora 7 (mínimo)"
+          ],
+          [
+            "80 lb",
+            "36,3 kp",
+            "35,6 daN",
+            "Parafoils compactas y deltas grandes en fuerza 3–4"
+          ],
+          [
+            "90 – 100 lb",
+            "40,8 – 45,4 kp",
+            "40,0 – 44,5 daN",
+            "Pulpos 4 m, acrobáticas estándar con buen viento"
+          ],
+          [
+            "110 lb",
+            "49,9 kp",
+            "48,9 daN",
+            "Equivalente clásico de 50 kp / 50 daN (deportivas y foils)"
+          ],
+          [
+            "150 lb",
+            "68,0 kp",
+            "66,7 daN",
+            "Cometas 3D grandes y lifters ligeras"
+          ],
+          [
+            "200 lb",
+            "90,7 kp",
+            "89,0 daN",
+            "Parafoils grandes y power kites de 2 líneas"
+          ],
+          [
+            "300 lb",
+            "136,1 kp",
+            "133,4 daN",
+            "Cometas piloto de 2–4 m² y adornos pesados"
+          ],
+          [
+            "500 lb",
+            "226,8 kp",
+            "222,4 daN",
+            "Cometas piloto de festival (5–9 m²)"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Mejores líneas e hilos de vuelo",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "por-que-un-nudo-baja-la-cifra-real",
+      "heading": "3. La trampa de la resistencia nominal: nudos, abrasión y tirones dinámicos",
+      "paragraphs": [
+        "La cifra impresa en la bobina corresponde a un ensayo de tracción lenta sobre una muestra nueva, seca y sin un solo nudo ni doblez. En cuanto atas la línea o entras en una racha súbita, la capacidad útil baja drásticamente. Ignorar ese margen explica por qué se parte un hilo de 100 lb tirando de una cometa que solo debería ejercer 20 kg de fuerza constante."
+      ],
+      "bullets": [
+        "Los nudos simples y de alondra directos reducen la resistencia entre un 25 % y un 45 % porque comprimen y cizallan las fibras internas.",
+        "En líneas UHMWPE (Dyneema/Spectra) un nudo sin manguito protector (sleeve) puede resbalar o cortarse a sí mismo mucho antes del límite nominal.",
+        "Un golpe de racha genera cargas dinámicas de 2 a 3 veces el tiro medio; añade siempre un factor de seguridad generoso en cometas de una línea y lifters.",
+        "El roce con arena de sílice, bordes afilados de conectores o sol intenso (especialmente en poliéster/nylon viejos) debilita las fibras exteriores con el paso de las temporadas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "no-sobrepasar-en-exceso-el-grosor",
+      "heading": "4. Por qué tampoco conviene sobredimensionar siempre el hilo",
+      "paragraphs": [
+        "Si una cometa acrobática pide 40 daN (90 lb), montar 100 daN (220 lb) «por si acaso» empeora el vuelo de forma notable. Un hilo el doble de resistente pesa más y ofrece más área frontal al viento: genera comba en la parte media, resta velocidad de giro y exige más brisa para despegar. En vuelo deportivo y de precisión el objetivo es igualar la fuerza del viento esperada con el diámetro más fino seguro.",
+        "En cambio, en cometas estáticas grandes de una línea y cometas piloto sí conviene pecar por exceso moderado de resistencia: el peso extra de un Dacron de 200 o 300 lb apenas frena una vela de varios metros cuadrados, mientras que el margen frente a rachas y la comodidad al tacto multiplican la seguridad de toda la tarde."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es lo mismo una línea de 50 kp que una de 50 daN?",
+      "answer": "En la práctica sí: 50 kp equivalen exactamente a 49,03 daN, una variación inferior al 2 %. Puedes intercambiar recomendaciones entre kp y daN sin necesidad de recalcular nada."
+    },
+    {
+      "question": "¿Por qué algunas líneas de 100 lb se ven mucho más finas que otras de 100 lb?",
+      "answer": "Depende del material: el Dyneema/Spectra (UHMWPE) tiene una relación resistencia-diámetro varias veces superior al Dacron trenzado. A igualdad de carga nominal (100 lb), una línea de Dyneema puede ser la mitad de gruesa que una de poliéster."
+    },
+    {
+      "question": "¿Debo elegir el mismo grosor para la brida que para la línea de vuelo?",
+      "answer": "La brida suele usar un tramo igual o ligeramente más resistente que la línea de vuelo recomendada porque absorbe los nudos de anclaje, el rozamiento de la argolla y la carga puntual de varias costuras simultáneas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas",
+    "linea-dyneema-vs-dacron-vs-kevlar"
+  ]
+}

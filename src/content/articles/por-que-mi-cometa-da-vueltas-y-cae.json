@@ -1,0 +1,206 @@
+{
+  "id": "info-4",
+  "slug": "por-que-mi-cometa-da-vueltas-y-cae",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Por Qué Mi Cometa Da Vueltas, Se Inclina o Cae en Picado",
+  "metaDescription": "Por Qué Mi Cometa Da Vueltas, Se Inclina o Cae en Picado. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "por que mi cometa da vueltas y cae",
+  "secondaryKeywords": [
+    "por que mi cometa da vueltas y cae guia",
+    "consejos cometas infantiles y familiares",
+    "por que mi cometa da vueltas y cae paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre por que mi cometa da vueltas y cae.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "6 – 28 km/h",
+    "lines": "1 línea (diagnóstico)",
+    "skillLevel": "Principiante y familias"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min",
+  "wordCount": 1085,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una cometa da vueltas en espiral o cae en picado suele deberse a cuatro causas concretas: falta de cola para estabilizar el exceso de viento, brida descentrada respecto al eje, varilla mal encajada que deforma el ala o turbulencias detrás de árboles y edificios. Revisar la simetría y ajustar el punto de tiro corrige casi todos los casos.",
+  "products": [
+    {
+      "name": "Mint's Colorful Life Delta Rainbow",
+      "badge": "Estabilidad garantizada",
+      "bestFor": "Familias cansadas de cometas baratas que giran sin control",
+      "wingspanSpec": "160 × 76 cm (63\")",
+      "windRangeSpec": "6 – 24 km/h",
+      "lineSpec": "Poliéster trenzado · 90 m (~50 lb)",
+      "priceRange": "15 – 22 €/$",
+      "keySpecs": [
+        "Geometría delta con quilla central cosida",
+        "Colas laterales y central desmontables",
+        "Varillas encajables sin holguras"
+      ],
+      "pros": [
+        "Mantiene el rumbo recto en brisas suaves y medias",
+        "Rara vez cae en espiral cuando el montaje es correcto"
+      ],
+      "cons": [
+        "No tolera rachas superiores a 28 km/h sin reforzar la cola"
+      ],
+      "analysis": "Su corte delta triangular corrige automáticamente pequeños desequilibrios laterales y ofrece un punto de anclaje único muy fácil de verificar antes del despegue. Si tu cometa actual da vueltas cada vez que sube, pasar a una vela simétrica de 160 cm resuelve la mayoría de frustraciones desde el primer intento.",
+      "queryES": "Mint's Colorful Life cometa delta arcoiris",
+      "queryUS": "Mint's Colorful Life Delta Rainbow Kite 63 inch"
+    },
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Muy tolerante al viento",
+      "bestFor": "Primeros vuelos en parque o playa con viento algo racheado",
+      "wingspanSpec": "136 × 77 cm (54\")",
+      "windRangeSpec": "6 – 28 km/h",
+      "lineSpec": "Poliéster · 90 m con empuñadura",
+      "priceRange": "16 – 24 €/$",
+      "keySpecs": [
+        "Vela en poliéster ripstop de buena tensión",
+        "Cintas estabilizadoras incluidas de serie",
+        "Empuñadura con hilo trenzado sin memoria"
+      ],
+      "pros": [
+        "Gran recuperación tras ráfagas laterales",
+        "Sencilla de comprobar simetría en menos de un minuto"
+      ],
+      "cons": [
+        "La cola estándar puede resultar corta por encima de 25 km/h"
+      ],
+      "analysis": "Frente a rombos pequeños de bazar, la HONBO Large Delta conserva la rigidez de sus bordes de ataque y no se ladea hacia un solo costado. Añadir un metro extra de cinta en días alegres convierte sus subidas rápidas en un vuelo calmado y vertical.",
+      "queryES": "HONBO cometa delta facil volar",
+      "queryUS": "HONBO Large Delta Kite Easy Flyer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-diagnostico-sintomas-vuelo",
+      "heading": "1. Diagnóstico rápido según cómo se comporta en el aire",
+      "paragraphs": [
+        "No todos los fallos de vuelo significan lo mismo. Observar en qué dirección gira o en qué fase se desploma te evita dar vueltas al campo probando arreglos al azar."
+      ],
+      "table": {
+        "headers": [
+          "Síntoma observado",
+          "Causa más probable",
+          "Corrección inmediata"
+        ],
+        "rows": [
+          [
+            "Gira siempre hacia el mismo lado",
+            "Asimetría en varilla, vela o brida",
+            "Alinear la cruz central y medir ambos lados"
+          ],
+          [
+            "Dar bandazos rápidos y caer de cabeza",
+            "Falta cola o viento excesivo para el modelo",
+            "Añadir cinta larga o mover la brida arriba"
+          ],
+          [
+            "Sube un metro y planea muerta hacia atrás",
+            "Viento demasiado flojo o brida muy baja",
+            "Esperar racha limpia y soltar hilo con suavidad"
+          ],
+          [
+            "Cabecea violento en línea recta",
+            "Turbulencia tras árboles o edificios",
+            "Alejarse al menos 100 m a sotavento"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "simetria-varillas-y-brida",
+      "heading": "2. Asimetría en el armazón y la brida: el fallo número uno",
+      "paragraphs": [
+        "Cuando una cometa insiste en girar en círculos hacia la derecha, el culpable casi siempre es una diferencia de pocos milímetros entre las dos mitades de la vela. En los rombos o deltas plegables ocurre con frecuencia que una varilla lateral no ha entrado del todo en su conector central o que el mástil ha quedado desplazado dentro de la funda.",
+        "Sujeta la cometa por el punto donde se engancha la línea de vuelo y déjala colgar en el aire sin viento. El lado más pesado o con mayor longitud caerá visiblemente más bajo; comprueba la distancia desde la nariz hasta cada punta de ala con una cinta o con la propia cuerda hasta que ambos lados midan exactamente igual."
+      ],
+      "bullets": [
+        "Empuja cada varilla hasta el fondo del casquillo de plástico para que el borde de ataque tenga la misma curvatura.",
+        "Verifica en los modelos de dos ramas que el nudo de la brida no se haya corrido hacia un extremo.",
+        "En cometas delta, asegúrate de que la varilla transversal no haya quedado atrapada debajo de la quilla triangular."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa delta vs diamante: diferencias reales",
+          "href": "/cometa-delta-vs-diamante-diferencias/"
+        },
+        {
+          "label": "Cómo reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "colas-y-ajuste-de-viento",
+      "heading": "3. Falta de cola y exceso de viento frente al punto de tiro",
+      "paragraphs": [
+        "El viento fuerte no impide volar una cometa pequeña, pero desborda su estabilidad direccional. Si notas que despega bien, asciende muy rápido y de repente empieza a dar volteretas frenéticas hasta estrellarse contra el suelo, la vela tiene poca resistencia trasera para equilibrar el empuje del viento.",
+        "La cola actúa como el timón y el freno de una flecha. Añadir cintas de tela ligera, papel crepé en condiciones secas o una cola tubular desmontable suele frenar el vaivén en cuestión de segundos. En cometas que permiten mover el punto de tiro sobre una escalera de nudos o una quilla perforada, adelanta el enganche hacia la nariz unos milímetros cuando sople fuerte para reducir el ángulo de ataque."
+      ],
+      "callout": {
+        "label": "Regla práctica para la longitud de la cola",
+        "text": "Una cometa de diamante tradicional pide entre 5 y 7 veces su altura en forma de cola cuando el viento pasa de 18 km/h. Una delta grande vuela estable sin cola en brisa suave, pero agradece cintas largas en ráfagas."
+      },
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort aplicada a cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "turbulencia-local-y-linea-erronea",
+      "heading": "4. Turbulencias del terreno y error al soltar o tensar el hilo",
+      "paragraphs": [
+        "Un fallo habitual en parques urbanos es intentar despegar cerca de una fila de árboles, muros o edificios. El aire choca contra esos obstáculos y forma remolinos descendentes invisibles durante una distancia equivalente a siete veces su altura. Aunque arriba se muevan las ramas, a ras de suelo la cometa recibe empujones cruzados que la voltean hacia los lados.",
+        "Cambia de zona hacia el centro del claro o a la orilla despejada de la playa. Además, evita dar tirones continuos con el carrete cuando el viento amaina: el tiro rápido acelera la cometa hacia delante y, al detener la mano, el hilo queda flojo y la nariz se desploma en picado. Prefiere soltar un par de metros de línea en cada racha para dejar que gane altura hasta el aire limpio."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejor edad y consejos de seguridad para niños",
+          "href": "/mejor-edad-cometa-ninos-seguridad/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cometa gira hacia un lado si ayer volaba recta?",
+      "answer": "Lo más probable es que durante el montaje de hoy una varilla no entrara hasta el fondo del conector o que la brida quedara anudada fuera de su marca central. Revisa también si alguna varilla fina sufrió una ligera grieta o torcedura en el aterrizaje anterior."
+    },
+    {
+      "question": "¿Añadir más cola arregla una cometa que no quiere despegar?",
+      "answer": "No. Con poco viento, el peso y el arrastre de una cola larga frenan aún más la subida. La cola sirve para domar cometas nerviosas en viento medio o fuerte; con brisa escasa conviene acortarla o quitarla temporalmente."
+    },
+    {
+      "question": "¿Qué hago si mi cometa se clava de cabeza siempre al subir unos metros?",
+      "answer": "Primero comprueba que el nudo de tiro esté delante de la zona más ancha de la vela y no demasiado atrás. Si la posición es correcta, estás ante viento turbulento cerca del suelo o ante una falta de arrastre en la parte inferior."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-delta-vs-diamante-diferencias",
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejor-edad-cometa-ninos-seguridad",
+    "mejores-cometas-adultos-principiantes"
+  ]
+}

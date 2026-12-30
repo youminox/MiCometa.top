@@ -1,0 +1,230 @@
+{
+  "id": "info-114",
+  "slug": "por-que-se-rompe-el-hilo-de-la-cometa-en-el-nudo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Por Qué un Nudo Simple Reduce Hasta un 50% la Resistencia del Hilo",
+  "metaDescription": "Por Qué un Nudo Simple Reduce Hasta un 50% la Resistencia del Hilo. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "nudo debilita hilo cometa",
+  "secondaryKeywords": [
+    "nudo debilita hilo cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "nudo debilita hilo cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre nudo debilita hilo cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Crítico desde F4 (>20 km/h)",
+    "lines": "Dacron, poliéster, Dyneema y Kevlar",
+    "skillLevel": "Todos los niveles (seguridad en línea)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "5 min",
+  "wordCount": 1072,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El hilo de una cometa casi siempre se rompe en el nudo porque las curvas cerradas multiplican la tensión sobre las fibras exteriores y las cizallan bajo carga. Un nudo simple reduce la resistencia real entre un 45 y un 55 %, mientras que una gaza en ocho con funda protectora (sleeving) preserva hasta el 80–90 %.",
+  "products": [
+    {
+      "name": "Emma Kites Dyneema Spectra",
+      "badge": "Alta Tenacidad (Exige Funda)",
+      "bestFor": "Sustituir hilos básicos débiles por líneas finas UHMWPE y montar gazas enfundadas seguras",
+      "wingspanSpec": "Bobinas 30 – 305 m",
+      "windRangeSpec": "Todos los rangos según lb",
+      "lineSpec": "UHMWPE trenzado · 45 – 300 lb",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Resistencia altísima en diámetro mínimo y cero elasticidad",
+        "Compatible con fundas protectoras trenzadas (sleeving)",
+        "Superficie lisa resistente a la humedad y rayos UV"
+      ],
+      "pros": [
+        "Excelente retención cuando se empalma o enfunda correctamente",
+        "Muy difícil de partir por abrasión leve frente al algodón o nylon"
+      ],
+      "cons": [
+        "Sensible a curvas cerradas sin funda (nudos directos pierden hasta el 55 %)",
+        "Un nudo fortuito en mitad de la línea baja su capacidad drásticamente"
+      ],
+      "analysis": "Cuanto más rígida y resistente es una fibra moderna como el Dyneema, más importante resulta evitar radios de curvatura minúsculos. Añadir funda protectora en los extremos convierte cualquier línea de 100 lb en un sistema realmente fiable.",
+      "queryES": "Emma Kites linea Dyneema Spectra cometa",
+      "queryUS": "Emma Kites Braided Dyneema Spectra Kite Line"
+    },
+    {
+      "name": "Emma Kites ABS Reel (8\" / 8.7\")",
+      "badge": "Carrete con Margen de Seguridad",
+      "bestFor": "Vuelos de un hilo con Dacron grueso y guía giratoria que reduce la fricción en rachas fuertes",
+      "wingspanSpec": "20 – 22 cm (~414 g en 8.7\")",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Vacío o con 155 m Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Estructura ABS con rodamientos y bloqueo de freno lateral",
+        "Guía de hilo ancha y suave que protege el mosquetón y el cabo",
+        "Soporta bobinas con amplio margen de libras frente al viento F4–F5"
+      ],
+      "pros": [
+        "Reduce los tirones secos que disparan la carga sobre el nudo",
+        "Incluye con frecuencia Dacron trenzado de 120 lb fácil de anudar"
+      ],
+      "cons": [
+        "El freno debe accionarse progresivo para no generar picos de tensión",
+        "Algo pesado para cometas muy pequeñas de menos de 1 metro"
+      ],
+      "analysis": "Emparejar una línea sobredimensionada de Dacron de 120 lb con un carrete progresivo absorbe las ráfagas antes de que la tensión pico alcance el punto crítico del nudo.",
+      "queryES": "Emma Kites carrete ABS cometa freno rodamientos",
+      "queryUS": "Emma Kites ABS Kite Reel Winder with Lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-eficiencia-nudos-cometas",
+      "heading": "1. Porcentaje de resistencia que conserva cada nudo habitual",
+      "paragraphs": [
+        "La resistencia impresa en la etiqueta de una bobina (por ejemplo, 100 lb o 45 daN) se mide en laboratorio sujetando el hilo sin doblar en mordazas curvas de gran radio. En el momento en que haces un nudo cualquiera, la cuerda ya no soporta esa cifra.",
+        "Al doblarse sobre sí misma en un ángulo agudo bajo tracción, las fibras del arco exterior se estiran mucho más que las del arco interior y rompen primero en cadena. Los valores de la tabla reflejan rangos orientativos de retención medidos en líneas trenzadas de cometa."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de nudo o terminación",
+          "Resistencia conservada",
+          "Pérdida aproximada",
+          "Curvatura / fricción",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Empalme hueco cosido (Brummel)",
+            "90 – 98 %",
+            "2 – 10 %",
+            "Radio muy amplio",
+            "Óptimo en Dyneema y tracción"
+          ],
+          [
+            "Figura en ocho con funda (sleeving)",
+            "80 – 90 %",
+            "10 – 20 %",
+            "Protegida por funda",
+            "Estándar en cometas acrobáticas"
+          ],
+          [
+            "Nudo Palomar (Dacron / poliéster)",
+            "75 – 85 %",
+            "15 – 25 %",
+            "Doble paso suave",
+            "Muy seguro en mosquetones"
+          ],
+          [
+            "As de guía (Bowline)",
+            "65 – 75 %",
+            "25 – 35 %",
+            "Curva moderada",
+            "Útil en gazas temporales"
+          ],
+          [
+            "Nudo simple (Overhand knot)",
+            "45 – 55 %",
+            "45 – 55 %",
+            "Estrangulamiento severo",
+            "Solo como tope sin carga"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Qué significan lb, kp y daN en hilos",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "fisica-del-estrangulamiento-textil",
+      "heading": "2. Tres mecanismos físicos que parten el hilo justo en el nudo",
+      "paragraphs": [
+        "Primero actúa la tensión geométrica: en una curva milimétrica el hilo corta sus propias fibras. Las fibras de alto módulo (Dyneema, Spectra, Kevlar) lo sufren más al no estirarse.",
+        "También influyen el calor por fricción en rachas y los nudos accidentales («wind knots»), que convierten un hilo de 100 lb en apenas 45–50 lb reales."
+      ],
+      "bullets": [
+        "Desata cualquier nudo fortuito antes de volar con viento F4.",
+        "Las fundas (sleeving) amplían el radio de giro en los bucles.",
+        "Trabaja siempre con al menos el doble de carga nominal esperada."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "como-dimensionar-el-hilo-pensando-en-el-nudo",
+      "heading": "3. Cómo calcular tu margen real según el viento Beaufort",
+      "paragraphs": [
+        "Supongamos que una delta grande o una cometa inflable de playa tira unos 25 kg en una racha de fuerza 4 Beaufort. Si montas una línea de 30 kg (66 lb) con un nudo simple o mal hecho junto al mosquetón, la resistencia efectiva de ese punto cae a 15–17 kg y la cometa saldrá volando hacia el horizonte.",
+        "Por esa razón, en cometas recreativas y gigantes conviene dimensionar pensando en la resistencia residual del nudo más los picos dinámicos de racha: si prevés 25 kg de tiro, trabaja con una línea de al menos 60 a 90 kg (130–200 lb) terminada con nudo Palomar o cabeza de alondra sobre gaza enfundada."
+      ],
+      "callout": {
+        "label": "Cuidado con los mosquetones pequeños",
+        "text": "Un mosquetón de alambre fino de 1,5 mm actúa igual que un nudo cerrado: obliga a la cuerda a doblarse en ángulo mínimo. Opta siempre por mosquetones redondeados de buena sección o conecta mediante cabeza de alondra."
+      },
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort aplicada a cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Tabla maestra de grosor de línea",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    },
+    {
+      "id": "como-prevenir-roturas-en-5-segundos",
+      "heading": "4. Revisión rápida en 5 segundos antes de cada despegue",
+      "paragraphs": [
+        "Antes de soltar más de diez metros de hilo en un día ventoso, desliza los dedos a lo largo de los dos últimos metros junto al mosquetón y revisa visualmente la unión con la brida. Es la zona donde se acumulan casi todas las microabrasiones de arena, salitre y roces contra el carrete.",
+        "Si ves pelusa deshilachada, el núcleo interno asomando o un nudo endurecido que ya no cede, corta ese último metro y vuelve a confeccionar una gaza limpia. Perder un metro de cuerda cuesta cero y salva cometas enteras."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Carretes ABS con freno Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las líneas Dyneema sufren tanto con los nudos normales?",
+      "answer": "Porque las fibras de polietileno de ultra alto peso molecular tienen una superficie extremadamente lisa y casi cero elasticidad. Eso provoca dos efectos negativos: el nudo resbala si lleva pocas vueltas y las fibras externas soportan toda la carga sin estirarse, partiéndose a menor tensión."
+    },
+    {
+      "question": "¿El nudo cabeza de alondra debilita también la línea?",
+      "answer": "Sí, pero mucho menos si se monta correctamente sobre una gaza con funda protectora (sleeving). La doble pasada y el mayor radio de curvatura que aporta la funda mantienen normalmente entre el 80 y el 90 % de la resistencia original."
+    },
+    {
+      "question": "¿Conviene cortar un nudo accidental si no logro desatarlo?",
+      "answer": "En líneas de un solo hilo baratas y si el nudo está cerca de un extremo, sí: corta ese trozo y vuelve a terminar la punta con una gaza segura. En líneas largas de tracción o acrobacia intenta siempre aflojarlo rodando el nudo entre los dedos o con una aguja sin punta para no perder longitud ni romper fibras."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

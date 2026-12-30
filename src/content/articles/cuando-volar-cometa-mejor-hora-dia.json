@@ -1,0 +1,230 @@
+{
+  "id": "info-22",
+  "slug": "cuando-volar-cometa-mejor-hora-dia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Cuál es la Mejor Hora del Día para Volar Cometas (Térmicas y Calma)",
+  "metaDescription": "Cuál es la Mejor Hora del Día para Volar Cometas (Térmicas y Calma). Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "mejor hora del dia volar cometa",
+  "secondaryKeywords": [
+    "mejor hora del dia volar cometa guia",
+    "consejos cometas infantiles y familiares",
+    "mejor hora del dia volar cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre mejor hora del dia volar cometa.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 24 km/h (2 – 4 Bft ideal)",
+    "lines": "Poliéster / Dacron 30 – 50 lb",
+    "skillLevel": "Familiar / Todas las edades"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min",
+  "wordCount": 1140,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor hora del día para volar cometas suele ser media tarde, unas dos o tres horas antes del atardecer, cuando la brisa térmica marina o de valle se mantiene constante sin rachas turbulentas. Evita el mediodía en días muy calurosos, porque las corrientes ascendentes provocan cambios bruscos, y el amanecer en zonas en calma.",
+  "products": [
+    {
+      "name": "Mint's Colorful Life Delta Rainbow",
+      "badge": "Campeona de Brisa Suave",
+      "bestFor": "Sesiones de atardecer en parque interior cuando el viento ronda los 8 a 14 km/h y quieres cero frustración",
+      "wingspanSpec": "160 × 76 cm (63\")",
+      "windRangeSpec": "6 – 24 km/h",
+      "lineSpec": "Poliéster trenzado · 90 m (~50 lb)",
+      "priceRange": "15 – 22 €/$",
+      "keySpecs": [
+        "Gran superficie de sustentación para aprovechar las brisas suaves de última hora",
+        "Colores arcoíris muy visibles incluso con luz cálida de atardecer",
+        "Empuñadura con 90 m de línea para buscar aire limpio más arriba"
+      ],
+      "pros": [
+        "Mantiene vuelo estable en momentos en que otras cometas pequeñas caen",
+        "Ideal para niños que aprenden sin tirones fuertes"
+      ],
+      "cons": [
+        "Si la térmica de mediodía sube de 25 km/h puede alabear las puntas",
+        "Requiere algo de cuidado con sus varillas al guardar"
+      ],
+      "analysis": "Cuando vuelas al final de la tarde, las últimas corrientes suelen bajar de velocidad pero ganan suavidad. Esta delta de 160 cm aprovecha cada metro de altura extra para clavarse firme justo cuando el parque se queda despejado.",
+      "queryES": "Mint's Colorful Life cometa delta arcoiris",
+      "queryUS": "Mint's Colorful Life Delta Rainbow Kite"
+    },
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Polivalente en Costa",
+      "bestFor": "Playas abiertas durante el tramo de 15:00 a 19:00 horas cuando la brisa marina térmica sopla con más alegría",
+      "wingspanSpec": "136 × 77 cm (54\")",
+      "windRangeSpec": "6 – 28 km/h",
+      "lineSpec": "Poliéster · 90 m con empuñadura",
+      "priceRange": "16 – 24 €/$",
+      "keySpecs": [
+        "Soporta mejor las subidas de viento costeras de media tarde",
+        "Cintas estabilizadoras largas que dibujan la dirección exacta de la brisa",
+        "Montaje rápido para aprovechar ventanas cortas de buen aire"
+      ],
+      "pros": [
+        "Equilibrio excelente entre ligereza de despegue y aguante en F3–F4",
+        "Muy entretenida para familias entre primavera y otoño"
+      ],
+      "cons": [
+        "En calma casi total (menos de 7 km/h) le cuesta más que una delta XL",
+        "Un carrete con freno mejora el confort si entra brisa de 25 km/h"
+      ],
+      "analysis": "Si sueles bajar a la playa a partir de las cuatro de la tarde, la HONBO soporta con soltura ese repunte térmico marino sin resultar pesada ni agresiva para los niños.",
+      "queryES": "HONBO cometa delta grande ninos",
+      "queryUS": "HONBO Large Delta Kite for Kids Adults"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-cambia-el-viento-a-lo-largo-del-dia",
+      "heading": "1. Cómo evoluciona el viento desde el amanecer hasta la puesta de sol",
+      "paragraphs": [
+        "Mucha gente sale a volar a primera hora esperando frescor y descubre que la cometa no se sostiene, o acude a las dos de la tarde y pelea con rachas impredecibles que la tiran en picado. La razón es puramente física: el sol calienta la tierra más rápido que el agua y genera corrientes térmicas verticales que alteran tanto la fuerza como la dirección del aire.",
+        "La tabla resume el comportamiento típico en una jornada despejada de primavera o verano para que elijas la ventana con aire más laminar."
+      ],
+      "table": {
+        "headers": [
+          "Franja horaria",
+          "Comportamiento típico",
+          "Calidad del aire",
+          "Mejor lugar",
+          "Cometa ideal"
+        ],
+        "rows": [
+          [
+            "07:00 – 10:00",
+            "Calma o terral muy flojo",
+            "Suave pero escaso",
+            "Cima abierta o costa expuesta",
+            "Delta ligera viento suave"
+          ],
+          [
+            "10:00 – 13:00",
+            "Arranca la brisa térmica",
+            "En aumento y bastante limpio",
+            "Playa ancha y pradera",
+            "Delta mediana o infantil"
+          ],
+          [
+            "13:00 – 16:00",
+            "Térmicas verticales fuertes",
+            "Racheado y variable en interior",
+            "Solo playa abierta con espacio",
+            "Parafoil o caja estable"
+          ],
+          [
+            "16:00 – 19:30",
+            "Brisa térmica asentada",
+            "Excelente (laminar y constante)",
+            "Playa, parque o campo",
+            "Cualquier modelo familiar"
+          ],
+          [
+            "19:30 – Ocaso",
+            "Bajada gradual de intensidad",
+            "Muy suave antes de caer",
+            "Playa despejada",
+            "Delta XL o ultraligera"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        },
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "brisa-marina-en-playa-vs-parques-interior",
+      "heading": "2. Playa frente a parque de interior: dos calendarios distintos",
+      "paragraphs": [
+        "En la costa, el aire fresco que llega del mar empieza a entrar cuando la arena se calienta y alcanza su punto más regular entre media tarde y el atardecer. A cambio, suele coincidir con menos bañistas en la orilla, lo que aumenta la seguridad alrededor de tu línea.",
+        "En los parques de interior la historia cambia: los edificios y arboledas crean turbulencias cuando el sol aprieta en vertical. Por eso conviene elegir días ligeramente nublados de otoño o primavera, o acudir entre las 17:00 y las 19:00 cuando el suelo deja de hervir y el flujo horizontal se vuelve mucho más estable."
+      ],
+      "bullets": [
+        "Si hay banderas ondeando a rachas violentas y parándose en seco cada minuto, son térmicas turbulentas de mediodía.",
+        "Un día con brisa de 12–18 km/h en la previsión meteorológica pero con cielo despejado suele dar menos viento real abajo antes de las 11:00.",
+        "En invierno los días ventosos de frente frío soplan a cualquier hora, incluso a mediodía, porque no dependen del sol."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    },
+    {
+      "id": "como-leer-prevision-y-senales-antes-de-salir",
+      "heading": "3. Cómo leer una app meteorológica para no fallar el día",
+      "paragraphs": [
+        "No mires solo la cifra de velocidad media: el dato que decide si tu tarde será relajada o desesperante es la diferencia entre viento sostenido y rachas máximas. Una previsión de 14 km/h con rachas de 19 km/h promete un vuelo delicioso; una de 12 km/h con rachas de 32 km/h anticipa sacudidas y caídas constantes.",
+        "En la zona de vuelo también conviene prestar atención al sol: volar mirando siempre de frente al disco solar a última hora deslumbra y dificulta vigilar el ángulo de la cometa. Sitúate de modo que la brisa y la luz te permitan verla de perfil con gafas de sol o gorra."
+      ],
+      "callout": {
+        "label": "Señal de tormenta eléctrica",
+        "text": "Si durante una tarde cálida aparecen nubes oscuras de desarrollo vertical y el viento gira de golpe hacia la tormenta, recoge inmediatamente. El hilo mojado o húmedo puede atraer descargas."
+      },
+      "inlineLinks": [
+        {
+          "label": "A qué edad pueden volar cometas los niños con seguridad",
+          "href": "/mejor-edad-cometa-ninos-seguridad/"
+        },
+        {
+          "label": "Mejores cometas para adultos y principiantes",
+          "href": "/mejores-cometas-adultos-principiantes/"
+        }
+      ]
+    },
+    {
+      "id": "hora-dorada-y-visibilidad-en-el-atardecer",
+      "heading": "4. Aprovechar la hora dorada sin perder visibilidad",
+      "paragraphs": [
+        "El tramo de los últimos noventa minutos antes de la puesta de sol combina luz suave, menor temperatura para los niños y brisas muy agradecidas. Recoge antes de que anochezca por completo para no tropezar con cuerdas invisibles en el suelo ni dejar el hilo difícil de localizar para peatones o bicicletas.",
+        "Si te gusta volar con menos viento al anochecer, elegir velas de colores vibrantes —blanco, rojo, naranja o arcoíris— multiplica el contraste frente al cielo azul oscuro frente a tonos azules o grises que se camuflan rápido."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa delta vs diamante: cuál aprovecha mejor la brisa",
+          "href": "/cometa-delta-vs-diamante-diferencias/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en la playa casi siempre hay mejor viento por la tarde que a las ocho de la mañana?",
+      "answer": "Porque la arena se calienta gradualmente bajo el sol, el aire caliente asciende y el aire más fresco del mar entra para ocupar su lugar (brisa térmica marina). Ese motor térmico suele estar en su punto más uniforme entre media tarde y el atardecer."
+    },
+    {
+      "question": "¿Se puede volar una cometa en días nublados o en invierno?",
+      "answer": "Sí, y de hecho muchas veces el aire de los días nublados es más estable porque no se forman térmicas locales violentas. En invierno solo hay que abrigarse bien, usar guantes si se maneja línea tensa y vigilar que la humedad no entumezca los dedos."
+    },
+    {
+      "question": "¿Qué velocidad de viento es ideal para una salida familiar relajada?",
+      "answer": "El rango óptimo para cometas infantiles y deltas recreativas se sitúa entre 10 y 22 km/h (fuerza 2 a 3–4 Beaufort). Por debajo de 8 km/h cuesta despegarlas y por encima de 28 km/h las rachas generan demasiada fuerza para niños pequeños."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-delta-vs-diamante-diferencias",
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejor-edad-cometa-ninos-seguridad",
+    "mejores-cometas-adultos-principiantes"
+  ]
+}

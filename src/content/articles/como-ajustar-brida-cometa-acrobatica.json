@@ -1,0 +1,215 @@
+{
+  "id": "info-37",
+  "slug": "como-ajustar-brida-cometa-acrobatica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Ajustar la Brida de 3 Puntos Según la Intensidad del Viento",
+  "metaDescription": "Cómo Ajustar la Brida de 3 Puntos Según la Intensidad del Viento. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "ajustar brida cometa acrobatica",
+  "secondaryKeywords": [
+    "ajustar brida cometa acrobatica guia",
+    "consejos cometas acrobáticas",
+    "ajustar brida cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre ajustar brida cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Brida 3 puntos (superior / central / inferior)",
+    "windRange": "Ajuste fino 6 – 40 km/h",
+    "lines": "Dyneema o poliéster 55 – 150 lb",
+    "skillLevel": "Principiante avanzado / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "5 min",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una cometa acrobática de brida de tres puntos, mueve el nudo de enganche hacia el borde de ataque (arriba) con viento flojo para aplanar el ángulo y facilitar el despegue, y hacia la quilla central (abajo) con viento fuerte para aumentar la estabilidad, frenar la velocidad excesiva y evitar sacudidas o roturas de varillas.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Acrobática con Brida Ajustable",
+      "bestFor": "Practicar ajustes de brida en una delta rígida de dos hilos muy duradera y fácil de reparar",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m (85 ft)",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Estructura híbrida carbono/fibra de vidrio",
+        "Brida de tres puntos claramente accesible",
+        "Incluye líneas codificadas, correas y funda"
+      ],
+      "pros": [
+        "Permite percibir al instante cada centímetro de cambio en la brida",
+        "Gran tolerancia ante impactos mientras experimentas el reglaje"
+      ],
+      "cons": [
+        "Las líneas de poliéster incluidas ceden un poco más que el Dyneema en rachas"
+      ],
+      "analysis": "La Jazz 2.0 ofrece una escuela perfecta para entender cómo influye el ángulo de ataque en el empuje y la precisión de giro sin miedo a estropear una cometa de competición cara.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Alternativa Foil sin Varillas",
+      "bestFor": "Volar sin preocuparse por roturas de varilla cuando hay rachas variables de playa",
+      "wingspanSpec": "135–140 cm (53\") · Bolsa 28 × 13 × 8 cm",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Brida multirramal cosida de fábrica para estabilidad máxima",
+        "Sin armazón rígido que pueda fracturarse",
+        "Plegado de mochila en segundos"
+      ],
+      "pros": [
+        "Casi nula necesidad de reglaje manual en el campo",
+        "Ideal como cometa rápida de bolsillo junto a una delta"
+      ],
+      "cons": [
+        "No permite experimentar el ajuste fino de 3 puntos como un chasis rígido"
+      ],
+      "analysis": "A diferencia de la Jazz 2.0, la Synapse 140 viene calibrada de fábrica con una cascada de bridas fijas. Es la compañera ideal si prefieres sacar la cometa y volar directamente en días muy racheados.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-brida-tres-puntos",
+      "heading": "1. Cómo trabaja cada pata de una brida de tres puntos",
+      "paragraphs": [
+        "Las cometas acrobáticas de varillas suelen unir el cuerpo con el punto de enganche de la línea (tow point) mediante tres patas simétricas en cada ala: superior (conectada al borde de ataque alto, cerca de la nariz), inferior exterior (en el borde de ataque bajo, hacia la punta del ala) e interior o central (conectada a la cruz central de la espina). Las tres confluyen en el punto donde atas el nudo cabeza de alondra de tu línea.",
+        "La posición exacta de ese nudo controla el ángulo con el que el aire golpea la vela —llamado ángulo de ataque— y la forma en la que la cometa reparte la carga entre el morro y la cola. Antes de tocar ningún reglaje, marca con rotulador permanente el punto original de fábrica en ambos lados para poder volver atrás en un segundo si algo empeora."
+      ],
+      "table": {
+        "headers": [
+          "Condición de viento",
+          "Dirección del ajuste",
+          "Cambio aproximado",
+          "Efecto en vuelo"
+        ],
+        "rows": [
+          [
+            "Viento flojo (6 – 12 km/h)",
+            "Subir hacia nariz (arriba)",
+            "+5 a +10 mm",
+            "Menor ángulo, menos arrastre, planea mejor"
+          ],
+          [
+            "Viento ideal (13 – 22 km/h)",
+            "Posición neutra de fábrica",
+            "0 mm (marca base)",
+            "Equilibrio entre giro vivo y tracción"
+          ],
+          [
+            "Viento fuerte (23 – 35 km/h)",
+            "Bajar hacia cruz (abajo)",
+            "−5 a −10 mm",
+            "Menos velocidad punta, más presión y estabilidad"
+          ],
+          [
+            "Giro lento / impreciso",
+            "Cerrar ligeramente hacia interior",
+            "−5 mm hacia centro",
+            "Más tracción en eje y respuesta más rápida"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Ventana de viento explicada: potencia, borde y cenit",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "ajuste-viento-flojo-y-fuerte",
+      "heading": "2. Viento flojo frente a viento fuerte: cuánto mover el nudo",
+      "paragraphs": [
+        "En una brisa suave resulta tentador empujar el nudo muy arriba, pero conviene avanzar en saltos minúsculos de 5 milímetros (o una sola posición en la escala de nudos premarcados si tu modelo la trae). Al inclinar ligeramente el morro hacia el viento la cometa desliza con menor resistencia y mantiene la velocidad incluso en los extremos de la ventana. Si te pasas, entrará en pérdida y girará de costado al menor descuido.",
+        "Cuando el viento supera los 22–25 km/h y la cometa empieza a vibrar fuerte o a dispararse fuera de control, desplaza el punto de enganche hacia abajo (alejándolo de la nariz). Un ángulo algo más abierto aumenta el frenado aerodinámico controlado, aploma las rectas y reduce el riesgo de partir la varilla transversal en un picado rápido. Para desplazamientos hacia dentro o fuera (ajustando la pata interior), recuerda que acercarla a la espina central agiliza el giro y alejarla suaviza la curva."
+      ],
+      "bullets": [
+        "Regla de oro de simetría: comprueba siempre ambos lados estirando las dos mitades de la brida a la vez sobre el suelo.",
+        "Un desajuste de apenas 8 mm entre izquierda y derecha hace que la cometa tire continuamente hacia un lado y gire en espiral.",
+        "Antes de culpar a la brida, verifica que las dos líneas de vuelo tengan exactamente la misma longitud."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "sintomas-tipicos-de-mal-reglaje",
+      "heading": "3. Diagnóstico rápido de mal reglaje",
+      "paragraphs": [
+        "Si la cometa no sube recta y cae de espalda, la brida está demasiado baja. Si acelera en el centro pero pierde sustentación al borde de la ventana o se cuelga de un ala, está demasiado alta.",
+        "Si las rectas van limpias pero gira perezosa, abre el punto lateral hacia el exterior; si sobrevira sola hacia un bucle, acércalo hacia la espina central."
+      ],
+      "callout": {
+        "label": "Revisa primero las líneas",
+        "text": "La mayoría de giros indeseados vienen de líneas desiguales, no de la brida. Ata ambos extremos a una estaca y compáralas bajo tensión antes de mover un nudo."
+      }
+    },
+    {
+      "id": "mantenimiento-nudos-y-modelos",
+      "heading": "4. Cuidar la brida entre sesiones",
+      "paragraphs": [
+        "Los nudos corredizos pueden deslizar milímetros tras vuelos con arena húmeda o rachas fuertes. Revisa tus marcas de tinta cada temporada y cambia cualquier cordino deshilachado.",
+        "Cuando domines estos ajustes en una iniciación como la Prism Jazz 2.0, regular modelos superiores te resultará automático."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis técnico completo de la Prism Jazz 2.0",
+          "href": "/prism-jazz-2-0-cometa-acrobatica-analisis/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        },
+        {
+          "label": "Mejores cometas de cuatro líneas (quad)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene ajustar la brida siendo principiante?",
+      "answer": "No al principio. Vuela en la marca neutra de fábrica hasta dominar la ventana de viento; modifica solo si notas falta de sustentación o nervio excesivo."
+    },
+    {
+      "question": "¿Cómo compruebo que ambos lados son simétricos?",
+      "answer": "Pliega la cometa plana, junta ambas puntas de ala y compara lado a lado las tres patas y los dos puntos de enganche."
+    },
+    {
+      "question": "¿Las foils de 2 líneas llevan este ajuste?",
+      "answer": "No. Modelos como la Prism Synapse 140 traen bridas cosidas de fábrica; mover nudos desestabiliza el perfil inflado."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": "info-88",
+  "slug": "por-que-se-desinfla-una-cometa-pulpo-en-el-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Por Qué Se Desinfla una Cometa Pulpo o Trilobite y Cómo Estabilizarla",
+  "metaDescription": "Por Qué Se Desinfla una Cometa Pulpo o Trilobite y Cómo Estabilizarla. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "cometa pulpo se desinfla cae",
+  "secondaryKeywords": [
+    "cometa pulpo se desinfla cae guia",
+    "consejos cometas gigantes y parafoil",
+    "cometa pulpo se desinfla cae paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre cometa pulpo se desinfla cae.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "12 – 35 km/h (3 – 5 Bft ideal)",
+    "lines": "Dacron 60 – 250 lb según tamaño",
+    "skillLevel": "Familiar a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "5 min",
+  "wordCount": 989,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cometa pulpo o trilobite se desinfla en pleno vuelo casi siempre por una de cuatro causas: viento insuficiente para mantener presión en las cámaras, turbulencias o rachas descendentes cerca de árboles o dunas, arena húmeda atrapada dentro de las celdas o una brida descompensada que cierra las bocas frontales respecto al flujo de aire.",
+  "products": [
+    {
+      "name": "Hengda Soft Octopus 4m",
+      "badge": "Pulpo Recreativo Estándar",
+      "bestFor": "Familias que quieren un pulpo blando llamativo y fácil de volar en playas con brisa marina constante de 14 a 30 km/h",
+      "wingspanSpec": "71 × 400 cm (28\" × 157\")",
+      "windRangeSpec": "12 – 35 km/h",
+      "lineSpec": "Hilo incluido; aconsejable Dacron 60 – 90 lb",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Diseño sin varillas en nylon ripstop ligero con largos tentáculos",
+        "Necesita brisa constante desde 12–14 km/h para llenar bien cabeza y colas",
+        "Muy compacta para llevar en bolsa de playa sin miedo a roturas"
+      ],
+      "pros": [
+        "Económica y muy vistosa cuando sopla aire laminar costero",
+        "Se relanza fácil tras una caída si sacudes primero la arena"
+      ],
+      "cons": [
+        "En parques con poco viento o turbulencia tiende a plegarse rápido",
+        "Las bridas económicas conviene revisarlas si una boca queda cerrada"
+      ],
+      "analysis": "La mayoría de quejas sobre el pulpo Hengda de 4 m proceden de volarlo en parques interiores con solo 8 km/h. Cuando recibe brisa limpia de playa entre 15 y 30 km/h se infla redonda y permanece firme arriba durante horas.",
+      "queryES": "Hengda cometa pulpo gigante 4 metros sin varillas",
+      "queryUS": "Hengda Soft Octopus Kite 4m Frameless"
+    },
+    {
+      "name": "Prism Bora 7",
+      "badge": "Parafoil de Estabilidad Superior",
+      "bestFor": "Quienes buscan una cometa blanda sin varillas que se mantenga inflada y estable incluso con brisas algo más ligeras",
+      "wingspanSpec": "104 × 56 cm + cola de 4,5 m",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "91 m de poliéster 50 lb en carrete",
+      "priceRange": "36 – 48 €/$",
+      "keySpecs": [
+        "Perfil aerodinámico parafoil de alta eficiencia sin varillas",
+        "Bridas perfectamente equilibradas de fábrica con costuras limpias",
+        "Válvula trasera de estabilización y cola desmontable fluida"
+      ],
+      "pros": [
+        "Mucho más estable en viento racheado que un pulpo decorativo barato",
+        "Despega desde apenas 10 km/h con una presencia limpia"
+      ],
+      "cons": [
+        "Estética clásica de ala con cola en lugar de figura 3D de pulpo",
+        "Precio más alto que una cometa blanda genérica de 4 metros"
+      ],
+      "analysis": "Si estás harto de recoger una cometa pulpo cada cinco minutos en zonas de viento irregular, dar el salto a una parafoil de calidad como la Prism Bora 7 demuestra lo que logra un diseño de celdas y bridas bien trimado.",
+      "queryES": "Prism Bora 7 cometa parafoil sin varillas",
+      "queryUS": "Prism Bora 7 frameless parafoil kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-de-causas-y-soluciones",
+      "heading": "1. Tabla de diagnóstico: por qué se desinfla y cómo corregirlo en el acto",
+      "paragraphs": [
+        "Las cometas blandas de tipo pulpo, calamar o trilobite no llevan varillas que mantengan la forma por rigidez mecánica: su esqueleto es la presión interna del aire (ram-air). Si la velocidad del viento que entra por las bocas cae durante dos segundos o el ángulo de ataque se cierra, la tela colapsa como una bolsa vacía.",
+        "Identifica el síntoma exacto que observas en el cielo con esta tabla para saber si el fallo está en el viento, la línea o el montaje de las bridas."
+      ],
+      "table": {
+        "headers": [
+          "Síntoma en el aire",
+          "Causa más probable",
+          "Cómo comprobarlo rápido",
+          "Solución inmediata",
+          "Nivel de dificultad"
+        ],
+        "rows": [
+          [
+            "Cabeza arrugada y cae lento",
+            "Viento demasiado flojo (<12 km/h)",
+            "Sueltas hilo y baja en picado",
+            "Soltar menos metros o esperar racha",
+            "Fácil"
+          ],
+          [
+            "Se pliega por una punta lateral",
+            "Brida enredada o desigual",
+            "Comparar nudos izquierdo y derecho",
+            "Desliar tentáculos y rehacer simetría",
+            "Fácil"
+          ],
+          [
+            "Culebrea y cae girando",
+            "Turbulencia o cola enredada",
+            "Revisar nudos en puntas de cola",
+            "Alejarse de árboles/dunas y desatar",
+            "Media"
+          ],
+          [
+            "Se queda pesada y no sube",
+            "Arena o agua dentro de celdas",
+            "Levantar cabeza boca abajo en suelo",
+            "Abrir cierre trasero y vaciar todo",
+            "Fácil"
+          ],
+          [
+            "Asciende bien pero se cierra arriba",
+            "Ángulo demasiado plano / sobrevuelo",
+            "Pasa por encima de tu cabeza",
+            "Acortar hilo o usar cola de arrastre",
+            "Media"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica de cometas: sustentación, arrastre y ángulo",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Cometas pulpo gigantes sin varillas comparadas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "viento-limpio-y-altitud-de-vuelo",
+      "heading": "2. Cómo salir del rotor del suelo y encontrar aire más firme",
+      "paragraphs": [
+        "Los primeros diez metros sobre la playa suelen estar alterados por dunas, sombrillas o edificios. Un pulpo volado con solo 15 m de hilo queda atrapado en ese rotor.",
+        "Pide ayuda para soltarlo abierto a 25 m de distancia durante una racha limpia: por encima de 20–30 m de altura el flujo suele ser mucho más constante."
+      ],
+      "bullets": [
+        "Aléjate a sotavento al menos siete veces la altura de árboles o edificios.",
+        "Los pulpos recreativos piden 14–18 km/h constantes para inflar bien las colas.",
+        "Si hay solo 8 km/h, cambia a una delta ligera de viento suave."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    },
+    {
+      "id": "revision-de-bridas-y-limpieza-de-celdas",
+      "heading": "3. Inspección de bridas, tentáculos enredados y arena atrapada",
+      "paragraphs": [
+        "Un solo tentáculo liado en la brida izquierda basta para cerrar las bocas frontales. Extiende el pulpo en el suelo con las colas a favor del viento y repasa cada hilo desde la anilla central.",
+        "Si cae en arena húmeda, no tires del hilo para arrancarlo: abre el velcro trasero de drenaje y sacude todo el peso muerto antes de relanzar."
+      ],
+      "callout": {
+        "label": "Cuidado con el peso de la cuerda",
+        "text": "Una cuerda excesivamente gruesa (250 lb en un pulpo de 4 m) comba la línea, baja la nariz y desinfla la cabeza."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo anclar cometas gigantes con estaca en arena",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        },
+        {
+          "label": "Mejores cometas parafoil sin varillas",
+          "href": "/mejores-cometas-parafoil-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "ajuste-de-punto-de-remolque-en-trilobites",
+      "heading": "4. Qué hacer si un trilobite grande se cierra en el cenit",
+      "paragraphs": [
+        "En una racha fuerte un trilobite grande puede sobrevolar la vertical (overfly), recibir aire desde arriba y caer plano de golpe.",
+        "Añadir una cola de tubo ligera o una manga pequeña atrasa el ángulo y mantiene las bocas abiertas frente al viento."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué es una cometa piloto (lifter) y cómo eleva adornos",
+          "href": "/que-es-una-cometa-piloto-lifter/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cometa pulpo se infla bien en el suelo pero cae al llegar arriba?",
+      "answer": "Suele ocurrir por un desequilibrio mínimo en la brida, un tentáculo anudado que desestabiliza un lateral o un exceso de ángulo en el punto de enganche que hace que sobrevuele tu cabeza en el cenit y pierda viento frontal."
+    },
+    {
+      "question": "¿Cuánto viento hace falta como mínimo para volar un pulpo de 4 metros?",
+      "answer": "En la mayoría de modelos recreativos sin varillas necesitas al menos 12 a 15 km/h constantes (fuerza 3 Beaufort). Por debajo de esa velocidad las colas largas pesan demasiado y cierran las entradas de aire de la cabeza."
+    },
+    {
+      "question": "¿Es normal que se meta arena dentro de los tentáculos tras una caída?",
+      "answer": "Sí, si cae de frente en la playa. Antes de relanzarla, sacude la cabeza boca abajo y abre las válvulas o velcros de drenaje en las puntas de las colas; volar con arena atrapada arruina la simetría y puede rasgar las costuras."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

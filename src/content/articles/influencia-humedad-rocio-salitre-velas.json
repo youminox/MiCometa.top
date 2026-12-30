@@ -1,0 +1,223 @@
+{
+  "id": "info-87",
+  "slug": "influencia-humedad-rocio-salitre-velas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Cómo Afectan la Humedad, el Salitre y los Rayos UV a la Tela Ripstop",
+  "metaDescription": "Cómo Afectan la Humedad, el Salitre y los Rayos UV a la Tela Ripstop. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "humedad rocío salitre vela cometa",
+  "secondaryKeywords": [
+    "humedad rocío salitre vela cometa guia",
+    "consejos cometas gigantes y parafoil",
+    "humedad rocío salitre vela cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre humedad rocío salitre vela cometa.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Todos los rangos (énfasis costa/rocío)",
+    "lines": "Nylon ripstop, poliéster e Icarex",
+    "skillLevel": "Todos los niveles (conservación)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "5 min",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La humedad y el rocío añaden peso temporal y deforman el nylon ripstop, el salitre atrae agua y corroe herrajes metálicos y costuras, y la radiación UV degrada el recubrimiento hasta dejar la vela quebradiza. Secar la cometa a la sombra, enjuagarla con agua dulce tras la playa y evitar sol innecesario duplica su vida útil.",
+  "products": [
+    {
+      "name": "Hengda Soft Octopus 4m",
+      "badge": "Fácil Lavado Post-Playa",
+      "bestFor": "Familias costeras que quieren una cometa llamativa sin varillas ni herrajes complejos que oxide el salitre",
+      "wingspanSpec": "71 × 400 cm",
+      "windRangeSpec": "12 – 35 km/h",
+      "lineSpec": "60 – 90 lb Dacron recomendado",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Vela blanda en nylon/poliéster sin tubos metálicos ni conectores",
+        "Secado rápido colgada a la sombra en terraza o tendedero",
+        "Precio económico para sesiones frecuentes de arena y salitre"
+      ],
+      "pros": [
+        "No sufre corrosión ni astillado por falta de varillas",
+        "Plegado compacto una vez completamente seca"
+      ],
+      "cons": [
+        "Los tintes intensos pierden brillo si se dejan horas al sol directo",
+        "Las colas absorben rocío y pesan más en mañanas húmedas"
+      ],
+      "analysis": "Para playas con mucho spray salino es una opción muy agradecida: al volver basta sacudir la arena, enjuagar suavemente con agua dulce fría y dejarla secar extendida lejos del sol directo.",
+      "queryES": "Hengda cometa pulpo gigante 4 metros sin varillas",
+      "queryUS": "Hengda Soft Octopus Kite 4m Frameless"
+    },
+    {
+      "name": "Prism Bora 7",
+      "badge": "Ripstop Poliéster Resistente UV",
+      "bestFor": "Vuelos costeros habituales con brisa firme donde se valora estabilidad dimensional y secado rápido",
+      "wingspanSpec": "81 × 125 cm (32\" × 49\") + cola larga",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster 80 lb · 91 m en aro",
+      "priceRange": "32 – 45 €/$",
+      "keySpecs": [
+        "Vela en poliéster ripstop de buena resistencia solar frente al nylon",
+        "Menor absorción de humedad ambiental y estiramiento en vuelo",
+        "Calidad de costuras preparada para rachas salinas continuas"
+      ],
+      "pros": [
+        "Mantiene su geometría aerodinámica aunque aumente el rocío",
+        "Bolsa resistente fácil de ventilar después de la playa"
+      ],
+      "cons": [
+        "Conviene aclarar el mosquetón metálico con agua dulce tras el mar",
+        "Más cara que una parafoil genérica de bazar"
+      ],
+      "analysis": "La elección de poliéster en la Bora 7 la hace especialmente tolerante a tardes largas de costa y cambios bruscos entre sol seco y bruma marina.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-agentes-degradacion-ripstop",
+      "heading": "1. Cómo reacciona cada tejido ante humedad, salitre y sol",
+      "paragraphs": [
+        "No todas las telas llamadas «ripstop» envejecen igual. El nylon ofrece excelente tenacidad frente al desgarro y ligereza, pero resulta higroscópico: absorbe vapor de agua del rocío o la niebla, se estira ligeramente y pierde parte de su tensión de perfil. El poliéster ripstop (incluido el laminado ligero Icarex) apenas chupa agua y soporta bastante mejor la radiación ultravioleta.",
+        "La siguiente comparativa resume qué daño produce cada factor ambiental en una cometa recreativa o gigante tras varias temporadas de uso costero."
+      ],
+      "table": {
+        "headers": [
+          "Agente ambiental",
+          "Efecto en nylon ripstop",
+          "Efecto en poliéster ripstop",
+          "Piezas extra en riesgo",
+          "Solución práctica"
+        ],
+        "rows": [
+          [
+            "Humedad / rocío",
+            "Absorbe agua, pesa más y cede",
+            "Repelencia alta, casi no cede",
+            "Moho y mal olor si se guarda mojada",
+            "Secar siempre al aire a la sombra"
+          ],
+          [
+            "Salitre marino",
+            "Cristales abrasivos retienen agua",
+            "Cristales en superficie y costuras",
+            "Oxida anillas, quitavueltas y rodamientos",
+            "Enjuague rápido con agua dulce fría"
+          ],
+          [
+            "Rayos UV (sol)",
+            "Degradación rápida y pérdida de color",
+            "Resistencia UV notablemente superior",
+            "Fragiliza bridas y cinta protectora",
+            "Guardar en funda si no está volando"
+          ],
+          [
+            "Viento seco + arena",
+            "Lija el recubrimiento PU/silicona",
+            "Lija bordes de ataque y puntas",
+            "Desgasta ojal de carrete y funda",
+            "Sacudir antes de plegar y no arrastrar"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica de cometas y sustentación",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Cometas pulpo gigantes sin varillas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "por-que-el-rocio-tumba-cometas-ligeras",
+      "heading": "2. Por qué el rocío y la bruma impiden volar cometas de viento suave",
+      "paragraphs": [
+        "En una mañana fría de otoño sobre césped húmedo o al atardecer junto al mar, una vela fina recubierta de microgotas puede ganar entre un 15 % y un 30 % de peso en pocos minutos. En cometas de tracción grandes apenas se percibe, pero en una delta ultraligera o una parafoil pequeña ese peso extra aumenta la carga alar y exige varios km/h adicionales de brisa para despegar.",
+        "Además, el agua que se cuela en la cuerda de poliéster o Dacron crea una catenaria más pesada que tira del ángulo de vuelo hacia abajo y puede hacer que las puntas de la vela cabeceen."
+      ],
+      "bullets": [
+        "En días de rocío, evita apoyar la cometa boca arriba sobre la hierba mojada antes de lanzar.",
+        "Si el tejido se empapa por una llovizna, no lo sacudas bruscamente contra el suelo: déjalo colgar sin tensión.",
+        "Jamás guardes una cometa húmeda dentro de una bolsa estanca en el maletero del coche: en 48 horas aparece moho negro imposible de quitar."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    },
+    {
+      "id": "salitre-en-costuras-y-herrajes",
+      "heading": "3. El peligro silencioso del salitre en bridas, quitavueltas y carretes",
+      "paragraphs": [
+        "La sal del mar no pudre la fibra plástica de golpe, pero actúa como una esponja microscópica que mantiene la humedad pegada a la tela durante semanas y crea diminutos cristales afilados dentro de las costuras y trenzados de la brida. Cada vez que la vela aletea, esos cristales actúan como lija fina.",
+        "Donde el salitre sí causa destrozos rápidos es en los accesorios metálicos: quitavueltas, mosquetones baratos, tornillos de frenos y rodamientos de carretes ABS se agarrotan en pocos días si vuelven de la playa sin un aclarado con agua dulce."
+      ],
+      "callout": {
+        "label": "Protocolo post-playa de 5 minutos",
+        "text": "Después de volar junto al mar, aclara en la ducha o con manguera sin presión las piezas metálicas, seca con un paño y deja la vela colgada a la sombra. Nunca uses jabón agresivo ni lejía: destruyen el recubrimiento impermeable del ripstop."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo anclar cometas gigantes con estaca",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "como-detectar-dano-uv-en-una-vela-vieja",
+      "heading": "4. Cómo saber si el sol ya ha debilitado una tela ripstop",
+      "paragraphs": [
+        "La radiación ultravioleta es la responsable de esas cometas de festival que parecen intactas en la bolsa pero se rajan «como papel de fumar» en el primer día de viento fuerte. Dos señales claras delatan el daño UV avanzado: pérdida acusada de color en los paneles expuestos al cielo frente a las costuras dobladas y un crujido seco o tacto quebradizo al arrugar la tela entre los dedos.",
+        "Una forma sencilla de retrasar años ese deterioro consiste en no dejar una cometa gigante anclada bajo el sol del mediodía durante horas seguidas si nadie la está disfrutando, y almacenarla siempre dentro de su funda en un armario seco y templado."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una vela ripstop rasgada",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Mejores accesorios y kits de reparación",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede lavar una cometa de ripstop en la lavadora?",
+      "answer": "No. El centrifugado, la temperatura y los detergentes eliminan el recubrimiento de poliuretano o silicona que reduce la porosidad del tejido, además de enredar las bridas y dañar las costuras. Lava siempre a mano con agua dulce tibia o fría y solo si hay manchas rebeldes usa un toque mínimo de jabón neutro."
+    },
+    {
+      "question": "¿Cuánto sol resiste una vela de cometa antes de degradarse?",
+      "answer": "Depende del tejido y la intensidad solar. Un uso ocasional de fines de semana permite que una buena cometa de poliéster ripstop dure entre 5 y 10 años; en cambio, dejar un pulpo de nylon expuesto a pleno sol todo el verano en la costa puede debilitar seriamente sus costuras en una o dos temporadas."
+    },
+    {
+      "question": "¿Por qué no conviene secar la cometa colgada al sol directo?",
+      "answer": "El secado al aire bajo la sombra tarda apenas una hora en poliéster y nylon ligero y evita dosis innecesarias de radiación UV. Además, evita las temperaturas extremas del maletero cerrado en verano, que pueden despegar las cintas adhesivas de reparación."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "info-49",
+  "slug": "como-elegir-tamano-cometa-traccion-peso-viento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Cómo Calcular los Metros Cuadrados de una Power Kite Según Peso y Viento",
+  "metaDescription": "Cómo Calcular los Metros Cuadrados de una Power Kite Según Peso y Viento. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "tamano cometa traccion peso viento",
+  "secondaryKeywords": [
+    "tamano cometa traccion peso viento guia",
+    "consejos cometas de tracción",
+    "tamano cometa traccion peso viento paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre tamano cometa traccion peso viento.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 45 km/h",
+    "lines": "2, 3 o 4 líneas (foil)",
+    "skillLevel": "Principiante a intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min",
+  "wordCount": 1083,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir los metros cuadrados de una cometa de tracción cruza tu peso con el viento real de tu zona. Un adulto de 70 a 85 kg empieza seguro con 1,5 a 2,2 m² entre 18 y 28 km/h; con brisas de 10 a 17 km/h conviene pasar a 2,5 o 3,5 m².",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Talla todoterreno inicial",
+      "bestFor": "Vuelo estático entre 15 y 30 km/h para pilotos de 55 a 85 kg",
+      "wingspanSpec": "180 cm · Alt. ~60–64 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Superficie aproximada de 1,1 m² planos",
+        "Empuje manejable en viento fuerza 3 a 5",
+        "Ideal para jornadas costeras habituales"
+      ],
+      "pros": [
+        "No te sobrecarga si entra una racha moderada en la playa",
+        "Fácil de transportar y desplegar en cualquier escapada"
+      ],
+      "cons": [
+        "Se queda corta de tracción con vientos por debajo de 12 km/h"
+      ],
+      "analysis": "Conviene no confundir el número 1.8 de su nombre comercial con metros cuadrados: indica 180 centímetros de envergadura. Su área real ronda 1,1 m², la cifra perfecta para adultos que vuelan en costa con viento constante sin querer pelear contra una vela de 3 m².",
+      "queryES": "HQ Symphony Beach III 1.8 cometa",
+      "queryUS": "HQ Symphony Beach III 1.8 kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 2.0 (PLKB Uniq TR)",
+      "badge": "Mejor en brisa ligera-media",
+      "bestFor": "Pilotos de 65 a 95 kg que buscan mayor superficie efectiva (2,0 m² reales)",
+      "wingspanSpec": "292 cm (2.0 m²)",
+      "windRangeSpec": "9 – 43 km/h (5 – 23 nudos)",
+      "lineSpec": "Dyneema 200 daN · 18 m + barra",
+      "priceRange": "135 – 160 €/$",
+      "keySpecs": [
+        "2,0 m² reales de superficie monocapa",
+        "Envergadura amplia de casi 3 metros",
+        "Líneas Dyneema de 200 daN"
+      ],
+      "pros": [
+        "Despega y genera tracción firme desde solo 11 km/h",
+        "Muy estable en el cenit gracias al bajo peso de la tela"
+      ],
+      "cons": [
+        "Con rachas por encima de 32 km/h exige buena postura corporal"
+      ],
+      "analysis": "Aquí los 2.0 sí corresponden a dos metros cuadrados reales, equivalentes a casi el doble de superficie que una foil escolar de 180 cm de envergadura. Si tu playa habitual rara vez supera los 16 km/h, este extra de área marca la diferencia entre aburrirte o notar empuje constante.",
+      "queryES": "Peter Lynn Uniq Trainer 2.0 cometa",
+      "queryUS": "Peter Lynn Uniq TR 2.0 trainer kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-area-y-velocidad-viento",
+      "heading": "1. Por qué la fuerza del viento se multiplica al cuadrado",
+      "paragraphs": [
+        "El cálculo del tamaño correcto no sigue una regla lineal. La fuerza aerodinámica responde aproximadamente a la fórmula de presión dinámica multiplicada por el área de la tela y el cuadrado de la velocidad del viento. En la práctica, esto significa que cuando el viento pasa de 15 km/h a 30 km/h la cometa no tira el doble, sino cuatro veces más fuerte.",
+        "Por ese motivo una vela de 3,5 m² que resulta apacible en una pradera con 12 km/h puede arrastrarte de bruces en la playa si entra una racha de 28 km/h. Tu peso corporal actúa como contrapeso directo sobre la línea: cuanto menor sea tu masa, menor deberá ser la superficie de la cometa para mantener un margen cómodo de frenado."
+      ],
+      "callout": {
+        "label": "No confundas envergadura con metros cuadrados",
+        "text": "Muchos fabricantes nombran sus cometas de dos líneas por su ancho en metros (Symphony 1.8 = 180 cm, aprox. 1,1 m²), mientras que las power kites de 3 y 4 líneas suelen indicar área plana real (Alpha 3.5 = 3,5 m²). Compara siempre la ficha técnica antes de comprar."
+      }
+    },
+    {
+      "id": "tabla-tamano-peso-viento",
+      "heading": "2. Tabla orientativa de metros cuadrados según tu peso y viento",
+      "paragraphs": [
+        "La siguiente matriz recoge rangos seguros de superficie plana para vuelo estático a pie (sin buggy ni tabla) con cometas foil de potencia media y líneas estándar de 20 a 25 metros. Si te mueves entre dos columnas, elige siempre la talla más pequeña para proteger tus muñecas y ganar margen frente a las rachas."
+      ],
+      "table": {
+        "headers": ["Peso del piloto", "10 – 17 km/h (Brisa suave)", "18 – 26 km/h (Moderado)", "27 – 36 km/h (Fuerte)"],
+        "rows": [
+          ["Menos de 55 kg", "1,2 – 1,8 m²", "0,9 – 1,3 m²", "0,6 – 0,9 m²"],
+          ["55 – 70 kg", "2,0 – 2,5 m²", "1,3 – 1,8 m²", "0,9 – 1,2 m²"],
+          ["71 – 85 kg", "2,5 – 3,5 m²", "1,5 – 2,2 m²", "1,0 – 1,5 m²"],
+          ["86 – 100 kg", "3,0 – 4,0 m²", "1,8 – 2,6 m²", "1,2 – 1,8 m²"],
+          ["Más de 100 kg", "3,5 – 4,5 m²", "2,2 – 3,0 m²", "1,5 – 2,0 m²"]
+        ]
+      },
+      "inlineLinks": [
+        { "label": "Escala Beaufort para estimar el viento", "href": "/escala-beaufort-explicada-para-cometas/" },
+        { "label": "Mejores cometas de tracción y power kites", "href": "/mejores-cometas-traccion-power-kites/" }
+      ]
+    },
+    {
+      "id": "envergadura-lineal-vs-superficie-util",
+      "heading": "3. Otros factores que alteran la potencia real de una misma talla",
+      "paragraphs": [
+        "Dos cometas marcadas con 2,5 m² pueden tirar de forma muy distinta según su geometría interna y la forma en que transmiten el aire. Antes de fijarte únicamente en los metros cuadrados, valora estas cuatro variables de diseño."
+      ],
+      "bullets": [
+        "Relación de aspecto (aspect ratio): las cometas estrechas y muy alargadas generan mayor velocidad y potencia brusca al cruzar la ventana; las más anchas y compactas entregan un empuje más predecible y estable.",
+        "Número de líneas: una cometa de cuatro líneas incorpora frenos independientes que te permiten matar la potencia o despegar marcha atrás, permitiéndote volar media talla más grande con mayor seguridad.",
+        "Tipo de terreno y modalidad: rodar en buggy o landboard exige un 25 a 40 % más de superficie en vientos flojos para vencer el rozamiento de las ruedas sobre la arena.",
+        "Área plana frente a área proyectada: al curvarse en el aire, una vela de 3,0 m² planos proyecta alrededor de 2,4 a 2,6 m² efectivos perpendiculares al viento."
+      ],
+      "inlineLinks": [
+        { "label": "Qué resistencia de línea usar según envergadura", "href": "/como-elegir-grosor-linea-segun-envergadura/" }
+      ]
+    },
+    {
+      "id": "errores-al-comprar-primera-talla",
+      "heading": "4. Tres fallos comunes al elegir tu primera talla",
+      "paragraphs": [
+        "El error habitual es comprar pensando solo en el día de brisa más floja. Una 4 m² divierte con 11 km/h, pero queda guardada en cuanto la térmica sube a 24 km/h. Prioriza siempre la franja media real de tu zona.",
+        "Tampoco ignores la turbulencia: en parques rodeados de obstáculos el viento oscila con brusquedad, así que conviene restar entre 0,5 y 1,0 m² respecto a la costa abierta. Con el tiempo muchos pilotos cubren todo el rango con dos velas complementarias: 1,5 m² y 3,0 m²."
+      ],
+      "inlineLinks": [
+        { "label": "Guía de iniciación al power kiting", "href": "/guia-iniciacion-power-kiting-traccion/" },
+        { "label": "Foil de celdas abiertas vs cerradas vs LEI", "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/" }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué una cometa de 2,0 m² de tracción se siente distinta según el día?",
+      "answer": "Además de la velocidad del viento, influyen las rachas y la densidad del aire. El aire frío y húmedo a nivel del mar es más denso que el aire seco y caluroso de verano en montaña, pudiendo aportar hasta un 10 % más de empuje a igual velocidad."
+    },
+    {
+      "question": "¿Conviene comprar una cometa de 3,5 m² o dos de 1,8 y 3,0 m²?",
+      "answer": "Si piensas volar todo el año en distintos spots, un par escalonado (1,5–1,8 m² y 3,0–3,5 m²) duplica tus días de vuelo seguro. Una sola talla grande te limita mucho cuando entra viento térmico fuerte."
+    },
+    {
+      "question": "¿Qué talla necesita un adolescente de 45 kg para iniciarse con seguridad?",
+      "answer": "Entre 1,0 y 1,3 m² de superficie real (equivalente a modelos de 140 a 160 cm de envergadura como foil de dos líneas) en vientos constantes de 12 a 20 km/h, siempre bajo supervisión adulta."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis",
+    "kitesurf-para-principiantes-cuanto-sirve-trainer"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "info-81",
+  "slug": "tension-y-tiro-de-cometas-gigantes-calculo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Cuántos Kilos de Tiro Genera una Cometa Gigante de 7 a 15 Metros",
+  "metaDescription": "Cuántos Kilos de Tiro Genera una Cometa Gigante de 7 a 15 Metros. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "fuerza tiro cometa gigante",
+  "secondaryKeywords": [
+    "fuerza tiro cometa gigante guia",
+    "consejos cometas gigantes y parafoil",
+    "fuerza tiro cometa gigante paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre fuerza tiro cometa gigante.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "10 – 32 km/h (2 – 4/5 Bft)",
+    "lines": "150 – 500 lb según superficie",
+    "skillLevel": "Intermedio / Uso obligatorio de anclaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min",
+  "wordCount": 1133,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fuerza de tiro de una cometa crece con el área y el cuadrado del viento: al duplicar las rachas, el empuje se cuadruplica. Una pieza de 7 m² en viento F4 ejerce 25 a 35 kg sostenidos (con picos de 50 kg), y una de 15 m² supera los 100 kg exigiendo anclaje.",
+  "products": [
+    {
+      "name": "Hengda Soft Octopus 4 m",
+      "badge": "Escala Recreativa Segura",
+      "bestFor": "Disfrutar el efecto de tentáculos gigantes en la playa con tracción todavía manejable en mano adulta",
+      "wingspanSpec": "71 × 400 cm (28\" × 157\")",
+      "windRangeSpec": "12 – 35 km/h",
+      "lineSpec": "Hilo básico; aconsejable Dacron 60–90 lb",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Diseño inflable sin varillas ni armazón rígido",
+        "Cabeza compacta con baja carga de tracción",
+        "Muy fácil de plegar en bolsa pequeña"
+      ],
+      "pros": [
+        "Precio económico y gran impacto visual",
+        "Tiro amable gracias a su sección frontal contenida"
+      ],
+      "cons": [
+        "El hilo incluido suele quedarse corto en resistencia",
+        "Requiere viento constante mínimo de F3 para inflar bien"
+      ],
+      "analysis": "A diferencia de un trilobite o un lifter de 7 a 15 m², los 4 metros de este pulpo corresponden casi todos a colas ligeras: ideal para empezar antes de escalar a cargas que obligan a usar estaca.",
+      "queryES": "Hengda cometa pulpo gigante 4 metros sin varillas",
+      "queryUS": "Hengda Soft Octopus Kite 4m Frameless"
+    },
+    {
+      "name": "Prism Bora 7",
+      "badge": "Parafoil Compacta de Referencia",
+      "bestFor": "Apreciar la diferencia de estabilidad y empuje entre un folio compacto y un gigante de exhibición",
+      "wingspanSpec": "122 × 69 cm aprox. + cola 5,8 m",
+      "windRangeSpec": "11 – 40 km/h (7 – 25 mph)",
+      "lineSpec": "Poliéster/Dacron 60 lb · 91 m incluidos",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Parafoil de una línea de excelente acabado",
+        "Cola tubular desmontable que añade estabilidad",
+        "Línea y winder listos para volar desde el primer día"
+      ],
+      "pros": [
+        "Vuelo muy noble y silencioso en brisa media",
+        "Construcción ripstop superior a modelos genéricos"
+      ],
+      "cons": [
+        "Superficie pequeña (~0,8 m²), tiro moderado",
+        "Cuesta más que un pulpo genérico de bazar"
+      ],
+      "analysis": "Sirve como vara de medir perfecta: con menos de 1 m² mantiene un tiro agradable en mano para adultos o jóvenes, lo que ayuda a dimensionar cuánto empuja realmente una vela diez veces mayor.",
+      "queryES": "Prism Bora 7 cometa parafoil una linea",
+      "queryUS": "Prism Bora 7 Single-Line Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-fisica-fuerza-tiro",
+      "heading": "1. La fórmula real del tiro aerodinámico (por qué las rachas multiplican el peligro)",
+      "paragraphs": [
+        "La tracción aproximada de una cometa estática sigue la ecuación básica de las fuerzas aerodinámicas: F = ½ × ρ × v² × A × C, donde ρ es la densidad del aire (~1,225 kg/m³ a nivel del mar), v la velocidad del viento en metros por segundo, A la superficie efectiva en m² y C el coeficiente combinado de sustentación y arrastre (entre 0,8 y 1,2 en muchos lifters).",
+        "El factor crítico es v². Pasar de 15 km/h (4,2 m/s) a 30 km/h (8,3 m/s) no duplica los kilos que tiran de tu brazo: los multiplica por cuatro. Por eso un trilobite o una portadora tranquila en brisa suave puede volverse inmanejable en segundos si entra un frente de rachas."
+      ],
+      "table": {
+        "headers": [
+          "Superficie efectiva",
+          "Tiro en 15 km/h (F3)",
+          "Tiro en 25 km/h (F4)",
+          "Tiro en 35 km/h (F5)",
+          "Línea mínima (factor 3–4×)"
+        ],
+        "rows": [
+          [
+            "2 m² (parafoil media)",
+            "~2,5 – 3,5 kg",
+            "~7 – 10 kg",
+            "~13 – 19 kg",
+            "100 – 150 lb (45–68 kg)"
+          ],
+          [
+            "5 m² (show kite mediana)",
+            "~6 – 8 kg",
+            "~17 – 23 kg",
+            "~32 – 45 kg",
+            "200 – 250 lb (90–113 kg)"
+          ],
+          [
+            "7 m² (Trilobite / lifter 7)",
+            "~9 – 12 kg",
+            "~24 – 34 kg",
+            "~48 – 68 kg",
+            "250 – 350 lb (113–159 kg)"
+          ],
+          [
+            "10 m² (Trilobite / lifter 10)",
+            "~12 – 17 kg",
+            "~35 – 48 kg",
+            "~68 – 96 kg",
+            "350 – 500 lb (159–227 kg)"
+          ],
+          [
+            "15 m² (portadora gigante)",
+            "~19 – 25 kg",
+            "~52 – 72 kg",
+            "~102 – 145 kg",
+            "500 – 750 lb (227–340 kg)"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica de cometas: cómo vuelan y sustentación",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "longitud-vs-superficie-real",
+      "heading": "2. No confundas metros de cola con metros cuadrados de cabeza",
+      "paragraphs": [
+        "En las tiendas online es muy habitual ver anuncios de «cometa gigante de 10 o 15 metros» que en realidad miden 1,2 m de ancho en la cabeza y el resto son tentáculos largos. Su tiro en F4 rara vez supera los 12 o 18 kilos porque la tela flotante añade arrastre suave, no sustentación vertical.",
+        "En cambio, un trilobite de 7 m² o una cometa piloto (lifter) de 15 m² concentra toda esa área en una vela inflada con perfil sustentador. Al leer las cifras de fuerza en una tabla, fíjate siempre en los metros cuadrados de la cabeza o el cuerpo portante, no en la longitud total incluyendo la cola."
+      ],
+      "bullets": [
+        "Pulpo de 4 a 8 m de longitud total: área real portante pequeña (~0,8 a 1,8 m²).",
+        "Trilobite 7 m²: cabeza de unos 2,6 × 2,7 m; sí exige estaca o anclaje fiable en F4.",
+        "Cometa inflable o lifter de 10 a 15 m²: empuje equiparable a levantar a un adulto en ráfagas."
+      ]
+    },
+    {
+      "id": "factor-seguridad-y-anclaje",
+      "heading": "3. Factor de seguridad en líneas, nudos y anclajes de arena",
+      "paragraphs": [
+        "Nunca dimensiones la línea para el tiro medio en calma: aplica un factor de seguridad de 3 a 4 veces la carga prevista en el límite superior del viento. Una racha del 40 % más rápido casi duplica la tensión instantánea, y cada nudo convencional reduce entre un 20 % y un 40 % la resistencia nominal del trenzado.",
+        "Recuerda además que la carga se multiplica cuando añades line laundry (turbinas, mangas o peluches inflables) colgando de la línea principal. Cada adorno aporta peso y arrastre extra que va directo al anclaje."
+      ],
+      "callout": {
+        "label": "Regla de oro para piezas de más de 5 m²",
+        "text": "Despliega la cuerda con guantes, transfiere siempre la tensión a una estaca helicoidal o bolsa de arena bien enterrada antes de soltar más metros, y nunca ates la línea a la muñeca ni a la cintura."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar cometas gigantes con anclaje y estaca",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        },
+        {
+          "label": "Diferencia entre libras (lb), kp y daN en líneas",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "como-estimar-el-limite-de-viento",
+      "heading": "4. Cómo leer el terreno antes de lanzar un gigante",
+      "paragraphs": [
+        "Antes de sacar de la bolsa una cometa de 7 a 15 m², comprueba el viento con anemómetro de bolsillo o con una cometa pequeña de prueba durante diez minutos. Si una delta de 1,5 m ya vibra y tira con nervio, no es el día para levantar diez metros cuadrados de vela.",
+        "Deja una zona despejada a sotavento del triple de la longitud de línea desplegada: en caso de fallo de un mosquetón o rotación del viento, una cometa gigante descontrolada recorre muchos metros en pocos segundos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué es una cometa piloto (lifter)",
+          "href": "/que-es-una-cometa-piloto-lifter/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sujetar con las manos una cometa de 7 m² en viento F4?",
+      "answer": "No es recomendable durante más de unos instantes ni para un solo piloto. Con 25 a 34 kg de tiro sostenido y picos de más de 50 kg en ráfagas, el agotamiento llega rápido y existe riesgo real de quemadura o arrastre. Usa siempre anclaje de suelo."
+    },
+    {
+      "question": "¿Por qué los datos de tiro en la tabla son aproximados y no exactos?",
+      "answer": "Porque el coeficiente aerodinámico varía según el ángulo de brida, la porosidad del nylon, el rozamiento de las colas y la altura de vuelo. Los valores reflejan un rango realista para diseñar tu margen de seguridad."
+    },
+    {
+      "question": "¿Qué cuerda aguanta mejor las sacudidas de una cometa gigante?",
+      "answer": "El Dacron trenzado de 250 a 500 lb es el estándar en vuelo estático: ofrece algo de elasticidad que amortigua las rachas, se manipula mejor con guantes y soporta bien los nudos en comparación con trenzados ultrafinos."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

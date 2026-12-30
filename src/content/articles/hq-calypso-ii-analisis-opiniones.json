@@ -1,0 +1,273 @@
+{
+  "id": "tx-50",
+  "slug": "hq-calypso-ii-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "HQ Calypso II: Análisis de Velocidad y Durabilidad",
+  "metaDescription": "Cometa rígida ágil y robusta de Invento HQ para iniciarse en 2 hilos con buena respuesta en giros cerrados.",
+  "primaryKeyword": "hq calypso ii analisis",
+  "secondaryKeywords": [
+    "hq calypso ii analisis amazon",
+    "hq calypso ii",
+    "cometas acrobáticas",
+    "opiniones hq calypso ii analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de HQ Calypso II en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "HQ Calypso II",
+    "HQ Bebop",
+    "HQ Limbo II"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "105 – 110 cm (43\")",
+    "windRange": "6 – 38 km/h (2 – 5 Bft)",
+    "lines": "2 líneas · Poliéster 20 kp (2 × 20 m)",
+    "skillLevel": "Principiante / Jóvenes y adultos",
+    "frame": "Fibra de vidrio de 4 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "8 min",
+  "wordCount": 1416,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La HQ Calypso II destaca como primera cometa acrobática rígida económica de Invento HQ: combina varillas flexibles de fibra de vidrio de 4 mm, vela ripstop poliéster resistente y un tamaño compacto de 105 a 110 cm muy fácil de transportar. Responde con agilidad desde brisa ligera sin tirar en exceso, ideal para pilotos principiantes.",
+  "comparisonTable": {
+    "caption": "HQ Calypso II frente a sus hermanas de iniciación Invento HQ",
+    "headers": [
+      "Especificación",
+      "HQ Calypso II",
+      "HQ Bebop",
+      "HQ Limbo II"
+    ],
+    "rows": [
+      [
+        "Envergadura",
+        "105 × 59 cm (43\")",
+        "145 × 69 cm (57\")",
+        "156 × 66 cm (61\")"
+      ],
+      [
+        "Rango de viento",
+        "6 – 38 km/h (2–5 Bft)",
+        "14 – 38 km/h (2–5 Bft)",
+        "10 – 49 km/h (2–6 Bft)"
+      ],
+      [
+        "Armazón",
+        "Fibra de vidrio 4 mm",
+        "Fibra de vidrio 4+5 mm",
+        "Fibra de vidrio 5 mm"
+      ],
+      [
+        "Líneas de serie",
+        "Poliéster 20 kp · 2 × 20 m",
+        "Poliéster/Dyneema 20 kp · 20 m",
+        "Poliéster 40 kp · 2 × 20 m"
+      ],
+      [
+        "Empuñaduras",
+        "Asas Rondo en bobina",
+        "Bobinas / correas según kit",
+        "Correas de vuelo + winder"
+      ],
+      [
+        "Tracción",
+        "Muy suave",
+        "Suave – media",
+        "Media (apto viento fuerte)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HQ Calypso II",
+      "badge": "Más Compacta y Asequible",
+      "bestFor": "Primer salto a dos hilos en jóvenes desde 8–10 años o adultos que buscan cero tirones bruscos",
+      "wingspanSpec": "105 × 59 cm (43\") · Ultra portátil",
+      "windRangeSpec": "6 – 38 km/h (4 – 24 mph)",
+      "lineSpec": "Poliéster 20 kp · 2 × 20 m en bobinas Rondo",
+      "priceRange": "32 – 46 €/$",
+      "keySpecs": [
+        "Vela en poliéster ripstop de costuras limpias",
+        "Varillas de fibra de vidrio 4 mm casi irrompibles",
+        "Despegue predecible y vuelo noble en brisa media",
+        "Incluye funda de transporte y líneas listas para volar"
+      ],
+      "pros": [
+        "Muy ligera y cómoda para manos pequeñas o sesiones largas",
+        "Aguanta aterrizajes de aprendizaje mucho mejor que el carbono",
+        "Excelente precio dentro del catálogo de Invento HQ"
+      ],
+      "cons": [
+        "Al medir poco más de 1 m es bastante rápida y nerviosa con rachas",
+        "Las asas Rondo de serie quedan cortas para precisión frente a correas"
+      ],
+      "analysis": "Invento HQ ha afinado durante años la Calypso II para que no asuste al novato: su poco peso evita latigazos fuertes en los brazos y las varillas de 4 mm absorben la mayoría de impactos frontales sobre arena o césped. No es una cometa de trucos de competición, pero enseña a coordinar ambas manos con un desembolso mínimo.",
+      "queryES": "HQ Calypso II cometa acrobatica dos lineas",
+      "queryUS": "HQ Calypso II Dual-Line Stunt Kite"
+    },
+    {
+      "name": "HQ Bebop",
+      "badge": "Paso Natural en Tamaño",
+      "bestFor": "Quienes prefieren un ritmo algo más pausado y mejor presencia visual en el cielo",
+      "wingspanSpec": "145 × 69 cm (57\")",
+      "windRangeSpec": "14 – 38 km/h (2 – 5 Bft)",
+      "lineSpec": "20 kp · 2 × 20 m",
+      "priceRange": "38 – 55 €/$",
+      "keySpecs": [
+        "Mayor superficie de vela que estabiliza los giros",
+        "Armazón reforzado en fibra de vidrio de 4 y 5 mm",
+        "Diseño clásico de larga trayectoria en escuelas"
+      ],
+      "pros": [
+        "Trazado más limpio y menos nervioso que la Calypso II",
+        "Mejor visibilidad a distancia en playas amplias"
+      ],
+      "cons": [
+        "Necesita algo más de brisa constante para arrancar",
+        "Ocupa un poco más de largo en el maletero"
+      ],
+      "analysis": "Si vas a volar casi siempre con viento costero de 15 a 30 km/h, la Bebop gana en calma y lectura de trayectoria: sus 40 cm extra de envergadura te regalan ese segundo adicional para reaccionar antes de acercarte al suelo.",
+      "queryES": "HQ Bebop cometa acrobatica dos lineas",
+      "queryUS": "HQ Bebop Stunt Kite Dual-Line"
+    },
+    {
+      "name": "HQ Limbo II",
+      "badge": "Mejor en Viento Fuerte",
+      "bestFor": "Adultos que desean mayor tracción, velocidad y aguante en brisas de hasta 6 Beaufort",
+      "wingspanSpec": "156 × 66 cm (61\" × 26\")",
+      "windRangeSpec": "10 – 49 km/h (7 – 31 mph)",
+      "lineSpec": "Poliéster 40 kp (90 lb) · 2 × 20 m",
+      "priceRange": "48 – 68 €/$",
+      "keySpecs": [
+        "Estructura completa de fibra de vidrio de 5 mm",
+        "Líneas de 40 kp pensadas para rachas intensas",
+        "Correas cómodas para mayor control de muñeca"
+      ],
+      "pros": [
+        "Amplísimo rango de viento (2 a 6 Bft)",
+        "Tacto firme y sonoro al cortar la zona de potencia"
+      ],
+      "cons": [
+        "Tira demasiado para niños menores de 10 años en F5",
+        "Menos ágil que modelos de carbono para trucos slackline"
+      ],
+      "analysis": "La Limbo II eleva el listón en robustez y empuje real. Cuando la costa sopla firme y una Calypso II empieza a zumbar demasiado rápido, los tubos de 5 mm y las líneas de 90 lb de la Limbo II mantienen el vuelo sólido y divertido.",
+      "queryES": "HQ Limbo II cometa acrobatica dos lineas",
+      "queryUS": "HQ Limbo II Dual-Line Sport Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comportamiento-vuelo-velocidad",
+      "heading": "Velocidad, agilidad y curva de aprendizaje de la HQ Calypso II",
+      "paragraphs": [
+        "Con una envergadura de 105 a 110 cm y un peso muy contenido, la HQ Calypso II se mueve en el extremo ágil del segmento de entrada. En viento suave de 10 a 15 km/h avanza a ritmo amable, obedece a tirones pequeños de muñeca y perdona fácilmente los primeros ochos o círculos altos.",
+        "Cuando la brisa sube a 25–35 km/h conviene avisar con claridad: toda cometa pequeña acelera más que una de 2 metros en la zona de potencia. Los giros se vuelven muy cerrados y divertidos, ideales para entrenar reflejos rápidos, aunque el piloto principiante notará menos tiempo para pensar cada corrección que con una delta mediana como la HQ Bebop o la Prism Jazz 2.0."
+      ],
+      "bullets": [
+        "Zona óptima de disfrute: 12 a 24 km/h de viento limpio en playa o parque abierto.",
+        "Tracción reducida: permite aprender sin agotar los antebrazos ni arrastrar a pilotos ligeros.",
+        "Giros cortos y previsibles siempre que no exageres el recorrido de los brazos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Entender la ventana de viento en acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "durabilidad-armazon-y-vela",
+      "heading": "Fibra de vidrio de 4 mm y poliéster ripstop: resistencia a impactos",
+      "paragraphs": [
+        "La razón por la que Invento HQ sigue apostando por la fibra de vidrio de 4 mm en la Calypso II en lugar de carbono ligero es sencilla: el carbono es más rígido y rápido en freestyle, pero un picado vertical contra la arena compacta puede astillarlo al instante. La fibra de vidrio flexa, absorbe energía y rebota en casi todos los aterrizajes bruscos de aprendizaje.",
+        "La vela en poliéster ripstop cosido con refuerzos en la nariz y puntas tolera bien la humedad costera sin absorber agua ni deformarse como ocurre con el nylon barato. Además, al ser un modelo muy popular en Europa y Norteamérica, localizar una varilla o conector de recambio es mucho más fácil que en cometas genéricas sin marca."
+      ],
+      "callout": {
+        "label": "Mejora rápida y barata",
+        "text": "Si ya dominas el vuelo básico con la Calypso II, cambiar las bobinas Rondo de serie por correas acolchadas y líneas de Dyneema de 25–40 kg transforma la sensibilidad de giro sin cambiar de cometa."
+      },
+      "inlineLinks": [
+        {
+          "label": "Varillas de fibra de carbono frente a fibra de vidrio",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        },
+        {
+          "label": "Cómo reemplazar una varilla rota en tu cometa",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "lineas-bobinas-rondo-y-ajustes",
+      "heading": "Qué viene en la funda y primeros ajustes antes de despegar",
+      "paragraphs": [
+        "El kit Ready to Fly (R2F) incluye la cometa plegada en su bolsa, las varillas del armazón, dos bobinas Rondo con 20 metros de poliéster de 20 kp y guía básica. Como suele suceder en kits económicos, conviene medir ambas líneas enganchándolas a una estaca o pomo antes del primer vuelo: incluso 3 cm de diferencia hacen que la cometa tienda a girar hacia un lado en cada recta.",
+        "En días de viento bajo (6 a 12 km/h) puedes adelantar un punto el nudo superior de la brida para darle algo más de ángulo y ayudar a que despegue con menos empuje. Con rachas superiores a 25 km/h vuelve a la posición estándar para evitar que tire de más o vibre en el centro."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Comparativa de líneas Dyneema, Dacron y Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "calypso-vs-foil-y-modelos-mayores",
+      "heading": "Cuándo elegir la Calypso II frente a una foil o una acrobática mayor",
+      "paragraphs": [
+        "Si el uso principal será viaje en mochila o viento muy racheado donde no quieres montar varillas nunca, una parafoil como la Prism Synapse 140 ofrece cero roturas y guardado instantáneo. En cambio, si quieres aprender geometría real —rectas limpias, esquinas marcadas y sensación clásica de armazón— una delta rígida como la Calypso II te enseña más sobre control fino.",
+        "Tampoco es el modelo adecuado si buscas trucos slackline avanzados tipo Turtle, Axel o Backspin: para eso necesitas una envergadura cercana a 2 metros con armazón de carbono."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil de dos hilos",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿HQ Calypso II, Bebop o Limbo II?",
+    "paragraphs": [
+      "Elige la HQ Calypso II si buscas una primera cometa acrobática rígida muy ligera, fácil de guardar y de presupuesto contenido para jóvenes o adultos en brisa moderada. Su suavidad en los tirones y la resistencia de la fibra de 4 mm la hacen ideal para equivocarse sin miedo.",
+      "Sube a la HQ Bebop si prefieres trazados más tranquilos y mejor visibilidad en playas grandes con viento constante, o directamente a la HQ Limbo II si vuelas en costa ventosa (F4–F6) y ya quieres sentir tracción firme y mayor presencia aérea."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A partir de qué edad es recomendable la HQ Calypso II?",
+      "answer": "Suele recomendarse a partir de 8 a 10 años bajo supervisión en brisas suaves (10–20 km/h). Gracias a su escasa tracción, los niños y adolescentes aprenden a coordinar los dos hilos sin fatigarse ni perder el equilibrio."
+    },
+    {
+      "question": "¿Necesito comprar hilos adicionales para estrenar la HQ Calypso II?",
+      "answer": "No. Se vende en formato R2F (Ready to Fly) con 2 × 20 m de poliéster de 20 kp y asas Rondo. Solo merece la pena actualizar a correas de muñeca y Dyneema cuando quieras más precisión y menor estiramiento en ráfagas."
+    },
+    {
+      "question": "¿Sirve la HQ Calypso II para hacer trucos de freestyle como Axel o Lazy Susan?",
+      "answer": "No es su punto fuerte. Aunque permite bucles cerrados, giros planos y ochos limpios, su corta envergadura (~105 cm) y el armazón de fibra de vidrio flexible la enfocan al aprendizaje recreativo y la velocidad, no a trucos slackline."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

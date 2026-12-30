@@ -1,0 +1,203 @@
+{
+  "id": "info-134",
+  "slug": "como-sellar-desgarro-mylar-icarex-pc31",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Cómo Reparar Paneles de Icarex PC31 y Mylar con Cinta Tedlar",
+  "metaDescription": "Cómo Reparar Paneles de Icarex PC31 y Mylar con Cinta Tedlar. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "reparar vela icarex mylar",
+  "secondaryKeywords": [
+    "reparar vela icarex mylar guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "reparar vela icarex mylar paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre reparar vela icarex mylar.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Trabajo en interior limpio (20–24 °C)",
+    "lines": "Compatibilidad: Icarex PC31 (31 g/m²) y Mylar",
+    "skillLevel": "Intermedio (taller y mantenimiento)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min",
+  "wordCount": 1106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los paneles de Icarex PC31 y Mylar no toleran parches rígidos ni cinta aislante porque pierden elasticidad uniforme y el adhesivo se despega con la humedad. Limpia la zona con alcohol isopropílico, alinea los bordes sobre una tabla de vidrio, recorta tiras de cinta Tedlar o Mylar con esquinas redondeadas y sella ambos lados con presión firme.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Ripstop Repair Tape",
+      "badge": "Reparación de Emergencia y Campo",
+      "bestFor": "Parches ligeros de taller en poliéster ripstop y sujeción temporal en paneles de cometas acrobáticas",
+      "wingspanSpec": "Rollo 5 cm × 5 m · Transparente y colores",
+      "windRangeSpec": "Apta para vela húmeda tras secado completo",
+      "lineSpec": "Adhesivo acrílico impermeable resistente a rayos UV",
+      "priceRange": "10 – 16 €/$",
+      "keySpecs": [
+        "Tejido ripstop ultraligero con respaldo pelable",
+        "Buena transparencia para respetar paneles claros y gráficos",
+        "Corte limpio con tijera sin deshilacharse"
+      ],
+      "pros": [
+        "Resuelve rasgaduras lineales en minutos sin pasar por máquina de coser",
+        "Sirve tanto en campo como para reforzar puntos de roce de varillas"
+      ],
+      "cons": [
+        "En laminado Mylar puro conviene cinta Tedlar/Mylar transparente para rigidez idéntica"
+      ],
+      "analysis": "Para Icarex PC31 de colores vivos o emergencias en la playa, la cinta ripstop adhesiva ofrece una adherencia notable si desengrasas bien antes. En cambio, para ventanas transparentes de Mylar en acrobáticas de competición reserva cinta específica de película Tedlar o Mylar.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Repair Tape Kite Sail"
+    },
+    {
+      "name": "9KM DWLIFE Carbon Tubes",
+      "badge": "Control de Causa Raíz",
+      "bestFor": "Sustituir varillas astilladas o standoffs agrietados que provocaron el corte en el panel",
+      "wingspanSpec": "Ø 3 mm – 6 mm · Longitud estándar de taller",
+      "windRangeSpec": "Vuelo acrobático ligero a fuerte",
+      "lineSpec": "Fibra de carbono pultruida de pared fina",
+      "priceRange": "14 – 28 €/$",
+      "keySpecs": [
+        "Superficie lisa para no rozar fundas ni paneles",
+        "Rigidez homogénea en reemplazo de crucetas y bordes",
+        "Se cortan con sierra fina de dientes pequeños o Dremel"
+      ],
+      "pros": [
+        "Evita que el desgarro vuelva a abrirse en el primer vuelo",
+        "Mantiene el peso original de una acrobática en Icarex"
+      ],
+      "cons": [
+        "Comprueba siempre diámetro interior y exterior antes de pedir"
+      ],
+      "analysis": "Más de la mitad de los cortes en Icarex PC31 y Mylar no suceden por el aire, sino por una astilla de carbono suelta tras un golpe de morro. Sellar la vela sin revisar e igualar el armazón garantiza repetir la reparación.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometas",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Spar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-icarex-y-mylar-requieren-tecnica-distinta",
+      "heading": "1. Por qué Icarex PC31 y Mylar exigen adhesivos ligeros y limpios",
+      "paragraphs": [
+        "El Icarex PC31 es un tejido de poliéster ripstop de apenas 31 g/m² recubierto con una capa microporosa de policarbonato que prácticamente no se estira ni absorbe agua. Por su parte, las ventanas de Mylar (película de poliéster laminada con malla interna) aportan rigidez estructural en el centro o los laterales de muchas acrobáticas deportivas. Si colocas cinta americana, celo o un parche pesado de Dacron en medio del panel, creas una bisagra rígida que concentra la fatiga justo en el borde del parche.",
+        "La solución clásica en talleres de cometas es la cinta Tedlar (película de fluoropolímero PVF con adhesivo acrílico estable a rayos UV) o la cinta específica de Mylar/Spinnaker ultraligera. Su espesor mínimo acompaña la tensión natural del ala sin añadir peso muerto en cometas UL o SUL."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una rasgadura en vela ripstop paso a paso",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Mejores accesorios y kits de reparación de cometas",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "comparativa-cintas-y-solventes-segun-panel",
+      "heading": "2. Qué material de sellado usar según el tipo de corte y panel",
+      "paragraphs": [
+        "Antes de cortar un solo centímetro de cinta, identifica si la rotura cayó en el campo limpio de Icarex, en un panel transparente de Mylar o junto a una costura o refuerzo de borde de ataque."
+      ],
+      "table": {
+        "headers": [
+          "Material dañado",
+          "Adhesivo / Cinta ideal",
+          "Limpieza previa",
+          "Solape por lado"
+        ],
+        "rows": [
+          [
+            "Icarex PC31 (corte lineal)",
+            "Cinta Tedlar transparente o ripstop del color",
+            "Alcohol isopropílico 70–99 %",
+            "6 – 8 mm (esquinas redondas)"
+          ],
+          [
+            "Panel laminado Mylar",
+            "Cinta Mylar/Tedlar fina (ambas caras)",
+            "Alcohol isopropílico y paño sin pelusa",
+            "8 – 10 mm por cada lado"
+          ],
+          [
+            "Rotura en ángulo (forma de L)",
+            "Tedlar ambos lados + parche de refuerzo",
+            "Alcohol isopropílico + secado 3 min",
+            "10 – 12 mm pasado el vértice"
+          ],
+          [
+            "Orificio junto a standoff",
+            "Discos Dacron adhesivo o parche doble",
+            "Alcohol y retirar arena microscópica",
+            "Mínimo 12 mm alrededor del punto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "procedimiento-de-sellado-en-taller",
+      "heading": "3. Sellado limpio paso a paso sin arrugas ni burbujas",
+      "paragraphs": [
+        "Desmonta las crucetas y saca los standoffs para que el panel descanse completamente plano sobre un cristal limpio, una mesa lacada o una tabla de corte autorreparable. Humedece un paño de microfibra con alcohol isopropílico y limpia ambos lados de la grieta para eliminar salitre, crema solar o grasa de los dedos. No uses acetona ni disolventes agresivos: pueden enturbiar el Mylar y degradar el recubrimiento del Icarex.",
+        "Junta con precisión los labios del desgarro y sujétalos por los extremos con dos trocitos de cinta de pintor (baja adherencia) para que no se abran ni se monten. Corta la primera tira de Tedlar o Mylar al menos 15 mm más larga que el corte, redondea todas las esquinas con una tijera afilada (las esquinas en ángulo de 90° se despegan primero) y pégala lentamente del centro hacia los extremos evitando burbujas. Retira la cinta de pintor, da la vuelta a la vela y aplica un segundo parche ligeramente más estrecho en la cara opuesta para encapsular el borde expuesto."
+      ],
+      "callout": {
+        "label": "Curado del adhesivo acrílico",
+        "text": "Frota el parche con la parte trasera de una cuchara de plástico o el borde de un rodillo durante 30 segundos para activar el adhesivo por presión. Si es posible, espera entre 12 y 24 horas antes de volar con viento fuerte."
+      }
+    },
+    {
+      "id": "errores-que-arruinan-la-reparacion",
+      "heading": "4. Errores que hacen fallar el parche en el primer vuelo",
+      "paragraphs": [
+        "Un buen parche transparente de Tedlar puede durar años enteros si respetas la limpieza previa y el redondeo de esquinas. Estos son los fallos que más veo en velas deportivas mal reparadas:"
+      ],
+      "bullets": [
+        "Aplicar cinta directamente sobre el panel lleno de salitre o humedad de playa.",
+        "Dejar esquinas cuadradas que el aire y el plegado levantan en dos salidas.",
+        "Poner parche solo por un lado en un panel de Mylar: el adhesivo expuesto de la grieta atrapa arena fina y termina gris y rígido.",
+        "Ignorar el motivo del corte: si una varilla tiene microfisuras o un conector APA perdió su tapón protector, volverá a perforar la vela."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        },
+        {
+          "label": "Varillas de fibra de carbono vs vidrio",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede coser el Icarex PC31 o es mejor dejar solo la cinta Tedlar?",
+      "answer": "En cortes lineales pequeños de hasta 5–6 cm dentro del panel basta la cinta Tedlar por ambos lados sin coser: perforar con aguja debilita el poliéster de 31 g/m². Solo se cose con puntada en zigzag fina cuando el desgarro supera los 15 cm o afecta una costura estructural de carga."
+    },
+    {
+      "question": "¿Qué diferencia hay entre cinta Tedlar y cinta de reparación ripstop normal?",
+      "answer": "La cinta ripstop adhesiva incluye trama textil (similar al nylon de la vela) y es excelente para rasgaduras grandes y cometas de fibra o poliéster estándar. La cinta Tedlar es una película lisa ultrafina con altísima resistencia UV y adhesión pensada específicamente para Icarex y ventanas de Mylar."
+    },
+    {
+      "question": "¿Se puede usar superpegamento (cianoacrilato) en una vela de Mylar?",
+      "answer": "No es recomendable sobre el panel abierto: el cianoacrilato cristaliza rígido, quema la zona circundante y puede partir el Mylar en el primer pliegue. Resérvalo únicamente para pequeños topes de goma o reparaciones mínimas de un extremo de varilla."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

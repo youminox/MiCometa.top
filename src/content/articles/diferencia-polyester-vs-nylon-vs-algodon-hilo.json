@@ -1,0 +1,209 @@
+{
+  "id": "info-106",
+  "slug": "diferencia-polyester-vs-nylon-vs-algodon-hilo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Hilo de Algodón vs Poliéster vs Nylon para Cometas Recreativas y DIY",
+  "metaDescription": "Hilo de Algodón vs Poliéster vs Nylon para Cometas Recreativas y DIY. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "hilo poliester vs nylon vs algodon cometa",
+  "secondaryKeywords": [
+    "hilo poliester vs nylon vs algodon cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "hilo poliester vs nylon vs algodon cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre hilo poliester vs nylon vs algodon cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Vuelos recreativos y DIY (1–5 Bft)",
+    "lines": "Comparativa: algodón, poliéster (Dacron) y nylon",
+    "skillLevel": "Principiante y constructor DIY"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cometas recreativas y proyectos DIY, el poliéster trenzado (Dacron) es la opción ganadora porque resiste el sol y la humedad, apenas se estira y es amable con las manos. El algodón sirve solo para cometas ligeras de papel o bambú en seco, mientras que el nylon estira demasiado y retiene memoria circular.",
+  "products": [
+    {
+      "name": "Emma Kites ABS Reel",
+      "badge": "Carrete Práctico",
+      "bestFor": "Bobinar y recoger entre 100 y 300 m de hilo de poliéster o Dacron trenzado sin enredos",
+      "wingspanSpec": "Ø 18 – 26 cm según versión",
+      "windRangeSpec": "8 – 38 km/h (2 – 5 Bft)",
+      "lineSpec": "Compatible con Dacron 50 – 150 lb",
+      "priceRange": "20 – 38 €/$",
+      "keySpecs": [
+        "Rodamiento suave con bloqueo de seguridad",
+        "Guía lateral pensada para evitar rozamiento excesivo",
+        "Fácil agarre tanto para adultos como adolescentes"
+      ],
+      "pros": [
+        "Ordena mucho mejor el poliéster trenzado que un bobinador de plástico fino",
+        "Apto para múltiples tamaños de cometa cambiando solo el grosor de línea"
+      ],
+      "cons": [
+        "Para líneas de más de 150 lb en gigantes conviene pasar a aluminio CNC"
+      ],
+      "analysis": "Cambiar de un cordel básico de algodón a un buen poliéster trenzado rinde el doble cuando lo acompañas con un carrete ABS con rodamientos como los de Emma Kites: evita torsiones parásitas y alarga años la vida útil del trenzado.",
+      "queryES": "Emma Kites carrete ABS freno cometa",
+      "queryUS": "Emma Kites ABS Kite Reel Winder"
+    },
+    {
+      "name": "Emma Kites Dyneema Line",
+      "badge": "Salto de Rendimiento",
+      "bestFor": "Quienes notan que el poliéster pesa demasiado en cometas ultraligeras o necesitan mínimo estiramiento",
+      "wingspanSpec": "Bobinas de 30 m a 300 m según carga",
+      "windRangeSpec": "Brisa suave a viento fuerte",
+      "lineSpec": "50 – 200 lb · Trenzado UHMWPE",
+      "priceRange": "18 – 42 €/$",
+      "keySpecs": [
+        "Elasticidad cercana al 1–2 % frente al 10–15 % del nylon",
+        "Diámetro muy fino que reduce la comba causada por el viento",
+        "Cero absorción de agua y excelente resistencia UV"
+      ],
+      "pros": [
+        "Permite elevar deltas ligeras incluso en días flojos",
+        "Mantiene control directo en cometas acrobáticas de 2 líneas"
+      ],
+      "cons": [
+        "Más caro que el Dacron y exige guantes o freno en cargas altas"
+      ],
+      "analysis": "En una cometa de una sola línea recreativa el poliéster trenzado (Dacron) sigue siendo imbatible en precio y suavidad. Solo necesitas dar el salto a Dyneema si quieres vuelo de precisión, mínimo arrastre o volar con brisas inferiores a 8 km/h.",
+      "queryES": "Emma Kites hilo Dyneema cometa",
+      "queryUS": "Emma Kites Braided Dyneema Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-fibra-cambia-todo-en-el-aire",
+      "heading": "1. Por qué no todos los cordeles blancos sirven igual para volar",
+      "paragraphs": [
+        "Muchas cometas caseras bien construidas con caña o fibra de vidrio vuelan mal no por culpa del plano, sino del hilo que se usa desde casa. La cuerda de una cometa no solo sujeta la vela: su peso crea comba (catenaria) en el aire, su elasticidad altera el ángulo de ataque con cada racha y su resistencia a la luz ultravioleta define si aguantará tres tardes o tres veranos.",
+        "Mientras el algodón torcido, el poliéster trenzado (conocido comercialmente como Dacron) y el nylon se parecen a simple vista en la ferretería, su comportamiento mecánico en playa o parque es completamente distinto."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Comparativa avanzada: Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        },
+        {
+          "label": "Qué significan lb, kp y daN en los hilos de cometa",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-comparativa-algodon-poliester-nylon",
+      "heading": "2. Comparativa técnica: algodón vs poliéster (Dacron) vs nylon",
+      "paragraphs": [
+        "Antes de comprar un rollo en la mercería, la ferretería o por internet, comprueba las cinco propiedades que de verdad se notan en la mano cuando entra una racha."
+      ],
+      "table": {
+        "headers": [
+          "Propiedad",
+          "Algodón (torcido)",
+          "Poliéster / Dacron (trenzado)",
+          "Nylon (trenzado o mono)"
+        ],
+        "rows": [
+          [
+            "Estiramiento bajo carga",
+            "Bajo–Medio (3 – 5 %)",
+            "Moderado (4 – 7 %)",
+            "Muy alto (15 – 25 %)"
+          ],
+          [
+            "Efecto de humedad / salitre",
+            "Se pudre y pierde fuerza",
+            "Inalterable, seca rápido",
+            "Absorbe agua y estira más"
+          ],
+          [
+            "Resistencia al sol (UV)",
+            "Media; envejece rápido",
+            "Alta (años en uso normal)",
+            "Media; se debilita con UV"
+          ],
+          [
+            "Tacto y quemaduras en mano",
+            "Muy suave, no quema",
+            "Suave y seguro en 1 línea",
+            "Resbaloso; peligroso en fino"
+          ],
+          [
+            "Uso ideal",
+            "DIY papel/bambú ligero",
+            "90 % de deltas y foils 1 línea",
+            "Evitar como línea principal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "construccion-torcido-vs-trenzado",
+      "heading": "3. Diferencia entre hilo torcido y trenzado (y el peligro del sedal)",
+      "paragraphs": [
+        "El algodón típico de cocina o papelería viene torcido: si la cometa da dos vueltas en espiral, las fibras se destuercen, pierden fuerza y forman rizos al instante. El poliéster trenzado tipo Dacron cruza los cabos en malla tubular cerrada, de modo que mantiene la redondez, tolera mejor la torsión y reparte mucho mejor el agarre de un nudo cabeza de alondra.",
+        "Un error clásico en vuelos infantiles es aprovechar una bobina de sedal monofilamento de nylon (hilo de pescar). Aunque parece invisible y moderno, tiene una elasticidad enorme tipo goma elástica: si una racha fuerte lo tensa y rompe, el latigazo vuelve hacia la mano o la cara del piloto; además es casi invisible para transeúntes y ciclistas en un parque."
+      ],
+      "callout": {
+        "label": "Regla para proyectos escolares y DIY",
+        "text": "Para una cometa de papel china o bolsa de plástico de menos de 80 cm en brisa suave, un buen cordel de algodón n.º 12 funciona bien y cuesta muy poco. En cuanto pases a tela ripstop o vueles cerca de la costa, salta directamente a poliéster trenzado de 50 a 100 lb."
+      }
+    },
+    {
+      "id": "como-elegir-grosor-segun-uso",
+      "heading": "4. Qué hilo comprar en cada escenario sin gastar de más",
+      "paragraphs": [
+        "No compres cordel exageradamente grueso «por si acaso»: un hilo más gordo pesa el doble y genera más rozamiento contra el aire, hundiendo el ángulo de vuelo de tu cometa en brisas suaves."
+      ],
+      "bullets": [
+        "Cometas caseras de papel y bambú (< 75 cm): algodón encerado o hilo de poliéster de 20–30 lb.",
+        "Deltas familiares, rombos y diamantes (1 – 1,8 m): poliéster/Dacron trenzado de 50 a 80 lb.",
+        "Deltas XL, parafoils medianas y pulpos (2 – 4 m): Dacron trenzado de 100 a 150 lb en carrete ABS.",
+        "Acrobáticas de 2 líneas o vuelos de precisión: dejar aparte estas tres fibras económicas y usar Dyneema/Spectra."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Tabla maestra: grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo paso a paso",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Dacron y el poliéster trenzado son lo mismo?",
+      "answer": "Sí: Dacron es el nombre comercial clásico de la fibra de poliéster de alta tenacidad empleada en náutica y cometas. Cuando veas «Dacron trenzado» en tiendas especializadas se refiere a poliéster de bajo estiramiento diseñado para volar."
+    },
+    {
+      "question": "¿Por qué no debo usar hilo de albañil de nylon para una cometa grande?",
+      "answer": "El cordel de albañil suele ser nylon o polipropileno torcido con mucha elasticidad y baja precisión de nudos. Con humedad se deforma, acumula efecto muelle en las ráfagas y pierde resistencia rápido bajo el sol."
+    },
+    {
+      "question": "¿El hilo de algodón se encoge o se debilita al mojarse en la playa?",
+      "answer": "Sí. Aunque al mojarse puede encoger un poco, el verdadero problema es el salitre retenido y la humedad dentro de la bobina, que acaban degradando y pudriendo las fibras naturales tras pocas semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

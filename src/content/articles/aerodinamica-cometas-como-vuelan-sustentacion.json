@@ -1,0 +1,172 @@
+{
+  "id": "info-71",
+  "slug": "aerodinamica-cometas-como-vuelan-sustentacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Aerodinámica Básica: Cómo Vuela una Cometa (Sustentación, Arrastre y Ángulo)",
+  "metaDescription": "Aerodinámica Básica: Cómo Vuela una Cometa (Sustentación, Arrastre y Ángulo). Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como vuela una cometa aerodinamica",
+  "secondaryKeywords": [
+    "como vuela una cometa aerodinamica guia",
+    "consejos cometas gigantes y parafoil",
+    "como vuela una cometa aerodinamica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como vuela una cometa aerodinamica.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 35 km/h",
+    "lines": "1 línea (estática o foil)",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min",
+  "wordCount": 1126,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cometa vuela cuando cuatro fuerzas quedan en equilibrio: la sustentación la empuja hacia arriba, el peso tira hacia abajo, la resistencia aerodinámica la empuja a favor del viento y la tensión de la línea la frena en ángulo. El aire desviado y la menor presión superior mantienen la vela estable sin motor.",
+  "products": [
+    {
+      "name": "Prism Bora 7",
+      "badge": "Perfil aerodinámico limpio",
+      "bestFor": "Observar cómo se sostiene un perfil parafoil sin varillas ni esqueleto rígido",
+      "wingspanSpec": "81 × 125 cm (32\" × 49\") + cola larga",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 80 lb · 91 m en hoop winder",
+      "priceRange": "32 – 45 €/$",
+      "keySpecs": [
+        "Celdas presurizadas de perfil alar",
+        "Quillas simétricas que estabilizan el ángulo",
+        "Rango operativo amplio sin ajustes complejos"
+      ],
+      "pros": [
+        "Vuela con un ángulo de línea alto gracias a buena relación sustentación/arrastre",
+        "Muestra al instante el efecto de variar la longitud del hilo en capas altas"
+      ],
+      "cons": [
+        "Por debajo de 9 km/h las celdas pierden presión interna con rapidez"
+      ],
+      "analysis": "La Bora 7 permite entender la aerodinámica en primera persona: en cuanto el aire entra por sus bocas delanteras, la tela inferior y superior forman un ala curva real. Sin una sola varilla, el propio viento mantiene su estructura y le da estabilidad durante horas.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    },
+    {
+      "name": "Hengda Soft Octopus 4 m",
+      "badge": "Ejemplo didáctico de arrastre y cola",
+      "bestFor": "Comprender cómo actúan las colas largas como estabilizador direccional en playa",
+      "wingspanSpec": "71 × 400 cm (28\" × 157\")",
+      "windRangeSpec": "12 – 35 km/h",
+      "lineSpec": "Hilo básico; aconsejable Dacron 60–90 lb",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Cabeza presurizada por el viento",
+        "Tentáculos flexibles de estabilización",
+        "Vuelo vistoso en brisa marina constante"
+      ],
+      "pros": [
+        "Los tentáculos frenan las oscilaciones laterales de forma muy intuitiva",
+        "Sencilla de montar porque la aerodinámica sustituye a las varillas"
+      ],
+      "cons": [
+        "Su elevado arrastre hace que vuele más tumbada y necesite al menos 12 km/h"
+      ],
+      "analysis": "Mientras una parafoil compacta busca subir muy alta, un pulpo gigante ilustra a la perfección el papel del arrastre aerodinámico: sus tentáculos generan fricción controlada detrás de la cabeza para mantener la alineación constante con el viento a costa de un ángulo de línea más bajo.",
+      "queryES": "Hengda cometa pulpo gigante sin varillas 4m",
+      "queryUS": "Hengda Soft Octopus Kite 4m"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuatro-fuerzas-en-equilibrio",
+      "heading": "1. Las cuatro fuerzas que mantienen suspendida una cometa",
+      "paragraphs": [
+        "Una cometa se comporta como el ala de un avión anclada al suelo mediante un hilo. Cuando alcanza una altura estable intervienen cuatro fuerzas vectoriales simultáneas: el peso que apunta hacia el centro de la Tierra, la resistencia aerodinámica (drag) que la empuja en la dirección del viento, la sustentación (lift) perpendicular al flujo de aire que la eleva y la tensión de la línea que impide que salga despedida viento abajo.",
+        "La sustentación nace de dos fenómenos complementarios que actúan sobre la vela inclinada. Por un lado, la acción-reacción descrita por Newton: la tela desvía masa de aire hacia abajo y recibe un empuje igual hacia arriba. Por otro, la curvatura del perfil (sobre todo en cometas foil de doble tela) acelera el aire en la cara superior reduciendo la presión local respecto a la inferior, generando succión ascendente."
+      ],
+      "inlineLinks": [
+        { "label": "Cometas pulpo gigantes sin varillas", "href": "/cometas-pulpo-gigantes-sin-varillas/" },
+        { "label": "Mejores cometas delta para viento suave", "href": "/mejores-cometas-delta-viento-suave/" }
+      ]
+    },
+    {
+      "id": "angulo-ataque-y-punto-de-brida",
+      "heading": "2. Ángulo de ataque, pérdida aerodinámica y ajuste de la brida",
+      "paragraphs": [
+        "El ángulo de ataque define la inclinación exacta de la cometa respecto al flujo de aire que la golpea, y se controla moviendo el nudo donde enganchas la línea principal a la brida. Mover ese punto apenas un centímetro altera por completo si la cometa sube vertical hacia el cenit o si tira fuerte pero queda baja en el horizonte."
+      ],
+      "table": {
+        "headers": ["Ángulo de ataque", "Relación sustentación / arrastre", "Comportamiento en vuelo", "Ajuste típico en brida"],
+        "rows": [
+          ["Muy bajo (< 8°)", "Escasa sustentación total", "Inestable, cae o se cierra hacia delante", "Atrasar el nudo hacia la cola"],
+          ["Óptimo (12° – 22°)", "Máxima eficiencia (vuelo alto)", "Sube rápido, línea tensa y limpia", "Punto equilibrado de fábrica"],
+          ["Alto (25° – 35°)", "Mucha tracción y mayor arrastre", "Vuela más baja pero aguanta racha", "Adelantar en brisa débil / atrasar en viento fuerte"],
+          ["Pérdida (> 40°)", "Flujo turbulento separado", "Cabecea, vibra y pierde sustentación", "Mover el amarre hacia el morro"]
+        ]
+      },
+      "callout": {
+        "label": "Regla mnemotécnica para ajustar cualquier brida",
+        "text": "Para vientos suaves adelanta ligeramente el amarre hacia el morro (menos ángulo, menos arrastre para despegar fácil). Cuando sube el viento y notas exceso de presión, desliza unos milímetros hacia atrás solo si la cometa tolera mayor inclinación sin cabecear."
+      },
+      "inlineLinks": [
+        { "label": "Cómo anclar cometas gigantes en arena", "href": "/como-volar-cometas-gigantes-anclaje-estaca/" }
+      ]
+    },
+    {
+      "id": "estabilidad-diedro-y-colas",
+      "heading": "3. Cómo logran estabilidad el diedro, las quillas y las colas",
+      "paragraphs": [
+        "Crear sustentación no sirve de nada si la cometa da volteretas a los dos segundos. Por eso los diseñadores recurren a tres soluciones complementarias para alinear siempre el morro frente al viento y corregir inclinaciones accidentales."
+      ],
+      "bullets": [
+        "Ángulo diedro: la ligera forma en V de las alas (como en deltas y diamantes) hace que el lado que se inclina hacia abajo reciba más presión de aire perpendicular, levantándose solo y devolviendo la vela al centro.",
+        "Quillas y aletas (keels): en las delta y parafoils grandes actúan como el timón vertical de un barco; frenan la deriva lateral y permiten prescindir de colas largas en vuelos de ángulo alto.",
+        "Colas estabilizadoras: añaden arrastre direccional detrás del centro de gravedad para frenar giros bruscos. Son imprescindibles en vientos fuertes o en modelos de poco diedro, aunque siempre sacrifican unos grados de altura máxima.",
+        "Carga alar: expresa los gramos de tela y estructura divididos por el área en metros cuadrados. Una carga alar baja permite despegar con brisas mínimas de 6 km/h."
+      ],
+      "inlineLinks": [
+        { "label": "Qué es una cometa piloto (lifter)", "href": "/que-es-una-cometa-piloto-lifter/" }
+      ]
+    },
+    {
+      "id": "viento-laminar-vs-turbulento",
+      "heading": "4. Capa límite, altura de vuelo y peso de la línea",
+      "paragraphs": [
+        "A ras de suelo la fricción con árboles, dunas y edificios frena el aire y genera remolinos impredecibles. A medida que asciendes ocurre el fenómeno conocido como gradiente de viento: por encima de unos 15 a 30 metros de altura la velocidad aumenta de forma notable y el flujo se vuelve laminar, mucho más uniforme para sostener perfiles pesados.",
+        "En ese equilibrio final también participa un actor que suele olvidarse: el propio hilo. Una línea gruesa y absorbente añade peso hacia abajo y una gran superficie expuesta al viento que empuja la cometa hacia atrás en curva (comba), restando sustentación útil. Usar la resistencia justa en poliéster trenzado fino o Dyneema permite que tu cometa alcance ángulos de 60 a 75 grados frente a los 35 o 40 grados típicos de un cordel sobredimensionado."
+      ],
+      "inlineLinks": [
+        { "label": "Qué significan lb, kp y daN en hilos", "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/" },
+        { "label": "Mejores cometas gigantes 3D de playa", "href": "/mejores-cometas-gigantes-3d-playa/" }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué una cometa nunca vuela justo a 90 grados encima de mi cabeza con viento normal?",
+      "answer": "Porque la resistencia aerodinámica (drag) siempre empuja la vela ligeramente viento abajo. Incluso las cometas más eficientes se equilibran entre 55 y 78 grados; únicamente en calma momentánea o inercia de subida superan por instantes los 80 grados."
+    },
+    {
+      "question": "¿Cómo logra mantener su forma una cometa sin varillas como una parafoil o pulpo?",
+      "answer": "Sus entradas delanteras captan la presión dinámica del viento e inflan las cámaras internas por encima de la presión exterior. Esa ligera sobrepresión interna actúa como un esqueleto invisible que sostiene el perfil mientras exista brisa suficiente."
+    },
+    {
+      "question": "¿Por qué añadir una cola demasiado larga reduce la altura de vuelo?",
+      "answer": "La cola agrega peso y sobre todo arrastre detrás del centro de gravedad, desplazando el equilibrio de fuerzas hacia atrás. Estabiliza el vuelo en días racheados, pero inclina la línea unos grados más hacia el horizonte."
+    }
+  ],
+  "relatedSlugs": [
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave",
+    "mejores-cometas-gigantes-3d-playa"
+  ]
+}

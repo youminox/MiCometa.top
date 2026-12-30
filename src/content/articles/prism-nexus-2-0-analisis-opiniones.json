@@ -1,0 +1,255 @@
+{
+  "id": "tx-25",
+  "slug": "prism-nexus-2-0-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Prism Nexus 2.0: Análisis y Opiniones como 1ª Acrobática",
+  "metaDescription": "Estudio completo de la Prism Nexus 2.0 con brida ajustable y armazón de carbono híbrido para aprender giros precisos y viento variado.",
+  "primaryKeyword": "prism nexus 2.0 analisis",
+  "secondaryKeywords": [
+    "prism nexus 2.0 analisis amazon",
+    "prism nexus 2.0",
+    "cometas acrobáticas",
+    "opiniones prism nexus 2.0 analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de Prism Nexus 2.0 en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "Prism Nexus 2.0",
+    "Prism Jazz 2.0",
+    "HQ Calypso II"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "162 – 163 cm (64\") · ~190 g",
+    "windRange": "6 – 35 km/h (4 – 22 mph)",
+    "lines": "2 líneas · Spectra/Dyneema 90 lb (19,8 m)",
+    "skillLevel": "Principiante a Intermedio",
+    "frame": "Carbono pultruido + fibra de vidrio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "8 min",
+  "wordCount": 1444,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Prism Nexus 2.0 es una de las mejores primeras cometas acrobáticas de dos líneas para quien quiere dar el salto real desde un juguete a un ala ágil con líneas Spectra/Dyneema incluidas. Su armazón híbrido de carbono y fibra de vidrio, sus 162 cm de envergadura y su brida turbo ajustable permiten volar desde 6 km/h con precisión nítida en giros y paradas. Supera a la Jazz 2.0 en respuesta y a la HQ Calypso II en prestaciones, aunque cuesta más y pide cuidar los aterrizajes frontales.",
+  "comparisonTable": {
+    "caption": "Prism Nexus 2.0 comparada frente a dos rivales de iniciación acrobática",
+    "headers": [
+      "Especificación",
+      "Prism Nexus 2.0",
+      "Prism Jazz 2.0",
+      "HQ Calypso II"
+    ],
+    "rows": [
+      [
+        "Envergadura",
+        "162 – 163 cm (64\")",
+        "157,5 cm (62\")",
+        "105 × 59 cm (43\" × 23\")"
+      ],
+      [
+        "Rango de viento",
+        "6 – 35 km/h (4 – 22 mph)",
+        "8 – 40 km/h (5 – 25 mph)",
+        "6 – 38 km/h (4 – 24 mph)"
+      ],
+      [
+        "Armazón",
+        "Carbono + fibra de vidrio",
+        "Fibra vidrio / híbrido",
+        "Fibra vidrio flexible"
+      ],
+      [
+        "Líneas de serie",
+        "Spectra 90 lb · 2 × 19,8 m",
+        "Poliéster 55 lb · 2 × 25,9 m",
+        "Poliéster · 2 × 20 m"
+      ],
+      [
+        "Brida ajustable",
+        "Sí (turbo 3 puntos)",
+        "Estándar fija",
+        "Estándar fija"
+      ],
+      [
+        "Precio orientativo",
+        "89 – 110 €/$",
+        "58 – 74 €/$",
+        "28 – 38 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Nexus 2.0",
+      "badge": "Modelo Analizado",
+      "bestFor": "Adultos y jóvenes que buscan tacto directo Dyneema y progresar hasta primeros trucos",
+      "wingspanSpec": "162 cm (64\") · ~190 g",
+      "windRangeSpec": "6 – 35 km/h (4 – 22 mph)",
+      "lineSpec": "Spectra/Dyneema 90 lb · 2 × 19,8 m",
+      "priceRange": "89 – 110 €/$",
+      "keySpecs": [
+        "Bordes de ataque de carbono pultruido combinados con varillas de vidrio",
+        "Brida turbo de 3 puntos ajustable en segundos según fuerza del viento",
+        "Vela en nylon ripstop con acabados gráficos Spectrum, Plasma, Flux o Venom",
+        "Funda enrollable compacta (~76 cm) con líneas y correas incluidas"
+      ],
+      "pros": [
+        "Líneas Spectra/Dyneema de serie con elasticidad casi nula y mando instantáneo",
+        "Excelente comportamiento en brisa floja desde 6 km/h gracias a su bajo peso",
+        "Permite iniciar paradas (stalls), aterrizajes suaves en puntas y axels básicos"
+      ],
+      "cons": [
+        "Precio más elevado que modelos escolares en fibra de vidrio pura",
+        "Sus líneas de 19,8 m se quedan algo cortas cuando buscas figuras muy amplias"
+      ],
+      "analysis": "La Nexus 2.0 ocupa el punto exacto donde una cometa deja de ser un entretenimiento de una tarde para convertirse en un deporte técnico. Recibir en la misma caja una brida turbo regulable, armazón compuesto de carbono y líneas Spectra de 90 lb ahorra tener que mejorar accesorios a las dos semanas de vuelo.",
+      "queryES": "Prism Nexus 2.0 cometa acrobatica carbono",
+      "queryUS": "Prism Nexus 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Rival Más Económica",
+      "bestFor": "Principiantes con presupuesto contenido que buscan tolerancia a golpes y líneas largas",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m (85 ft)",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Plegado aún más corto (66 cm) para meter en mochila o coche",
+        "Mayor longitud de línea incluida (25,9 m) para ventana amplia",
+        "Tolerancia ligeramente superior ante picados de principiante"
+      ],
+      "pros": [
+        "Ahorra entre 25 y 35 euros respecto a la Nexus 2.0",
+        "Vuela cómoda hasta 40 km/h sin sobrecargar la vela"
+      ],
+      "cons": [
+        "Las líneas de poliéster 55 lb estiran bajo rachas y restan nitidez",
+        "No cuenta con la brida turbo ni el tacto reactivo de las Spectra"
+      ],
+      "analysis": "Si aún no sabes si te engancharás al vuelo acrobático o sueles compartir la cometa con niños descuidados, la Jazz 2.0 es una compra muy sensata. Eso sí, en cuanto quieras sentir precisión quirúrgica en las manos notarás el salto hacia la Nexus 2.0.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica dos lineas",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "HQ Calypso II",
+      "badge": "Rival Iniciación Ligera",
+      "bestFor": "Niños desde 8 años, familias y tardes de playa ventosa con presupuesto mínimo",
+      "wingspanSpec": "105 × 59 cm (43\" × 23\")",
+      "windRangeSpec": "6 – 38 km/h (4 – 24 mph)",
+      "lineSpec": "Poliéster · 2 × 20 m en bobina",
+      "priceRange": "28 – 38 €/$",
+      "keySpecs": [
+        "Construcción muy sufrida en poliéster ripstop y varillas de fibra de vidrio",
+        "Comportamiento noble y predecible sin tirón excesivo",
+        "Muy económica para aprender sin estrés por roturas"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Nexus 2.0",
+        "Tamaño reducido idóneo para brazos pequeños y ráfagas fuertes"
+      ],
+      "cons": [
+        "Más nerviosa y rápida por su corta envergadura de 105 cm",
+        "No sirve para progresar hacia trucos slackline o precisión seria"
+      ],
+      "analysis": "La Calypso II de Invento HQ funciona fenomenal como juguete deportivo robusto para vacaciones en familia o niños que prueban dos líneas por primera vez, pero juega en una liga muy inferior a la Nexus 2.0 en tamaño, materiales y sensación deportiva.",
+      "queryES": "HQ Calypso II cometa acrobatica",
+      "queryUS": "HQ Calypso II Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "armazon-hibrido-y-brida-turbo",
+      "heading": "Armazón híbrido carbono-vidrio y el valor real de la brida turbo",
+      "paragraphs": [
+        "Muchas acrobáticas de iniciación fallan en uno de dos extremos: o llevan fibra de vidrio blanda que se vuelve lenta y pesada con poca brisa, o montan carbono ultraligero que se astilla con el primer aterrizaje torpe de morro. La Nexus 2.0 combina bordes de ataque de carbono pultruido rígidos con elementos de fibra de vidrio en zonas de impacto para obtener ligereza (~190 g) y un margen extra de supervivencia.",
+        "El otro elemento diferencial es su brida turbo de tres puntos. Mediante un ajuste sencillo en el nudo superior puedes inclinar el ángulo de ataque según la jornada: adelántalo en vientos flojos de 6 a 12 km/h para que la cometa avance rápida sin perder presión, o retrásalo en rachas de 25 a 35 km/h para aumentar el freno aerodinámico y suavizar la velocidad de cruce."
+      ],
+      "bullets": [
+        "Envergadura real de 162 cm (64 pulgadas): ágil sin volverse caótica para un novato.",
+        "Longitud empaquetada de ~76 cm (30 pulgadas), manejable en cualquier maletero.",
+        "Vela en nylon ripstop de alta densidad con panelado de contraste muy visible."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "lineas-spectra-y-sensacion-de-vuelo",
+      "heading": "Qué cambia al volar con líneas Spectra/Dyneema de 90 lb incluidas",
+      "paragraphs": [
+        "La diferencia que más sorprende a quien pasa de una cometa económica a la Nexus 2.0 no está solo en la vela, sino en el juego de líneas Spectra de 90 lb y 19,8 metros incluido en el paquete. A diferencia del poliéster trenzado —que cede entre un 10% y un 15% al tirar fuerte—, el Spectra prácticamente no se estira. Cada movimiento de 5 centímetros en tu muñeca se traduce en un giro limpio instantáneo incluso en el borde neutro de la ventana.",
+        "En brisas alegres de 18 a 28 km/h la Nexus 2.0 dibuja trazos firmes, emite un ligero zumbido deportivo en el centro de la ventana y genera tracción media divertida sin arrastrarte por la arena. Cuando tu técnica avance, sustituir las líneas de 19,8 m por un juego Spectra de 25 o 26 metros (85 pies) te abrirá una ventana todavía más amplia para trazar figuras lentas y probar tus primeros trucos de holgura."
+      ],
+      "callout": {
+        "label": "Precaución eléctrica del carbono",
+        "text": "Los bordes de ataque contienen fibra de carbono, material altamente conductor. Nunca vueles la Nexus 2.0 cerca de tendidos eléctricos, aerogeneradores ni cuando se aproximen tormentas con nubes oscuras."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        },
+        {
+          "label": "Línea Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "comparativa-nexus-vs-jazz-vs-calypso",
+      "heading": "Nexus 2.0 vs Jazz 2.0 vs HQ Calypso II: ¿justifica el sobrecoste?",
+      "paragraphs": [
+        "Si comparamos la Nexus 2.0 directamente con su hermana Jazz 2.0, pagar esos 25 a 35 euros adicionales resulta rentable en cuanto compras un juego de líneas Dyneema por separado (que por sí solo ronda los 25 a 40 euros). Además, la Nexus arranca antes con brisa floja y conserva margen de ajuste gracias a su brida turbo.",
+        "Frente a la HQ Calypso II las audiencias son distintas: la Calypso está pensada para niños de 8 a 11 años o adultos que quieren probar sin gastar casi nada en playas con fuerza 4–5. La Nexus 2.0 es el primer equipo serio de hobby para quien planea salir varias veces al mes y quizá dar después el salto a una 2,2 m como la Prism Quantum 2.0 o a las cuatro líneas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de cuatro líneas (quad)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo elegir la Prism Nexus 2.0",
+    "paragraphs": [
+      "Compra la Prism Nexus 2.0 si tienes claro que quieres aprender vuelo acrobático de verdad desde el primer día, valoras volar con brisas ligeras de 6 a 12 km/h y prefieres invertir una vez en un paquete con carbono híbrido, brida regulable y líneas Spectra/Dyneema de serie.",
+      "Quédate en la Prism Jazz 2.0 si priorizas un plegado más corto, mayor resistencia en aterrizajes bruscos de aprendizaje o prefieres empezar con 26 metros de línea gastando menos. Opta por la HQ Calypso II si buscas el menor desembolso posible para niños o uso vacacional ocasional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Prism Nexus 2.0 para aprender trucos freestyle como el Axel?",
+      "answer": "Sí, sirve para introducir paradas (stalls), medias vueltas y primeros axels en viento limpio de 10 a 18 km/h. Para repertorio slackline avanzado de competición te dará más facilidad una vela mayor de 2,2 a 2,4 m como la Quantum 2.0 o modelos específicos de freestyle."
+    },
+    {
+      "question": "¿Por qué conviene añadir líneas de 25 metros en el futuro?",
+      "answer": "Las líneas de 19,8 m (65 ft) incluidas resultan muy cómodas en parques pequeños y agilizan el aprendizaje inicial, pero unas Spectra de 25 a 26 m amplían la ventana de viento y suavizan los giros cuando soplan rachas de 22 a 32 km/h."
+    },
+    {
+      "question": "¿Resiste la Nexus 2.0 choques de cabeza contra la arena?",
+      "answer": "Su mezcla de carbono y fibra de vidrio absorbe golpes moderados mucho mejor que una cometa de competición pura. Aun así, en picados fuertes a toda velocidad conviene soltar ligeramente los brazos hacia delante justo antes del impacto para quitar tensión a la vela."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

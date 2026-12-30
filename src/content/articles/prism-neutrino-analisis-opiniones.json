@@ -1,0 +1,239 @@
+{
+  "id": "tx-30",
+  "slug": "prism-neutrino-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Prism Neutrino: Análisis, Velocidad y Pros/Contras",
+  "metaDescription": "Revisión de la acrobática ultrarrápida Prism Neutrino: exige reflejos pero se transporta en cualquier mochila y tolera ráfagas altas.",
+  "primaryKeyword": "prism neutrino analisis",
+  "secondaryKeywords": [
+    "prism neutrino analisis amazon",
+    "prism neutrino",
+    "cometas acrobáticas",
+    "opiniones prism neutrino analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de Prism Neutrino en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "Prism Neutrino",
+    "Prism Micron",
+    "HQ Bebop"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "99 cm (39\") × 48 cm (19\")",
+    "windRange": "8 – 40 km/h (5 – 25 mph / F2 – F5)",
+    "lines": "Dyneema 23 m × 50 lb (22,7 kg / 25 daN)",
+    "skillLevel": "Intermedio a Experto",
+    "frame": "Carbono pultruido 2,5 / 3 / 2 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "8 min",
+  "wordCount": 1339,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Prism Neutrino es una cometa acrobática ultrarrápida y minúscula (99 cm de envergadura, apenas 50 g de peso) pensada para pilotos con experiencia que buscan adrenalina, reflejos rápidos y un paquete compacto que quepa en cualquier equipaje. Incluye varillas de carbono pultruido, líneas Dyneema de 50 lb y cinta cola desmontable de 9 m, además de permitir apilar varias unidades en tren.",
+  "comparisonTable": {
+    "caption": "Prism Neutrino frente a la clásica Micron y la acrobática de iniciación HQ Bebop",
+    "headers": [
+      "Modelo",
+      "Envergadura",
+      "Armazón y vela",
+      "Líneas incluidas",
+      "Nivel / precio aprox."
+    ],
+    "rows": [
+      [
+        "Prism Neutrino",
+        "99 × 48 cm (39\" × 19\")",
+        "Carbono 2,5/3/2 mm + Mylar/ripstop",
+        "Dyneema 23 m × 50 lb",
+        "Intermedio–Experto · 65 – 95 €/$"
+      ],
+      [
+        "Prism Micron (clásica)",
+        "99 cm (39\")",
+        "Carbono pultruido + Mylar/ripstop",
+        "Spectra 15 m × 50 lb",
+        "Intermedio–Avanzado · Stock limitado"
+      ],
+      [
+        "HQ Bebop",
+        "145 × 69 cm (57\" × 27\")",
+        "Fibra de vidrio 4/5 mm + ripstop",
+        "Poliéster 20 m × 20 kp",
+        "Principiante 8+ · 34 – 46 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Neutrino (Mimosa / Citron / Galaxy / Mojito)",
+      "badge": "Velocidad y adrenalina",
+      "bestFor": "Pilotos intermedios o avanzados que buscan giros vertiginosos y formato de viaje",
+      "wingspanSpec": "99 × 48 cm · 50 g (1,75 oz)",
+      "windRangeSpec": "8 – 40 km/h (2 – 5 Bft)",
+      "lineSpec": "Dyneema 23 m (75 ft) × 50 lb + cola 9 m",
+      "priceRange": "65 – 95 €/$",
+      "keySpecs": [
+        "Armazón en carbono pultruido (2,5 mm borde/espina, 3 mm separador inferior, 2 mm standoffs)",
+        "Vela combinada de nailon ripstop y laminado Mylar de alta rigidez",
+        "Funda plegada de 80 × 14 × 2,5 cm y peso total muy ligero",
+        "Sistema de apilado rápido (stackable) con cometas Neutrino adicionales"
+      ],
+      "pros": [
+        "Velocidad de respuesta brutal en ráfagas medias y fuertes",
+        "Incluye de serie Dyneema, correas para dedos y cola larga desmontable de 9 m",
+        "Capacidad de montar trenes de 2, 3 o más cometas apiladas"
+      ],
+      "cons": [
+        "Demasiado nerviosa para quien vuela una acrobática por primera vez",
+        "No está diseñada para trucos lentos de freestyle tipo slackline"
+      ],
+      "analysis": "La Neutrino es el equivalente aéreo de un kart ligero en circuito corto: pesa solo 50 gramos, acelera en un abrir y cerrar de ojos y gira sobre el eje de la punta del ala con mínimos movimientos de muñeca. Es el relevo moderno en el catálogo de Prism para quienes desean diversión intensa en menos espacio.",
+      "queryES": "Prism Neutrino cometa acrobatica carbono",
+      "queryUS": "Prism Neutrino Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Micron (referencia clásica)",
+      "badge": "Clásica de culto",
+      "bestFor": "Coleccionistas o pilotos que ya tienen unidades previas para volar apiladas",
+      "wingspanSpec": "99 cm (39\")",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Spectra 15 m (50 ft) × 50 lb",
+      "priceRange": "55 – 85 €/$ (según stock)",
+      "keySpecs": [
+        "Predecesora directa de la Neutrino en formato micro",
+        "Vela mixta en ripstop nylon y laminado Mylar",
+        "Armazón rígido en carbono pultruido",
+        "Famosa históricamente por récords de cometas apiladas"
+      ],
+      "pros": [
+        "Carácter muy juguetón y aceleración instantánea con viento costero",
+        "Mantiene mercado de repuestos básicos en la tienda oficial de Prism"
+      ],
+      "cons": [
+        "Difícil de localizar nueva frente a la Neutrino actual",
+        "Sus líneas originales de 15 m ofrecen una ventana de vuelo muy corta"
+      ],
+      "analysis": "Si todavía encuentras una Prism Micron a buen precio, ofrece una experiencia muy parecida en tamaño y adrenalina. No obstante, para un comprador actual la Neutrino resulta mejor compra por sus líneas más largas de 23 m y la disponibilidad inmediata de unidades add-on stacker.",
+      "queryES": "Prism Micron cometa acrobatica",
+      "queryUS": "Prism Micron Stunt Kite"
+    },
+    {
+      "name": "HQ Bebop",
+      "badge": "Mejor para empezar",
+      "bestFor": "Principiantes absolutos y jóvenes 8+ antes de dar el salto a cometas rápidas",
+      "wingspanSpec": "145 × 69 cm (57\" × 27\")",
+      "windRangeSpec": "14 – 38 km/h (2,5 – 5 Bft)",
+      "lineSpec": "Poliéster 2 × 20 m × 20 kp",
+      "priceRange": "34 – 46 €/$",
+      "keySpecs": [
+        "Mayor envergadura (145 cm) para vuelos más lentos y legibles",
+        "Varillas de fibra de vidrio de 4 y 5 mm tolerantes a choques",
+        "Incluye bolsa, winder y correas listas para volar",
+        "Precio muy accesible para iniciación"
+      ],
+      "pros": [
+        "Mucho más fácil de seguir con la vista que la Neutrino en las primeras horas",
+        "Perdona mejor los aterrizajes de morro contra césped o arena"
+      ],
+      "cons": [
+        "Pide viento desde 14 km/h y no tiene el nervio ni la rigidez del carbono",
+        "No ofrece el formato apilable ni el empaque tan liviano"
+      ],
+      "analysis": "Si todavía confundes el giro izquierdo y derecho cuando la cometa viene de frente, empieza por la HQ Bebop. Aprender sobre fibra de vidrio de 145 cm te ahorrará nervios y posibles roturas de carbono antes de pasar a un misil de 50 gramos como la Neutrino.",
+      "queryES": "HQ Bebop cometa acrobatica iniciacion",
+      "queryUS": "HQ Bebop Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-tan-rapida-y-exigente",
+      "heading": "Sensaciones de vuelo: velocidad pura en 99 cm de envergadura",
+      "paragraphs": [
+        "El error más frecuente al comprar una Prism Neutrino es pensar que por medir menos de un metro será una cometa infantil o tranquila. Ocurre exactamente lo contrario: una envergadura corta reduce el momento de inercia, así que la Neutrino reacciona en milisegundos y cruza toda la ventana de viento mucho más rápido que una deportiva de 220 cm.",
+        "Cuando el viento alcanza 20 a 32 km/h (F4–F5), los giros cerrados provocan un zumbido adictivo y te obligan a pensar dos movimientos por delante. Colocar la cola desmontable de 9 m (30 pies) incluida en el paquete cumple una doble función: dibuja espirales espectaculares en el cielo y añade un ligero arrastre que domestica la velocidad si la brisa aprieta con ráfagas."
+      ],
+      "bullets": [
+        "Con 10–14 km/h: vuelo rápido pero manejable, excelente para afinar precisión de muñeca.",
+        "Con 18–32 km/h: velocidad explosiva, bucles cerrados y máxima diversión con cola instalada.",
+        "Con 35–40 km/h: exige reflejos muy entrenados y líneas bien revisadas para evitar colisiones frontales."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "construccion-carbono-y-opcion-stacker",
+      "heading": "Materiales, portabilidad y la opción de volar varias apiladas",
+      "paragraphs": [
+        "La mezcla de nailon ripstop con paneles laminados de Mylar mantiene el perfil plano y tenso sin deformarse cuando cambia la presión del aire. Debajo, el esqueleto combina tubos de carbono pultruido de 2,5 mm en bordes de ataque, espina y separador superior, 3 mm en el separador inferior y 2 mm en los standoffs. Todo el conjunto suma apenas 50 gramos.",
+        "Una de sus bazas más originales es la compatibilidad con unidades Add-On Stacker (vendidas sin líneas ni funda para unirlas mediante cuatro cabos paralelos). Volar un tren de dos o tres Neutrino sincronizadas transforma una cometa rapidísima en una locomotora de mayor tracción, motivo por el cual Prism recomienda pasar a líneas de 90 a 150 lb si apilas más de tres unidades en viento fuerte."
+      ],
+      "callout": {
+        "label": "Cuidado con el aterrizaje frontal",
+        "text": "Aunque el carbono pultruido soporta muy bien las cargas de vuelo, un picado a máxima velocidad contra arena dura o césped seco puede astillar la espina o un borde de ataque. Practica siempre en espacios despejados."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de 2 líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "diferencia-con-freestyle-y-quad",
+      "heading": "Qué NO hace la Prism Neutrino: velocidad frente a trucos y 4 líneas",
+      "paragraphs": [
+        "Si sueñas con maniobras técnicas como axel, fade o backspin donde la cometa flota a línea floja, esta no es la herramienta adecuada. Las cometas de freestyle superan normalmente los 210 cm de envergadura para conservar inercia cuando pierden tensión. Del mismo modo, si prefieres vuelo estacionario, marcha atrás y aterrizajes milimétricos, te compensará valorar una cometa de cuatro líneas.",
+        "En cambio, si disfrutas trazando zigzags rasantes, giros encadenados y llevarte una deportiva de calidad en el maletero del coche o en una bolsa de mano sin ocupar sitio, hay pocas opciones más excitantes por debajo de los 100 €/$."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de 4 líneas (quad-line)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Te conviene la Prism Neutrino o mejor otro modelo?",
+    "paragraphs": [
+      "Elige la Prism Neutrino si ya dominas el control básico de dos hilos y buscas una segunda cometa compacta, eléctrica y con calidad de materiales (Dyneema de serie, carbono y Mylar) para disfrutar los días de viento alegre en la playa. Además, si te pica el gusanillo con el tiempo, añadir una o dos unidades Stacker alarga muchísimo su vida recreativa.",
+      "Si todavía estás aprendiendo los reflejos básicos o compras para un niño de 8 a 12 años, ahorra dinero y frustraciones empezando por una HQ Bebop de fibra de vidrio o una foil blanda como la Prism Synapse 140 antes de dar el salto a una vela de 50 gramos tan rápida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es adecuada la Prism Neutrino como primera cometa acrobática?",
+      "answer": "No es la opción más cómoda para debutar. Por su corto tamaño y 50 g de peso gira demasiado rápido y perdona poco los errores de dirección, lo que suele terminar en choques frontales contra el suelo."
+    },
+    {
+      "question": "¿Qué incluye la caja estándar frente a la versión Add-On Stacker?",
+      "answer": "La Neutrino estándar viene lista para volar con líneas Dyneema de 23 m (50 lb), winder, correas de dedos, cola de 9 m y funda. La versión Add-On Stacker carece de brida estándar, líneas y funda, porque solo sirve para acoplarse detrás de una Neutrino base."
+    },
+    {
+      "question": "¿Necesita mucho viento para despegar?",
+      "answer": "Gracias a sus 50 gramos arranca desde unos 8 km/h (5 mph), aunque el rango realmente divertido empieza a partir de 15 km/h y llega cómodamente hasta los 40 km/h (5 Bft)."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

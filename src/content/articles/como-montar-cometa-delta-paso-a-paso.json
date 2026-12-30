@@ -1,0 +1,205 @@
+{
+  "id": "info-18",
+  "slug": "como-montar-cometa-delta-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Cómo Armar una Cometa Delta Correctamente: Varilla Central y Spreader",
+  "metaDescription": "Cómo Armar una Cometa Delta Correctamente: Varilla Central y Spreader. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como armar cometa delta",
+  "secondaryKeywords": [
+    "como armar cometa delta guia",
+    "consejos cometas infantiles y familiares",
+    "como armar cometa delta paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como armar cometa delta.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "6 – 28 km/h (montaje en tierra)",
+    "lines": "1 línea Dacron / poliéster (30 – 50 lb)",
+    "skillLevel": "Principiante / Familiar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "6 min",
+  "wordCount": 943,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para armar una cometa delta correctamente coloca la vela boca abajo, inserta la varilla central en el bolsillo de proa hasta su tope, desliza los dos bordes de ataque laterales y encaja por último el separador transversal o spreader en los conectores en T o bolsillos de las alas. Verifica que la quilla quede libre y recta.",
+  "products": [
+    {
+      "name": "Mint's Colorful Life Delta Rainbow",
+      "badge": "Montaje más sencillo",
+      "bestFor": "Familias que quieren armar la cometa en menos de dos minutos y volar con brisa suave",
+      "wingspanSpec": "160 × 76 cm (63\")",
+      "windRangeSpec": "6 – 24 km/h",
+      "lineSpec": "Poliéster trenzado · 90 m con winder",
+      "priceRange": "15 – 22 €/$",
+      "keySpecs": [
+        "Poliéster ripstop 210T de colores visibles",
+        "Varillas de fibra de vidrio desmontables",
+        "Seis cintas largas de 3 m estabilizadoras"
+      ],
+      "pros": [
+        "Bolsillos y conectores claros incluso para estrenarla con niños",
+        "Despegue muy noble tras un montaje simétrico"
+      ],
+      "cons": [
+        "Bobina básica algo incómoda con viento por encima de 20 km/h"
+      ],
+      "analysis": "Es un referente didáctico: sus fundas de borde de ataque corren con suavidad y el separador transversal tiene el largo exacto para tensar la vela sin doblar de más la fibra de vidrio.",
+      "queryES": "Mint's Colorful Life cometa delta arcoiris",
+      "queryUS": "Mint's Colorful Life Delta Rainbow Kite 63 inch"
+    },
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Morro reforzado",
+      "bestFor": "Principiantes que suelen aterrizar fuerte en hierba o parques urbanos racheados",
+      "wingspanSpec": "136 × 77 cm (54\")",
+      "windRangeSpec": "6 – 28 km/h",
+      "lineSpec": "Poliéster · 90 m con empuñadura",
+      "priceRange": "16 – 24 €/$",
+      "keySpecs": [
+        "Parche protector en el vértice delantero",
+        "Poliéster lavable de buen gramaje",
+        "Quilla triangular centrada lista para atar"
+      ],
+      "pros": [
+        "Soporta muy bien impactos accidentales de nariz",
+        "Estabilidad destacada en vientos frescos"
+      ],
+      "cons": [
+        "En brisas muy ligeras de 6 km/h exige algo más de atención"
+      ],
+      "analysis": "Su refuerzo en la punta protege el bolsillo de la varilla central, el punto que más sufre cuando se arma con prisa o se golpea la cometa contra suelo duro.",
+      "queryES": "HONBO cometa delta facil volar",
+      "queryUS": "HONBO Large Delta Kite Easy Flyer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "piezas-cometa-delta",
+      "heading": "1. Identificar cada pieza antes de encajar el armazón",
+      "paragraphs": [
+        "Casi todas las cometas delta infantiles y familiares fallan en su primer vuelo por un único motivo: colocar una varilla en el bolsillo equivocado o dejar el spreader flojo. Antes de insertar nada, extiende la tela plana boca abajo —el lado con la quilla triangular de tela mirando hacia ti— sobre hierba o arena seca.",
+        "Agrupa los tubos que vienen en la bolsa por grosor y longitud. Verás un tubo largo para el eje central (espina dorsal), dos tubos de idéntica medida para los bordes de ataque laterales y una barra más corta o flexible que hará de travesaño (spreader)."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Diferencias entre cometa delta y diamante",
+          "href": "/cometa-delta-vs-diamante-diferencias/"
+        },
+        {
+          "label": "Cómo volar cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-orden-montaje-delta",
+      "heading": "2. Orden exacto de montaje y función de cada varilla",
+      "paragraphs": [
+        "Sigue esta secuencia fija para no forzar las costuras ni perforar el bolsillo de proa con la punta del tubo."
+      ],
+      "table": {
+        "headers": [
+          "Orden",
+          "Pieza",
+          "Dónde va colocada",
+          "Comprobación visual clave"
+        ],
+        "rows": [
+          [
+            "1",
+            "Espina o varilla central",
+            "Fundas centrales bajo la quilla",
+            "Toca fondo en el parche del morro y queda recta"
+          ],
+          [
+            "2",
+            "Bordes de ataque (x2)",
+            "Fundas diagonales laterales",
+            "Ambos lados asoman exactamente igual en las puntas"
+          ],
+          [
+            "3",
+            "Spreader / travesaño",
+            "Conectores laterales o bolsillos interiores",
+            "Pasa siempre por la cara trasera sin pellizcar la quilla"
+          ],
+          [
+            "4",
+            "Colas y línea de vuelo",
+            "Bucle trasero y anilla de la quilla",
+            "Nudo cabeza de alondra firme; colas sin enredos"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "secuencia-paso-a-paso-spreader",
+      "heading": "3. Cómo encajar el spreader y revisar la simetría",
+      "paragraphs": [
+        "Muchos principiantes se equivocan metiendo primero el spreader en el medio o forzándolo con el lado equivocado de la tela hacia arriba. El spreader siempre se instala al final, con las alas ligeramente arqueadas hacia el suelo si hace falta para ganar dos centímetros de holgura.",
+        "Una vez insertados los extremos del spreader en los bolsillos o conectores de los bordes de ataque, comprueba que pase correctamente por la ranura o guía de la varilla central (algunas deltas llevan una goma elástica o conector en cruz y otras simplemente apoyan el travesaño por detrás de la espina)."
+      ],
+      "bullets": [
+        "Gira la cometa y mírala de frente: los dos vértices laterales deben quedar exactamente a la misma altura.",
+        "Toca la tela central: debe estar suavemente tensa, nunca arrugada ni estirada como un tambor.",
+        "Sujeta la quilla con dos dedos desde el vértice inferior: el peso de ambos lados debe equilibrarse sin caerse de golpe hacia un ala."
+      ],
+      "callout": {
+        "label": "Truco contra varillas partidas",
+        "text": "Si las varillas vienen divididas en dos tramos con casquillo metálico, empújalos hasta que no quede ningún hueco visible antes de doblar el spreader. Un encaje a medias rompe el tubo en la primera racha."
+      }
+    },
+    {
+      "id": "errores-montaje-que-causan-giros",
+      "heading": "4. Fallos frecuentes que hacen girar la delta hacia un lado",
+      "paragraphs": [
+        "Si tras despegar la cometa delta hace espirales constantes hacia la derecha o la izquierda, aterriza y revisa tres puntos antes de culpar al viento: si un borde de ataque no entró del todo en el bolsillo del morro, si el spreader está montado desplazado unos centímetros o si falta simetría en el atado de las cintas traseras.",
+        "Por último, desmóntala en orden inverso —primero spreader, luego bordes y al final la varilla central— para no arrastrar arena dentro de las fundas textiles. Sacude los tubos con un paño seco antes de guardarlos y comprueba que los extremos de fibra no presenten pequeñas astillas que puedan rasgar el ripstop en la siguiente sesión."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reemplazar una varilla rota en una cometa",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La varilla del spreader va por delante o por detrás de la vela?",
+      "answer": "Siempre va por la cara trasera (la cara oculta del viento donde también se encuentra la quilla en la mayoría de deltas recreativas). Así el viento empuja la tela contra las varillas y mantiene un perfil limpio."
+    },
+    {
+      "question": "¿Qué hago si el spreader parece demasiado largo y no entra en los conectores?",
+      "answer": "Comprueba primero que la varilla central y los bordes de ataque hayan llegado hasta el fondo de sus fundas. Después arquea suavemente el centro del spreader mientras lo encajas; nunca cortes el tubo ni forces los ojales textiles."
+    },
+    {
+      "question": "¿Puedo guardar la cometa delta con las varillas puestas?",
+      "answer": "No es recomendable para transporte ni largos periodos. Dejar el spreader tensando la vela o los casquillos doblados en el maletero deforma el poliéster ripstop y fatiga los conectores de plástico."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-delta-vs-diamante-diferencias",
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejor-edad-cometa-ninos-seguridad",
+    "mejores-cometas-adultos-principiantes"
+  ]
+}

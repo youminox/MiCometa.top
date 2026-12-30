@@ -1,0 +1,218 @@
+{
+  "id": "info-33",
+  "slug": "truco-turtle-lazy-susan-cometa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Hacer Turtle y Lazy Susan con una Cometa Acrobática",
+  "metaDescription": "Cómo Hacer Turtle y Lazy Susan con una Cometa Acrobática. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "turtle lazy susan cometa",
+  "secondaryKeywords": [
+    "turtle lazy susan cometa guia",
+    "consejos cometas acrobáticas",
+    "turtle lazy susan cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre turtle lazy susan cometa.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 22 km/h (F2 – F3)",
+    "lines": "2 líneas Dyneema · 20 a 30 m",
+    "skillLevel": "Intermedio (trucos slackline)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "6 min",
+  "wordCount": 1123,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para clavar el Turtle con cometa acrobática, lanza ambos brazos hacia delante de golpe tras llevar el morro arriba y provocar la pérdida: la vela caerá de espaldas quedando horizontal con las líneas flojas. Una vez estable, da un tirón seco con una sola mano para girar la cometa en plano y ejecutar una Lazy Susan limpia antes de recuperar.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Rígida Económica de Aprendizaje",
+      "bestFor": "Practicar el control de pérdida, el tirón simétrico y los primeros gestos de slackline sin gastar cientos de euros",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Armazón híbrido carbono-fibra resistente a golpes",
+        "Vela ripstop estable en brisa suave a media",
+        "Líneas de casi 26 m para reacción progresiva"
+      ],
+      "pros": [
+        "Ideal para entender la entrega de comba (slack) en el aire",
+        "Buena durabilidad frente a caídas de entrenamiento"
+      ],
+      "cons": [
+        "Envergadura contenida que dificulta mantener el Turtle largo",
+        "Conviene sustituir las líneas de poliéster por Dyneema para trucos"
+      ],
+      "analysis": "No es una cometa de freestyle de competición de 2 metros, pero resulta muy útil como escalón económico para memorizar el movimiento de muñeca y el paso adelante antes de dar el salto a un modelo de trucos dedicado.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica dos lineas",
+      "queryUS": "Prism Jazz 2.0 Dual-Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Entrenador Indestructible",
+      "bestFor": "Automatizar el timing del lanzamiento de brazos y la recuperación de pérdida en viento variable",
+      "wingspanSpec": "135–140 cm (53\") · Sin varillas",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Diseño parafoil sin varillas rígidas que no se parte",
+        "Inflado rápido y respuesta limpia a dos manos",
+        "Formato compacto que cabe en cualquier mochila"
+      ],
+      "pros": [
+        "Permite entrenar el control de presión en las correas sin miedo",
+        "Cero roturas de tubos al practicar recuperaciones bajas"
+      ],
+      "cons": [
+        "Una foil no puede hacer Turtle ni Lazy Susan reales",
+        "Solo sirve para entrenar base de ventana y reflejos"
+      ],
+      "analysis": "Conviene aclararlo sin rodeos: al carecer de espina rígida y cola pesada, ninguna foil hace Turtle ni Lazy Susan auténticos. La Synapse 140 cumple el papel previo de dominar la pérdida y el vuelo en toda la ventana sin romper nada.",
+      "queryES": "Prism Synapse 140 cometa acrobatica foil",
+      "queryUS": "Prism Synapse 140 Dual-Line Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-turtle-vs-lazy-susan",
+      "heading": "1. Qué son exactamente el Turtle y la Lazy Susan",
+      "paragraphs": [
+        "El Turtle (posición de tortuga) es una maniobra de reposo en el aire: la cometa delta acrobática gira hacia atrás sobre su eje horizontal y queda tendida boca arriba, con el morro apuntando hacia atrás y la cola ligeramente levantada. Las líneas descansan sobre el borde de ataque o ligeramente sueltas mientras la vela desciende despacio.",
+        "La Lazy Susan nace directamente desde ese Turtle estable. Mientras la cometa flota horizontal, un toque breve en una sola línea la obliga a rotar 360 grados en plano, como una bandeja giratoria. Ambas figuras pertenecen al repertorio clásico de slackline (vuelo con líneas flojas) y abren la puerta al Backspin y a los combos de freestyle."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro",
+          "Turtle (posición base)",
+          "Lazy Susan (giro plano)",
+          "Clave de ejecución"
+        ],
+        "rows": [
+          [
+            "Eje de rotación",
+            "Cabeceo hacia atrás (pitch)",
+            "Rotación plana (yaw/roll)",
+            "El Turtle exige simetría absoluta"
+          ],
+          [
+            "Tensión de líneas",
+            "Baja o muy floja (slack)",
+            "Pulso seco en una mano",
+            "La otra mano cede al instante"
+          ],
+          [
+            "Viento óptimo",
+            "8 – 18 km/h (F2 – F3)",
+            "10 – 20 km/h laminar",
+            "Las rachas desestabilizan el morro"
+          ],
+          [
+            "Tipo de cometa",
+            "Delta rígida con espina larga",
+            "Freestyle ≥ 200 cm mejor",
+            "Las foil no ejecutan estas figuras"
+          ],
+          [
+            "Salida habitual",
+            "Tirón doble hacia atrás",
+            "Tirón tras completar 360°",
+            "Espera a ver el morro alejándose"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de trucos freestyle y slackline",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil de dos hilos",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "paso-a-paso-turtle",
+      "heading": "2. Cómo entrar y sostener el Turtle paso a paso",
+      "paragraphs": [
+        "Vuela recto hacia arriba por el centro de la ventana hasta unos 12–15 metros de altura con viento suave y constante. En cuanto la cometa alcance esa zona alta, ejecuta un pequeño pop (toque rápido hacia atrás con ambas muñecas) seguido de un lanzamiento decidido de los brazos hacia delante y un paso rápido hacia la cometa.",
+        "Ese exceso repentino de hilo flojo hace que la parte inferior del armazón bascule hacia atrás y la cola se hunda por su peso. El error clásico es frenar demasiado pronto: si tensas los brazos antes de que la cometa quede completamente plana, volverá a morder el viento y se recuperará antes de tiempo."
+      ],
+      "bullets": [
+        "Alarga las manos al frente nada más dar el toque doble.",
+        "Si ves el morro inclinado a un lado, cede 10 cm en esa mano para nivelarlo.",
+        "Añadir un pequeño peso de cola (5 a 12 g) en la espina central facilita mucho los primeros Turtles."
+      ],
+      "callout": {
+        "label": "Regla de altura segura",
+        "text": "Ensaya los primeros Turtles en el tercio superior de la ventana; así tendrás tiempo suficiente para desenredar o recuperar el vuelo antes de rozar la arena."
+      }
+    },
+    {
+      "id": "paso-a-paso-lazy-susan",
+      "heading": "3. Paso a paso de la Lazy Susan desde el Turtle",
+      "paragraphs": [
+        "Una vez que la cometa descansa estable de espaldas durante al menos un segundo completo, no tengas prisa. Elige el lado de giro —supongamos la mano derecha— y ejecuta un tirón corto y limpio hacia atrás mientras la mano izquierda se adelanta para regalar comba al ala contraria.",
+        "Si dosificas bien la fuerza, el morro barrerá un círculo horizontal completo sin hundirse ni volcar. En el instante en que el borde de salida vuelve a mirar hacia ti tras 360 grados, un leve tirón firme en ambas manos devuelve el aire a la vela y la recupera en vuelo ascendente."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Entender la ventana de viento en acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        },
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "problemas-tipicos-y-ajustes",
+      "heading": "4. Fallos frecuentes, tip wraps y ajustes de brida",
+      "paragraphs": [
+        "El obstáculo número uno al aprender Lazy Susan es el tip wrap: la línea floja se engancha en la punta del ala justo en mitad de la rotación. Suele deberse a un tirón demasiado largo o a dejar la mano pasiva rígida sin ceder comba suficiente.",
+        "Otro detalle decisivo es la elasticidad del hilo. Las líneas de poliéster económicas absorben el pulso seco de la muñeca y llegan tarde a la cometa; cambiar a Dyneema de baja elongación (50 a 90 lb) transforma por completo la precisión de cada entrada y salida. También ayuda practicar primero con algo de brisa constante de 12 km/h antes de probar en rachas irregulares."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Comparativa de líneas Dyneema, Dacron y Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer Turtle o Lazy Susan con una cometa foil sin varillas?",
+      "answer": "No. Estas figuras dependen de una estructura rígida con espina central y centro de gravedad retrasado para reposar de espaldas con las líneas flojas. Una foil se colapsaría y caería arrugada en cuanto le quitaras la tensión."
+    },
+    {
+      "question": "¿Por qué mi cometa cae de lado al entrar en Turtle en vez de quedar plana?",
+      "answer": "Suele ocurrir por dos motivos: el toque inicial de ambos brazos no fue simétrico o el viento entra ladeado porque estás fuera del centro de la ventana. Revisa también que las dos líneas midan exactamente lo mismo y añade un pequeño lastre centrado en la base de la espina."
+    },
+    {
+      "question": "¿Cuántos gramos de lastre conviene añadir en la cola para practicar?",
+      "answer": "En cometas acrobáticas de 1,8 a 2,2 metros basta entre 5 y 15 gramos bien sujetos en el extremo inferior de la espina central. Más peso retrasa demasiado el giro y puede penalizar la recuperación en brisa ligera."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "info-77",
+  "slug": "como-volar-cometas-de-noche-tiras-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Vuelo Nocturno con Cometas LED: Qué Luces Ligeras Funcionan Mejor",
+  "metaDescription": "Vuelo Nocturno con Cometas LED: Qué Luces Ligeras Funcionan Mejor. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "cometas nocturnas luces led",
+  "secondaryKeywords": [
+    "cometas nocturnas luces led guia",
+    "consejos cometas gigantes y parafoil",
+    "cometas nocturnas luces led paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre cometas nocturnas luces led.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "12 – 30 km/h (F3 – F4 laminar)",
+    "lines": "1 o 2 líneas · Balizas LED ultraligeras",
+    "skillLevel": "Intermedio (nocturno seguro)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min",
+  "wordCount": 1122,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para volar cometas de noche con seguridad conviene usar tiras micro-LED con alambre de cobre, luces de botón CR2032 o spinners luminosos en la línea, manteniendo el peso añadido por debajo de 30–60 gramos según la envergadura. Además es esencial iluminar el carrete y la línea cerca del suelo, volar en viento limpio y respetar espacios despejados.",
+  "products": [
+    {
+      "name": "Hengda Soft Octopus",
+      "badge": "Gran soporte para tiras LED",
+      "bestFor": "Colgar guirnaldas micro-LED ligeras a lo largo de sus tentáculos de 4 metros",
+      "wingspanSpec": "Cabeza 80 cm · 4 m de longitud",
+      "windRangeSpec": "12 – 35 km/h",
+      "lineSpec": "Recomendado Dacron 60 – 90 lb aparte",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Cuerpo hinchable sin varillas muy tolerante a aterrizajes nocturnos",
+        "Múltiples colas largas que multiplican el efecto visual con micro-LED",
+        "No requiere herramientas ni montaje a oscuras"
+      ],
+      "pros": [
+        "Muy económica y vistosa al atardecer y en festivales nocturnos",
+        "Imposible partir una varilla si no ves el suelo al bajar"
+      ],
+      "cons": [
+        "Exige viento medio firme de al menos 14–16 km/h si añades baterías",
+        "Asegura las pilas pequeñas dentro de la cabeza para evitar pérdidas"
+      ],
+      "analysis": "Los tentáculos ondulantes de una cometa pulpo crean un espectáculo hipnótico de noche con una simple guirnalda de hilo de cobre de 20 gramos. Además, al carecer de varillas, aterriza sin sustos aunque apenas haya luz ambiental.",
+      "queryES": "Hengda cometa pulpo gigante 4m",
+      "queryUS": "Hengda Soft Octopus kite 4m"
+    },
+    {
+      "name": "Prism Bora 7",
+      "badge": "Plataforma estable para balizas",
+      "bestFor": "Sostener luces LED en la línea principal (line laundry) sin desestabilizarse",
+      "wingspanSpec": "81 × 125 cm (32\" × 49\") + cola larga",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 80 lb · 91 m en hoop winder",
+      "priceRange": "32 – 45 €/$",
+      "keySpecs": [
+        "Gran tiro vertical para elevar spinners o tiras LED sujetas a la línea",
+        "Excelente estabilidad en vientos costeros nocturnos",
+        "Plegado compacto sin piezas frágiles"
+      ],
+      "pros": [
+        "Capacidad sobrada para soportar 50–80 g de iluminación sin cabecear",
+        "Muy fácil de relanzar si cae a oscuras en la arena"
+      ],
+      "cons": [
+        "El color de la vela apenas importa de noche; depende del contraste LED",
+        "Usa solo 50–60 metros de hilo para no perder referencia visual"
+      ],
+      "analysis": "La Prism Bora 7 destaca en vuelo nocturno porque permite colgar balizas o guirnaldas a lo largo de los primeros 20 metros bajo la cometa, convirtiendo toda la cuerda en una guía visual para otros usuarios de la playa.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 single line parafoil kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-luces-led-peso-y-autonomia",
+      "heading": "1. Qué luces ligeras funcionan de verdad en vuelo nocturno",
+      "paragraphs": [
+        "La física sigue mandando a oscuras: cada gramo que pegas en el borde de ataque o la espina aumenta la velocidad mínima de viento necesaria para despegar. Los antiguos tubos de luz química (glowsticks) son seguros pero pesan bastante y pierden brillo pronto; los LED modernos con pilas de botón CR2032 o packs LiPo diminutos ofrecen entre diez y veinte veces más luminosidad por gramo.",
+        "La tabla siguiente compara las cuatro opciones más habituales en festivales nocturnos de playa, indicando su peso típico, duración útil y en qué tipo de cometa encajan mejor sin arruinar el equilibrio aerodinámico."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de iluminación",
+          "Peso típico (con pila)",
+          "Autonomía real",
+          "Ideal para",
+          "Fijación segura"
+        ],
+        "rows": [
+          [
+            "Micro-LED en alambre de cobre",
+            "15 – 30 g (2 m, 2×CR2032)",
+            "6 – 12 horas",
+            "Deltas medianas y colas/tentáculos",
+            "Cinta ripstop o microbridas"
+          ],
+          [
+            "Luces botón clip (baliza)",
+            "5 – 10 g por unidad",
+            "12 – 24 horas",
+            "Puntas de ala y acrobáticas",
+            "Velcro ligero o bolsillo interior"
+          ],
+          [
+            "Tira LED 5V + powerbank mini",
+            "80 – 160 g (poca autonomía útil)",
+            "3 – 5 horas",
+            "Parafoils grandes y pulpos > 8 m",
+            "Bolsa de malla cosida al centro"
+          ],
+          [
+            "Cinta reflectante / foco suelo",
+            "0 – 5 g en la cometa",
+            "Ilimitada (desde tierra)",
+            "Complemento obligatorio de la línea",
+            "Adherida en cola y borde inferior"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo funciona la sustentación y el peso alar",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Cometas pulpo gigantes sin varillas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "distribucion-del-peso-y-visibilidad-de-la-linea",
+      "heading": "2. Dónde colocar cada luz para mantener el equilibrio (y señalar el hilo)",
+      "paragraphs": [
+        "Reparte siempre el peso de forma simétrica respecto al eje central. Si pegas un portapilas de 25 gramos en el ala derecha sin compensar en la izquierda, la cometa se inclinará y girará sin parar en cuanto entre en una racha. El mejor lugar para alojar la batería suele ser justo detrás del punto de tiro en la quilla o dentro de la celda central de una parafoil, donde el centro de gravedad apenas varía.",
+        "Igual de importante que iluminar la vela es señalizar la cuerda cerca del suelo. De noche, una línea de Dacron o Dyneema es completamente invisible para paseantes, perros o ciclistas. Añade al menos tres balizas clip repartidas cada 5 metros en los primeros 15 metros de línea sobre el suelo y deja una linterna frontal en modo luz roja junto a tu estaca."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo anclar cometas grandes con estaca",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "normas-seguridad-y-eleccion-del-lugar",
+      "heading": "3. Seguridad nocturna: espacio aéreo, viento y altura máxima",
+      "paragraphs": [
+        "Antes de despegar al anochecer, reconoce el terreno con luz natural durante la tarde. Localiza cualquier farola, poste telefónico, árbol aislado, duna escarpada o cable tendido: a oscuras no podrás ver un obstáculo hasta chocar con él. Lleva una frontal (mejor roja para no perder adaptación visual nocturna) y mantén a mano un repuesto de cinta y tijeras.",
+        "Respeta siempre la normativa local de altura máxima y nunca vueles cerca de aeropuertos, helipuertos o zonas de tráfico aéreo bajo. Mantener la cometa entre 30 y 60 metros de altura ofrece mucho mejor impacto visual desde abajo que subirla a 120 metros, además de facilitar la recuperación inmediata si el aire afloja de repente."
+      ],
+      "callout": {
+        "label": "Cuidado con el color y la confusión visual",
+        "text": "Evita patrones estroboscópicos blancos o verdes/rojos aislados en zonas cercanas a la costa o rutas de aproximación aérea que puedan confundirse con balizas de navegación. Las luces fijas o de color cálido/azul suave en secuencia resultan más seguras."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    },
+    {
+      "id": "proteccion-contra-humedad-y-salitre",
+      "heading": "4. Cómo proteger circuitos LED de la humedad costera y la arena",
+      "paragraphs": [
+        "El rocío nocturno en la playa y el salitre oxidan en pocas horas los portapilas baratos sin sellar. Antes de salir, introduce el pequeño compartimento de las pilas CR2032 dentro de una bolsita hermética diminuta (tipo zip) cerrada con un trozo de cinta aislante alrededor del cable. Así el circuito queda protegido incluso si la cometa aterriza sobre arena húmeda.",
+        "Si utilizas una cometa delta con varillas, no uses pegamento rígido ni bridas demasiado apretadas que marquen la tela ripstop o rajen la pintura del tubo al doblarlo. Dos trozos pequeños de velcro adhesivo o cinta ripstop transparente sujetan perfectamente las luces y se retiran sin dejar residuos cuando quieras volver al vuelo diurno."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar o reforzar una vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor hora para empezar a volar con luces LED?",
+      "answer": "La hora azul, justo 20 minutos después de la puesta de sol. Todavía distingues el contorno del suelo y los obstáculos mientras las luces LED ya destacan espectacularmente sobre el cielo azul oscuro."
+    },
+    {
+      "question": "¿Cuántos gramos de luces puede levantar una cometa normal sin caerse?",
+      "answer": "Depende del viento y el tamaño: en una delta infantil de 150 cm conviene no superar 20–30 gramos; en una parafoil intermedia como la Prism Bora 7 se pueden montar 50–80 gramos en viento constante de 15 km/h."
+    },
+    {
+      "question": "¿Es legal volar cometas iluminadas de noche?",
+      "answer": "Suele serlo en playas y parques despejados lejos de zonas aeroportuarias respetando la altura máxima local (habitualmente entre 60 y 100 m según país), pero conviene verificar siempre las restricciones de espacio aéreo y mantener la línea bien señalizada."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": "info-30",
+  "slug": "truco-half-axel-cascade-cometa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Encadenar Half-Axel y Cascade en Vuelo Freestyle",
+  "metaDescription": "Cómo Encadenar Half-Axel y Cascade en Vuelo Freestyle. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "half axel cascade cometa",
+  "secondaryKeywords": [
+    "half axel cascade cometa guia",
+    "consejos cometas acrobáticas",
+    "half axel cascade cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre half axel cascade cometa.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "155 – 230 cm (cometa rígida freestyle)",
+    "windRange": "8 – 22 km/h (5 – 14 mph)",
+    "lines": "2 líneas · Dyneema 45–90 lb (25–30 m)",
+    "skillLevel": "Intermedio a Avanzado",
+    "frame": "Fibra de carbono pultruida o envuelta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El half-axel detiene la cometa en el borde de la ventana y le aplica un golpe seco (pop) en el ala interior para girarla 180 grados en plano hacia el lado contrario. La cascade encadena half-axels alternando izquierda y derecha sin pausa, descendiendo en escalera gracias a una holgura rítmica en ambas líneas de Dyneema.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Entrada rígida",
+      "bestFor": "Iniciarse en giros cerrados, stalls y primeros half-axels con presupuesto contenido",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m (85 ft)",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Estructura rígida de carbono y fibra híbrida con montaje rápido",
+        "Vela ripstop ligera que reacciona rápido en brisa media",
+        "Respeta vuelos de precisión antes de pasar a modelos full-carbon"
+      ],
+      "pros": [
+        "Permite practicar el concepto de parada y pop en varillas reales",
+        "Robusta frente a los impactos típicos al fallar la holgura"
+      ],
+      "cons": [
+        "Sus líneas de poliéster se estiran; conviene cambiar a Dyneema para freestyle"
+      ],
+      "analysis": "Para ejecutar half-axels necesitas una cometa rígida que mantenga la vela armada en pérdida de sustentación. La Jazz 2.0 es el primer escalón asequible para sentir el pop de muñeca antes de subir a modelos de carbono.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Foil de práctica",
+      "bestFor": "Dominar los bordes de ventana antes de pasar a varillas",
+      "wingspanSpec": "135–140 cm (53\") · Bolsa 28 × 13 × 8 cm",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Dyneema 80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Construcción blanda sin varillas",
+        "Despegue en menos de un minuto",
+        "Líneas cortas de 18 m"
+      ],
+      "pros": [
+        "Útil para interiorizar el control bilateral",
+        "Aguanta impactos en playa o parque"
+      ],
+      "cons": [
+        "Sin varillas no ejecuta half-axel ni cascade"
+      ],
+      "analysis": "La Synapse 140 se desinfla cuando pierde tensión, así que no hace trucos slackline. Resulta práctica solo como paso previo si aún dudas en el manejo de borde de ventana.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-del-half-axel",
+      "heading": "1. Qué ocurre exactamente en un half-axel limpio",
+      "paragraphs": [
+        "Antes de enlazar varias figuras conviene dominar el half-axel aislado hasta que salga idéntico por ambos bordes de la ventana. Parte de un vuelo horizontal tranquilo hacia uno de los extremos, a media altura, donde la presión en las líneas ya sea suave y predecible.",
+        "Cuando la cometa se aproxima al borde, frena el avance y adelanta ambos brazos para detenerla en un stall breve. En ese instante, aplica un golpe seco de muñeca (pop) con la mano interior y empuja ambos puños hacia delante para regalar holgura (slack). Sin ese paso firme adelante la cometa vuelve a tensar antes de completar el plano y describe solo un giro convencional."
+      ],
+      "bullets": [
+        "Mano del pop: si vuelas hacia la derecha, el tirón seco sale de la mano derecha mientras la izquierda queda suelta.",
+        "Plano del giro: busca que el morro rote horizontalmente paralelo al suelo, sin caer de costado.",
+        "Recuperación: espera a que el morro encare el lado opuesto antes de retrasar los hombros y retomar presión."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Ventana de viento explicada en detalle",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        },
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "paso-a-la-cascade-tabla",
+      "heading": "2. De half-axel aislado a cascade: ritmo, pasos y errores",
+      "paragraphs": [
+        "Una cascade encadena half-axels alternos (derecha, izquierda, derecha, izquierda) en el centro-alto de la ventana, donde la cometa pierde ligeramente altura en cada rotación y dibuja una escalera descendente fluida.",
+        "El secreto reside en preparar la mano contraria cuando la cometa completa unos tres cuartos del giro anterior. Marca el compás con calma desde la muñeca y acompaña cada ráfaga dando medio paso adelante para mantener el slack limpio."
+      ],
+      "table": {
+        "headers": [
+          "Fase del truco",
+          "Acción de manos y cuerpo",
+          "Tensión de líneas",
+          "Fallo habitual"
+        ],
+        "rows": [
+          [
+            "Setup",
+            "Vuelo horizontal tranquilo hacia el borde",
+            "Baja y estable",
+            "Entrar demasiado rápido en potencia"
+          ],
+          [
+            "Pop half-axel",
+            "Tirón corto de 10–15 cm en mano interior",
+            "Pico breve y seco",
+            "Arrastrar todo el brazo hacia atrás"
+          ],
+          [
+            "Slack",
+            "Ambas manos avanzan de golpe hacia la vela",
+            "Nula (0,5–1 s)",
+            "Dejar una mano tensa y ahogar el giro"
+          ],
+          [
+            "Cascade",
+            "Pop inmediato con mano opuesta al cambiar rumbo",
+            "Transición corta",
+            "Esperar demasiado y dejarla caer"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas para trucos freestyle y slackline",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "viento-y-equipo-para-slackline",
+      "heading": "3. Viento idóneo, líneas de Dyneema y reglaje de la cometa",
+      "paragraphs": [
+        "Intentar aprender la cascade con más de 22 km/h complica el aprendizaje porque el exceso de empuje roba tiempo de slack y obliga a correr demasiado hacia delante. El rango óptimo oscila entre 8 y 16 km/h (fuerza 2 a 3 Beaufort) con viento laminar, típico de playas despejadas o praderas sin obstáculos a barlovento.",
+        "Las líneas de poliéster actúan como gomas elásticas que absorben el golpe de muñeca antes de llegar a la brida. Sustituirlas por Dyneema de 45 a 90 lb en 25 metros transmite el toque seco en milisegundos. Además, añadir un pequeño lastre en la cola (tail weight de 10 a 20 g) facilita que la vela se acueste plana sobre su espalda durante la rotación."
+      ],
+      "callout": {
+        "label": "Regla del paso sincronizado",
+        "text": "Si la cometa gira en vertical en vez de plana, no tires más fuerte: da un paso firme hacia ella justo al soltar la muñeca. Casi todos los half-axels fallidos nacen de falta de slack, no de falta de fuerza en el pop."
+      }
+    },
+    {
+      "id": "rutina-de-practica-segura",
+      "heading": "4. Rutina en cuatro bloques para fijar la memoria muscular",
+      "paragraphs": [
+        "Dedica los primeros diez minutos de sesión exclusivamente al half-axel por tu lado dominante a unos 10 o 12 metros sobre el suelo. Cuando encadenes cinco intentos limpios seguidos sin enredos en la puntera, repite la misma serie por el lado débil.",
+        "Después une únicamente dos giros alternos —derecha e izquierda— y recupera vuelo recto antes de intentar sumar un tercer y cuarto eslabón. Mantén despejada la zona de vuelo y, si una puntera se enreda tras un fallo, evita tirones bruscos: baja la cometa despacio y desenreda a mano para proteger las varillas de carbono."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis a fondo de la Prism Quantum 2.0",
+          "href": "/prism-quantum-2-0-analisis-opiniones/"
+        },
+        {
+          "label": "Prism Jazz 2.0: análisis técnico",
+          "href": "/prism-jazz-2-0-cometa-acrobatica-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en mi cascade la cometa pierde altura demasiado rápido?",
+      "answer": "Suele ocurrir por esperar demasiado entre un pop y el siguiente. Adelanta el golpe de muñeca cuando el morro apenas complete el cambio de rumbo y mantenlo corto, horizontal y con paso sincronizado."
+    },
+    {
+      "question": "¿Puedo hacer half-axel y cascade con líneas de poliéster?",
+      "answer": "Un half-axel aislado sale con viento muy suave, pero el poliéster amortigua el pop y obliga a exagerar el movimiento. Para encadenar una cascade fluida conviene montar Dyneema de baja elongación."
+    },
+    {
+      "question": "¿Qué hago si la línea se enrolla en la punta del ala al fallar el pop?",
+      "answer": "Si el viento es flojo puedes probar un toque muy suave para liberarla; si queda trabada en un conector, baja la cometa despacio y desenreda a mano para evitar partir una varilla."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

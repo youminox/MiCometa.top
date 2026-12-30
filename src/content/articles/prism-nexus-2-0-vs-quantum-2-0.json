@@ -1,0 +1,246 @@
+{
+  "id": "tx-110",
+  "slug": "prism-nexus-2-0-vs-quantum-2-0",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Prism Nexus 2.0 vs Quantum 2.0: ¿Merece el Salto?",
+  "metaDescription": "Análisis cara a cara entre la polivalente Nexus 2.0 y la más grande Quantum 2.0 para pilotos que buscan trucos y precisión.",
+  "primaryKeyword": "prism nexus 2.0 vs quantum 2.0",
+  "secondaryKeywords": [
+    "prism nexus 2.0 vs quantum 2.0 amazon",
+    "prism nexus 2.0",
+    "cometas acrobáticas",
+    "diferencias prism nexus 2.0 vs quantum 2.0"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Prism Nexus 2.0 y Prism Quantum 2.0.",
+  "amazonBrandsModels": [
+    "Prism Nexus 2.0",
+    "Prism Quantum 2.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "162 cm vs 221 cm",
+    "windRange": "5 – 40 km/h",
+    "lines": "Dyneema 90 lb (19,8 m) vs 150 lb (25 m)",
+    "skillLevel": "Intermedio / Freestyle",
+    "frame": "Carbono pultruido + híbrido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "7 min",
+  "wordCount": 1337,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige la Prism Nexus 2.0 si buscas una acrobática rápida, ligera y muy fácil de llevar de viaje (76 cm plegada) con poca tracción en brisas firmes por 89–110 €/$. Merece la pena saltar a la Prism Quantum 2.0 (159–185 €/$) si quieres 221 cm de envergadura, ritmo más pausado para clavar axels y fades, y presencia imponente en la playa.",
+  "comparisonTable": {
+    "caption": "Salto de tamaño y prestaciones en Prism: Nexus 2.0 vs Quantum 2.0",
+    "headers": [
+      "Parámetro",
+      "Prism Nexus 2.0",
+      "Prism Quantum 2.0"
+    ],
+    "rows": [
+      [
+        "Envergadura real",
+        "162 – 163 cm (64\") · ~190 g",
+        "221 × 103 cm (87\") · 398 g"
+      ],
+      [
+        "Rango de viento",
+        "6 – 35 km/h (4 – 22 mph)",
+        "5 – 40 km/h (3 – 25 mph)"
+      ],
+      [
+        "Varillas / chasis",
+        "Carbono pultruido + fibra de vidrio",
+        "Carbono 5,3 mm + híbrido 6 mm"
+      ],
+      [
+        "Líneas incluidas",
+        "Spectra/Dyneema 90 lb · 2 × 19,8 m",
+        "Dyneema 150 lb (68 kg) · 2 × 25 m"
+      ],
+      [
+        "Plegado en funda",
+        "~76 cm (enrollable compacta)",
+        "< 92 cm (extensible deportiva)"
+      ],
+      [
+        "Aptitud freestyle",
+        "Trucos básicos y vuelo veloz",
+        "Axel, Fade, Half-Axel y precisión"
+      ],
+      [
+        "Precio orientativo",
+        "89 – 110 €/$",
+        "159 – 185 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Nexus 2.0",
+      "badge": "Más Ágil y Viajera",
+      "bestFor": "Vuelo divertido de reflejos rápidos, pilotos que viajan ligero y rachas moderadas sin fatiga de brazos",
+      "wingspanSpec": "162 cm (64\") · ~190 g",
+      "windRangeSpec": "6 – 35 km/h (4 – 22 mph)",
+      "lineSpec": "Spectra/Dyneema 90 lb · 2 × 19,8 m",
+      "priceRange": "89 – 110 €/$",
+      "keySpecs": [
+        "Bordes de ataque en carbono pultruido combinados con fibra de vidrio",
+        "Brida turbo de 3 puntos ajustable en segundos según viento",
+        "Vela en nylon ripstop ligera de alta agilidad",
+        "Funda enrollable de ~76 cm con correas y líneas incluidas"
+      ],
+      "pros": [
+        "Entre 70 y 80 €/$ más económica que la Quantum 2.0",
+        "Casi la mitad de peso y menor tracción física en rachas de 25–30 km/h",
+        "Más cómoda para llevar en mochila o viajes en coche llenos"
+      ],
+      "cons": [
+        "Gira muy deprisa, dificultando ver y ejecutar trucos slackline limpios",
+        "Menor estabilidad direccional en rectas largas de viento turbulento"
+      ],
+      "analysis": "La Nexus 2.0 brilla cuando buscas diversión directa sin convertir la tarde en una sesión de gimnasio ni en un curso técnico. Sus 162 cm responden al milímetro a los giros de muñeca, requieren poco espacio para desplegarse y permiten volar relajado en playas de brisa media. Eso sí, el día que pruebes una 2,2 metros entenderás por qué los pilotos de trucos aceptan pagar y cargar más.",
+      "queryES": "Prism Nexus 2.0 cometa acrobatica carbono",
+      "queryUS": "Prism Nexus 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Quantum 2.0",
+      "badge": "Referencia Full-Size de Prism",
+      "bestFor": "Pilotos que desean aprender trucos clásicos de freestyle, trazadas lentas sobre rieles y mayor presencia en playa",
+      "wingspanSpec": "221 × 103 cm (87\") · 398 g",
+      "windRangeSpec": "5 – 40 km/h (3 – 25 mph)",
+      "lineSpec": "Dyneema 150 lb (68 kg) · 2 × 25 m",
+      "priceRange": "159 – 185 €/$",
+      "keySpecs": [
+        "Bordes de ataque y separadores inferiores en carbono pultruido de 5,3 mm (2 tramos)",
+        "Mástil central y barra superior híbridos de 6 mm + standoffs de 3 mm",
+        "Morro reforzado en Kevlar y amortiguador trasero Kinetic Dissipator",
+        "Funda extensible (<92 cm) con clips codificados por color"
+      ],
+      "pros": [
+        "Velocidad más majestuosa y legible que facilita clavar axels y fades",
+        "Mayor estabilidad y precisión geométrica sobre toda la ventana",
+        "Líneas Dyneema de 150 lb y 25 m listas para aguantar viento atlántico de 35 km/h"
+      ],
+      "cons": [
+        "Sobrecoste aproximado de 70 €/$ y mayor tamaño de transporte",
+        "Genera una tracción seria a partir de 25 km/h que fatiga antes a personas ligeras"
+      ],
+      "analysis": "La Prism Quantum 2.0 es el escalón que convierte el hobby en un deporte de precisión. Sus casi 60 centímetros extra de envergadura ralentizan los movimientos lo justo para que el cerebro lea cada ángulo antes de dar el siguiente toque. El sistema trasero Kinetic Dissipator absorbe parte del impacto en aterrizajes bruscos, haciendo mucho menos traumático el salto hacia una cometa de gran tamaño.",
+      "queryES": "Prism Quantum 2.0 cometa acrobatica",
+      "queryUS": "Prism Quantum 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tamanio-inercia-y-trucos",
+      "heading": "1. Qué cambian realmente 59 centímetros extra de envergadura",
+      "paragraphs": [
+        "Pasar de 162 cm (Nexus 2.0) a 221 cm (Quantum 2.0) casi duplica la presencia visual en el cielo y modifica por completo la física del vuelo. Mientras la Nexus pivota con nervio sobre las puntas y atraviesa la ventana en dos segundos, la Quantum se desplaza con inercia elegante, traza rectas rectilíneas y te concede ese valioso segundo extra para preparar el movimiento siguiente.",
+        "Esa cadencia pausada resulta indispensable en el aprendizaje de trucos freestyle con líneas flojas (slackline). Intentar tu primer axel o una parada (stall) en una cometa de 1,6 metros es frustrante porque entra en barrena enseguida; en los 221 cm de la Quantum 2.0 la vela flota plana sobre el viento, te deja ver el giro completo y vuelve a coger presión de forma predecible."
+      ],
+      "callout": {
+        "label": "La prueba definitiva",
+        "text": "Si te atrae más hacer ochos vertiginosos cerca del suelo y carreras entre amigos, la Nexus 2.0 te hará reír más; si quieres aterrizar con elegancia, dibujar cuadrados y aprender trucos técnicos, la Quantum 2.0 juega en otra liga."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de trucos freestyle (Axel, Fade y Backspin)",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        },
+        {
+          "label": "Prism Quantum 2.0: análisis a fondo",
+          "href": "/prism-quantum-2-0-analisis-opiniones/"
+        }
+      ]
+    },
+    {
+      "id": "traccion-fisica-y-rango-viento",
+      "heading": "2. Tracción en brazos, líneas de 90 vs 150 lb y brisa floja",
+      "paragraphs": [
+        "No todas las ventajas caen del lado grande. Al rozar los 400 gramos y ofrecer una superficie sustancialmente mayor, la Quantum 2.0 exige brazos firmes cuando el viento supera los 24 km/h. Sus líneas Dyneema de 150 lb (68 kg) no están ahí por capricho: en el centro de la ventana empuja con nobleza pero con bastante más fuerza que la Nexus 2.0.",
+        "En brisas suaves de 6 a 12 km/h ambos modelos se defienden sorprendentemente bien, aunque con matices opuestos. La Nexus 2.0 pesa apenas 190 gramos y remonta con ligeros toques de muñeca; la Quantum 2.0 necesita caminar dos pasos atrás en 5–8 km/h para cargar la vela, pero una vez arriba dibuja arcos largos sobre los 25 metros de línea."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Diferencia entre libras (lb), kp y daN en líneas",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        },
+        {
+          "label": "Tabla maestra de grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    },
+    {
+      "id": "arquitectura-amortiguacion-y-repuestos",
+      "heading": "3. Carbono, Kinetic Dissipator y facilidad de reparación",
+      "paragraphs": [
+        "Prism ha dotado a la Quantum 2.0 de un armazón mucho más serio: bordes de ataque y separadores inferiores de carbono pultruido de 5,3 mm en dos tramos, mástil central híbrido de 6 mm y amortiguador trasero Kinetic Dissipator en el extremo del mástil que absorbe golpes de cola y aterrizajes torpes.",
+        "En reparaciones, las varillas de la Nexus 2.0 suelen costar algo menos y su menor velocidad de impacto en aterrizajes suaves protege bien los conectores. Eso sí, ambas comparten acceso a repuestos oficiales Prism en Norteamérica y Europa, además de compatibilidad estándar con varillas pultruidas de 5,3 o 6 mm en tiendas especializadas si alguna vez partes un tubo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        },
+        {
+          "label": "Mejores accesorios y kits de reparación",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "transporte-y-cuando-saltar",
+      "heading": "4. ¿Merece el salto de 70 €/$ si ya vuelas una cometa básica?",
+      "paragraphs": [
+        "Si hoy vuelas una foil como la Synapse 140 o una delta infantil de 50 €/$ y ya dominas los ochos horizontales sin estrellarla, saltar directamente a la Quantum 2.0 te ahorra un escalón intermedio. Comprar primero una Nexus 2.0 y seis meses después una Quantum 2.0 solo tiene sentido si quieres conservar una segunda cometa compacta para viajes o viento fuerte.",
+        "En cambio, si tu presupuesto ronda los 100 €/$ cerrados, sueles viajar en transporte público o compras tu primera acrobática para compartir con adolescentes de menos de 55 kg, la Nexus 2.0 ofrece una relación diversión-precio sobresaliente sin exigir tanto espacio ni fuerza."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas Prism Kite Technology",
+          "href": "/mejores-cometas-prism-kite-technology/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo quedarse en Nexus 2.0 o saltar a Quantum 2.0",
+    "paragraphs": [
+      "Quédate con la Prism Nexus 2.0 si buscas ligereza de mochila (~76 cm), tracción contenida, giros rápidos de muñeca y un precio redondo de 89–110 €/$ con líneas Spectra incluidas.",
+      "Salta a la Prism Quantum 2.0 si ya no te estrellas en el aprendizaje básico y buscas una cometa definitiva de 2,2 metros capaz de volar despacio, trazar rectas impecables, resistir rachas atlánticas y acompañarte en tus primeros trucos de freestyle."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Prism Quantum 2.0 es demasiado grande para un principiante adulto?",
+      "answer": "En absoluto si empiezas con viento moderado de 12 a 18 km/h. Al ser más lenta que una cometa pequeña, muchos adultos aprenden incluso más rápido con la Quantum 2.0 porque da más tiempo para corregir errores."
+    },
+    {
+      "question": "¿Cuánta diferencia hay en fuerza de tiro entre ambas?",
+      "answer": "Con viento de 25 km/h la Quantum 2.0 genera claramente más arrastre y presión en los brazos que la Nexus 2.0, razón por la cual incluye líneas Dyneema de 150 lb en lugar de 90 lb."
+    },
+    {
+      "question": "¿Puedo hacer un axel con la Nexus 2.0 o necesito la Quantum 2.0?",
+      "answer": "Es posible iniciar medios axels con la Nexus 2.0 gracias a sus líneas Spectra, pero la envergadura y el peso equilibrado de la Quantum 2.0 facilitan enormemente detener el ala y ejecutar el giro plano con limpieza."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

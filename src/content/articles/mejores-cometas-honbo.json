@@ -1,0 +1,317 @@
+{
+  "id": "tx-99",
+  "slug": "mejores-cometas-honbo",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Mejores Cometas HONBO: Deltas, Águilas, Tiburones y Packs",
+  "metaDescription": "Catálogo analizado de HONBO para niños y adultos principiantes: qué modelos ofrecen mejor tela Ripstop y cuáles convienen en pack.",
+  "primaryKeyword": "mejores cometas honbo",
+  "secondaryKeywords": [
+    "mejores cometas honbo amazon",
+    "honbo large delta",
+    "cometas infantiles y familiares",
+    "opiniones mejores cometas honbo"
+  ],
+  "searchIntentSummary": "Guía comercial de modelos de la marca protagonista en Amazon.",
+  "amazonBrandsModels": [
+    "HONBO Large Delta",
+    "HONBO Huge Eagle 73",
+    "HONBO Fighter Plane",
+    "HONBO 3-Pack"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "136 a 185 cm según modelo",
+    "windRange": "6 – 28 km/h (2 – 4 Bft)",
+    "lines": "60 – 90 m incluidas con empuñadura",
+    "skillLevel": "Principiante / Familiar (4+ años)",
+    "frame": "Poliéster ripstop 210T + fibra de vidrio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "7 min",
+  "wordCount": 1285,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "HONBO ofrece cometas recreativas fiables en Amazon con vela ripstop 210T, fibra de vidrio flexible y kits listos para volar. Su modelo más equilibrado es la HONBO Large Delta (136 cm); el águila de 73 pulgadas luce más en brisa costera, y el pack de 3 unidades resulta ideal cuando vuelan varios niños.",
+  "comparisonTable": {
+    "caption": "Comparativa del catálogo principal de cometas HONBO",
+    "headers": [
+      "Especificación",
+      "HONBO Large Delta",
+      "HONBO Huge Eagle 73",
+      "HONBO Fighter Plane",
+      "HONBO 3-Pack"
+    ],
+    "rows": [
+      [
+        "Formato",
+        "Delta + 2 colas",
+        "Águila de ala ancha",
+        "Avión caza + colas",
+        "Set de 3 cometas"
+      ],
+      [
+        "Envergadura",
+        "136 × 77 cm (54\")",
+        "185,4 × 83,8 cm (73\")",
+        "147 × 107 cm (58\" × 42\")",
+        "Mixta (familiar)"
+      ],
+      [
+        "Viento",
+        "6 – 28 km/h (F2 – F4)",
+        "10 – 28 km/h (F2 – F4)",
+        "10 – 28 km/h (F2 – F4)",
+        "8 – 26 km/h (F2 – F4)"
+      ],
+      [
+        "Línea",
+        "~90 m + asa",
+        "~60 m + giratorio",
+        "~60 m + giratorio",
+        "3 asas básicas"
+      ],
+      [
+        "Plegado",
+        "Funda larga",
+        "~46 cm (18\")",
+        "Funda compacta",
+        "Bolsa común"
+      ],
+      [
+        "Precio",
+        "16 – 24 €/$",
+        "18 – 28 €/$",
+        "16 – 25 €/$",
+        "24 – 36 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Más Equilibrada",
+      "bestFor": "Familias y principiantes en brisa suave de parque o playa",
+      "wingspanSpec": "136 × 77 cm (54\") + 2 colas arcoíris (~4 m)",
+      "windRangeSpec": "6 – 28 km/h (F2 – F4)",
+      "lineSpec": "Poliéster · 90 m (300 ft) con empuñadura",
+      "priceRange": "16 – 24 €/$",
+      "keySpecs": [
+        "Poliéster ripstop 210T resistente",
+        "Dos colas arcoíris de ~4 metros",
+        "Montaje rápido con conectores simples",
+        "Incluye repuesto básico y funda"
+      ],
+      "pros": [
+        "Despega desde 6–8 km/h sin correr",
+        "Estable incluso en rachas variables",
+        "Hilo de 90 m superior a la media"
+      ],
+      "cons": [
+        "Menor tamaño que la Mint's Delta (160 cm)",
+        "Asa justa para recoger rápido en F4"
+      ],
+      "analysis": "Es el modelo más redondo de HONBO. Su quilla centrada y colas largas perdonan el aire irregular de parques urbanos y suben sin esfuerzo. Como única cometa para todo el año, evita frustraciones.",
+      "queryES": "HONBO Large Delta cometa facil volar",
+      "queryUS": "HONBO Large Delta Kite 54x31 inch"
+    },
+    {
+      "name": "HONBO Huge Eagle 73",
+      "badge": "Mayor Presencia Visual",
+      "bestFor": "Playa o campo abierto con brisa constante",
+      "wingspanSpec": "185,4 × 83,8 cm (73\" × 33\")",
+      "windRangeSpec": "10 – 28 km/h (2 – 4 Bft)",
+      "lineSpec": "Línea ~60 m (200 ft) con clip giratorio",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "1,85 m de ala; pliega a ~46 cm",
+        "Poliéster 210T y fibra de vidrio",
+        "Eslabón giratorio antitorsión",
+        "Doble bolsa protectora de poliéster"
+      ],
+      "pros": [
+        "Silueta llamativa de gran tamaño",
+        "Fácil de transportar plegada",
+        "Firme entre 12 y 24 km/h"
+      ],
+      "cons": [
+        "Cabecea algo bajo 10 km/h al no llevar cola",
+        "60 m de hilo se quedan cortos en playa"
+      ],
+      "analysis": "Pensada para destacar en costa o colinas despejadas, imita el planeo de una rapaz gracias a su envergadura. Rinde mejor en viento laminar que entre árboles.",
+      "queryES": "HONBO Huge Eagle 73 cometa aguila gigante",
+      "queryUS": "HONBO Huge Eagle Kite 73 inch"
+    },
+    {
+      "name": "HONBO Fighter Plane",
+      "badge": "Diseño Temático",
+      "bestFor": "Niños de 6 a 12 años fans de la aviación",
+      "wingspanSpec": "147 × 107 cm (58\" × 42\") con colas",
+      "windRangeSpec": "10 – 28 km/h (2 – 4 Bft)",
+      "lineSpec": "Línea ~60 m (200 ft) con carrete infantil",
+      "priceRange": "16 – 25 €/$",
+      "keySpecs": [
+        "Gráficos de caza sobre ripstop",
+        "Separadores de resina flexibles",
+        "Colas traseras estabilizadoras",
+        "Lista para volar con giratorio"
+      ],
+      "pros": [
+        "Estética atractiva fuera del arcoíris",
+        "Resiste golpes mejor que el plástico",
+        "Vuelo predecible en viento medio"
+      ],
+      "cons": [
+        "Mayor arrastre que una delta pura",
+        "Pide algo más de brisa al despegar"
+      ],
+      "analysis": "Lleva el chasis de la marca a un formato de avión muy vistoso. Sus colas traseras y armazón flexible toleran bien el aprendizaje infantil.",
+      "queryES": "HONBO 58 Fighter Plane cometa avion",
+      "queryUS": "HONBO 58 Fighter Plane Kite"
+    },
+    {
+      "name": "HONBO 3-Pack",
+      "badge": "Mejor Para Hermanos",
+      "bestFor": "Familias con varios niños que vuelan a la vez",
+      "wingspanSpec": "Variado por unidad (delta, mariposa y pulpo o surtido)",
+      "windRangeSpec": "8 – 26 km/h (2 – 4 Bft)",
+      "lineSpec": "3 empuñaduras independientes con hilo",
+      "priceRange": "24 – 36 €/$",
+      "keySpecs": [
+        "Tres cometas en un solo pedido",
+        "Formatos sencillos (delta, mariposa o pulpo)",
+        "Incluye tres asas y cuerdas",
+        "Bolsa plana fácil de guardar"
+      ],
+      "pros": [
+        "Excelente precio por unidad",
+        "Evita turnos entre hermanos",
+        "Las piezas blandas no rompen varillas"
+      ],
+      "cons": [
+        "Cuerdas y asas básicas",
+        "El surtido exacto cambia según lote"
+      ],
+      "analysis": "Soluciona salidas con varios niños sin gastar de más. Sus formatos coloridos soportan bien el uso recreativo intenso.",
+      "queryES": "HONBO pack 3 cometas infantiles delta mariposa pulpo",
+      "queryUS": "HONBO 3 Pack Kite Set Kids Adults"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-ripstop-y-varillas-honbo",
+      "heading": "Qué diferencia a HONBO de las cometas genéricas de bazar",
+      "paragraphs": [
+        "Frente a los modelos desechables de plástico y varillas quebradizas que abundan en tiendas de temporada, HONBO apuesta por tela de poliéster ripstop 210T cosida en cuadrícula antidesgarro, estructura de fibra de vidrio flexible y fundas textiles reutilizables que aguantan años en el maletero.",
+        "Con un enjuague rápido en agua dulce tras volar cerca del mar y un secado completo a la sombra, cualquier cometa de la marca sobrevive varias temporadas familiares. Con todo, recuerda que se trata de modelos recreativos monohilo pensados para ocio en parque o playa: no sustituyen una cometa acrobática ni de tracción, y conviene revisar el grosor del hilo si planeas sacarlas con rachas próximas a fuerza 4."
+      ],
+      "bullets": [
+        "Costuras reforzadas en el morro, las puntas y los bolsillos de los separadores.",
+        "Eslabón giratorio metálico en Eagle y Fighter para reducir torsiones al girar.",
+        "Catálogo amplio con siluetas de tiburón, dragón, mariposa, avión y deltas arcoíris."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Comparativa HONBO Large Delta vs Mint's Colorful Life",
+          "href": "/mints-delta-vs-honbo-large-delta/"
+        },
+        {
+          "label": "Mejores cometas infantiles y criterios de seguridad",
+          "href": "/mejores-cometas-para-ninos/"
+        }
+      ]
+    },
+    {
+      "id": "cuando-elegir-delta-aguila-o-tematica",
+      "heading": "Delta, águila, avión o tiburón: rendimiento real según el viento",
+      "paragraphs": [
+        "La silueta delta ofrece el despegue más generoso con poco viento porque su quilla triangular se orienta sola hacia el flujo y sus dos colas largas frenan las rachas turbulentas habituales en parques urbanos rodeados de árboles o edificios.",
+        "En cambio, diseños figurativos como el águila de 73 pulgadas, el avión caza o el tiburón requieren un viento costero algo más constante (12–22 km/h) para mantener ambas alas cargadas y estables sin ladearse cuando baja la brisa."
+      ],
+      "bullets": [
+        "Brisa muy suave (6 – 10 km/h): la HONBO Large Delta remonta sin correr apenas.",
+        "Viento limpio de playa (12 – 24 km/h): destacan la Huge Eagle 73 y el Fighter Plane.",
+        "Niños pequeños (4 a 7 años): un pack con unidad blanda tipo pulpo minimiza frustraciones."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa delta vs diamante: diferencias de vuelo",
+          "href": "/cometa-delta-vs-diamante-diferencias/"
+        },
+        {
+          "label": "Escala Beaufort explicada para volar cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "accesorios-que-conviene-mejorar",
+      "heading": "Mejoras económicas que transforman la experiencia de vuelo",
+      "paragraphs": [
+        "Las asas básicas tipo D incluidas en la mayoría de packs cumplen para los primeros paseos con niños pequeños, pero en playa abierta 60 metros se quedan cortos enseguida y recoger a mano cuesta bastante cuando sube el viento.",
+        "Añadir un carrete ABS de 8 pulgadas con bloqueo de trinquete y 100–150 m de Dacron de 50 a 80 lb aporta suavidad real al soltar y recoger. Además, dominar el nudo cabeza de alondra te permite cambiar de cometa o añadir colas en segundos incluso con arena húmeda."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores carretes con rodamientos y freno",
+          "href": "/mejores-carretes-cometas-rodamientos-freno/"
+        },
+        {
+          "label": "Nudo cabeza de alondra paso a paso",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento-garantia-y-edad-recomendada",
+      "heading": "Durabilidad, seguridad infantil y cuidado tras la playa",
+      "paragraphs": [
+        "Sus fundas textiles evitan que las varillas perforen el estuche al transportar varias cometas juntas. Si una varilla lateral se fisura tras un picado fuerte, puedes sustituirla en casa por fibra de vidrio del mismo diámetro en pocos minutos.",
+        "Cuando vuelen menores de 6 años, supervisa siempre el hilo, limita la suelta a 25–30 metros para evitar tirones inesperados y recoge siempre que aparezcan rachas por encima de 28 km/h o nubes oscuras de tormenta."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejor edad para volar cometas y seguridad infantil",
+          "href": "/mejor-edad-cometa-ninos-seguridad/"
+        },
+        {
+          "label": "Cómo reemplazar una varilla rota paso a paso",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: qué modelo HONBO encaja mejor",
+    "paragraphs": [
+      "Para un solo niño o tardes tranquilas en pareja, compra la HONBO Large Delta: reúne el despegue más sencillo, 90 metros de cuerda y la mayor tolerancia a rachas irregulares de interior. Si el destino habitual es la costa y buscas impacto visual en el horizonte, da el salto a la Huge Eagle 73.",
+      "El Fighter Plane funciona genial como regalo temático para edades de 6 a 12 años, mientras el HONBO 3-Pack gana claramente en coste por unidad cuando salen varios hermanos o amigos. Antes de confirmar el pedido en Amazon, comprueba siempre la longitud de hilo incluida y el formato exacto del lote."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la cometa HONBO más fácil de volar para principiantes?",
+      "answer": "La HONBO Large Delta de 136 cm es la más noble de la marca. Su forma triangular se alinea con el viento por sí sola, incluye dos colas estabilizadoras largas y se mantiene en el aire desde apenas 6–8 km/h."
+    },
+    {
+      "question": "¿Las cometas HONBO incluyen carrete y cuerda listos para usar?",
+      "answer": "Sí, todos los modelos listados se venden listos para volar con empuñadura o carrete básico e hilo incluido (aproximadamente 90 m en la Large Delta y 60 m en la Huge Eagle 73 y Fighter Plane). Si vuelas habitualmente en playa, conviene mejorar el carrete por uno de 8 pulgadas con bloqueo."
+    },
+    {
+      "question": "¿Aguantan bien el viento fuerte de playa?",
+      "answer": "Su rango óptimo está entre fuerza 2 y 4 Beaufort (aproximadamente 10 a 28 km/h). Por encima de 30 km/h las varillas de fibra de vidrio se arquean mucho y los modelos grandes generan un tirón incómodo para niños, por lo que es mejor recogerlas."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-delta-vs-diamante-diferencias",
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejor-edad-cometa-ninos-seguridad",
+    "mejores-cometas-adultos-principiantes"
+  ]
+}

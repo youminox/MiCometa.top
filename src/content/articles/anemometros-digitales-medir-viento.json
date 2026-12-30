@@ -1,0 +1,301 @@
+{
+  "id": "tx-91",
+  "slug": "anemometros-digitales-medir-viento",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Anemómetros Digitales de Bolsillo para Medir el Viento Exacto",
+  "metaDescription": "Cómo elegir un anemómetro fiable (km/h, nudos, mph y Beaufort) antes de sacar tu cometa acrobática o de tracción.",
+  "primaryKeyword": "anemometro digital medir viento cometas",
+  "secondaryKeywords": [
+    "anemometro digital medir viento cometas amazon",
+    "btmeter bt-100",
+    "carretes, líneas y accesorios",
+    "opiniones anemometro digital medir viento cometas"
+  ],
+  "searchIntentSummary": "Comparativa comercial de la subcategoría anemometro digital medir viento cometas con modelos reales.",
+  "amazonBrandsModels": [
+    "BTMETER BT-100",
+    "HoldPeak HP-866B",
+    "Kestrel 1000"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Bolsillo (52 – 150 g)",
+    "windRange": "0,3 – 30 m/s (hasta 60 m/s en Kestrel)",
+    "lines": "Unidades: km/h, mph, kt, m/s y Beaufort",
+    "skillLevel": "Todos los niveles y power kiting",
+    "frame": "Rotor de álabes (turbina) + LCD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un anemómetro digital de bolsillo evita sacar una power kite demasiado grande con rachas peligrosas o frustrarte intentando levantar una delta con aire insuficiente. Para la mayoría de pilotos basta un rotor con km/h, nudos, mph y Beaufort como el BTMETER BT-100 o el HoldPeak HP-866B; en costa y lluvia gana el Kestrel 1000 IP67.",
+  "comparisonTable": {
+    "caption": "Anemómetros digitales de bolsillo comparados para vuelo de cometas",
+    "headers": [
+      "Modelo",
+      "Rango",
+      "Precisión",
+      "Unidades / Extra",
+      "Protección",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "BTMETER BT-100",
+        "0,3–30 m/s (1–108 km/h)",
+        "±5 % (±2 % según lote)",
+        "5 uds., temp., trípode 1/4\"",
+        "Funda seca",
+        "28–42 €/$"
+      ],
+      [
+        "HoldPeak HP-866B",
+        "0,3–30 m/s (1–108 km/h)",
+        "±5 % lectura",
+        "5 uds., wind chill, rosca 1/4\"",
+        "Correa seca",
+        "26–40 €/$"
+      ],
+      [
+        "Kestrel 1000",
+        "0,4–40 m/s (144 km/h)",
+        "±3 % certif.",
+        "Beaufort, avg/máx, flotante",
+        "IP67 estanco",
+        "95–125 €/$"
+      ],
+      [
+        "Benetech GM816",
+        "0–30 m/s (hasta 90 km/h)",
+        "±5 % lectura",
+        "5 uds., NTC, barra Beaufort",
+        "Funda goma",
+        "14–24 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BTMETER BT-100",
+      "badge": "Mejor Equilibrio",
+      "bestFor": "Pilotos de acrobáticas y tracción que buscan modo MAX, LCD claro y rosca para trípode",
+      "wingspanSpec": "Rotor de 8 álabes · Funda incluida",
+      "windRangeSpec": "0,3 – 30 m/s (1 – 108 km/h / 0,67 – 67,1 mph)",
+      "lineSpec": "5 unidades + temp. -10 a 45 °C + sensación térmica",
+      "priceRange": "28 – 42 €/$",
+      "keySpecs": [
+        "Lectura actual, media (AVG) y racha pico (MAX)",
+        "LCD retroiluminado legible al atardecer",
+        "Rosca inferior de 1/4\" para trípode",
+        "Funda, cordón y 2 pilas AAA incluidas"
+      ],
+      "pros": [
+        "Modo MAX muy práctico para vigilar ráfagas",
+        "Cambio directo entre km/h, nudos y mph",
+        "Usa pilas AAA fáciles de reponer"
+      ],
+      "cons": [
+        "No estanco frente a lluvia o salitre",
+        "La arena fina en el eje exige limpieza seca"
+      ],
+      "analysis": "El BT-100 resuelve el problema real del campo: conocer la racha máxima antes de desplegar una foil de 2,5 m² o una acrobática ultraligera. Su rosca para trípode permite medir a altura fija sin bloquear el flujo con el cuerpo.",
+      "queryES": "BTMETER BT-100 anemometro digital viento",
+      "queryUS": "BTMETER BT-100 handheld digital anemometer"
+    },
+    {
+      "name": "HoldPeak HP-866B",
+      "badge": "Alternativa Sólida",
+      "bestFor": "Vuelos en costa y parques donde interesa ver wind chill y barra Beaufort",
+      "wingspanSpec": "Carcasa ergonómica · Botones grandes",
+      "windRangeSpec": "0,3 – 30 m/s (hasta 69 mph aprox.)",
+      "lineSpec": "m/s, km/h, ft/min, kt, mph + barra Beaufort",
+      "priceRange": "26 – 40 €/$",
+      "keySpecs": [
+        "Resolución de 0,1 m/s con respuesta rápida",
+        "Temperatura (-10 a 45 °C) y sensación térmica",
+        "Máxima, media y corriente en pantalla",
+        "Rosca metálica para trípode"
+      ],
+      "pros": [
+        "Gran relación calidad-precio en gama media",
+        "Barra lateral Beaufort muy intuitiva",
+        "Cómodo con viento frío o guantes finos"
+      ],
+      "cons": [
+        "Electrónica sin sellado contra agua",
+        "Variantes HVAC o con app encarecen sin ventaja en playa"
+      ],
+      "analysis": "Compite de tú a tú con el BT-100. Destaca en costas frías donde importa la sensación térmica y ofrece excelente contraste LCD. Verifica elegir la versión estándar HP-866B y no variantes más caras con Bluetooth.",
+      "queryES": "HoldPeak HP-866B anemometro digital",
+      "queryUS": "HoldPeak HP-866B digital anemometer wind speed meter"
+    },
+    {
+      "name": "Kestrel 1000",
+      "badge": "Referencia Profesional",
+      "bestFor": "Kitesurf, power kiting frecuente en playa y festivales con lluvia o salitre",
+      "wingspanSpec": "122 × 42 × 20 mm · 65 g con tapa",
+      "windRangeSpec": "0,4 – 40 m/s (certif. 144 km/h; pico 60 m/s)",
+      "lineSpec": "m/s, km/h, mph, kt, ft/min y Beaufort directo",
+      "priceRange": "95 – 125 €/$",
+      "keySpecs": [
+        "Sellado IP67 sumergible y flotante",
+        "Impulsor de 25 mm reemplazable sin herramientas",
+        "Precisión ±3 % con certificado de conformidad",
+        "Pila CR2032 (~300 h) y tapa deslizante"
+      ],
+      "pros": [
+        "Aguanta espuma de mar, lluvia, arena y golpes",
+        "Arranca desde solo 0,4 m/s para alas SUL",
+        "LCD reflectiva muy nítida a pleno sol"
+      ],
+      "cons": [
+        "Precio tres veces superior al rango medio",
+        "Sin termómetro (eso pasa al Kestrel 2000)"
+      ],
+      "analysis": "El salitre y la arena húmeda oxidan medidores económicos en una temporada. El Kestrel 1000 resuelve eso con carcasa IP67 flotante y turbina de recambio a presión, sin rival en costa exigente.",
+      "queryES": "Kestrel 1000 anemometro bolsillo impermeable",
+      "queryUS": "Kestrel 1000 pocket wind meter waterproof"
+    },
+    {
+      "name": "Benetech GM816",
+      "badge": "Opción Económica",
+      "bestFor": "Familias y salidas ocasionales que buscan referencia rápida de brisa",
+      "wingspanSpec": "105 × 40 × 18 mm · 52 g",
+      "windRangeSpec": "0 – 30 m/s (hasta 90 km/h / 55 kt)",
+      "lineSpec": "5 unidades + termómetro NTC + barra Beaufort",
+      "priceRange": "14 – 24 €/$",
+      "keySpecs": [
+        "Rotor compacto de 6 álabes",
+        "Resolución 0,1 m/s y temp. -10 a 45 °C",
+        "Funda amarilla de silicona extraíble",
+        "Alimentación con pila CR2032"
+      ],
+      "pros": [
+        "Ultraligero para llevar siempre en la mochila",
+        "Precio mínimo para iniciarse"
+      ],
+      "cons": [
+        "Menor estabilidad por debajo de 1,5 m/s",
+        "Sin rosca de trípode ni tapa rígida"
+      ],
+      "analysis": "Ideal para confirmar si el parque está en 6 o en 18 km/h antes de montar una delta familiar. Guárdalo siempre en funda zip para aislar el rotor de la arena.",
+      "queryES": "Benetech GM816 anemometro mini digital",
+      "queryUS": "Benetech GM816 mini digital anemometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-medir-el-viento-evita-roturas-y-sustos",
+      "heading": "Por qué medir el viento evita varillas rotas y sustos con ráfagas",
+      "paragraphs": [
+        "El ojo humano subestima el aire a partir de 20 km/h: una brisa de 28 km/h se siente suave en la arena, pero multiplica la tracción en una foil de 2 m² o en una delta de 2,4 m hasta comprometer el control o romper crucetas. Medir antes de soltar línea cambia suposiciones por cifras reales.",
+        "También evita frustración en días flojos. Cuando la lectura queda en 3–5 km/h en parques interiores, intentar levantar una acrobática estándar solo produce caídas de morro y carreras innecesarias."
+      ],
+      "bullets": [
+        "Menos de 6 km/h (0–1 Bft): solo deltas ligeras, indoor o alas SUL.",
+        "8 – 18 km/h (2–3 Bft): rango óptimo para cometas infantiles y acrobáticas de inicio.",
+        "20 – 32 km/h (4–5 Bft): tracción seria en power kites de 1,4 a 2,0 m².",
+        "Más de 35 km/h (5–6 Bft): solo material reforzado o entrenadores pequeños."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Cómo elegir el tamaño de una power kite según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        }
+      ]
+    },
+    {
+      "id": "como-medir-bien-en-campo-sin-falsas-lecturas",
+      "heading": "Cómo tomar una medición real sin el sesgo del suelo",
+      "paragraphs": [
+        "A ras de césped o arena la fricción frena el viento entre un 20 % y un 40 % frente a los 20 m de altura donde vuela la cometa. Si sujetas el medidor frente al pecho, tu cuerpo bloquea el aire y falsea el dato.",
+        "Estira el brazo por encima de la cabeza encarando el rotor perpendicular al flujo durante 60–90 segundos y apunta media (AVG) y racha máxima (MAX). En cometas de tracción manda siempre el pico máximo."
+      ],
+      "callout": {
+        "label": "Regla del gradiente de altura",
+        "text": "Si a 2 metros mides rachas de 22 km/h, asume 26–30 km/h reales a 25 m de línea. Escoge vela y cuerda respetando ese margen."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir el grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Diferencia entre libras (lb), kp y daN",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "rotor-de-alabes-vs-cazoletas-y-sensores-para-movil",
+      "heading": "Álabes frontales vs cazoletas y accesorios de móvil",
+      "paragraphs": [
+        "Los rotores tipo turbina (BT-100, HP-866B, Kestrel) exigen alinear el eje contra el viento para no perder precisión (15° de desvío restan ~3 % en Kestrel), pero caben en el bolsillo y captan rachas en un segundo.",
+        "Las cazoletas miden en 360°, aunque resultan voluminosas y frágiles junto a varillas. Los adaptadores que se enchufan al móvil suelen carecer de modo MAX fiable y exponen el teléfono a arena y golpes."
+      ]
+    },
+    {
+      "id": "mantenimiento-bateria-y-unidades-de-lectura",
+      "heading": "Unidades clave, pilas y cuidado frente a la arena",
+      "paragraphs": [
+        "Las fichas europeas usan km/h o Beaufort (HQ), las estadounidenses mph (Prism) y el kitesurf nudos (kt). Un medidor que alterne las cuatro con un clic evita conversiones mentales.",
+        "Nunca enjuagues modelos no estancos bajo el grifo ni apliques aceite: la grasa atrapa arena. Limpia el rotor con pincel seco y aire; solo el Kestrel 1000 tolera lavado con agua dulce."
+      ],
+      "bullets": [
+        "Conversión rápida: 1 m/s = 3,6 km/h ≈ 1,94 kt ≈ 2,24 mph.",
+        "Lleva una CR2032 de repuesto en funda si usas Kestrel o GM816.",
+        "Quita las AAA en BT-100/HP-866B durante meses sin uso."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores carretes con rodamientos y freno",
+          "href": "/mejores-carretes-cometas-rodamientos-freno/"
+        },
+        {
+          "label": "Guía de iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿qué anemómetro elegir?",
+    "paragraphs": [
+      "Para parques, playas ocasionales y vuelo acrobático o trainer, elige el BTMETER BT-100 o el HoldPeak HP-866B: entre 26 y 42 €/$ te dan lectura máxima, media, cinco unidades y rosca de trípode.",
+      "Sube al Kestrel 1000 si acudes semanalmente al mar o haces buggy y kitesurf, pues su sellado IP67 y turbina reemplazable amortizan el coste. El Benetech GM816 basta como referencia económica familiar si lo guardas lejos de la arena."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué el anemómetro marca menos viento del que recibe la cometa?",
+      "answer": "Por el gradiente de viento: árboles, edificios y suelo frenan el flujo por debajo de 2 metros. A 20–30 metros de altura suele ser entre un 15 % y un 40 % más rápido."
+    },
+    {
+      "question": "¿Conviene que muestre la escala Beaufort?",
+      "answer": "Sí, agiliza comparar con fichas de HQ o Peter Lynn. El Kestrel 1000 la muestra en dígitos; BT-100, HP-866B y GM816 usan barra lateral."
+    },
+    {
+      "question": "¿Sirve un anemómetro barato en playa?",
+      "answer": "Sí, mientras no se moje ni le entre arena en el rotor. Usa el cordón de muñeca y guárdalo en bolsa hermética al terminar."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "info-92",
+  "slug": "que-es-la-energia-eolica-aerotransportada-awe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Energía Eólica con Cometas (Airborne Wind Energy): Cómo Genera Electricidad",
+  "metaDescription": "Energía Eólica con Cometas (Airborne Wind Energy): Cómo Genera Electricidad. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "energia eolica cometas airborne wind",
+  "secondaryKeywords": [
+    "energia eolica cometas airborne wind guia",
+    "consejos cometas gigantes y parafoil",
+    "energia eolica cometas airborne wind paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre energia eolica cometas airborne wind.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Viento de altura 150 – 450 m",
+    "lines": "Cable único o múltiple de alta resistencia",
+    "skillLevel": "Divulgación técnica e ingeniería"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "5 min",
+  "wordCount": 1088,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La energía eólica aerotransportada (Airborne Wind Energy o AWE) sustituye las torres y cimentaciones pesadas de un aerogenerador convencional por cometas o alas cautivas que vuelan en ochos a entre 150 y 450 metros de altura. Al aprovechar vientos más fuertes y constantes, generan electricidad mediante un cabrestante en tierra o microturbinas embarcadas.",
+  "products": [
+    {
+      "name": "Prism Bora 7",
+      "badge": "Principio de Ala Ram-Air",
+      "bestFor": "Sentir directamente la tensión continua y el ángulo elevado que aprovechan las cometas blandas de bombeo AWE",
+      "wingspanSpec": "124 × 81 cm (49\" × 32\") + cola larga",
+      "windRangeSpec": "9,5 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 80 lb · 91,5 m",
+      "priceRange": "45 – 65 €/$",
+      "keySpecs": [
+        "Parafoil de celdas abiertas con perfil sustentador real",
+        "Tracción limpia y estable sin varillas frágiles",
+        "91,5 metros de línea en carrete compacto incluidos"
+      ],
+      "pros": [
+        "Permite percibir cómo escala la fuerza del tiro con la altura",
+        "Muy fácil de lanzar y plegar en cualquier salida"
+      ],
+      "cons": [
+        "Escala puramente recreativa de una sola línea",
+        "No diseñada para pruebas con cargas mecánicas pesadas"
+      ],
+      "analysis": "Comparte la familia aerodinámica ram-air con los primeros sistemas comerciales de bombeo: cuanto más limpio y alto es el viento que recibe la boca frontal, mayor sustentación constante entrega.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    },
+    {
+      "name": "Hengda Soft Octopus 4 m",
+      "badge": "Referencia de Arrastre",
+      "bestFor": "Entender visualmente la enorme diferencia entre una vela con alta resistencia de arrastre y un ala eficiente de energía",
+      "wingspanSpec": "71 × 400 cm (28\" × 157\")",
+      "windRangeSpec": "12 – 35 km/h",
+      "lineSpec": "Hilo básico incluido (recomendado Dacron 60–90 lb)",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Estructura blanda con ocho largos tentáculos de arrastre",
+        "Poliéster ligero de fácil inflado en viento medio",
+        "Gran visibilidad en playas y exhibiciones educativas"
+      ],
+      "pros": [
+        "Muestra de forma intuitiva el tiro aerodinámico por superficie",
+        "Coste muy asequible para demostraciones al aire libre"
+      ],
+      "cons": [
+        "Arrastre demasiado alto para volar en altura sin perder ángulo",
+        "Requiere viento constante para mantener los tentáculos llenos"
+      ],
+      "analysis": "Comparar una Bora 7 compacta con un pulpo de 4 metros ilustra exactamente por qué los ingenieros de energía eólica buscan perfiles finos de alta relación sustentación-arrastre en vez de pura área textil.",
+      "queryES": "Hengda Soft Octopus cometa pulpo 4m",
+      "queryUS": "Hengda Soft Octopus Kite 4m"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-buscar-viento-en-altura",
+      "heading": "1. Física básica: por qué el viento de 300 metros vale mucho más",
+      "paragraphs": [
+        "La potencia disponible en el viento crece con el cubo de su velocidad: duplicar la velocidad del aire multiplica por ocho la energía teórica. A 200 o 400 metros sobre el suelo la fricción de árboles, colinas y edificios disminuye drásticamente, generando corrientes mucho más estables y rápidas que a ras de pista.",
+        "En una turbina convencional, solo el último tercio exterior de las palas produce la mayoría de la potencia útil; la inmensa torre de acero y la base de hormigón solo sirven para sostenerlas arriba. El concepto AWE reemplaza toda esa estructura rígida por un cable de tracción ligero de Dyneema/UHMWPE y un ala guiada por computadora."
+      ],
+      "table": {
+        "headers": [
+          "Tecnología AWE",
+          "Cómo genera electricidad",
+          "Tipo de ala",
+          "Ventaja principal",
+          "Reto técnico"
+        ],
+        "rows": [
+          [
+            "Ground-Gen (bombeo)",
+            "Generador en tierra movido por el tambor",
+            "Foil blando o ala rígida",
+            "Menor peso aéreo y mantenimiento sencillo",
+            "Ciclo intermitente (tirón y recogida)"
+          ],
+          [
+            "Fly-Gen (embarcado)",
+            "Microturbinas en el propio avión/cometa",
+            "Ala rígida tipo dron",
+            "Generación casi continua sin ciclo de recogida",
+            "Cable conductor pesado y más electrónica aérea"
+          ],
+          [
+            "Propulsión naval (ej. SkySails)",
+            "Tracción directa para ahorrar combustible",
+            "Foil gigante de 80–400 m²",
+            "Retrofit en buques de carga existentes",
+            "Despegue y recogida automática en cubierta"
+          ],
+          [
+            "Turbina clásica offshore",
+            "Eje horizontal rotativo fijo",
+            "3 palas de fibra 60–110 m",
+            "Madurez industrial y escala de gigavatios",
+            "Coste de acero, grúas y cimentación"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica básica: sustentación, arrastre y ángulo",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        }
+      ]
+    },
+    {
+      "id": "ciclo-de-bombeo-en-ochos",
+      "heading": "2. Cómo funciona el ciclo yo-yo en ochos (crosswind)",
+      "paragraphs": [
+        "Una cometa estática no produce mucha fuerza, pero al desplazarse transversalmente trazando ochos (vuelo crosswind) multiplica la velocidad aparente del aire sobre el ala. Eso dispara la tensión en el cable principal por un factor muy superior al de una vela anclada quieta.",
+        "En la fase de generación (reel-out), el cable desenrolla el tambor del generador en tierra mientras el ala vuela agresivamente en la zona de potencia. Al llegar a unos 400 o 500 metros, el sistema reduce su ángulo de ataque (fase depower), recoge el cable gastando solo una pequeña fracción de energía y vuelve a iniciar el ciclo."
+      ],
+      "bullets": [
+        "Potencia neta positiva: el consumo al recoger en ángulo plano suele ser inferior al 10–20 % de lo generado durante la extensión.",
+        "Control autónomo: sensores de inercia, GPS y actuadores a bordo ajustan continuamente el rumbo sin piloto humano.",
+        "Uso de material: puede requerir hasta un 80–90 % menos masa de acero y hormigón por megavatio frente a una torre tradicional."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué es una cometa piloto (lifter) y cómo eleva carga",
+          "href": "/que-es-una-cometa-piloto-lifter/"
+        },
+        {
+          "label": "Dyneema vs Dacron vs Kevlar en cables y líneas",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "proyectos-reales-y-propulsion-maritima",
+      "heading": "3. Proyectos pioneros y qué está funcionando hoy en el mundo real",
+      "paragraphs": [
+        "El sector ha vivido tanto avances prometedores como cierres instructivos. El conocido proyecto rígido Makani (impulsado por Alphabet y Shell) demostró vuelo autónomo fly-gen hasta ser cancelado en 2020 por su complejidad industrial en mar abierto, dejando sus patentes abiertas al ecosistema investigador.",
+        "En paralelo, empresas europeas de bombeo con alas blandas y semirrígidas (como Kitepower, SkySails Power o EnerKite) y sistemas de alas rígidas compactas como Kitekraft siguen instalando unidades piloto en islas, bases militares y aplicaciones remotas que hoy dependen de generadores diésel."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo anclar cometas gigantes en arena y césped",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        },
+        {
+          "label": "Mejores cometas parafoil sin varillas",
+          "href": "/mejores-cometas-parafoil-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "obstaculos-de-certificacion-y-futuro",
+      "heading": "4. Por qué todavía no ves parques de cometas junto a la carretera",
+      "paragraphs": [
+        "Los principales cuellos de botella no son aerodinámicos sino normativos, de durabilidad y de espacio aéreo. Reservar un corredor libre de tráfico aéreo y drones hasta 500 metros de altura exige permisos específicos de aviación civil, radares y sistemas fiables de aterrizaje automático en calma total.",
+        "A ello se suma la fatiga de tejidos y cables tras miles de ciclos diarios de flexión y rayos UV. Por ese motivo, el nicho más realista a corto plazo son microrredes aisladas, recarga móvil de vehículos eléctricos en zonas rurales, buques cargueros y plataformas marinas temporales donde llevar grúas gigantes resulta inviable."
+      ],
+      "callout": {
+        "label": "Diferencia clave con una cometa deportiva",
+        "text": "Un sistema AWE comercial trabaja con tensiones de varias toneladas sobre cables trenzados UHMWPE/Dyneema de milímetros o centímetros de grosor y perímetros de exclusión vallados; nunca intentes improvisar experimentos de generación eléctrica con material recreativo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta energía puede generar un solo sistema comercial de cometa?",
+      "answer": "Los prototipos actuales de bombeo móvil oscilan normalmente entre 30 y 100 kW para microrredes aisladas, mientras que existen desarrollos y estudios modulares orientados a rangos de 200 kW a 1 MW en configuraciones futuras."
+    },
+    {
+      "question": "¿Qué ocurre si el viento cae a cero de repente mientras la cometa genera?",
+      "answer": "En diseños de ala rígida (como drones cautivos), motores eléctricos embarcados o un planeo controlado permiten regresar a la plataforma de aterrizaje. En alas blandas, el cabrestante recoge el cable rápidamente para posar el foil en el área de seguridad."
+    },
+    {
+      "question": "¿Se usan cometas de energía eólica para mover barcos hoy en día?",
+      "answer": "Sí, la propulsión asistida por cometas para buques mercantes ha realizado pruebas operativas capaces de recortar el consumo de combustible durante tramos de viento favorable, aunque compite también con velas rígidas giratorias (rotor sails y wingsails)."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

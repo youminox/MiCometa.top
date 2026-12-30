@@ -1,0 +1,215 @@
+{
+  "id": "info-67",
+  "slug": "cometas-traccion-para-peso-ligero-mujeres-jovenes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Cómo Elegir una Cometa de Tracción Segura para Pilotos de Menos de 65 kg",
+  "metaDescription": "Cómo Elegir una Cometa de Tracción Segura para Pilotos de Menos de 65 kg. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "cometa traccion principiante ligero",
+  "secondaryKeywords": [
+    "cometa traccion principiante ligero guia",
+    "consejos cometas de tracción",
+    "cometa traccion principiante ligero paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre cometa traccion principiante ligero.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "1,5 – 1,8 m de envergadura (~1,0 – 1,5 m²)",
+    "windRange": "Inicio seguro: 10 – 22 km/h (2 – 4 Bft)",
+    "lines": "Dyneema o poliéster 45 – 75 kp · 18 – 25 m",
+    "skillLevel": "Principiante de peso ligero (<65 kg)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min",
+  "wordCount": 1049,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si pesas menos de 65 kg, tu primera cometa de tracción debería medir entre 1,2 y 1,8 m² de superficie o ser una trainer de 1,5 m² con tercera línea de seguridad. Ese rango genera empuje deportivo controlado en vientos de 10 a 22 km/h sin arrastrarte, permitiéndote aprender la ventana de viento con margen real.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Equilibrio Ideal <65 kg",
+      "bestFor": "Jóvenes y adultos de complexión ligera que buscan sensaciones reales de tracción en playa sin exceso de potencia",
+      "wingspanSpec": "180 cm · Alt. ~62 cm",
+      "windRangeSpec": "10 – 45 km/h (óptima <26 km/h para peso ligero)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Diseño ram-air de celdas abiertas sin varillas",
+        "Correas de muñeca simples que permiten soltar al instante",
+        "Vuelo noble desde 10 km/h"
+      ],
+      "pros": [
+        "Tacto predecible que avisa antes de generar tirón fuerte",
+        "Sin barras pesadas ni arnés necesario para empezar"
+      ],
+      "cons": [
+        "Por encima de 25 km/h conviene quedarse en el borde de la ventana o bajar tamaño"
+      ],
+      "analysis": "A diferencia de una 2.2 o 3.0 m², la Symphony Beach III 1.8 deja espacio para equivocarse al cruzar el centro de la ventana sin acabar dando pasos involuntarios hacia delante.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa traccion",
+      "queryUS": "HQ Symphony Beach III 1.8 Parafoil Kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 1.5 (PLKB Uniq TR)",
+      "badge": "Barra de Entrenamiento",
+      "bestFor": "Pilotos ligeros que preparan un curso de kitesurf y prefieren barra con leash",
+      "wingspanSpec": "237 cm (1,5 m² monocapa)",
+      "windRangeSpec": "11 – 50 km/h (óptima 12 – 24 km/h para <65 kg)",
+      "lineSpec": "Dyneema 18 m + barra fija con leash",
+      "priceRange": "95 – 130 €/$",
+      "keySpecs": [
+        "Construcción single skin muy ligera que no se colapsa fácilmente",
+        "Inflado inmediato al no depender de cámaras cerradas",
+        "Extremadamente compacta y duradera en arena"
+      ],
+      "pros": [
+        "Arranca con poco viento y apenas pesa en el extremo de las líneas",
+        "Su menor superficie real frente a la 2.0 facilita largas sesiones de práctica"
+      ],
+      "cons": [
+        "Es un modelo de 2 líneas sin tercera línea de desactivación automática"
+      ],
+      "analysis": "La versión de 1,5 m² permite practicar giros precisos y postura de barra antes de entrar al agua sin sentir que la cometa te supera físicamente.",
+      "queryES": "Peter Lynn Uniq Trainer cometa barra",
+      "queryUS": "Peter Lynn Uniq Trainer Kite Bar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-peso-corporal-y-empuje",
+      "heading": "1. Por qué la talla de la cometa debe adaptarse a tu peso",
+      "paragraphs": [
+        "Una recomendación habitual de tienda es comprar una foil de 2,2 a 3,0 m² para «no quedarse corto». Ese consejo sirve para un adulto de 85 kg en brisa floja, pero resulta excesivo para un piloto de 50 a 62 kg en cuanto el viento roza los 20 km/h. La fuerza aerodinámica crece con el cuadrado de la velocidad del aire: doblar el viento multiplica casi por cuatro el tirón.",
+        "Cuando no tienes peso suficiente para anclar los talones, la cometa te saca de posición en cada giro brusco. En lugar de disfrutar trazando ochos suaves y controlados, acabas luchando por no caer, fatigando antebrazos y cerrando la sesión antes de aprender a dominar la ventana."
+      ],
+      "table": {
+        "headers": [
+          "Peso del piloto",
+          "Brisa 10 – 16 km/h",
+          "Viento 17 – 24 km/h",
+          "Viento 25 – 32 km/h"
+        ],
+        "rows": [
+          [
+            "40 – 50 kg (jóvenes / ligero)",
+            "1,2 – 1,5 m²",
+            "1,0 – 1,3 m²",
+            "No superar 1,2 m² o pausar"
+          ],
+          [
+            "51 – 60 kg",
+            "1,5 – 1,8 m²",
+            "1,2 – 1,5 m²",
+            "1,2 m² (borde de ventana)"
+          ],
+          [
+            "61 – 65 kg",
+            "1,8 – 2,0 m²",
+            "1,5 – 1,8 m²",
+            "1,2 – 1,5 m²"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo calcular los m² de una power kite según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Escala Beaufort aplicada al vuelo de cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "barra-vs-correas-y-seguridad",
+      "heading": "2. Correas, barra y tercera línea: qué da más control al empezar",
+      "paragraphs": [
+        "Para un piloto ligero, las correas de muñeca simples o la barra de 3 líneas con leash de seguridad ofrecen una curva más segura que una manija de 4 líneas con arnés. Evita engancharte a un arnés hasta haber acumulado al menos cinco o seis horas de vuelo libre con viento limpio y haber practicado cómo matar la potencia en medio segundo.",
+        "Con 2 líneas sin arnés, tu primera válvula de seguridad es soltar una sola correa: la cometa cae de costado en bandera y pierde casi todo el empuje. Con 3 líneas (barra + freno central), soltar la barra entera activa el leash de muñeca y deja la vela neutralizada frente a ti."
+      ],
+      "bullets": [
+        "Elige líneas más cortas (18 a 20 m) en los primeros días para reaccionar antes y reducir la potencia generada en cada barrido.",
+        "Lleva calzado con agarre en hierba o vuela descalzo sobre arena húmeda firme, evitando zonas con conchas o piedras.",
+        "Nunca enrolles las líneas sobrantes alrededor de los dedos ni de las muñecas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Iniciación al power kiting: qué esperar de tu primera cometa",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        },
+        {
+          "label": "Entender la ventana de viento en cometas acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "postura-y-gestion-del-tiron",
+      "heading": "3. Postura corporal y trucos para no fatigarte los brazos",
+      "paragraphs": [
+        "La fuerza en una cometa de tracción no se aguanta con bíceps doblados sino con la cadera baja y los brazos semiflexionados. Separa los pies algo más que la anchura de tus hombros, flexiona las rodillas e inclina ligeramente la espalda hacia atrás cada vez que cruces la parte baja de la ventana.",
+        "Si sientes que una racha te desequilibra, dirige inmediatamente la cometa hacia el cenit (vertical sobre tu cabeza) o hacia los laterales de la ventana. En esa zona neutra la presión se desploma de golpe y puedes recuperar el aliento o descansar."
+      ],
+      "callout": {
+        "label": "Error típico al recibir un tirón",
+        "text": "Estirar el brazo hacia delante intentando parar el susto suele empeorar la postura. Mantén el peso abajo y sube el ala hacia las 12 del reloj para vaciar potencia al instante."
+      },
+      "inlineLinks": [
+        {
+          "label": "Análisis completo de HQ Symphony Beach III 1.8",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        },
+        {
+          "label": "Análisis de Peter Lynn Uniq Trainer",
+          "href": "/peter-lynn-uniq-trainer-analisis-opiniones/"
+        }
+      ]
+    },
+    {
+      "id": "cuando-subir-de-tamano",
+      "heading": "4. Señales de que estás listo para dar el salto a 2,2 o 2,5 m²",
+      "paragraphs": [
+        "Tu cometa pequeña no es una compra perdida cuando progreses: seguirá siendo tu aliada para los días de viento fuerte (25 a 35 km/h) en los que todos los demás guardan sus alas grandes. Podrás dar el salto a una 2,2 o 2,5 m² cuando encadenes ochos bajos sin mirar las manos y aterrices en el borde de ventana con soltura.",
+        "Al ampliar el equipo, valora también el uso de guantes finos para evitar rozaduras y revisa siempre el parte local de rachas antes de abrir la bolsa."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de tracción (power kites): comparativa",
+          "href": "/mejores-cometas-traccion-power-kites/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una cometa de 1,8 m envergadura equivale a 1,8 m² de superficie?",
+      "answer": "No. En modelos como la HQ Symphony Beach III 1.8, la cifra indica 180 cm de envergadura, pero la superficie real de tela es cercana a 1,0 – 1,1 m², ideal para pilotos ligeros."
+    },
+    {
+      "question": "¿Es mejor una foil de 2 o de 3 líneas para alguien de menos de 60 kg?",
+      "answer": "Para ocio en playa basta una 2 líneas de 1,5 a 1,8 m. Si tu objetivo es pasar a kitesurf o landboard, una trainer de 3 líneas con leash facilita el relanzamiento en solitario."
+    },
+    {
+      "question": "¿Con qué viento es mejor cancelar la sesión siendo principiante ligero?",
+      "answer": "Con rachas sostenidas por encima de 25 a 28 km/h (F4 alta a F5), sobre todo si el viento es racheado o viene desde tierra con turbulencia."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

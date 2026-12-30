@@ -1,0 +1,220 @@
+{
+  "id": "info-6",
+  "slug": "cometa-delta-vs-diamante-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Cometa Delta vs Diamante: Diferencias Reales en Viento y Facilidad",
+  "metaDescription": "Cometa Delta vs Diamante: Diferencias Reales en Viento y Facilidad. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "cometa delta vs diamante",
+  "secondaryKeywords": [
+    "cometa delta vs diamante guia",
+    "consejos cometas infantiles y familiares",
+    "cometa delta vs diamante paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre cometa delta vs diamante.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "6 – 28 km/h",
+    "lines": "1 línea (monohilo)",
+    "skillLevel": "Principiante / Familiar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min",
+  "wordCount": 1117,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cometa delta vuela con menos viento, sube a mayor ángulo y se estabiliza casi sola gracias a su quilla central triangular y su vela flexible. La diamante clásica resulta más barata y tradicional, pero necesita brisa más constante, cola larga obligatoria y suele girar sin control cuando entran rachas superiores a 18 km/h en parques.",
+  "products": [
+    {
+      "name": "Mint's Colorful Life Delta Rainbow",
+      "badge": "Más estable con brisa suave",
+      "bestFor": "Familias y principiantes que quieren despegar en parques con poco viento",
+      "wingspanSpec": "160 × 76 cm (63\")",
+      "windRangeSpec": "6 – 24 km/h",
+      "lineSpec": "Poliéster 30 lb · 90 m con bobina",
+      "priceRange": "15 – 22 €/$",
+      "keySpecs": [
+        "Tela ripstop de nailon resistente",
+        "Quilla triangular cosida de serie",
+        "Colas laterales largas desmontables"
+      ],
+      "pros": [
+        "Despega con ventolinas donde un diamante cae",
+        "Estructura flexible que perdona aterrizajes duros"
+      ],
+      "cons": [
+        "La bobina de serie se queda justa si soplan rachas fuertes"
+      ],
+      "analysis": "Su vela triangular ancha genera sustentación a baja velocidad del aire y forma un diedro natural en cada ráfaga. Frente a un diamante infantil de plástico, reduce de forma notable la frustración durante los primeros intentos y mantiene el vuelo firme sin obligar al piloto a correr.",
+      "queryES": "Mint's Colorful Life cometa delta arcoiris",
+      "queryUS": "Mint's Colorful Life Delta Rainbow Kite 63 inch"
+    },
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Mejor margen ante rachas",
+      "bestFor": "Sesiones en playa abierta y días con viento variable",
+      "wingspanSpec": "136 × 77 cm (54\")",
+      "windRangeSpec": "6 – 28 km/h",
+      "lineSpec": "Poliéster trenzado · 90 m con empuñadura",
+      "priceRange": "16 – 24 €/$",
+      "keySpecs": [
+        "Montaje rápido en tres encajes",
+        "Varillas de fibra de vidrio elástica",
+        "Bolsa compacta para mochila"
+      ],
+      "pros": [
+        "Aguanta rachas moderadas sin barrenar",
+        "Colas coloridas bien equilibradas para principiantes"
+      ],
+      "cons": [
+        "Empuñadura tipo winder básica para recoger mucha línea"
+      ],
+      "analysis": "Aporta una geometría ligeramente más compacta que ayuda a conservar el control cuando el viento en la costa sube hacia los 25 km/h. Sigue ofreciendo las ventajas clave de la delta —autorrrecuperación lateral y ángulo alto— sin exigir experiencia previa ajustando bridas.",
+      "queryES": "HONBO cometa delta grande",
+      "queryUS": "HONBO Large Delta Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-y-aerodinamica-comparada",
+      "heading": "1. Geometría, diedro y por qué se comportan distinto en el aire",
+      "paragraphs": [
+        "Aunque ambas son cometas de una sola línea pensadas para vuelo estático, su arquitectura aerodinámica pertenece a épocas muy diferentes. La diamante —también llamada rombo o Eddy cuando carece de cola— emplea una espina central vertical y una cruceta horizontal arqueada hacia atrás. El aire golpea una superficie relativamente plana, de modo que su estabilidad depende en gran parte de una brida bien centrada y del arrastre de la cola.",
+        "La delta, popularizada en la segunda mitad del siglo XX, adopta una vela triangular con dos bolsillos laterales y una quilla de tela que sustituye a la brida de varios hilos. Al entrar una ráfaga, los bordes de fuga se hinchan hacia arriba y las puntas alares flexionan ligeramente hacia atrás, creando un ángulo diedro automático. Ese ajuste pasivo evacua el exceso de presión y evita que la cometa entre en barrena.",
+        "Si además quieres comparar cómo responden dos deltas comerciales concretas en el campo, puedes revisar nuestra comparativa directa antes de elegir tamaño y varillaje."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mint's Delta vs HONBO Large Delta",
+          "href": "/mints-delta-vs-honbo-large-delta/"
+        },
+        {
+          "label": "Cómo volar una cometa por primera vez",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-diferencias-delta-vs-diamante",
+      "heading": "2. Comparativa técnica real: delta frente a diamante",
+      "paragraphs": [
+        "La siguiente tabla resume las diferencias prácticas que se notan en parque o playa al volar una delta moderna de tela ripstop de 135 a 160 cm frente a un diamante recreativo estándar de 75 a 95 cm."
+      ],
+      "table": {
+        "headers": [
+          "Característica",
+          "Cometa Delta (ripstop)",
+          "Cometa Diamante (rombo)"
+        ],
+        "rows": [
+          [
+            "Viento mínimo útil",
+            "6 – 8 km/h (Fuerza 2 suave)",
+            "11 – 14 km/h (Fuerza 3 baja)"
+          ],
+          [
+            "Viento máximo cómodo",
+            "24 – 30 km/h",
+            "18 – 22 km/h (tiende a girar)"
+          ],
+          [
+            "Ángulo típico de línea",
+            "50° a 70° (cerca del cenit)",
+            "35° a 55°"
+          ],
+          [
+            "Sistema de brida",
+            "Quilla fija cosida sin ajustes",
+            "Brida de 2 puntos (sensible al nudo)"
+          ],
+          [
+            "Uso de cola",
+            "Opcional en brisa suave; recomendable con racha",
+            "Obligatoria en la mayoría de modelos"
+          ],
+          [
+            "Reparación y repuestos",
+            "Varillas rectas fáciles de sustituir",
+            "Sencilla incluso con caña o bambú casero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "viento-real-y-tolerancia-a-rachas",
+      "heading": "3. Respuesta según el viento del lugar y los errores más frecuentes",
+      "paragraphs": [
+        "En parques urbanos rodeados de árboles o edificios la brisa casi nunca es uniforme: oscila entre calma momentánea y golpes cortos de aire. Ahí la delta saca ventaja clara porque mantiene sustentación cuando el viento cae unos segundos y se reubica arriba sin perder altura brusca. Un diamante pequeño, en cambio, tiende a caer de costado en cada parón y exige volver a lanzarlo varias veces.",
+        "Cuando el viento es más vivo en la costa, conviene leer las condiciones antes de desplegar la línea. La guía sobre intensidad del viento te ayuda a saber si la brisa supera el margen cómodo de un diamante de plástico. Si decides volar un rombo en días de 20 km/h, añade cola más larga de tela ligera para frenar la oscilación lateral."
+      ],
+      "callout": {
+        "label": "Cuándo el diamante sí gana",
+        "text": "Para proyectos escolares, talleres infantiles y bricolaje con materiales caseros, el diamante sigue siendo imbatible: dos varillas cruzadas, papel seda o bolsa reciclada y una cola de lazos permiten comprender los principios básicos del vuelo en menos de media hora."
+      },
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Mejores cometas calidad-precio",
+          "href": "/mejores-cometas-calidad-precio/"
+        }
+      ]
+    },
+    {
+      "id": "cual-elegir-y-construccion-casera",
+      "heading": "4. Cómo decidir según tu uso (o construir cada modelo en casa)",
+      "paragraphs": [
+        "Elige una delta si buscas resultados fiables desde la primera tarde en el parque, tienes niños pequeños que todavía no gestionan bien la tensión del hilo o sueles volar en zonas de interior con brisa irregular. Además, su forma triangular admite colas decorativas largas, cintas y pequeños adornos de línea sin sacrificar la estabilidad.",
+        "Opta por una diamante si priorizas el valor tradicional, el coste mínimo o quieres fabricar tu propia cometa en familia. De hecho, en el blog contamos con instrucciones exactas tanto para armar un rombo clásico como para cortar una delta casera con proporciones equilibradas."
+      ],
+      "bullets": [
+        "Para brisa interior de 6 a 14 km/h: delta de al menos 135 cm en tela ripstop ligera.",
+        "Para costa constante de 14 a 22 km/h: tanto una delta mediana como un diamante reforzado con cola larga rinden bien.",
+        "Para montaje cero y uso en mochila de viaje: revisa la posición de los terminales de varilla en la delta antes de guardar la bolsa.",
+        "Para aprender mecánica básica de nudos y bridas: empieza con un diamante de cruceta arqueada."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer una cometa de rombo paso a paso",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        },
+        {
+          "label": "Planos para cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La cometa delta siempre necesita cola para volar recta?",
+      "answer": "No. Con brisa suave de 6 a 14 km/h una delta bien cortada vuela derecha sin cola gracias al diedro de su vela y la quilla. Conviene colocar las colas o cintas cuando el viento supera 15 km/h para añadir estabilidad visual y frenar oscilaciones."
+    },
+    {
+      "question": "¿Por qué mi cometa diamante da vueltas sobre sí misma como una hélice?",
+      "answer": "Sucede por dos causas habituales: falta de peso y longitud en la cola frente a la fuerza del viento, o una cruceta asimétrica en la que un lado flexa más que el otro. Mide ambas mitades de la vela y añade una cola de al menos cinco veces el alto del rombo."
+    },
+    {
+      "question": "¿Cuál dura más tras varios golpes contra el suelo?",
+      "answer": "Una delta de tela ripstop con varillas de fibra de vidrio resiste mejor los impactos porque la tela absorbe parte de la tensión y el armazón es menos rígido que un diamante barato de polietileno con varillas huecas finas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejor-edad-cometa-ninos-seguridad",
+    "mejores-cometas-adultos-principiantes",
+    "mejores-cometas-calidad-precio"
+  ]
+}

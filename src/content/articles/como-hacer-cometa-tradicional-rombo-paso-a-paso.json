@@ -1,0 +1,238 @@
+{
+  "id": "info-117",
+  "slug": "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Cómo Hacer una Cometa Tradicional de Rombo (Diamante) Paso a Paso",
+  "metaDescription": "Cómo Hacer una Cometa Tradicional de Rombo (Diamante) Paso a Paso. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como hacer cometa tradicional rombo",
+  "secondaryKeywords": [
+    "como hacer cometa tradicional rombo guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "como hacer cometa tradicional rombo paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como hacer cometa tradicional rombo.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 24 km/h (F2 – F4)",
+    "lines": "1 línea · 30 – 50 lb (13,6 – 22,7 kp)",
+    "skillLevel": "Bricolaje principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min",
+  "wordCount": 999,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer una cometa de rombo tipo Eddy estable cruza dos varillas de 80 cm a 16 cm del morro. Corta vela de ripstop o polietileno con 15 mm de margen, arquea el travesaño entre 8 y 10 cm hacia atrás, ata brida de 32 y 48 cm y añade cola de 3 metros.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Fiber Tubes",
+      "badge": "Estructura ligera",
+      "bestFor": "Larguero y travesaño de 80 cm sin alabeos",
+      "wingspanSpec": "2 – 10 mm OD · 500 o 1000 mm",
+      "windRangeSpec": "8 – 28 km/h",
+      "lineSpec": "Recomendado 3 o 4 mm OD hueco",
+      "priceRange": "12 – 26 €/$",
+      "keySpecs": [
+        "Más rígido que varillas de pino",
+        "Equilibrio exacto izquierda-derecha",
+        "Corte limpio a 800 mm"
+      ],
+      "pros": [
+        "Despega con apenas 8 km/h",
+        "No absorbe humedad ni se curva"
+      ],
+      "cons": [
+        "Exige tapones de goma en puntas",
+        "Pide cinta al cortar para no astillar"
+      ],
+      "analysis": "Con dos tubos de carbono de 3 o 4 mm OD de 9KM DWLIFE el peso baja mucho y la flexión queda simétrica a ambos lados.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometa",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Rod"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Repair Tape",
+      "badge": "Acabado sin coser",
+      "bestFor": "Reforzar esquinas, bolsillos y dobladillos",
+      "wingspanSpec": "Anchos 1,5 / 3 / 5 cm × 10 m",
+      "windRangeSpec": "Resistente a UV y salitre",
+      "lineSpec": "Adhesivo acrílico alta fijación",
+      "priceRange": "9 – 18 €/$",
+      "keySpecs": [
+        "Pega sobre ripstop, Tyvek y plástico",
+        "Refuerzo antidesgarro en puntas",
+        "Acabado traslúcido limpio"
+      ],
+      "pros": [
+        "Elimina la máquina de coser",
+        "Refuerza el paso de la brida"
+      ],
+      "cons": [
+        "Pide tela seca y limpia antes",
+        "Inferior al cosido en cometas gigantes"
+      ],
+      "analysis": "Una tira de 3 o 5 cm blinda los cuatro vértices y los agujeros de la brida contra las primeras caídas.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Repair Tape Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-y-tabla-de-cortes",
+      "heading": "1. Proporciones reales Eddy (80 × 80 cm) y lista de cortes",
+      "paragraphs": [
+        "Muchos rombos caseros fallan por trazarse simétricos arriba y abajo. El plano clásico Eddy funciona porque adelanta el travesaño al 20% superior del larguero vertical (16 cm desde el morro en 80 cm), creando sustentación delante del eje y efecto veleta detrás.",
+        "Reúne las medidas exactas de la tabla. Con niños vale bolsa gruesa o papel Tyvek de 45 g/m²; para mayor duración usa poliéster ripstop de 35 g/m² y carbono o fibra de vidrio."
+      ],
+      "table": {
+        "headers": [
+          "Componente",
+          "Medida exacta",
+          "Material sugerido",
+          "Función"
+        ],
+        "rows": [
+          [
+            "Larguero vertical",
+            "80 cm (800 mm)",
+            "Carbono 4 mm o pino 5 mm",
+            "Columna rígida 0–80 cm"
+          ],
+          [
+            "Travesaño horizontal",
+            "80 cm (800 mm)",
+            "Carbono o fibra 3 mm",
+            "Flexa para dar diedro"
+          ],
+          [
+            "Punto de cruce",
+            "A 16 cm del morro",
+            "Conector en cruz",
+            "Proporción Eddy 1:4"
+          ],
+          [
+            "Vela (diamante)",
+            "80 × 80 cm + 15 mm",
+            "Ripstop 35 g/m² / plástico",
+            "Área útil ≈ 0,32 m²"
+          ],
+          [
+            "Cuerda de arqueo",
+            "90 cm ajustable",
+            "Dacron 30–50 lb",
+            "Curva trasera 8–10 cm"
+          ],
+          [
+            "Brida de 2 puntos",
+            "32 cm + 48 cm",
+            "Dacron 30–50 lb",
+            "Ángulo de ataque"
+          ],
+          [
+            "Cola estabilizadora",
+            "250–400 cm × 5 cm",
+            "Poliéster o polietileno",
+            "Estabilidad en rachas"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Delta vs diamante en vuelo real",
+          "href": "/cometa-delta-vs-diamante-diferencias/"
+        },
+        {
+          "label": "Cómo medir y cortar varillas",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "trazado-corte-y-armado-esquelto",
+      "heading": "2. Trazado de la vela, bolsillos y arqueado del travesaño",
+      "paragraphs": [
+        "Traza una cruz perpendicular: 80 cm en vertical y, a 16 cm del morro, 80 cm centrados en horizontal (40 cm a cada lado). Une los cuatro vértices con regla y deja 15 mm (1,5 cm) de margen exterior para doblar y reforzar con cinta.",
+        "Une las varillas a 16 cm con conector en cruz o ligadura en ocho sellada con adhesivo. Mete las cuatro puntas en bolsillos de cinta ripstop con tapones de goma. Ata atrás la cuerda de arqueo entre los extremos del travesaño hasta curvarlo entre 8 y 10 cm (10%–12,5% del ancho): ese diedro mantiene el rumbo recto."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Reforzar y reparar vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        }
+      ]
+    },
+    {
+      "id": "brida-de-dos-puntos-y-cola",
+      "heading": "3. Cómo atar la brida de dos puntos y calcular la cola",
+      "paragraphs": [
+        "La brida sale siempre por la cara frontal. Coloca refuerzos de 3 × 3 cm de cinta ripstop en el cruce superior (16 cm) y abajo (64 cm del morro, separados 48 cm). Perfora a ambos lados de la varilla central para abrazarla por detrás.",
+        "Anuda Dacron de 30–50 lb (13,6–22,7 kp) dejando la pata superior de 32 cm y la inferior de 48 cm ya atadas. Al tensar frente a la vela, el punto de tiro cae unos 30 cm por delante y a 26 cm del morro. Cuelga cola de 2,5 m con brisa suave o 4 m sobre 18 km/h."
+      ],
+      "callout": {
+        "label": "Ajuste rápido de inclinación",
+        "text": "Usa un nudo corredizo para mover el enganche 1,5 cm arriba o abajo: adelantarlo hacia el morro favorece el viento fuerte; retrasarlo ayuda en brisa ligera."
+      },
+      "inlineLinks": [
+        {
+          "label": "Nudo cabeza de alondra paso a paso",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "prueba-de-vuelo-y-ajustes",
+      "heading": "4. Primer despegue, línea recomendada y corrección de fallos",
+      "paragraphs": [
+        "Comprueba el equilibrio sujetándola horizontalmente por el larguero: si cae hacia un lado, pega medio gramo de cinta en la punta contraria. Enlaza el carrete con línea ligera de 30–50 lb (13,6–22,7 kp) mediante cabeza de alondra.",
+        "Pruébala en zona despejada con 10–16 km/h y un ayudante a 15 m. Si gira en círculos o pica al suelo, añade un metro de cola, revisa que el arqueo trasero sea idéntico a ambos lados y adelanta 10 mm el punto de tiro si la brisa aprieta."
+      ],
+      "bullets": [
+        "Bolsillos de esquina: deja unos 25 mm de profundidad para que el travesaño no se salga al tensar la cuerda de arqueo.",
+        "Ligadura central: comprueba que ambos brazos del travesaño midan exactamente 400 mm desde el eje del larguero.",
+        "Peso objetivo: con ripstop de 35 g/m² y carbono hueco de 3–4 mm el conjunto ronda entre 45 y 65 gramos antes de la cola.",
+        "Cola desmontable: ata la cinta con un lazo sencillo en la punta inferior para alargarla o acortarla en segundos según la racha.",
+        "Secado tras la playa: retira la arena de los bolsillos y guarda las varillas juntas sin forzar la vela para evitar arrugas permanentes."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar por primera vez",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        },
+        {
+          "label": "Tabla de resistencia de línea",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer la vela con bolsa de basura o papel de seda en vez de ripstop?",
+      "answer": "Sí, polietileno de 30–40 micras sirve muy bien para brisa suave. Evita papel de seda con humedad o más de 12 km/h, pues se rompe en el primer choque."
+    },
+    {
+      "question": "¿Por qué mi cometa de rombo gira sin parar sobre sí misma?",
+      "answer": "Casi siempre por cola corta, travesaño descentrado más de 5 mm o falta de diedro. Iguala el peso de las alas, curva el arco a 9 cm y alarga la cola un metro."
+    },
+    {
+      "question": "¿Cómo escalo el plano a 100 cm o 60 cm manteniendo estabilidad?",
+      "answer": "Multiplica todas las medidas por igual (×1,25 para 100 × 100 cm). Conserva el cruce al 20% superior y el arqueo entre el 10% y el 12% del ancho."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop",
+    "mejores-accesorios-reparacion-cometas"
+  ]
+}

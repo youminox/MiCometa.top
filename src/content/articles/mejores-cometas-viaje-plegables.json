@@ -1,0 +1,329 @@
+{
+  "id": "tx-13",
+  "slug": "mejores-cometas-viaje-plegables",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Mejores Cometas de Viaje Plegables para Mochila y Maleta",
+  "metaDescription": "Modelos compactos con bolsa de transporte que no superan 40 cm plegados para llevar en avión, trekking o vacaciones en la playa.",
+  "primaryKeyword": "mejores cometas plegables de viaje",
+  "secondaryKeywords": [
+    "mejores cometas plegables de viaje amazon",
+    "prism stowaway delta",
+    "cometas gigantes y parafoil",
+    "opiniones mejores cometas plegables de viaje"
+  ],
+  "searchIntentSummary": "Ranking pilar comercial de mejores cometas plegables de viaje en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Prism Stowaway Delta",
+    "Prism Stowaway Diamond",
+    "Prism Bora 2",
+    "Schildkröt Pocket Kite",
+    "Prism Pocket Flyer"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "45 – 163 cm",
+    "windRange": "6 – 40 km/h",
+    "lines": "1 línea (bolsillo y plegables)",
+    "skillLevel": "Principiante y viajeros",
+    "frame": "Sin varillas / fibra plegable"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min",
+  "wordCount": 1366,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ocupar lo mínimo en mochila o riñonera, la Prism Bora 2 (18 cm plegada) y la Prism Pocket Flyer (13 cm) ofrecen vuelo estable sin varillas que romper. Para gastar poco en escapadas europeas, la Schildkröt Pocket Kite cabe en la palma de la mano. Si prefieres gran presencia en playa aceptando un estuche de unos 46 cm en diagonal dentro de la maleta de cabina, mandan la Prism Stowaway Delta y la Stowaway Diamond.",
+  "comparisonTable": {
+    "caption": "Comparativa de portabilidad, tamaño desplegado y viento: mejores cometas de viaje",
+    "headers": [
+      "Modelo real",
+      "Tipo",
+      "Plegada",
+      "Tamaño",
+      "Viento",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Prism Stowaway Delta",
+        "Delta plegable",
+        "46 cm",
+        "163 cm",
+        "8–32 km/h",
+        "35–50 €/$"
+      ],
+      [
+        "Prism Stowaway Diamond",
+        "Diamante plegable",
+        "46 cm",
+        "94×91 cm",
+        "8–40 km/h",
+        "32–45 €/$"
+      ],
+      [
+        "Prism Bora 2",
+        "Parafoil blanda",
+        "18×10 cm",
+        "66×46 cm",
+        "10–40 km/h",
+        "28–40 €/$"
+      ],
+      [
+        "Schildkröt Pocket Kite",
+        "Foil bolsillo",
+        "8,5×7,5 cm",
+        "45×32 cm",
+        "8–28 km/h",
+        "7–15 €/$"
+      ],
+      [
+        "Prism Pocket Flyer",
+        "Parafoil bolsillo",
+        "13×10 cm",
+        "76×53 cm",
+        "6–35 km/h",
+        "22–34 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Stowaway Delta",
+      "badge": "Mejor Brisa Suave",
+      "bestFor": "Coche, maleta de cabina y tardes con brisa floja o media",
+      "wingspanSpec": "163 cm (64\")",
+      "windRangeSpec": "8 – 32 km/h (5 – 20 mph)",
+      "lineSpec": "Dacron 30 lb · 61 m (200 ft)",
+      "priceRange": "35 – 50 €/$",
+      "keySpecs": [
+        "Poliéster ripstop duradero",
+        "Fibra de vidrio con goma interna",
+        "Funda estrecha de 46 cm",
+        "Carrete de aro con 61 m"
+      ],
+      "pros": [
+        "Planeo excelente desde 8 km/h donde las foils pequeñas caen",
+        "Envergadura de 163 cm muy visible a distancia",
+        "Montaje rápido tipo tienda sin piezas sueltas que perder en arena"
+      ],
+      "cons": [
+        "Al plegarse mide 46 cm; va en diagonal en cabina",
+        "Sobre 32 km/h agradece cola extra para ganar aplomo"
+      ],
+      "analysis": "La Prism Stowaway Delta sigue siendo la referencia para viajar sin renunciar al vuelo amplio de un delta grande. Sus varillas unidas por cordón elástico permiten desplegar 1,63 metros de ala en menos de un minuto en la playa o el camping, y sus paneles sublimados mantienen el color vivo tras varios veranos de sol.",
+      "queryES": "Prism Stowaway Delta cometa plegable",
+      "queryUS": "Prism Stowaway Delta Kite"
+    },
+    {
+      "name": "Prism Stowaway Diamond",
+      "badge": "Clásica en Viento Fuerte",
+      "bestFor": "Costas ventosas y familias que prefieren silueta tradicional",
+      "wingspanSpec": "94 × 91 cm (37\" × 36\")",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Dacron / poliéster · 61 m",
+      "priceRange": "32 – 45 €/$",
+      "keySpecs": [
+        "Rombo clásico en ripstop",
+        "Varillas de fibra plegables",
+        "Cola incluida y funda de 46 cm",
+        "Colores sublimados resistentes"
+      ],
+      "pros": [
+        "Estable en rachas costeras de hasta 40 km/h",
+        "Muy fácil de controlar para niños desde 6 años",
+        "Repuestos oficiales de espina y verga disponibles"
+      ],
+      "cons": [
+        "Funda flexible cercana a 46 cm recogida",
+        "Con menos de 10 km/h exige soltar línea con cuidado"
+      ],
+      "analysis": "La Stowaway Diamond moderniza el rombo clásico eliminando bambú y plástico frágil. Frente a la Delta aguanta mejor el viento racheado de fuerza 4–5 Beaufort manteniendo tracción suave para familias y un despegue predecible.",
+      "queryES": "Prism Stowaway Diamond cometa viaje",
+      "queryUS": "Prism Stowaway Diamond Kite"
+    },
+    {
+      "name": "Prism Bora 2",
+      "badge": "Mejor Parafoil de Mochila",
+      "bestFor": "Senderismo, bikepacking y vuelos sin varillas rígidas",
+      "wingspanSpec": "66 × 46 cm (3,2 m con cola)",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 50 lb · 61 m",
+      "priceRange": "28 – 40 €/$",
+      "keySpecs": [
+        "100 % blanda sin varillas",
+        "Bolsa de 18 × 10 × 2,5 cm",
+        "Cola integrada de 3,2 m",
+        "Cuerda trenzada antienredos"
+      ],
+      "pros": [
+        "Entra en cualquier bolsillo frontal de mochila",
+        "Indestructible ante caídas frontales en arena o hierba",
+        "Lista para volar en veinte segundos"
+      ],
+      "cons": [
+        "Pide viento desde 10–12 km/h para inflar celdas",
+        "Conviene sacudir arena seca antes de guardarla"
+      ],
+      "analysis": "Recogida ocupa menos que una novela de bolsillo y en vuelo despliega más de tres metros con su cola. Sin una sola pieza dura, puedes prestarla a cualquiera en la playa sin miedo a roturas ni reparaciones.",
+      "queryES": "Prism Bora 2 parafoil cometa",
+      "queryUS": "Prism Bora 2 Parafoil Kite"
+    },
+    {
+      "name": "Schildkröt Pocket Kite",
+      "badge": "Mejor Precio y Mínimo Peso",
+      "bestFor": "Excursiones improvisadas y presupuestos ajustados en Europa",
+      "wingspanSpec": "45 × 32 cm (M) / 65 × 45 cm (L)",
+      "windRangeSpec": "8 – 28 km/h (2 – 4 Bft)",
+      "lineSpec": "Poliéster 5 kp con asa",
+      "priceRange": "7 – 15 €/$",
+      "keySpecs": [
+        "Peso de 29–32 g en talla M",
+        "Bolsita de 8,5 × 7,5 cm con mosquetón",
+        "Cero montaje previo",
+        "Gran stock en Amazon España"
+      ],
+      "pros": [
+        "Precio mínimo para llevar siempre colgada",
+        "Tamaño similar a un paquete de pañuelos",
+        "Tracción muy baja y segura para niños"
+      ],
+      "cons": [
+        "Hilo de 5 kp pensado solo para brisa suave",
+        "Presencia discreta a mucha altura"
+      ],
+      "analysis": "La versión M pesa cerca de 30 gramos y trae mosquetón para la mochila o la trabilla del pantalón. No iguala el acabado de Prism, pero por menos de quince euros resuelve cualquier tarde de costa o parque sin ocupar espacio.",
+      "queryES": "Schildkröt Pocket Kite cometa bolsillo",
+      "queryUS": "Schildkrot Pocket Kite M L"
+    },
+    {
+      "name": "Prism Pocket Flyer",
+      "badge": "Equilibrio en Bolsillo",
+      "bestFor": "Calidad Prism por debajo de 15 cm recogida y despegue instantáneo",
+      "wingspanSpec": "76 × 53 cm (cola 2,2 m)",
+      "windRangeSpec": "6 – 35 km/h (4 – 20 mph)",
+      "lineSpec": "Poliéster trenzado 50 lb · 61 m",
+      "priceRange": "22 – 34 €/$",
+      "keySpecs": [
+        "Bolsa de 13 × 10 × 5 cm y 170 g",
+        "Cola ahorquillada doble de 2,2 m",
+        "Ripstop de alto contraste",
+        "61 m de línea 50 lb incluidos"
+      ],
+      "pros": [
+        "Más compacta y barata que la Bora 2",
+        "La doble cola estabiliza muy bien rachas",
+        "Costuras y brida de larga duración"
+      ],
+      "cons": [
+        "Menor empuje que una delta de 160 cm",
+        "Incluye aro compacto, no carrete grande"
+      ],
+      "analysis": "El punto dulce de Prism para equipaje mínimo. Sacas la vela, enganchas el clip y vuelas sin instrucciones complejas. Frente a copias económicas destaca por su corte limpio y cuerda trenzada de 50 lb que no se riza ni corta los dedos.",
+      "queryES": "Prism Pocket Flyer cometa viaje",
+      "queryUS": "Prism Pocket Flyer Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sin-varillas-vs-plegables",
+      "heading": "Sin varillas de bolsillo frente a armazón plegable",
+      "paragraphs": [
+        "Al preparar una maleta o una mochila de trekking, la primera decisión es elegir entre un diseño 100 % blando (parafoil) o una cometa con varillas seccionadas. Las foils blandas como Bora 2, Pocket Flyer o Schildkröt Pocket Kite desaparecen en cualquier hueco blando y sobreviven al aplastamiento entre ropa o calzado sin sufrir daños.",
+        "Las plegables de fibra de vidrio como la Stowaway Delta aprovechan mucho mejor brisas flojas de interior (8–12 km/h) porque no dependen de inflar celdas internas para mantener el perfil alar. Su único peaje es reservar una diagonal de 46 cm en la maleta o sujetar la funda por fuera."
+      ],
+      "bullets": [
+        "Solo mochila bajo asiento (≤ 40 cm): elige Pocket Flyer, Bora 2 o Schildkröt.",
+        "Maleta de cabina de 55 cm o coche: entran Stowaway Delta y Diamond en diagonal.",
+        "Trekking y cicloturismo: prioriza peso inferior a 200 g y cero varillas rígidas.",
+        "Escapada familiar en playa ventosa: Stowaway Diamond o Bora 2 resisten mejor las rachas."
+      ]
+    },
+    {
+      "id": "como-viajar-en-avion-con-cometas",
+      "heading": "Controles de aeropuerto y transporte seguro",
+      "paragraphs": [
+        "Las cometas sin varillas casi nunca generan dudas en los arcos de seguridad porque son únicamente tela y cuerda enrollada. Las rígidas largas o varillas de carbono sueltas pueden requerir revisión adicional o facturación si superan 55 cm.",
+        "Si viajas con fibra de vidrio plegable, protégela junto al tirador metálico de la maleta trolley o dentro de un tubo fino de cartón para evitar golpes laterales al apilar equipaje en bodega o compartimentos superiores."
+      ],
+      "callout": {
+        "label": "Regla de equipaje",
+        "text": "En vuelos que solo permiten artículo personal de 40 × 20 × 25 cm, opta por una parafoil menor de 20 cm como Bora 2 o Pocket Flyer."
+      },
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica básica: cómo vuela una cometa",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Mejores cometas parafoil sin varillas",
+          "href": "/mejores-cometas-parafoil-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "viento-segun-destino-vacacional",
+      "heading": "Qué modelo elegir en playa, montaña o parque",
+      "paragraphs": [
+        "En costas con brisa térmica constante de tarde (16–28 km/h), cualquier foil de bolsillo rinde sobrada y apenas ejerce arrastre molesto. El único cuidado diario es sacudir la arena seca de las bocas de aire antes de enrollar la vela.",
+        "En valles de interior, lagos o parques urbanos con viento variable (8–12 km/h) rodeados de edificios o árboles, las delta plegables mantienen la sustentación con mucha mayor facilidad. Si buscas algo aún más llamativo para llevar en el maletero, revisa también las velas blandas grandes."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometas pulpo gigantes sin varillas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        },
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento-en-ruta",
+      "heading": "Secado, limpieza y anclaje en vacaciones",
+      "paragraphs": [
+        "El mayor error en viaje es guardar la cometa húmeda de rocío marino dentro de una bolsa cerrada durante varios días: el salitre endurece las bridas y acelera el desgaste del poliéster. Basta un aclarado breve con agua dulce al volver y secarla extendida a la sombra.",
+        "Si quieres soltar las manos mientras descansas en la arena, evita atar el carrete a sombrillas ligeras o mochilas vacías; utiliza siempre un anclaje fiable en arena o césped blando."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo anclar cometas en arena y césped",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de meter la cometa en la mochila",
+    "paragraphs": [
+      "Mide primero el hueco real de tu maleta y compáralo con el viento habitual de tu destino. Para improvisar un vuelo al atardecer en escapadas ligeras, elige bolsillo sin varillas (Pocket Flyer, Bora 2 o Schildkröt). Si volar es uno de los planes principales de tus vacaciones, la Stowaway Delta despega antes y ofrece una presencia en el cielo difícil de igualar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo llevar una cometa plegable en equipaje de mano?",
+      "answer": "Sí en casi todas las aerolíneas. Las foils blandas pasan sin problemas; las plegables de 46 cm conviene meterlas en diagonal dentro de una maleta de cabina estándar."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Prism Bora 2 y Pocket Flyer?",
+      "answer": "La Pocket Flyer es más pequeña en funda, cuesta menos y usa cola ahorquillada muy estable. La Bora 2 lleva cola larga de 3,2 m y resulta algo más sólida en viento costero alegre."
+    },
+    {
+      "question": "¿Hace falta comprar carrete aparte para viajar?",
+      "answer": "No. Todas traen bobina plana compacta con hilo listo para volar, pensada justo para ahorrar peso y volumen en la maleta."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

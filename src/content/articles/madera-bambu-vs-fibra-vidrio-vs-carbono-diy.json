@@ -1,0 +1,217 @@
+{
+  "id": "info-128",
+  "slug": "madera-bambu-vs-fibra-vidrio-vs-carbono-diy",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Bambú, Pino, Fibra de Vidrio o Carbono: Qué Armazón Usar en DIY",
+  "metaDescription": "Bambú, Pino, Fibra de Vidrio o Carbono: Qué Armazón Usar en DIY. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "mejor madera varillas cometa casera",
+  "secondaryKeywords": [
+    "mejor madera varillas cometa casera guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "mejor madera varillas cometa casera paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre mejor madera varillas cometa casera.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Varillas Ø 3 – 8 mm (DIY)",
+    "windRange": "4 – 40 km/h según material",
+    "lines": "Compatible conectores y bridas DIY",
+    "skillLevel": "Básico a Intermedio (DIY)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min",
+  "wordCount": 1088,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bambú partido es la opción más económica y tradicional para cometas ligeras de brisa suave, mientras que el pino solo sirve en modelos pequeños de parque por su mayor peso. La fibra de vidrio resiste mejor los golpes infantiles y el carbono pultruido ofrece la máxima rigidez ligera en cometas caseras deportivas o grandes.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Tubes (Pultruidos)",
+      "badge": "Máxima Ligereza",
+      "bestFor": "Deltas rápidas, acrobáticas caseras y cometas de viento ligero de alta precisión",
+      "wingspanSpec": "Tramos de 50 a 100 cm · Ø 3 – 8 mm",
+      "windRangeSpec": "Brisa suave a media (4 – 35 km/h)",
+      "lineSpec": "Compatible con ferrules y topes finales",
+      "priceRange": "12 – 26 €/$",
+      "keySpecs": [
+        "Tubos huecos de fibra de carbono pultruida uniforme",
+        "Relación rigidez-peso muy superior a madera y vidrio",
+        "Cortables con sierra fina o herramienta rotativa"
+      ],
+      "pros": [
+        "Simetría exacta izquierda-derecha sin lijar nudos naturales",
+        "Permite volar creaciones caseras con menos de 8 km/h"
+      ],
+      "cons": [
+        "Se astilla si sufre impactos secos contra asfalto o piedra",
+        "Más caro que listones de pino o varillas de bambú"
+      ],
+      "analysis": "Cuando construyes una delta de más de 150 cm o quieres que una cometa artesanal suba sin correr, los tubos huecos de carbono eliminan hasta la mitad del peso del armazón respecto a la fibra de vidrio maciza.",
+      "queryES": "9KM DWLIFE varillas tubos carbono cometa",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Rods"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Repair Tape",
+      "badge": "Refuerzo de Bolsillos",
+      "bestFor": "Proteger esquinas y puntas contra el roce de tubos de carbono o bambú afilado",
+      "wingspanSpec": "Rollo 5 cm × 10 m",
+      "windRangeSpec": "Resistente al sol y humedad",
+      "lineSpec": "Adhiere sobre ripstop nylon y poliéster",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Cinta acrílica flexible y muy ligera",
+        "Ideal para doblar sobre bolsillos de borde de ataque",
+        "Sella pinchazos accidentales durante el corte de varillas"
+      ],
+      "pros": [
+        "Evita que las puntas metálicas o de fibra rajen la tela",
+        "Instalación inmediata sin máquina de coser"
+      ],
+      "cons": [
+        "No sustituye la cola blanca ni cinta de papel en velas washi"
+      ],
+      "analysis": "Casi toda varilla casera acaba atravesando la tela si falta refuerzo en los extremos. Poner doble capa de cinta ripstop junto con topes de goma prolonga años cualquier proyecto DIY.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Kite Repair Tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-tecnica-cuatro-materiales",
+      "heading": "1. Comparativa técnica: bambú, pino, fibra de vidrio y carbono",
+      "paragraphs": [
+        "El armazón de una cometa decide casi todo su carácter: con qué brisa mínima despega, si se deforma ante una ráfaga o cuántas caídas sobrevive antes de romperse. Elegir el material por precio sin mirar el peso por metro suele condenar proyectos bonitos a dar vueltas en picado por culpa de la inercia o la falta de simetría.",
+        "La tabla resume el comportamiento real de los cuatro materiales más habituales en talleres caseros de cometas."
+      ],
+      "table": {
+        "headers": [
+          "Material",
+          "Peso relativo",
+          "Rigidez",
+          "Resistencia a golpes",
+          "Uso DIY ideal"
+        ],
+        "rows": [
+          [
+            "Bambú partido",
+            "Bajo–medio",
+            "Media (orgánica)",
+            "Alta en flexión",
+            "Diamantes, hexagonales y Rokkaku"
+          ],
+          [
+            "Listón de pino / ramin",
+            "Medio–alto",
+            "Media–baja",
+            "Media (rompe en nudos)",
+            "Cometas escolares pequeñas (< 90 cm)"
+          ],
+          [
+            "Fibra de vidrio",
+            "Alto",
+            "Flexible",
+            "Muy alta",
+            "Infantiles, deltas robustas y playa"
+          ],
+          [
+            "Carbono pultruido",
+            "Muy bajo",
+            "Muy alta",
+            "Baja en impacto seco",
+            "Viento suave, deltas grandes y acrobáticas"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        },
+        {
+          "label": "Planos para hacer una cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        }
+      ]
+    },
+    {
+      "id": "maderas-naturales-bambu-vs-pino-ramin",
+      "heading": "2. Bambú partido frente a pino y ramin: cómo evitar nudos y peso extra",
+      "paragraphs": [
+        "Durante siglos, el bambú maduro partido en tiras ha reinado en Asia y Latinoamérica por una razón física: sus fibras longitudinales externas actúan como un compuesto natural parecido a la fibra de vidrio. Al tallar travesaños curvos, coloca siempre la corteza dura hacia la parte exterior del arco para aprovechar su máxima resistencia a la tracción y evita usar cañas verdes recién cortadas que se deforman al secar.",
+        "La madera de pino o los listones redondos de ferretería resultan mucho más fáciles de conseguir, pero suelen traer vetas cruzadas y pequeños nudos que ceden justo en el punto de máximo esfuerzo. Si recurres a madera de tienda, elige ramin o tilo recto sin nudos para cometas menores de 90 cm y reserva el pino para maquetas decorativas o vuelos suaves con niños pequeños."
+      ],
+      "bullets": [
+        "Prueba de flexión: sujeta ambos extremos y curva el listón; si cede más de un lado, líjalo hasta equilibrarlo.",
+        "Ramin de 4 a 6 mm: alternativa superior al pino estándar en cometas escolares clásicas.",
+        "Protección frente a humedad: una capa fina de barniz o aceite evita que la madera absorba rocío y cambie de peso."
+      ]
+    },
+    {
+      "id": "fibra-de-vidrio-vs-carbono-pultruido",
+      "heading": "3. Fibra de vidrio frente a fibra de carbono en proyectos modernos",
+      "paragraphs": [
+        "La fibra de vidrio maciza o tubular absorbe impactos frontales contra la arena como ningún otro material: puedes doblarla hasta formar un arco pronunciado y vuelve a su sitio sin quebrarse. Su contrapartida es la masa, porque una delta casera de 180 cm con varillas macizas de vidrio pesa casi el doble y exige viento de fuerza 3 Beaufort para despegar.",
+        "El carbono pultruido (tubo hueco) y el carbono bobinado ofrecen una respuesta rapidísima y un peso mínimo que permite volar creaciones grandes desde brisas de 5 a 8 km/h. Eso sí, el carbono no perdona las muescas: un corte superficial al pasar un cúter o un golpe seco contra una piedra abre grietas longitudinales que terminan astillando la pieza en el siguiente lanzamiento."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Varillas de fibra de carbono vs vidrio para cometas",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        },
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "corte-seguro-y-uniones-diy",
+      "heading": "4. Cómo cortar cada material con seguridad y rematar las puntas",
+      "paragraphs": [
+        "Al serrar fibra de vidrio o carbono se libera un polvo microscópico muy irritante para la piel, los ojos y las vías respiratorias. Realiza siempre el corte en un espacio ventilado, usa mascarilla FFP2 y humedece ligeramente la zona de sierra o envuelve el punto de corte con cinta adhesiva de carrocero para evitar que el tubo se deshilache.",
+        "Coloca tapones de vinilo o goma en las puntas de todas las varillas antes de insertarlas en la vela ripstop: aparte de impedir que el tubo corte el tejido, reducen el riesgo de lesión si la cometa cae cerca de un espectador."
+      ],
+      "callout": {
+        "label": "Atención al combinar materiales en la misma cometa",
+        "text": "Puedes usar carbono rígido en el mástil central (donde no conviene flexión) y fibra de vidrio flexible en los travesaños curvos para absorber ráfagas fuertes y abaratar el proyecto sin perder estabilidad."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una rasgadura ripstop sin coser",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor madera de ferretería para una cometa casera escolar?",
+      "answer": "La madera de ramin (listón redondo de 4 a 6 mm) o el bambú liso sin nudos funcionan mucho mejor que el pino común. El pino pesa más y suele quebrarse por las vetas diagonales al tensar la brida o al recibir la primera caída."
+    },
+    {
+      "question": "¿Sirven las varillas macizas de carbono de 2 mm para una cometa grande?",
+      "answer": "No. Por debajo de 3 mm macizo solo sirven para cometas diminutas o velas de papel de menos de 50 cm. Para proyectos de 120 a 180 cm necesitas tubos huecos de carbono de 5 a 6 mm que aportan gran rigidez con un peso mínimo."
+    },
+    {
+      "question": "¿Cómo evito que la varilla de bambú o carbono rompa los bolsillos de la tela?",
+      "answer": "Lima cualquier borde afilado, coloca un pequeño tapón de goma termorretráctil o tubo de silicona en la punta y refuerza el bolsillo exterior con cinta ripstop doblada sobre el perímetro antes de tensar."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "id": "tx-57",
+  "slug": "revolution-reflex-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Revolution Reflex: Análisis del Sistema Auto-Estabilizante",
+  "metaDescription": "Probamos el resorte Reflex patentado en la vela: mejora real en viento turbulento y precisión de parada frente a la EXP.",
+  "primaryKeyword": "revolution reflex analisis",
+  "secondaryKeywords": [
+    "revolution reflex analisis amazon",
+    "revolution reflex",
+    "cometas acrobáticas",
+    "opiniones revolution reflex analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de Revolution Reflex en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "Revolution Reflex",
+    "Revolution EXP",
+    "HQ4 Mojo"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "236 × 79 cm (RX) · 249 × 84 cm (XX)",
+    "windRange": "6 – 32 km/h (RX) · 0 – 22 km/h (XX)",
+    "lines": "4 × 20–25 m Dyneema 90 lb (verificar pack)",
+    "skillLevel": "Intermedio a avanzado / Vuelo de precisión",
+    "frame": "Carbono Revolution 5/16\" con resorte Reflex"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min",
+  "wordCount": 1291,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Revolution Reflex (RX y XX) integra resortes de carbono en la vela para flexionar el perfil y auto-estabilizarse en rachas o pérdidas de presión. Frente a la EXP clásica sin Reflex mejora el vuelo lento, la marcha atrás y el control en aire turbulento, aunque exige un presupuesto bastante mayor.",
+  "comparisonTable": {
+    "caption": "Revolution Reflex RX frente a Reflex XX, EXP Reflex y HQ4 Mojo",
+    "headers": [
+      "Especificación",
+      "Reflex RX",
+      "Reflex XX",
+      "EXP Reflex",
+      "HQ4 Mojo"
+    ],
+    "rows": [
+      [
+        "Tamaño",
+        "236×79 cm",
+        "249×84 cm",
+        "236×79 cm",
+        "222×75 cm"
+      ],
+      [
+        "Viento",
+        "6–32 km/h",
+        "0–22 km/h",
+        "6–32 km/h",
+        "7–28 km/h"
+      ],
+      [
+        "Vela",
+        "Icarex reforzado",
+        "Icarex ligero",
+        "Nylon ripstop",
+        "Nylon ripstop"
+      ],
+      [
+        "Chasis",
+        "Carbono 5/16\"",
+        "Carbono 5/16\"",
+        "Grafito 3-wrap",
+        "Híbrido 6 mm"
+      ],
+      [
+        "Líneas",
+        "Según pack",
+        "Según pack",
+        "RTF 4 líneas",
+        "4×20m 40daN"
+      ],
+      [
+        "Precio",
+        "320–410 €/$",
+        "360–450 €/$",
+        "195–260 €/$",
+        "140–195 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Revolution Reflex RX",
+      "badge": "Referencia Polivalente",
+      "bestFor": "Pilotos de cuatro líneas que buscan precisión en paradas secas y vuelo de equipo en Icarex",
+      "wingspanSpec": "236 × 79 cm · ~230 g",
+      "windRangeSpec": "6 – 32 km/h (4 – 20 mph)",
+      "lineSpec": "4 × 24 m Dyneema 90 lb (verificar pack)",
+      "priceRange": "320 – 410 €/$",
+      "keySpecs": [
+        "Resorte patentado Reflex en la vela",
+        "Poliéster Icarex con borde antideshilachado",
+        "Carbono Revolution 5/16\" muy rígido",
+        "Manetas Carbon Light y varilla de repuesto"
+      ],
+      "pros": [
+        "Recupera sustentación rápido tras una racha caída",
+        "Reduce el «wing flip» volando marcha atrás",
+        "Tacto directo superior al nylon clásico"
+      ],
+      "cons": [
+        "Precio alto si exige sumar líneas Dyneema aparte",
+        "Con >25 km/h conviene versión ventilada Spider Web"
+      ],
+      "analysis": "La RX conserva el tamaño 1.5 (236 cm) de equipo, pero cambia el nylon por Icarex y suma chasis Reflex de 5/16\". Se nota al instante en paradas limpias y agarre firme en el borde de ventana.",
+      "queryES": "Revolution Reflex RX cometa 4 lineas",
+      "queryUS": "Revolution Reflex RX Quad Line Kite"
+    },
+    {
+      "name": "Revolution Reflex XX",
+      "badge": "Especialista Viento Suave",
+      "bestFor": "Brisa floja interior (0–15 km/h), vuelo estacionario largo y coreografías lentas",
+      "wingspanSpec": "249 × 84 cm · ~255 g",
+      "windRangeSpec": "0 – 22 km/h (0 – 14 mph)",
+      "lineSpec": "4 × 24 m Dyneema 90 lb (verificar pack)",
+      "priceRange": "360 – 450 €/$",
+      "keySpecs": [
+        "Envergadura amplia de 98 pulgadas",
+        "Vela Icarex con paneles reforzados",
+        "Incluye varilla de repuesto con resorte",
+        "Alta flotabilidad para hover sostenido"
+      ],
+      "pros": [
+        "Se mantiene arriba donde otras quad caen",
+        "Reacción pausada excelente para marcha atrás"
+      ],
+      "cons": [
+        "Se satura antes sobre 20–22 km/h",
+        "Mayor bulto y precio en kit completo"
+      ],
+      "analysis": "En parques interiores de poco viento, la XX ofrece ventaja física real frente a la RX: más área de ala con peso mínimo. Evita forzarla en días de fuerza 4 firme.",
+      "queryES": "Revolution Reflex XX cometa 4 lineas",
+      "queryUS": "Revolution Reflex XX Quad Line Stunt Kite"
+    },
+    {
+      "name": "Revolution EXP Reflex",
+      "badge": "Mejor Entrada Revolution",
+      "bestFor": "Estrenarse en el ecosistema Revolution y sus recambios sin pagar Icarex",
+      "wingspanSpec": "236 × 79 cm",
+      "windRangeSpec": "6 – 32 km/h",
+      "lineSpec": "Pack RTF habitual con 4 líneas y manetas",
+      "priceRange": "195 – 260 €/$",
+      "keySpecs": [
+        "Ediciones modernas ya incluyen resorte Reflex",
+        "Nylon ripstop duradero y fácil de reparar",
+        "Chasis 3-wrap de grafito (~8 mm)"
+      ],
+      "pros": [
+        "Puerta más asequible al tacto original Revolution",
+        "El nylon aguanta bien los primeros golpes"
+      ],
+      "cons": [
+        "Absorbe algo de humedad y cede más que Icarex",
+        "Respuesta algo menos viva en paradas rápidas"
+      ],
+      "analysis": "Las EXP actuales también traen tecnología Reflex de serie. Pagar más por la RX ya no compra solo el resorte, sino la rigidez del Icarex y las varillas de 5/16\".",
+      "queryES": "Revolution EXP Reflex cometa 4 lineas",
+      "queryUS": "Revolution EXP Reflex Quad Line Kite"
+    },
+    {
+      "name": "HQ4 Mojo",
+      "badge": "Alternativa RTF Económica",
+      "bestFor": "Principiantes europeos que prefieren todo listo para volar ahorrando bastante",
+      "wingspanSpec": "222 × 75 cm",
+      "windRangeSpec": "7 – 28 km/h (2–4 Bft)",
+      "lineSpec": "4 × 20 m Dyneema 40 daN incluidas",
+      "priceRange": "140 – 195 €/$",
+      "keySpecs": [
+        "Kit RTF con 4 líneas Dyneema de 40 daN",
+        "Amortiguador central contra impactos frontales",
+        "Carbono híbrido de 6 mm en ripstop nylon"
+      ],
+      "pros": [
+        "Incluye líneas Dyneema a buen precio",
+        "Construcción muy sufrida para aprender"
+      ],
+      "cons": [
+        "Tacto menos quirúrgico en borde de ventana",
+        "Menos recambios que la familia Revolution"
+      ],
+      "analysis": "Para empezar en cuatro hilos gastando menos, la Mojo cumple con nota y evita comprar líneas aparte. Más adelante apreciarás el tacto superior de una RX.",
+      "queryES": "HQ Mojo cometa 4 lineas",
+      "queryUS": "HQ Mojo Quad Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-resorte-reflex",
+      "heading": "Cómo funciona realmente el sistema auto-estabilizante Reflex",
+      "paragraphs": [
+        "En una cometa quad rígida tradicional, cada varilla vertical apoya fija contra la vela sin ceder. Cuando entra una racha sucia, te pasas de freno en el borde de la ventana o cae la presión en pleno descenso, el ala tiende a invertirse («wing flip») y caer en barrena descontrolada hasta el césped.",
+        "La patente Reflex de Revolution resuelve esa vulnerabilidad integrando dos tubos cortos adicionales con resorte interno en la zona trasera de la vela. Cuando baja la presión del aire o llega una turbulencia lateral, la tela flexiona ligeramente formando un perfil auto-recuperable que busca recuperar su ángulo de sustentación natural sin correcciones bruscas de muñeca."
+      ],
+      "bullets": [
+        "Despegue más limpio cuando la vela descansa plana sobre la hierba sin apoyo vertical.",
+        "Mayor tolerancia en parques rodeados de edificios o árboles con turbulencias.",
+        "Menor tendencia al plegado de puntera en hover estacionario y vuelo marcha atrás."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de 4 líneas (quad-line)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        },
+        {
+          "label": "Ventana de viento explicada paso a paso",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "reflex-rx-vs-exp-clasica",
+      "heading": "Diferencia real frente a la EXP clásica y la EXP Reflex actual",
+      "paragraphs": [
+        "Muchas comparativas antiguas en foros hablan de la EXP como si careciera del sistema Reflex, algo cierto solo en las unidades fabricadas antes de 2018. Si compras hoy una Revolution EXP nueva en tienda especializada, lo habitual es que ya incluya los resortes Reflex de fábrica junto con la varilla de repuesto.",
+        "El sobrecoste de la Reflex RX se explica entonces por tres mejoras mecánicas apreciables al progresar: el tejido Icarex de poliéster (mucho menos elástico e higroscópico que el nylon ripstop), el patronaje reforzado con borde de ataque antideshilachado y los tubos de carbono 5/16\" más rígidos, que transmiten cada orden de muñeca sin retrasos gomosos."
+      ],
+      "callout": {
+        "label": "Atención a la versión «Kite Only»",
+        "text": "Revisa siempre si el anuncio incluye líneas: muchos listados de RX incluyen solo vela, funda y manetas. Presupuesta aparte un juego igualado de 4 × 24 m de Dyneema de 90 lb."
+      },
+      "inlineLinks": [
+        {
+          "label": "Dyneema vs Dacron vs Kevlar en cometas",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        },
+        {
+          "label": "Mejores líneas e hilos para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "comportamiento-viento-turbulento-y-paradas",
+      "heading": "Comportamiento en viento turbulento, paradas y vuelo inverso",
+      "paragraphs": [
+        "En explanadas interiores con ráfagas cambiantes de 8 a 22 km/h, la RX aporta un tacto constante que perdona pequeñas pérdidas de tensión. Al clavar un giro en picado y frenar a medio metro del césped, la vela en Icarex descarga la energía de golpe y se queda inmóvil sin rebotar ni vibrar.",
+        "La contrapartida física de la vela estándar completamente cerrada aparece cuando el viento costero supera los 25–28 km/h sostenidos: la carga en los brazos sube deprisa y conviene pasar a una versión ventilada como la Reflex RX Spider Web o la XX Tarantula."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "cuidado-de-resortes-y-cuando-no-compensa",
+      "heading": "Mantenimiento de las varillas Reflex y cuándo no compensa",
+      "paragraphs": [
+        "Tras volar en playa, sacude bien la arena y el salitre de los tubos 5/16\" antes de enfundarlos y nunca dobles la tela por encima de los resortes. Enrolla las varillas por separado en la bolsa original y revisa de vez en cuando los nudos de las manetas para confirmar que las cuatro líneas mantienen exactamente la misma longitud.",
+        "Si solo vuelas dos domingos al año durante las vacaciones en la costa, invertir en la RX resulta excesivo: una EXP Reflex o una HQ4 Mojo te darán casi toda la diversión de frenar en seco y volar marcha atrás ahorrando entre 150 y 250 euros."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de 2 líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué modelo quad elegir según tu viento",
+    "paragraphs": [
+      "Elige la Revolution Reflex RX si vuelas con frecuencia entre 8 y 25 km/h y valoras el tacto seco del poliéster Icarex combinado con carbono rígido de 5/16\". Si tu parque suele quedarse por debajo de 14 km/h, la Reflex XX compensa cada euro gracias a sus 249 cm de envergadura y gran flotabilidad.",
+      "Para iniciarte gastando menos sin salir del ecosistema original Revolution y sus recambios universales, la EXP Reflex es la compra más equilibrada. Y si prefieres un paquete completamente cerrado con líneas Dyneema incluidas a precio contenido, apuesta directamente por la HQ4 Mojo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Revolution Reflex RX sirve para principiantes?",
+      "answer": "Sí, aunque no es la alternativa más barata para empezar. El sistema Reflex facilita los primeros despegues y estabiliza el vuelo estacionario, pero cualquier impacto duro contra el suelo resulta más costoso de reparar que en una EXP de nylon o una HQ4 Mojo."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre Reflex RX y EXP?",
+      "answer": "La RX aporta vela Icarex sin elasticidad, bordes reforzados antideshilachado y varillas 5/16\" más rígidas. Las EXP fabricadas recientemente ya incluyen también el resorte Reflex, pero conservan el nylon ripstop y el chasis clásico 3-wrap."
+    },
+    {
+      "question": "¿Qué longitud y resistencia de líneas necesita la Revolution Reflex?",
+      "answer": "Lo más habitual para volar en solitario con buena ventana es un juego igualado de 4 × 24 m (80 pies) en Dyneema o Spectra de 90 lb (~40 daN). En espacios reducidos o vuelo de equipo también se utilizan tramos de 15 a 20 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

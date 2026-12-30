@@ -1,0 +1,217 @@
+{
+  "id": "info-123",
+  "slug": "como-hacer-cometa-material-reciclado-paraguas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Cómo Hacer una Cometa con Material Reciclado (Bolsas, Pajitas y Paraguas)",
+  "metaDescription": "Cómo Hacer una Cometa con Material Reciclado (Bolsas, Pajitas y Paraguas). Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "cometa casera material reciclado",
+  "secondaryKeywords": [
+    "cometa casera material reciclado guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "cometa casera material reciclado paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre cometa casera material reciclado.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 26 km/h (según material)",
+    "lines": "1 línea (20 – 40 lb Dacron)",
+    "skillLevel": "Escolar / Bricolaje DIY"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "7 min",
+  "wordCount": 1106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer una cometa con material reciclado que vuele estable, aprovecha tela de paraguas roto o bolsa de plástico ligera (no gruesa), arma una cruz o delta simétrica con varillas de paraguas de fibra o pajitas reforzadas y añade una cola de tres veces el largo del mástil. Sella las esquinas con cinta resistente para evitar rasgaduras.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Tubes",
+      "badge": "Mejora de armazón",
+      "bestFor": "Sustituir varillas metálicas pesadas de paraguas o pajitas demasiado blandas",
+      "wingspanSpec": "Tubos 2 – 8 mm × 50–100 cm",
+      "windRangeSpec": "8 – 35 km/h",
+      "lineSpec": "Compatible con conectores estándar de cometa",
+      "priceRange": "12 – 26 €/$",
+      "keySpecs": [
+        "Fibra de carbono pultruida ligera y rígida",
+        "Peso muy inferior al acero o aluminio de paraguas viejo",
+        "Fácil de cortar con sierra fina de dientes pequeños"
+      ],
+      "pros": [
+        "Convierte una tela de paraguas reciclada en una cometa capaz de volar con brisa suave",
+        "Evita que el esqueleto se doble de forma permanente"
+      ],
+      "cons": [
+        "No incluye conectores ni tapones de goma en el paquete básico",
+        "Conviene lijar los extremos recién cortados para no rasgar la tela"
+      ],
+      "analysis": "La tela de un paraguas roto suele ser poliéster o pongee de gran durabilidad; si reemplazas el varillaje pesado de acero por tubos de carbono de 3 o 4 mm, logras una cometa reciclada sorprendentemente ligera y capaz de subir en días tranquilos.",
+      "queryES": "9KM DWLIFE tubos varillas fibra carbono cometa",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Spar"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Tape",
+      "badge": "Refuerzo sin costura",
+      "bestFor": "Reforzar esquinas, bolsillos de varilla y reparar cortes en tela reciclada",
+      "wingspanSpec": "Rollo 5 cm × 5 m (varios colores)",
+      "windRangeSpec": "Resistencia exterior UV y humedad",
+      "lineSpec": "Adhesivo acrílico para nailon y poliéster",
+      "priceRange": "8 – 14 €/$",
+      "keySpecs": [
+        "Se pega en frío sin necesidad de máquina de coser",
+        "Se adapta bien a telas de paraguas y bolsas plásticas limpias",
+        "Evita que las rasgaduras avancen desde los agujeros de la brida"
+      ],
+      "pros": [
+        "Mucho más duradera que el celo escolar que se despega con el sol",
+        "Apenas añade peso en los vértices críticos"
+      ],
+      "cons": [
+        "Exige que la superficie esté seca y libre de polvo antes de presionar",
+        "No agarra bien en plásticos grasientos sin limpiarlos antes con alcohol"
+      ],
+      "analysis": "En cualquier proyecto casero el punto débil es siempre el vértice donde se ata la brida o apoya la varilla. Un trozo redondeado de cinta ripstop evita que la tela se raje en la primera racha intensa.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Repair Tape Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-materiales-reciclados",
+      "heading": "1. Qué materiales reciclados funcionan mejor (y cuáles pesan demasiado)",
+      "paragraphs": [
+        "El error más habitual en los talleres caseros es escoger materiales vistosos que añaden demasiado peso por centímetro cuadrado: cartulinas gruesas, bolsas de rafia rígida o varillas macizas de acero inoxidable. En aeronáutica de cometas, la clave es la carga alar baja, es decir, mucha superficie de vela y mínima masa en el esqueleto.",
+        "La siguiente tabla resume las combinaciones reales que puedes rescatar en casa antes de cortar una sola pieza."
+      ],
+      "table": {
+        "caption": "Evaluación técnica de materiales reciclados habituales para cometas DIY",
+        "headers": [
+          "Material reciclado",
+          "Rol ideal",
+          "Peso relativo",
+          "Viento mínimo aprox."
+        ],
+        "rows": [
+          [
+            "Tela de paraguas roto (poliéster/nailon)",
+            "Vela duradera (delta o rombo)",
+            "Bajo–Medio",
+            "10 – 14 km/h"
+          ],
+          [
+            "Bolsa de basura fina / supermercado",
+            "Vela ligera para niños",
+            "Muy bajo",
+            "6 – 10 km/h"
+          ],
+          [
+            "Pajitas de plástico gruesas o papel rígido",
+            "Armazón mini (< 45 cm)",
+            "Muy bajo (frágil)",
+            "6 – 12 km/h"
+          ],
+          [
+            "Varillas de fibra de paraguas (no acero)",
+            "Armazón medio (60–90 cm)",
+            "Medio",
+            "12 – 18 km/h"
+          ],
+          [
+            "Papel periódico o cartón fino",
+            "Solo colas o pruebas en calma",
+            "Alto (se humedece)",
+            "No recomendado en exterior"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo paso a paso",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "opcion-ligera-bolsa-y-pajitas",
+      "heading": "2. Versión escolar rápida: cometa con bolsa reciclada y pajitas",
+      "paragraphs": [
+        "Si el proyecto es con niños pequeños, el diseño más agradecido es un pequeño rombo de 40 × 32 cm recortado de una bolsa fina y lisa de color llamativo. Para que las pajitas no se doblen en el primer soplo, inserta una ligeramente dentro de otra haciendo un pequeño corte longitudinal en el extremo, formando dos listones rígidos unidos en cruz con cinta adhesiva.",
+        "Ata la brida en dos puntos del mástil vertical: el primero a unos 8 cm del morro y el segundo a unos 10 cm de la cola inferior, dejando una pequeña holgura para buscar el centro de equilibrio a un tercio desde la punta. Remata la base con una cola de 120 cm hecha con tiras sobrantes de la misma bolsa anudadas cada 15 cm."
+      ],
+      "bullets": [
+        "Recorta la bolsa en plano y marca los cuatro vértices con regla para lograr simetría exacta.",
+        "Refuerza las cuatro esquinas con cinta antes de perforar o pegar las puntas de las pajitas.",
+        "Utiliza hilo de poliéster ligero de costura gruesa o Dacron de 20 lb para no añadir comba innecesaria."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Planos y medidas para una cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        }
+      ]
+    },
+    {
+      "id": "reciclar-tela-y-varillas-paraguas",
+      "heading": "3. Versión resistente: reciclar la tela de un paraguas roto",
+      "paragraphs": [
+        "Cuando se rompe un paraguas plegable, su tela impermeable de poliéster es casi idéntica al ripstop ligero de muchas cometas comerciales. Desmonta con cuidado los ocho gajos quitando los pequeños puntos de hilo de las punteras, lava la tela con agua tibia y jabón suave y plánchala en frío usando un paño encima para dejarla lisa.",
+        "Si las varillas son de fibra de vidrio negra o resina (comunes en paraguas antiviento), puedes aprovechar dos tramos largos para una cometa trineo (sled) o un rombo de 70 cm. Evita las varillas huecas de acero porque triplican el peso y doblan el morro si la cometa cae en suelo duro. Dobla el perímetro de la tela 1 cm hacia dentro y séllalo con cinta ripstop o una costura simple recta para que el borde no se deshilache con el viento."
+      ],
+      "callout": {
+        "label": "Seguridad con piezas de paraguas",
+        "text": "Tapa siempre las puntas cortadas o metálicas con cinta aislante gruesa, tapón de silicona o cuentas de plástico pequeñas para impedir cortes accidentales al montar o en un aterrizaje cercano."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo reemplazar una varilla rota de fibra o carbono",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "ajustes-finos-primera-prueba",
+      "heading": "4. Qué revisar si gira o no remonta",
+      "paragraphs": [
+        "Antes de descartar el prototipo, comprueba simetría de la vela, posición del nudo de brida y longitud de la cola. Si cabecea hacia un lado, añade un trozo pequeño de cinta en el extremo opuesto.",
+        "Si sube y luego cae girando, alarga la cola entre 50 y 80 cm para frenar el exceso de velocidad y alinear el eje con el viento. Para reparar rasgaduras usa parches redondeados."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una vela de ripstop rasgada sin coser",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven las bolsas de papel o folios escolares para una cometa duradera?",
+      "answer": "Sirven para una demostración puntual en interior o con brisa muy suave y seca, pero se rasgan con facilidad en los puntos de tensión de la brida y absorben humedad rápido. La bolsa de plástico fina o la tela de paraguas duran mucho más."
+    },
+    {
+      "question": "¿Qué longitud de cola necesita una cometa reciclada de rombo o delta?",
+      "answer": "Para un rombo casero usa al menos de 3 a 4 veces el largo del mástil vertical. En un diseño delta reciclado con tela de paraguas y buena simetría basta con una cola ligera de 1,5 a 2 veces la altura, o cintas gemelas cortas."
+    },
+    {
+      "question": "¿Puedo usar varillas de acero de un paraguas viejo?",
+      "answer": "No conviene para cometas ligeras porque su peso impide despegar con brisas menores de 18 km/h y sus bordes resultan peligrosos al romperse. Prioriza varillas antiviento de fibra de vidrio o tubos finos de carbono."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "info-69",
+  "slug": "nudos-conexion-lineas-traccion-lark-head",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Cómo Revisar y Conectar los Juegos de Líneas de una Power Kite",
+  "metaDescription": "Cómo Revisar y Conectar los Juegos de Líneas de una Power Kite. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "conectar lineas cometa traccion",
+  "secondaryKeywords": [
+    "conectar lineas cometa traccion guia",
+    "consejos cometas de tracción",
+    "conectar lineas cometa traccion paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre conectar lineas cometa traccion.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 45 km/h según talla",
+    "lines": "2 a 4 líneas · Dyneema 70–250 daN",
+    "skillLevel": "Todos los niveles (revisión previa)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "5 min",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar las líneas de una power kite con seguridad, primero desenrolla el juego a favor o en contra del viento y comprueba que todas midan lo mismo y no tengan nudos accidentales. Después enlaza cada cabo con el nudo cabeza de alondra en los bucles codificados por color de la brida, respetando siempre izquierda y derecha.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "2 Líneas Sencillas",
+      "bestFor": "Practicar conexiones limpias con cabeza de alondra en una foil de iniciación sin varillas ni complicaciones de freno",
+      "wingspanSpec": "180 cm · Alt. ~62 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Dos puntos de conexión principales con lazos enfundados",
+        "Incluye dos líneas de 25 metros en bobinas planas y correas",
+        "Sin terceras ni cuartas líneas de freno que generen confusión"
+      ],
+      "pros": [
+        "Sistema de montaje rápido de apenas un minuto en la arena",
+        "Brida robusta resistente a tirones de aprendizaje"
+      ],
+      "cons": [
+        "El poliéster se estira algo más que Dyneema bajo racha fuerte",
+        "No permite ajustar frenos traseros independientes"
+      ],
+      "analysis": "Un excelente banco de pruebas para dominar el despliegue paralelo, el chequeo de simetría y el nudo cabeza de alondra sin riesgo de cruzar líneas de potencia con frenos.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa traccion",
+      "queryUS": "HQ Symphony Beach III 1.8 Parafoil Kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 2.0 (PLKB Uniq TR)",
+      "badge": "Barra Preinstalada",
+      "bestFor": "Alumnos de kitesurf que prefieren un juego Dyneema de alta resistencia con barra codificada por color",
+      "wingspanSpec": "292 cm (2.0 m²)",
+      "windRangeSpec": "9 – 43 km/h (5 – 23 nudos)",
+      "lineSpec": "Dyneema 200 daN · 2 × 18 m + barra",
+      "priceRange": "135 – 160 €/$",
+      "keySpecs": [
+        "Líneas Dyneema de 200 daN con fundas protectoras cosidas",
+        "Barra de control con códigos de color izquierda/derecha",
+        "Tercera línea de seguridad en el leash de muñeca"
+      ],
+      "pros": [
+        "Mínimo estiramiento y respuesta inmediata al giro",
+        "Fácil verificación visual de líneas cruzadas antes de despegar"
+      ],
+      "cons": [
+        "Precio notablemente superior a una foil recreativa básica",
+        "Requiere revisar la línea de seguridad tras cada sesión"
+      ],
+      "analysis": "Sus líneas trenzadas Dyneema y los extremos enfundados permiten detectar al instante cualquier roce o descompensación antes de lanzar la cometa en playa.",
+      "queryES": "Peter Lynn Uniq Trainer 2.0 cometa kitesurf",
+      "queryUS": "Peter Lynn UNIQ TR 2.0 Trainer Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "inspeccion-previa-desgaste-y-simetria",
+      "heading": "1. Inspección previa: nudos fantasma, desgaste y longitud",
+      "paragraphs": [
+        "Antes de atar una sola línea a la cometa, extiende el juego completo sobre la arena o el césped procurando caminar de espaldas a barlovento o sotavento. Al separar las líneas entre los dedos notarás si existe un nudo accidental (wind knot), un hilo deshilachado o una funda rota cerca del extremo.",
+        "Un nudo accidental en una línea de Dyneema reduce su resistencia a la rotura hasta en un 40 o 50 %. Nunca lo ignores en una cometa de tracción: deshazlo pacientemente sin morder la fibra ni tirar con alicates, y sustituye el cabo si notas fibras blancas cortadas o brillo por fricción."
+      ],
+      "table": {
+        "headers": [
+          "Elemento a revisar",
+          "Señal de buen estado",
+          "Señal de peligro / acción",
+          "Frecuencia"
+        ],
+        "rows": [
+          [
+            "Fundas protectoras (sleeving)",
+            "Costura intacta sin fibras fuera",
+            "Funda comida o núcleo expuesto: re-enfundar",
+            "Cada sesión"
+          ],
+          [
+            "Nudos accidentales",
+            "Cuerda lisa al tacto de punta a punta",
+            "Bulto rígido: deshacer antes de despegar",
+            "Cada sesión"
+          ],
+          [
+            "Simetría de longitud",
+            "Diferencia inferior a 1–2 cm",
+            "Desvío > 3 cm: compensar con nudos o estirar",
+            "Cada 4–5 vuelos"
+          ],
+          [
+            "Colectores de brida",
+            "Nudos firmes y lazo libre de arena",
+            "Hilos pelados o asimetría: reparar o cambiar",
+            "Cada mes"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra paso a paso",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Guía de iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        }
+      ]
+    },
+    {
+      "id": "conexion-con-cabeza-de-alondra",
+      "heading": "2. Cómo conectar paso a paso con el nudo cabeza de alondra",
+      "paragraphs": [
+        "El estándar universal en power kites y trainer kites es el nudo cabeza de alondra (lark's head) combinado con un nudo de tope (overhand knot o figura de ocho) en la brida. Así el empuje del viento auto-aprieta la unión sin trabarla permanentemente, y se suelta en dos segundos cuando terminas la jornada.",
+        "La regla mnemotécnica infalible consiste en que el lazo siempre pertenece a la línea de vuelo y el nudo de tope a la brida de la cometa (en algunos modelos modernos el sistema viene invertido, sistema conocido como poke-proof para impedir errores). Si utilizas cuatro líneas, separa primero las dos de potencia (delanteras, más gruesas) de las dos de freno (traseras, más finas)."
+      ],
+      "bullets": [
+        "Coloca la cometa en el borde o boca abajo con arena sobre el borde de fuga para evitar que se infle mientras conectas.",
+        "Forma el lazo doble con la línea, deslízalo por detrás del nudo de tope de la brida y tira firme hasta notar el clic textil.",
+        "Respeta el código internacional de color: rojo o naranja a la izquierda del piloto mirando a la cometa; azul, verde o negro a la derecha.",
+        "En 4 líneas, verifica visualmente el trayecto caminando hacia las manetas: ninguna línea debe quedar montada sobre otra."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Dyneema vs Dacron vs Kevlar en líneas de vuelo",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "como-comprobar-y-corregir-lineas-desiguales",
+      "heading": "3. Comprobar el estiramiento desigual entre izquierda y derecha",
+      "paragraphs": [
+        "Con el paso de los meses, girar más veces en sentido horario o aguantar rachas fuertes estira unos centímetros la línea que trabaja bajo mayor carga. Cuando sucede, la cometa tira sola hacia un lado en vuelo recto aunque mantengas las manos perfectamente niveladas.",
+        "Para comprobarlo, engancha los dos (o cuatro) extremos de las líneas en una estaca fija o mosquetón, camina al extremo opuesto y tensa con firmeza uniforme. Si una línea sobresale más de dos centímetros, añade un nudo extra en la extensión corta (pigtail) de la cometa o estira manualmente la línea más corta aplicando carga suave y constante."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué significan lb, kp y daN en hilos y líneas",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        },
+        {
+          "label": "Análisis de la HQ Symphony Beach III 1.8",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "recogida-en-ocho-y-almacenaje",
+      "heading": "4. Cómo recoger sin retorcer y evitar enredos en la próxima salida",
+      "paragraphs": [
+        "La mayoría de los enredos nacen al guardar, no al desplegar. Enrollar una barra o una bobina en círculos siempre en el mismo sentido introduce una torsión por vuelta; tras 20 metros, las líneas parecen un cable telefónico y enredan el juego entero.",
+        "En una bobina plana (winder) o manetas, recoge siempre formando un ocho alternando ambos lados. En una barra de control, primero desconecta las líneas de la cometa (o déjalas fijadas y ordenadas con una goma elástica si vuelves pronto) y enróllalas en cruz de extremo a extremo de la barra antes de bloquear la goma terminal."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de lanzar",
+        "text": "Haz siempre la prueba de tensión con las manos arriba mirando las puntas: si tiras de la izquierda debe tensar la brida izquierda sin arrastrar la derecha. Cinco segundos de chequeo evitan una pérdida de control en la zona de potencia."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar las líneas de freno de 4 líneas al mismo grosor que las de potencia?",
+      "answer": "Se puede, pero normalmente se usan líneas de potencia más gruesas (por ejemplo 200 daN) y frenos más finos (100–120 daN) porque los frenos soportan menos carga y al ser más delgados reducen la resistencia aerodinámica."
+    },
+    {
+      "question": "¿Es seguro atar un nudo normal si se rompe el lazo final de la línea?",
+      "answer": "Evita nudos simples sobre Dyneema sin funda protectora porque se deslizan y pierden la mitad de su carga de rotura. Lo correcto es hacer una nueva funda (sleeving) con un nudo en ocho o coser un lazo nuevo empalmado (splice)."
+    },
+    {
+      "question": "¿Por qué se llama conexión poke-proof en trainer y kites de escuela?",
+      "answer": "Porque las bridas delanteras terminan en nudo y las traseras en lazo (al contrario que el otro par). Así resulta físicamente imposible conectar por error una línea de freno en una anilla de potencia."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

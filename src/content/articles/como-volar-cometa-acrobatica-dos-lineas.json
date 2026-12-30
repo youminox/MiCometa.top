@@ -1,0 +1,205 @@
+{
+  "id": "info-25",
+  "slug": "como-volar-cometa-acrobatica-dos-lineas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Volar una Cometa Acrobática de 2 Líneas: Guía de Iniciación",
+  "metaDescription": "Cómo Volar una Cometa Acrobática de 2 Líneas: Guía de Iniciación. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como volar cometa acrobatica 2 lineas",
+  "secondaryKeywords": [
+    "como volar cometa acrobatica 2 lineas guia",
+    "consejos cometas acrobáticas",
+    "como volar cometa acrobatica 2 lineas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como volar cometa acrobatica 2 lineas.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 40 km/h",
+    "lines": "2 líneas (dual line)",
+    "skillLevel": "Principiante en acrobacia"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para volar una cometa acrobática de dos líneas iguala ambos hilos, ponte de espaldas al viento y despega tirando de las dos correas hacia las caderas. En el aire mantén los brazos relajados: tirar de la izquierda gira a la izquierda, tirar de la derecha gira a la derecha y nivelar ambas manos endereza el vuelo.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Mejor escuela de pilotaje",
+      "bestFor": "Iniciación al vuelo acrobático preciso con respuesta rápida y noble",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Varillaje híbrido fibra y carbono",
+        "Vuelo predecible en línea recta",
+        "Listo para volar con correas y líneas"
+      ],
+      "pros": [
+        "Despega con brisa suave de unos 8 km/h",
+        "Permite aprender giros, esquinas y aterrizajes limpios"
+      ],
+      "cons": [
+        "Si cae en picado duro contra arena seca puede sufrir una varilla"
+      ],
+      "analysis": "Su envergadura moderada y sus líneas de 25,9 metros ofrecen un ritmo suficientemente pausado para asimilar la coordinación izquierda-derecha sin sentirse abrumado. Es uno de los modelos de iniciación más equilibrados antes de saltar a cometas freestyle de mayor tamaño.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Indestructible para aprender",
+      "bestFor": "Primeras sesiones de dos líneas en playa y equipaje de viaje",
+      "wingspanSpec": "135–140 cm (53\") · Bolsa 28 × 13 × 8 cm",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Diseño parafoil sin varillas rígidas",
+        "Cabe en cualquier mochila diaria",
+        "Recuperación rápida tras colapsar"
+      ],
+      "pros": [
+        "Imposible romper varillas en los primeros errores de picado",
+        "Lista para despegar en menos de un minuto"
+      ],
+      "cons": [
+        "Responde rápido debido a sus líneas cortas de 18 m"
+      ],
+      "analysis": "Quita por completo el miedo a chocar contra el suelo mientras descubres cómo reacciona una cometa de dirección doble. Su curva de aprendizaje resulta muy agradecida entre 12 y 28 km/h de viento limpio.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-lineas-iguales",
+      "heading": "1. Preparación de líneas: por qué la simetría decide todo",
+      "paragraphs": [
+        "En una cometa de dos líneas no hay piloto automático: cada centímetro de diferencia entre el hilo izquierdo y el derecho provoca que el ala vire sola sin parar. Antes de despegar, desenrolla ambas líneas por completo sobre una playa despejada o un prado amplio sin obstáculos, asegura las dos correas a un poste o estaca y estira los extremos hasta verificar que miden exactamente lo mismo.",
+        "Amarra los extremos a las bridas mediante el nudo cabeza de alondra para poder desatarlos sin esfuerzo aunque se aprieten tras una tarde con rachas. Asegúrate de que las líneas no estén cruzadas ni enganchadas en las puntas de las alas antes de colocarte al viento."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Qué significan lb, kp y daN en líneas",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "despegue-y-controles-basicos",
+      "heading": "2. Despegue seguro y el secreto de volver al centro",
+      "paragraphs": [
+        "Apoya la cometa con el morro apuntando hacia el cielo y la barriga apoyada ligeramente hacia atrás sobre el césped o la arena (en una foil, las bocas de aire siempre miran hacia ti). Da pasos atrás hasta tensar las dos líneas por igual, confirma con la vista que no hay nadie bajo el arco de vuelo y realiza un tirón suave y simétrico hacia las caderas mientras das dos pasos atrás.",
+        "El error más habitual en los primeros cinco minutos es tirar demasiado fuerte de una mano y mantenerla retrasada. En una cometa acrobática el giro es continuo mientras una línea siga más corta que la otra; por eso, en cuanto veas que el morro apunta en la dirección que buscas, debes devolver la mano adelantada a la par de la otra."
+      ],
+      "table": {
+        "headers": [
+          "Acción con las manos",
+          "Reacción inmediata de la cometa",
+          "Error frecuente al empezar"
+        ],
+        "rows": [
+          [
+            "Tirar de la izquierda y mantener",
+            "Gira en sentido antihorario (si no para, hace un loop)",
+            "No nivelar las manos y acabar estrellándose"
+          ],
+          [
+            "Tirar de la derecha y mantener",
+            "Gira en sentido horario hacia la derecha",
+            "Levantar los brazos arriba y perder palanca"
+          ],
+          [
+            "Manos niveladas junto a la cadera",
+            "Vuelo recto estable en la dirección del morro",
+            "Cruzar los brazos cuando la cometa baja"
+          ],
+          [
+            "Ceder un paso hacia delante en giro",
+            "Afloja tensión; útil para frenar antes de un toque duro",
+            "Retroceder en pánico, lo que acelera el choque"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "deshacer-giros-y-vueltas-de-linea",
+      "heading": "3. Qué ocurre cuando las líneas se cruzan (y cómo resolverlo)",
+      "paragraphs": [
+        "Aunque te sorprenda al principio, una cometa acrobática puede seguir respondiendo perfectamente con uno, dos o hasta tres giros enrollados entre ambas líneas gracias al deslizamiento de los hilos modernos. Simplemente intenta contar en voz alta cuántas vueltas diste hacia la derecha o hacia la izquierda y realiza el mismo número de giros en sentido contrario para desenredarlas en pleno vuelo.",
+        "Conocer la estructura del aire delante de ti te ayudará a anticipar esos giros con muchísima calma. Te recomendamos leer la guía sobre la ventana de viento antes de practicar picados cerca del suelo."
+      ],
+      "callout": {
+        "label": "Truco mental anti-choques",
+        "text": "Imagina que sujetas el manillar de una bicicleta: para ir a la derecha tiras del lado derecho; si la cometa cae invertida apuntando al suelo, evita pensar en izquierda o derecha respecto al suelo y simplemente tira un poco de la mano que coincide con el ala más baja para remontar el morro hacia el cielo."
+      },
+      "inlineLinks": [
+        {
+          "label": "Ventana de viento explicada paso a paso",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "primeras-maniobras-y-aterrizaje",
+      "heading": "4. Primeros trucos básicos y aterrizaje sin romper varillas",
+      "paragraphs": [
+        "Una vez que logres mantener la cometa quieta en lo alto y cruzar de izquierda a derecha sin sorpresas, introduce una secuencia de cuatro ejercicios cortos. Mantén siempre los codos cerca del cuerpo para no fatigarte los hombros."
+      ],
+      "bullets": [
+        "Ocho horizontal alto: cruza el centro siempre en diagonal ascendente y haz los giros suaves en los lados exteriores.",
+        "Pasadas rectas a media altura: vuela paralelo al horizonte a unos tres o cuatro metros del suelo manteniendo las manos perfectamente simétricas.",
+        "Aterrizaje suave en el borde: vuela hasta las 9 o las 3 en punto y desciende despacio; al tocar las puntas el suelo, da un paso adelante para descargar el viento.",
+        "Desenredo rápido tras un choque: nunca tires con fuerza si una varilla parece fuera de su conector; acércate y revisa el ensamblaje antes de relanzar."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Mejores cometas Prism Kite Technology",
+          "href": "/mejores-cometas-prism-kite-technology/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta llevar guantes o correas especiales con dos líneas?",
+      "answer": "En modelos de iniciación de 1,3 a 1,6 metros bastan las correas acolchadas de tela que ya traen de fábrica. Con vientos por encima de 28 km/h en una foil más grande o si usas líneas finas, las correas de muñeca anchas evitan rozaduras y permiten mayor sensibilidad."
+    },
+    {
+      "question": "¿Puedo aprender solo si no tengo a nadie que sujete la cometa?",
+      "answer": "Sí. Apoya la cometa de pie apoyando ligeramente la punta trasera en arena o césped; incluso un puñado de arena fina sobre el borde de fuga en una foil ayuda a sujetarla hasta que tensas ambas líneas y tiras firme para despegarla."
+    },
+    {
+      "question": "¿Por qué siempre me gira más rápido hacia un lado que hacia el otro?",
+      "answer": "En casi todos los casos se debe a una diferencia mínima en la longitud de las líneas o a que una de las bridas quedó corrida tras el transporte. Engancha ambas correas a un mismo punto fijo, estira las líneas y nivela el nudo de ajuste."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad",
+    "mejores-cometas-prism-kite-technology"
+  ]
+}

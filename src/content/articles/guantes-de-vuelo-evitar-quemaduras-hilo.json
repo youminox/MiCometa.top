@@ -1,0 +1,224 @@
+{
+  "id": "info-105",
+  "slug": "guantes-de-vuelo-evitar-quemaduras-hilo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Por Qué Usar Guantes de Vuelo y Cuáles Protegen Mejor contra Cortes",
+  "metaDescription": "Por Qué Usar Guantes de Vuelo y Cuáles Protegen Mejor contra Cortes. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "guantes para volar cometas grandes",
+  "secondaryKeywords": [
+    "guantes para volar cometas grandes guia",
+    "consejos carretes, líneas y accesorios",
+    "guantes para volar cometas grandes paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre guantes para volar cometas grandes.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Obligatorio desde F4 / > 15 kg de tiro",
+    "lines": "Kevlar, Dyneema fino y Dacron > 100 lb",
+    "skillLevel": "Todos (esencial en gigantes y tracción)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min",
+  "wordCount": 1074,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los guantes de vuelo evitan cortes profundos y quemaduras por fricción cuando una línea tensada de Dyneema, Kevlar o Dacron corre entre los dedos en una racha súbita. Para cometas grandes y carretes sin freno bastan guantes de cuero vacuno grueso o vaqueta reforzada; en manejo diario ligero sirven modelos tácticos con palma de ante.",
+  "products": [
+    {
+      "name": "Emma Kites ABS Reel (con freno y rodamientos)",
+      "badge": "Reduce Fricción en Mano",
+      "bestFor": "Controlar deltas grandes y pulpos medianos usando freno mecánico en lugar de frenar el hilo con los dedos",
+      "wingspanSpec": "Ø 20 – 27 cm (8\" – 10,6\")",
+      "windRangeSpec": "8 – 38 km/h (2 – 5 Bft)",
+      "lineSpec": "Compatible con Dacron/Kevlar 80 – 200 lb",
+      "priceRange": "24 – 42 €/$",
+      "keySpecs": [
+        "Rodamientos sellados de acero inoxidable",
+        "Freno manual progresivo + bloqueo antirretorno",
+        "Guía rotativa que suaviza la salida de línea"
+      ],
+      "pros": [
+        "Permite modular rachas desde el freno sin tocar la cuerda",
+        "Ergonomía cómoda incluso llevando guantes puestos"
+      ],
+      "cons": [
+        "No sustituye el guante si manipulas línea de Kevlar directamente",
+        "En cargas superiores a 150 lb conviene aluminio CNC"
+      ],
+      "analysis": "Un buen par de guantes siempre trabaja mejor en equipo con un carrete con freno: la mecánica asume la mayor parte del calor de fricción y tus manos conservan agarre y seguridad en todo momento.",
+      "queryES": "Emma Kites carrete ABS freno rodamientos cometa",
+      "queryUS": "Emma Kites ABS Kite Reel Bearing Brake Lock"
+    },
+    {
+      "name": "Emma Kites Dyneema Braided Line",
+      "badge": "Línea Fina de Alta Carga",
+      "bestFor": "Pilotos que buscan menor arrastre de viento y respuesta inmediata, siempre protegidos con guantes",
+      "wingspanSpec": "Resistencias habituales 50 a 300 lb",
+      "windRangeSpec": "Todo rango según calibre",
+      "lineSpec": "Trenzado UHMWPE de baja elongación",
+      "priceRange": "18 – 40 €/$",
+      "keySpecs": [
+        "Casi nula elasticidad y diámetro muy reducido",
+        "No absorbe agua ni pierde resistencia al mojarse",
+        "Alta abrasión sobre piel desnuda bajo tensión"
+      ],
+      "pros": [
+        "Excelente precisión y ligereza en líneas largas",
+        "Mínimo combeo en viento ligero"
+      ],
+      "cons": [
+        "Corta la piel desnuda con mucha facilidad si resbala",
+        "Más cara por metro que el Dacron tradicional"
+      ],
+      "analysis": "Precisamente por su diámetro diminuto, el Dyneema actúa como un hilo de sierra si sale corriendo por una mano desprotegida: con líneas de más de 100 lb, lleva siempre cuero o protección específica.",
+      "queryES": "Emma Kites linea Dyneema trenzada cometa",
+      "queryUS": "Emma Kites Braided Dyneema Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-corta-una-linea",
+      "heading": "1. Cómo se produce una quemadura o corte por línea de cometa",
+      "paragraphs": [
+        "Cuando una cometa grande o un trilobite recibe una racha imprevista y la cuerda escapa apenas medio metro por tu mano desnuda, toda la energía cinética se concentra sobre una franja de piel de menos de un milímetro de ancho. En menos de medio segundo la fricción derrite la epidermis y provoca una herida honda que tarda semanas en curar.",
+        "El riesgo depende tanto de la fuerza de tracción como del material de la cuerda. El Kevlar (aramida) y el Dyneema fino cortan incluso con cargas moderadas; el Dacron trenzado grueso resulta más amable al tacto, pero también quema en cuanto superas los 12–15 kg deslizándose rápido."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de guante",
+          "Protección contra corte",
+          "Resistencia al calor",
+          "Tacto / destreza",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Cuero vacuno / vaqueta gruesa",
+            "Muy alta",
+            "Excelente (no funde)",
+            "Media",
+            "Cometas gigantes, Kevlar y F4–F5"
+          ],
+          [
+            "Guante náutico / vela (palma reforzada)",
+            "Alta",
+            "Buena en cuero/amara",
+            "Alta",
+            "Power kites, barra y líneas 150+ lb"
+          ],
+          [
+            "Trabajo anticorte (HPPE / nitrilo)",
+            "Alta contra filo",
+            "Media (evitar fricción larga)",
+            "Alta",
+            "Manipular Dyneema en mano y nudos"
+          ],
+          [
+            "Algodón fino o neopreno",
+            "Baja",
+            "Baja (se quema o desgarra)",
+            "Alta",
+            "Solo deltas infantiles < 1,5 m"
+          ],
+          [
+            "Látex / punto sintético barato",
+            "Muy baja",
+            "Muy baja (funde en piel)",
+            "Alta",
+            "No apto para líneas bajo tensión"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Comparativa entre líneas Dyneema, Dacron y Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        },
+        {
+          "label": "Cómo elegir el grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    },
+    {
+      "id": "materiales-que-no-se-funden",
+      "heading": "2. Por qué el cuero natural supera a los guantes sintéticos finos",
+      "paragraphs": [
+        "El defecto oculto de muchos guantes deportivos de poliéster, spandex o PVC barato es que se funden con la fricción seca. Una línea de Kevlar saliendo a velocidad alcanza picos de temperatura local capaces de atravesar el tejido sintético y pegar plástico derretido sobre la herida.",
+        "El cuero de vaca o cabra de buena densidad —similar al empleado en vela ligera o trabajos de maniobra— no se funde, desliza de manera progresiva y absorbe mucho mejor el calor. Si buscas tacto para hacer nudos sin quitarlos, existen modelos náuticos de dedos libres reforzados en palma y pulgar, aunque en viento fuerte conviene siempre cubrir los dedos completos."
+      ],
+      "bullets": [
+        "Elige costuras exteriores o reforzadas entre índice y pulgar, la zona donde más suele apoyar el hilo.",
+        "Asegura un ajuste firme en la muñeca con velcro para que la cuerda no entre dentro del guante.",
+        "Evita guantes muy holgados: dificultan frenar la palanca del carrete con rapidez."
+      ]
+    },
+    {
+      "id": "tecnica-segura-para-frenar-linea",
+      "heading": "3. Cómo frenar y recoger sin depender solo de los guantes",
+      "paragraphs": [
+        "Ni siquiera unos guantes de cuero te permiten enrollar una línea tensada alrededor de los dedos o la muñeca: si llega una racha súbita, puede provocar fracturas o luxaciones. Sostén el carrete por la empuñadura central, deja trabajar al freno mecánico y nunca sujetes directamente un hilo en movimiento sin margen de suelta.",
+        "Cuando necesites recuperar cuerda de una cometa gigante que tira fuerte, camina hacia ella recogiendo la línea floja o utiliza una polea/estaca de anclaje para ir descargando el tirón en lugar de pelear en seco desde un punto fijo."
+      ],
+      "callout": {
+        "label": "Señal de peligro inmediato",
+        "text": "Si ves humo mínimo, olor a nylon quemado o notas calor instantáneo atravesando el cuero, abre la mano o suelta hacia el anclaje en vez de apretar más fuerte."
+      },
+      "inlineLinks": [
+        {
+          "label": "Análisis del carrete Emma Kites ABS con freno",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        },
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "cuidado-de-los-guantes",
+      "heading": "4. Mantenimiento de guantes tras volar en playa",
+      "paragraphs": [
+        "El salitre reseca y cuartea el cuero en pocos meses si lo guardas húmedo en el fondo de la bolsa de cometas. Después de una jornada costera, sacude la arena, pasa un paño ligeramente húmedo en agua dulce y deja secar los guantes lejos de radiadores o del sol directo.",
+        "Revisa de vez en cuando el surco entre el pulgar y el índice: en cuanto aparezcan hilos sueltos o zonas adelgazadas en la palma, sustituye el par antes de volver a volar con viento F4 o líneas de alta resistencia."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Diferencia entre libras (lb), kp y daN en líneas",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hacen falta guantes para volar una cometa delta infantil de 1,5 metros?",
+      "answer": "En brisa suave con cuerda gruesa de poliéster o algodón y un carrete de mano normal no suelen ser necesarios. Sin embargo, si sube el viento por encima de F3 o el niño agarra el hilo por delante del winder, unos guantes sencillos previenen rozaduras."
+    },
+    {
+      "question": "¿Sirven unos guantes de ciclismo o gimnasio para cometas grandes?",
+      "answer": "Pueden servir para proteger la palma al sujetar las correas o la barra de una acrobática, pero no protegen las yemas ni el lateral de los dedos frente al deslizamiento directo de un hilo fino bajo carga. Para cometas estáticas grandes o Kevlar usa dedos completos de cuero."
+    },
+    {
+      "question": "¿Es cierto que el Kevlar corta incluso los guantes de cuero fino?",
+      "answer": "Un hilo fino de Kevlar muy tensado saliendo a gran velocidad puede llegar a marcar incluso piel gruesa si lo agarras con fuerza para frenarlo en seco. Úsalo siempre con carrete dotado de freno mecánico y guantes de vaqueta robusta."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": "info-107",
+  "slug": "que-es-hilo-curado-riesgos-prohibicion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Por Qué el Hilo Curado (Con Vidrio) Está Prohibido y Es Mortal",
+  "metaDescription": "Por Qué el Hilo Curado (Con Vidrio) Está Prohibido y Es Mortal. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "peligro hilo curado vidrio prohibicion",
+  "secondaryKeywords": [
+    "peligro hilo curado vidrio prohibicion guia",
+    "consejos carretes, líneas y accesorios",
+    "peligro hilo curado vidrio prohibicion paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre peligro hilo curado vidrio prohibicion.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Cualquier viento (riesgo letal bajo tensión)",
+    "lines": "Alternativa segura: algodón sano o Dacron",
+    "skillLevel": "Seguridad obligatoria para todas las edades"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min",
+  "wordCount": 1125,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El hilo curado es una cuerda de algodón o fibra sintética recubierta con pegamento y polvo de vidrio molido o cuarzo para cortar otras cometas en el aire. Actúa como una cuchilla invisible capaz de degollar o amputar extremidades a peatones y motoristas. En Chile la Ley 20.700 prohíbe fabricarlo, acopiarlo, venderlo y usarlo bajo multas y prisión.",
+  "products": [
+    {
+      "name": "Emma Kites ABS Reel (8.7\" / 22 cm)",
+      "badge": "Carrete Seguro Recreativo",
+      "bestFor": "Familias y pilotos recreativos que desean enrollar línea segura sin abrasivos ni quemaduras en las manos",
+      "wingspanSpec": "22 cm (8,7\") · ~414 g",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Vacío o con Dacron trenzado 120 lb (sin recubrimiento abrasivo)",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Cuerpo ABS robusto con trinquete de bloqueo",
+        "Rodamiento de bolas de giro fluido",
+        "Guía de hilo protectora para los dedos"
+      ],
+      "pros": [
+        "Elimina la fricción directa en las palmas",
+        "Compatible con algodón sano y Dacron de alta visibilidad"
+      ],
+      "cons": [
+        "Más voluminoso que un devanador básico de bolsillo",
+        "No sustituye los guantes en cometas gigantes"
+      ],
+      "analysis": "Un carrete moderno con bloqueo y guía de hilo mejora muchísimo el control de cometas grandes o deltas familiares sin recurrir jamás a hilos peligrosos ni enrollados improvisados en los dedos.",
+      "queryES": "Emma Kites carrete ABS 8.7 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    },
+    {
+      "name": "Emma Kites Dyneema Spectra",
+      "badge": "Precisión No Abrasiva",
+      "bestFor": "Vuelo deportivo de cometas acrobáticas y de tracción donde se exige cero estiramiento sin recubrimiento cortante",
+      "wingspanSpec": "50 – 300 m · 0,6 – 1,5 mm",
+      "windRangeSpec": "6 – 45 km/h",
+      "lineSpec": "UHMWPE trenzado liso · 45 – 300 lb",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Fibra trenzada lisa libre de vidrio, cuarzo o metal",
+        "Elongación casi nula para respuestas precisas",
+        "Alta resistencia al salitre y la humedad"
+      ],
+      "pros": [
+        "Sustituye con ventaja cualquier cuerda improvisada en vuelo deportivo",
+        "Mínima fricción en maniobras de giro"
+      ],
+      "cons": [
+        "Bajo carga extrema también requiere guantes para evitar cortes por fricción",
+        "No es adecuada para combates recreativos ni parques concurridos"
+      ],
+      "analysis": "Cuando buscas prestaciones reales —tensión, control y durabilidad—, las líneas modernas trenzadas en UHMWPE o Dacron superan de largo a cualquier invento peligroso sin añadir partículas cortantes.",
+      "queryES": "Emma Kites linea Dyneema trenzada cometa",
+      "queryUS": "Emma Kites Braided Dyneema Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-y-como-se-fabrica-el-hilo-curado",
+      "heading": "1. Qué es exactamente el hilo curado (y cómo reconocerlo)",
+      "paragraphs": [
+        "El hilo curado —conocido en distintos países como hilo con vidrio, cera o manja abrasiva— nace al bañar un hilo de algodón, nailon o poliéster en cola blanca o adhesivo industrial y espolvorear vidrio molido, polvo de cuarzo, óxido de aluminio o incluso limadura metálica. Una vez seco, el cordel queda rígido y cubierto de miles de microcristales afilados.",
+        "Al tacto suele sentirse áspero, como papel de lija fino, y deja brillo diminuto al exponerlo al sol. Además de comercializarse en carretes sin etiquetado oficial, el peligro más grave surge cuando un fragmento queda cortado y flotando en el aire o atravesado a baja altura entre árboles, postes y calzadas."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de línea",
+          "Recubrimiento",
+          "Riesgo de corte accidental",
+          "Estatus legal en parques",
+          "Uso legítimo recomendado"
+        ],
+        "rows": [
+          [
+            "Hilo curado (vidrio/cuarzo)",
+            "Cola + polvo abrasivo cortante",
+            "Extremo / Mortal",
+            "Prohibido (delito / sanción penal en Chile)",
+            "Ninguno (uso ilícito y peligroso)"
+          ],
+          [
+            "Hilo de algodón sano",
+            "Ninguno (fibra natural lisa)",
+            "Bajo en mano / Nulo en vuelo",
+            "Permitido",
+            "Volantines y cometas infantiles ligeras"
+          ],
+          [
+            "Dacron trenzado (poliéster)",
+            "Ninguno (trenzado hueco suave)",
+            "Bajo (salvo ráfagas fuertes sin guante)",
+            "Permitido",
+            "Deltas, parafoils y cometas gigantes"
+          ],
+          [
+            "Dyneema / Spectra (UHMWPE)",
+            "Ninguno o cera protectora lisa",
+            "Medio-alto por fricción si desliza rápido",
+            "Permitido en zonas deportivas",
+            "Acrobáticas y cometas de tracción"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Comparativa de líneas Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        },
+        {
+          "label": "Diferencia entre libras, kp y daN en líneas de cometa",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "por-que-es-mortal-para-personas-y-fauna",
+      "heading": "2. Por qué provoca lesiones mortales en segundos",
+      "paragraphs": [
+        "Cuando una ráfaga tensa un hilo curado, el desplazamiento lateral convierte una fibra de apenas medio milímetro en una sierra fina casi invisible contra el fondo gris del asfalto o el contraluz del atardecer. A la velocidad de un ciclista, motorista o niño corriendo por un parque (entre 25 y 60 km/h), la línea no avisa: se hunde instantáneamente en piel, tendones, arterias o el cuello antes de que dé tiempo a frenar.",
+        "El daño también afecta gravemente a la fauna urbana y costera. Aves rapaces, gaviotas y pelícanos quedan enredados en restos abrasivos colgados de ramas o cables eléctricos, sufriendo fracturas y amputaciones de alas. Además, si el hilo húmedo o contaminado con polvo metálico toca líneas de media tensión, incrementa el riesgo de arco eléctrico y cortocircuitos."
+      ],
+      "bullets": [
+        "En motos y bicicletas, el impacto a la altura del cuello o rostro provoca laceraciones profundas y accidentes por pérdida de control.",
+        "Los propios operadores sufren cortes profundos en dedos y palmas al intentar frenar una ráfaga con la mano desnuda.",
+        "Un cordel cortado puede permanecer suspendido varios días sobre avenidas, generando un peligro silencioso lejos de quien lo soltó."
+      ]
+    },
+    {
+      "id": "marco-legal-ley-20700-y-prohibiciones-internacionales",
+      "heading": "3. Prohibición legal: la Ley 20.700 en Chile y sanciones similares",
+      "paragraphs": [
+        "Chile promulgó en septiembre de 2013 la Ley 20.700 específicamente para erradicar el hilo curado. El texto castiga con presidio menor en su grado mínimo y multas de 100 a 500 unidades tributarias mensuales (UTM) a quien fabrique, acopie o comercialice este material. Asimismo, quien use, facilite o transporte a sabiendas hilo curado se expone a multas de 2 a 50 UTM, sin perjuicio de los cargos penales por lesiones u homicidio si ocurre un accidente.",
+        "Medidas equivalentes rigen en otros países afectados por cometas de combate con abrasivos —como prohibiciones severas de la manja en India, restricciones municipales en Brasil y controles de policía aérea o municipal en distintos municipios de Perú, Colombia y España—, donde los parques públicos prohíben cualquier línea modificada con vidrio, arena o metal."
+      ],
+      "callout": {
+        "label": "Si encuentras un carrete sospechoso",
+        "text": "No lo manipules con las manos desnudas ni lo dejes abandonado en la basura común donde pueda cortar a operarios de limpieza: notifícalo a la autoridad local o recógelo únicamente con guantes gruesos para desecharlo en un contenedor rígido y cerrado."
+      }
+    },
+    {
+      "id": "alternativas-seguras-para-disfrutar-el-vuelo",
+      "heading": "4. Alternativas seguras para volar cometas con precisión",
+      "paragraphs": [
+        "Quien busca emociones fuertes con cometas no necesita recurrir a prácticas ilegales ni destructivas. Si te atrae la destreza manual, el vuelo acrobático de dos o cuatro líneas en zonas deportivas ofrece precisión milimétrica, trucos técnicos y competición reglada sin dañar a terceros ni cortar hilos ajenos.",
+        "Para volar cometas de un solo hilo —desde volantines clásicos hasta grandes deltas— basta con elegir Dacron trenzado o algodón sano de diámetro acorde a la vela, enrollarlo en un carrete con freno suave y mantener colores vivos que se distingan con facilidad a contraluz."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir el grosor de línea según la envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Mejores líneas e hilos de vuelo seguros para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        },
+        {
+          "label": "Análisis del carrete Emma Kites ABS con rodamientos",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El hilo de competencia autorizado es lo mismo que el hilo curado?",
+      "answer": "No. La normativa chilena diferencia el hilo curado —siempre prohibido porque incorpora vidrio, cuarzo o elementos cortantes— del hilo de competencia deportivo, que debe fabricarse en algodón puro sin abrasivos y bajo especificaciones regladas para clubes autorizados."
+    },
+    {
+      "question": "¿Las líneas de Dacron o Dyneema son ilegales?",
+      "answer": "No son ilegales porque no llevan recubrimientos abrasivos ni polvo de vidrio. Sin embargo, al volar cometas de tracción o acrobáticas con Dyneema fina en tensión, sí se deben respetar zonas despejadas y usar guantes o manijas acolchadas."
+    },
+    {
+      "question": "¿Qué hacer si veo una línea atravesando la calle o un parque?",
+      "answer": "Detente, advierte a ciclistas y motoristas que se aproximen y nunca intentes cruzarla a velocidad ni cortarla tirando con la mano desnuda. Utiliza guantes gruesos o solicita ayuda a seguridad municipal para retirarla."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "info-126",
+  "slug": "como-hacer-una-brida-perfecta-calculo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Cómo Calcular y Atar una Brida de 2 y 3 Puntos en Cometas Caseras",
+  "metaDescription": "Cómo Calcular y Atar una Brida de 2 y 3 Puntos en Cometas Caseras. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como hacer brida cometa medidas",
+  "secondaryKeywords": [
+    "como hacer brida cometa medidas guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "como hacer brida cometa medidas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como hacer brida cometa medidas.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Deltas, diamantes y rokkaku (60 – 200 cm)",
+    "windRange": "8 – 35 km/h (F2 – F5)",
+    "lines": "Dacron o poliéster 50 – 150 lb",
+    "skillLevel": "Bricolaje / Constructor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "7 min",
+  "wordCount": 1073,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular una brida equilibrada en una cometa casera, el punto de tiro (tow point) suele ubicarse entre el 25 % y el 33 % de la altura desde el morro, con un ángulo de ataque de 15° a 30°. Usa dos patas simétricas en diamantes o deltas sencillos y añade tres o cuatro patas en modelos grandes.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Tubos de Fibra de Carbono DIY",
+      "badge": "Armazón rígido",
+      "bestFor": "Cometas artesanales donde el mástil debe resistir la tensión de la brida",
+      "wingspanSpec": "Longitudes 50 – 100 cm · Ø 3 a 8 mm",
+      "windRangeSpec": "Compatible con 6 – 40 km/h",
+      "lineSpec": "Soportan amarres directos con refuerzo",
+      "priceRange": "14 – 28 €/$",
+      "keySpecs": [
+        "Tubos pultruidos o tejidos de bajo peso",
+        "Gran rigidez ante el tiro del punto superior",
+        "Fáciles de cortar con sierra fina"
+      ],
+      "pros": [
+        "Evitan que el mástil flexe en exceso al subir la brida",
+        "Ahorran gramos clave en brisas flojas"
+      ],
+      "cons": [
+        "Requieren tapón o cinta protectora donde se ata la brida",
+        "Corte siempre con mascarilla por el polvo de carbono"
+      ],
+      "analysis": "De nada sirve una brida milimétrica si el listón central se curva de forma desigual en cada racha. Sustituir palos blandos por tubos de carbono de diámetro adecuado permite mantener el ángulo de ataque exacto y volar en vientos más suaves.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometa DIY",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Frame"
+    },
+    {
+      "name": "9KM DWLIFE Cinta Ripstop Adhesiva",
+      "badge": "Refuerzo de vela",
+      "bestFor": "Proteger los ojales donde atraviesan las patas de la brida",
+      "wingspanSpec": "Rollo 5 cm × 5–10 m (varios colores)",
+      "windRangeSpec": "Resistente al agua y UV",
+      "lineSpec": "Apta para nylon, poliéster y Tyvek",
+      "priceRange": "8 – 14 €/$",
+      "keySpecs": [
+        "Adhesivo duradero frente a humedad",
+        "Evita el desgarro de la vela junto a los nudos",
+        "Permite parchear roturas en segundos"
+      ],
+      "pros": [
+        "Indispensable en puntos de anclaje perforados",
+        "Aplicación limpia sin máquina de coser"
+      ],
+      "cons": [
+        "No adhiere igual sobre bolsas de polietileno ceroso",
+        "Limpiar bien el polvo antes de pegar"
+      ],
+      "analysis": "Cada punto donde la cuerda de la brida cruza la vela concentra tensión repetida. Pegar un parche circular de cinta ripstop a ambos lados antes de perforar multiplica la vida útil de cualquier cometa hecha en casa.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Sail Repair Tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-una-brida-y-por-que-importa",
+      "heading": "1. Función del punto de tiro y del ángulo de ataque",
+      "paragraphs": [
+        "La brida es el conjunto de cabos que une el armazón de la cometa con la línea principal de vuelo. Su único objetivo es repartir las fuerzas sobre las varillas para no partirlas y fijar el ángulo con el que la vela se enfrenta al viento (ángulo de ataque).",
+        "Si el punto de tiro queda demasiado alto (cerca del morro), la cometa presenta poco ángulo, se vuelve inestable y cabecea hacia los lados buscando velocidad. Si queda demasiado bajo (hacia la cola), ofrece un muro excesivo al aire: sube con poca altura, tira en exceso y puede colapsar en rachas."
+      ],
+      "bullets": [
+        "Regla del tercio: en la mayoría de cometas planas o con diedro, el nudo cae cerca del 25–33 % desde el vértice superior.",
+        "Ajuste fino por viento: sube el punto de tiro 1–2 cm con viento fuerte; bájalo ligeramente en brisa suave.",
+        "Usa cuerda trenzada con poco estiramiento (Dacron o poliéster), nunca hilo de algodón fino."
+      ]
+    },
+    {
+      "id": "tabla-medidas-brida-por-tipo",
+      "heading": "2. Tabla de proporciones de brida para 2 y 3 puntos",
+      "paragraphs": [
+        "Aunque cada diseño admite microajustes en campo, las siguientes proporciones funcionan como punto de partida fiable para cometas de entre 60 y 180 cm de altura o envergadura."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de cometa",
+          "Puntos de brida",
+          "Largo pata superior",
+          "Largo pata(s) inferior",
+          "Ángulo inicial"
+        ],
+        "rows": [
+          [
+            "Diamante / Rombo (altura H)",
+            "2 puntos (mástil)",
+            "0,30 × H desde cruce",
+            "0,80 × H hasta base",
+            "20° – 25°"
+          ],
+          [
+            "Delta casera (mástil L)",
+            "2 puntos (quilla) o 1",
+            "Quilla triangular 0,30 × L",
+            "Referencia trasera 0,45 × L",
+            "18° – 24°"
+          ],
+          [
+            "Rokkaku hexagonal (altura H)",
+            "3 puntos (2 sup + 1 inf)",
+            "2 patas simétricas 0,65 × H",
+            "1 pata inferior 0,90 × H",
+            "22° – 28°"
+          ],
+          [
+            "Cometa de caja (altura H)",
+            "2 puntos (larguero frontal)",
+            "Superior 0,35 × H",
+            "Inferior 0,75 × H",
+            "20° – 25°"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo paso a paso",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        },
+        {
+          "label": "Planos y medidas para una cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        }
+      ]
+    },
+    {
+      "id": "paso-a-paso-nudo-prusik-y-alondra",
+      "heading": "3. Cómo atar y regular una brida paso a paso sin deshacer nudos",
+      "paragraphs": [
+        "En una brida de 2 puntos, corta un cabo único de al menos 1,6 veces la altura total de la cometa. Haz una pequeña gaza en cada extremo y ánclala al mástil (pasando siempre por detrás de la varilla cruzada o en el refuerzo de la quilla) con un nudo ballestrinque o doble lazo apretado para que no resbale a lo largo del palo.",
+        "Para elegir el punto de tiro móvil, no uses un nudo fijo permanente hasta haber probado la cometa en el aire. Coloca un nudo prusik o un lazo corredizo con un bucle rematado en nudo en ocho (pigtail), donde engancharás la línea de vuelo mediante cabeza de alondra. En bridas de 3 puntos (como una rokkaku), iguala con cinta métrica las dos patas superiores al milímetro antes de probar."
+      ],
+      "callout": {
+        "label": "Prueba rápida de suspensión en el salón",
+        "text": "Sujeta la cometa suspendida por el punto de tiro. En una diamante o caja equilibrada, el borde superior debe quedar inclinado hacia arriba entre 20° y 30° y las dos alas completamente niveladas a izquierda y derecha."
+      }
+    },
+    {
+      "id": "diagnostico-de-brida-en-el-aire",
+      "heading": "4. Qué corregir si la cometa cae, gira o no sube",
+      "paragraphs": [
+        "El primer vuelo de prueba rara vez dura sin ajustes. Si la cometa despega con fuerza pero se ladea siempre hacia el mismo lado, comprueba primero que las varillas tengan el mismo peso y que la pata izquierda y derecha de una brida de tres puntos midan exactamente igual.",
+        "Si en cambio sube vertical y de repente se desploma de morro hacia un costado con rachas medias, el punto de tiro está demasiado alto: desliza el nudo 1,5 cm hacia la cola y vuelve a probar. Si cabecea lento y tira como un paracaídas sin ganar altura, muévelo 1–2 cm hacia la nariz."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica de cometas: sustentación y ángulo",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué hay que atar la brida alrededor de la varilla y no solo a la tela?",
+      "answer": "Toda la fuerza aerodinámica se transmite del viento a la vela, de la vela al armazón y de este a la brida. Si atas la cuerda únicamente al papel o ripstop sin apoyarla en la varilla, el primer tirón fuerte rasgará el material."
+    },
+    {
+      "question": "¿Qué grosor de cuerda conviene para la brida de una cometa casera?",
+      "answer": "Para una cometa de menos de un metro en brisas suaves basta Dacron o poliéster de 30 a 50 lb. En modelos de 1,5 a 2 metros o rokkakus de viento medio usa al menos 80 a 100 lb para evitar nudos que se aprieten en exceso."
+    },
+    {
+      "question": "¿Cómo se mide el ángulo exacto en una brida ya atada?",
+      "answer": "Sujeta la cometa por el punto de tiro con la vela tendida y libre del suelo. Observa el ángulo entre la espina central y la horizontal: lo habitual para iniciar pruebas está entre 18° y 28° según la fuerza del viento."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

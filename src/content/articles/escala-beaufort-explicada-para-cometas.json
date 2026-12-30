@@ -1,0 +1,256 @@
+{
+  "id": "info-94",
+  "slug": "escala-beaufort-explicada-para-cometas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Escala Beaufort Aplicada al Vuelo de Cometas (Fuerzas 0 a 7)",
+  "metaDescription": "Escala Beaufort Aplicada al Vuelo de Cometas (Fuerzas 0 a 7). Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "escala beaufort para volar cometas",
+  "secondaryKeywords": [
+    "escala beaufort para volar cometas guia",
+    "consejos carretes, líneas y accesorios",
+    "escala beaufort para volar cometas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre escala beaufort para volar cometas.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "0 – 61 km/h (F0 – F7)",
+    "lines": "1 / 2 / 4 líneas",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min",
+  "wordCount": 1139,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La escala Beaufort traduce la velocidad real del viento en señales visibles de hojas, banderas, polvo y olas para decidir si conviene volar. Las fuerzas 2 a 4 (6 a 28 km/h) cubren la mayoría de cometas recreativas, acrobáticas y parafoil; desde fuerza 5 en adelante el tiro exige equipo reforzado, anclaje sólido y experiencia previa.",
+  "products": [
+    {
+      "name": "Emma Kites ABS 8 inch (incluye versión 8.7\" / 22 cm)",
+      "badge": "Control seguro en F2 – F5",
+      "bestFor": "Recoger y bloquear cometas de una línea cuando sube la brisa",
+      "wingspanSpec": "20 – 22 cm (~414 g en 8.7\")",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Vacío o con 155 m (500 ft) Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Freno de bloqueo integrado",
+        "Rodamientos suaves",
+        "Cuerpo ABS resistente"
+      ],
+      "pros": [
+        "Permite frenar sin rozar los dedos en rachas de fuerza 4",
+        "Guía de acero que evita enredos al recoger"
+      ],
+      "cons": [
+        "No sustituye al anclaje en cometas gigantes de fuerza 5"
+      ],
+      "analysis": "Cuando el viento pasa de fuerza 3 a fuerza 4, una bobina plana de plástico obliga a hacer fuerza incómoda con las muñecas. Un carrete con freno mecánico y rodamientos reduce la fatiga y facilita detener el despliegue de hilo antes de que la cometa entre en zona de racha.",
+      "queryES": "Emma Kites carrete ABS 8 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    },
+    {
+      "name": "Emma Kites Dyneema Spectra",
+      "badge": "Bajo arrastre para viento suave",
+      "bestFor": "Acrobáticas de 2 líneas y vuelos en F2 – F5 con menos comba",
+      "wingspanSpec": "50 – 300 m · 0,6–1,5 mm",
+      "windRangeSpec": "Ligero a fuerte (6–45 km/h)",
+      "lineSpec": "UHMWPE trenzado 45 – 300 lb",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Estiramiento inferior al 2 %",
+        "Sección ultrafina",
+        "Alta resistencia a la tracción"
+      ],
+      "pros": [
+        "Mínimo peso en brisas flojas de fuerza 2",
+        "Respuesta directa en cometas deportivas"
+      ],
+      "cons": [
+        "Corta la piel con facilidad si no usas guantes o mangos"
+      ],
+      "analysis": "En fuerza 2 el propio peso de una cuerda gruesa de Dacron puede tirar hacia abajo de una delta ultraligera o una acrobática. Pasar a Dyneema de diámetro fino elimina la comba parásita y amplía el rango inferior utilizable de casi cualquier cometa.",
+      "queryES": "Emma Kites linea Dyneema UHMWPE cometa",
+      "queryUS": "Emma Kites Dyneema Spectra Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-beaufort-completa-para-cometas",
+      "heading": "1. Tabla Beaufort de fuerzas 0 a 7 aplicada a tipos de cometa",
+      "paragraphs": [
+        "Los fabricantes europeos de cometas suelen indicar el rango óptimo en fuerzas Beaufort (por ejemplo, 2–5 Bft), mientras que los catálogos estadounidenses lo expresan en mph y muchos manuales online hablan de km/h o nudos. Manejar la equivalencia oficial evita dos desastres habituales: frustrarse en un parque sin sustentación o doblar las varillas de una cometa ligera en un día de fuerza 5.",
+        "La tabla siguiente cruza las definiciones meteorológicas de la Organización Meteorológica Mundial con el comportamiento real de cada familia de cometas en campo abierto."
+      ],
+      "table": {
+        "headers": [
+          "Fuerza",
+          "Nombre",
+          "Velocidad (km/h)",
+          "Nudos",
+          "Señal visual en tierra",
+          "Cometas recomendadas"
+        ],
+        "rows": [
+          [
+            "F0",
+            "Calma",
+            "< 1",
+            "< 1",
+            "Humo vertical, hojas quietas",
+            "Solo vuelo interior (indoor)"
+          ],
+          [
+            "F1",
+            "Ventolina",
+            "1 – 5",
+            "1 – 3",
+            "Humo deriva apenas",
+            "Ultraligeras zero-wind / indoor"
+          ],
+          [
+            "F2",
+            "Flojito",
+            "6 – 11",
+            "4 – 6",
+            "Brisa en cara, hojas susurran",
+            "Deltas ligeras, infantiles, acrobáticas SUL/UL"
+          ],
+          [
+            "F3",
+            "Flojo",
+            "12 – 19",
+            "7 – 10",
+            "Hojas y ramitas constantes, banderas pequeñas",
+            "Rango ideal universal: casi cualquier cometa"
+          ],
+          [
+            "F4",
+            "Bonancible",
+            "20 – 28",
+            "11 – 16",
+            "Levanta polvo, mueve ramas finas, borregos suaves",
+            "Parafoils, lifters, acrobáticas estándar, foils 1,5–2,5 m²"
+          ],
+          [
+            "F5",
+            "Fresquito",
+            "29 – 38",
+            "17 – 21",
+            "Arbolitos se mecen, espuma frecuente en el mar",
+            "Vented/ventiladas, foils pequeñas, anclaje sólido"
+          ],
+          [
+            "F6",
+            "Fresco",
+            "39 – 49",
+            "22 – 27",
+            "Ramas grandes se doblan, silban cables",
+            "Solo expertos: micro-foils o deltas de tormenta"
+          ],
+          [
+            "F7",
+            "Frescachón",
+            "50 – 61",
+            "28 – 33",
+            "Árboles enteros se agitan, cuesta caminar",
+            "No apto para vuelo recreativo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-importan-las-rachas-mas-que-la-media",
+      "heading": "2. Viento medio vs rachas: la regla oculta de la energía aerodinámica",
+      "paragraphs": [
+        "Cuando una aplicación meteorológica anuncia 18 km/h en tu playa, ese dato suele referirse al viento medio medido a diez metros de altura durante diez minutos. Si en el mismo parte aparecen rachas de 32 km/h, tu cometa estará saltando entre fuerza 3 y fuerza 5 en cuestión de segundos. Como la presión del viento crece con el cuadrado de la velocidad, pasar de 18 a 32 km/h multiplica por más de tres la fuerza sobre la vela y las líneas.",
+        "Por esa razón conviene dimensionar el hilo y la elección de cometa siempre según la racha máxima prevista, no según el promedio. Además, en parques rodeados de edificios o pinares el aire se descompone en turbulencia térmica que mezcla bolsas de calma con golpes bruscos."
+      ],
+      "callout": {
+        "label": "Atajo rápido sin anemómetro",
+        "text": "Si ves banderas pequeñas completamente extendidas en horizontal y sientes un murmullo continuo alrededor de las orejas, estás en fuerza 3–4 (15–26 km/h). Si la arena fina empieza a golpearte los tobillos, ya rozas fuerza 4 alta o fuerza 5."
+      },
+      "inlineLinks": [
+        {
+          "label": "Tabla de grosor de línea por envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Cómo anclar cometas gigantes en arena",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "equivalencia-por-disciplina",
+      "heading": "3. Cómo elegir tu sesión según la fuerza del día",
+      "paragraphs": [
+        "No existe un único viento perfecto para todo el mundo: un piloto de cometas de trucos disfruta en fuerza 2 mientras que un aficionado a las cometas gigantes de playa busca fuerza 4 constante. Ajustar el equipo al pronóstico te evita averías y hace cada tarde mucho más entretenida."
+      ],
+      "bullets": [
+        "Fuerza 2 (6–11 km/h): saca deltas anchas, cometas infantiles ligeras o líneas finas de Dyneema de 30–50 lb para no lastrar la vela.",
+        "Fuerza 3 (12–19 km/h): ventana más agradecida para estrenar cometas nuevas, enseñar a niños y practicar tus primeros giros acrobáticos.",
+        "Fuerza 4 (20–28 km/h): momento estrella para parafoils sin varillas, pulpos de playa y cometas piloto; revisa nudos y sube resistencia de línea.",
+        "Fuerza 5 o más (desde 29 km/h): guarda las cometas infantiles de fibra de vidrio fina, utiliza guantes y prioriza modelos ventilados o superficies compactas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Diferencia entre lb, kp y daN en hilos",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        },
+        {
+          "label": "Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "diferencia-altura-y-costa-vs-interior",
+      "heading": "4. Viento en superficie frente a 50 metros de altura",
+      "paragraphs": [
+        "El rozamiento con el suelo, las dunas y la vegetación frena el aire en los primeros diez a veinte metros. Por eso es muy común que apenas sientas brisa de fuerza 2 en la cara pero, una vez que la cometa supera la altura de los árboles o de un acantilado, entre en un flujo laminar de fuerza 3 o incluso 4 que la deja clavada en el cielo.",
+        "En costa abierta el gradiente suele ser suave y predecible gracias a la brisa marina térmica. En interior, los valles y laderas pueden duplicar la intensidad a 40 metros de altura, así que conviene vigilar la curvatura de las varillas y el ángulo de la cuerda durante los primeros minutos de cada ascenso."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores carretes con rodamientos y freno",
+          "href": "/mejores-carretes-cometas-rodamientos-freno/"
+        },
+        {
+          "label": "Análisis carrete ABS Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor fuerza Beaufort para volar con niños?",
+      "answer": "La franja ideal está entre fuerza 2 alta y fuerza 3 (10 a 18 km/h). La cometa despega con facilidad sin tirones bruscos que asusten al niño o le quemen los dedos con el hilo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre nudos y kilómetros por hora en los partes marinos?",
+      "answer": "Un nudo equivale a 1,852 km/h. Si una app de kitesurf marca 12 nudos, estás ante unos 22 km/h (fuerza 4), un viento muy vivo para una cometa grande de una línea."
+    },
+    {
+      "question": "¿Cuándo conviene recoger sin esperar a que caiga la tarde?",
+      "answer": "Recoge de inmediato si las rachas superan el límite marcado por el fabricante de tu cometa, si la tela empieza a vibrar con zumbido constante, si las ramas gruesas se doblan (fuerza 6) o si observas cualquier indicio de tormenta eléctrica."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "linea-dyneema-vs-dacron-vs-kevlar"
+  ]
+}

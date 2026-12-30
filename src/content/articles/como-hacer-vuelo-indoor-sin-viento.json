@@ -1,0 +1,227 @@
+{
+  "id": "info-43",
+  "slug": "como-hacer-vuelo-indoor-sin-viento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Vuelo Indoor (Cometas de Interior): Técnica de Paso Atrás y Materiales",
+  "metaDescription": "Vuelo Indoor (Cometas de Interior): Técnica de Paso Atrás y Materiales. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "volar cometa indoor sin viento",
+  "secondaryKeywords": [
+    "volar cometa indoor sin viento guia",
+    "consejos cometas acrobáticas",
+    "volar cometa indoor sin viento paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre volar cometa indoor sin viento.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "0 – 5 km/h (aire en calma o polideportivo cerrado)",
+    "lines": "2 o 4 líneas · Spectra/Dyneema 20–30 lb (3 – 8 m)",
+    "skillLevel": "Intermedio (requiere control fino de tensión)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vuelo indoor consiste en generar viento aparente propio en un polideportivo sin corriente de aire: caminas suavemente hacia atrás tirando de líneas ultraligeras de tres a ocho metros, das un pequeño tirón de arranque para elevar la cometa ultraligera (menos de 80 gramos) y la mantienes planeando en círculos continuos enlazando pasos rítmicos y pausas de flotación.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Práctica de Reflejos en Exterior",
+      "bestFor": "Adquirir coordinación mano-ojo y control de ventana de viento en parque antes de dar el salto al vuelo sin viento",
+      "wingspanSpec": "135 – 140 cm (53\") · Sin varillas",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Foil ram-air blanda indestructible ante caídas",
+        "No requiere montaje ni repuestos de carbono",
+        "Ideal para automatizar giros de dos líneas con brisa limpia"
+      ],
+      "pros": [
+        "Cero riesgo de romper varillas en los primeros días",
+        "Enseñanza directa de izquierda, derecha y velocidad de giro"
+      ],
+      "cons": [
+        "No vuela en interior ni sin viento: exige mínimo 10 km/h",
+        "Carece de la rigidez necesaria para planeos de viento cero"
+      ],
+      "analysis": "Conviene dejarlo claro: la Synapse 140 no es una cometa indoor, porque una foil necesita flujo de aire constante para inflarse. Su utilidad real está en automatizar tus reflejos en exterior a bajo coste antes de comprar una ultraligera dedicada de interior.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Puente con Varillas Rígidas",
+      "bestFor": "Pilotos noveles que quieren sentir el tacto de un chasis rígido con brisa suave antes de pasar a modelos SUL o indoor",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Delta acrobática rígida con estructura híbrida carbono/vidrio",
+        "Permite practicar desplazamientos lentos en vientos bajos de 8 km/h",
+        "Base económica antes de invertir en Icarex o carbono micro"
+      ],
+      "pros": [
+        "Transmite con fidelidad la presión real de la vela en tus dedos",
+        "Muy versátil para practicar en atardeceres de viento flojo"
+      ],
+      "cons": [
+        "Demasiado pesada para vuelo indoor puro sin corriente",
+        "Sus líneas de serie de 25,9 m son excesivas para espacios cubiertos"
+      ],
+      "analysis": "Si todavía no encuentras una cometa indoor específica en Amazon —suelen venderse en tiendas especializadas—, la Jazz 2.0 te ayuda a entrenar suavidad de muñecas y caminatas de retroceso cuando la brisa exterior cae al atardecer.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-viento-aparente-en-interior",
+      "heading": "1. Cómo vuela una cometa sin viento: el principio del viento aparente",
+      "paragraphs": [
+        "En un pabellón cerrado el aire está quieto, así que toda la sustentación depende de tu propio movimiento. Al caminar hacia atrás o girar alrededor de tu propio eje a un ritmo de 3 a 5 km/h creas un flujo constante llamado viento aparente que presiona la vela y mantiene tensas las líneas.",
+        "Por eso el vuelo indoor no tiene nada que ver con tirar con fuerza. El peso total del aparato manda: si una delta estándar de 250 gramos cae a plomo en cuanto dejas de caminar rápido, un diseño indoor de 35 a 75 gramos se desliza despacio hacia delante, otorgándote varios segundos para recoger holgura, orientar el morro y volver a remontar."
+      ],
+      "table": {
+        "headers": [
+          "Entorno de vuelo",
+          "Viento real",
+          "Líneas recomendadas",
+          "Peso de cometa",
+          "Velocidad del piloto"
+        ],
+        "rows": [
+          [
+            "Pabellón / gimnasio",
+            "0 km/h (nulo)",
+            "Dyneema 20–30 lb · 3–6 m",
+            "30 – 75 g",
+            "Paso atrás firme (3–5 km/h)"
+          ],
+          [
+            "Frontón o atrio grande",
+            "0 – 3 km/h",
+            "Spectra 20–30 lb · 5–8 m",
+            "45 – 90 g",
+            "Círculos suaves o retroceso"
+          ],
+          [
+            "Exterior viento cero (SUL)",
+            "0 – 6 km/h",
+            "Dyneema 30–50 lb · 10–18 m",
+            "90 – 160 g",
+            "Caminata continua constante"
+          ],
+          [
+            "Exterior brisa floja",
+            "8 – 14 km/h",
+            "Poliéster/Dyneema 50–55 lb · 20 m",
+            "160 – 250 g",
+            "Estático con pasos cortos"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica básica: cómo vuela una cometa",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "tecnica-paso-atras-y-giro-360",
+      "heading": "2. Técnica de paso atrás, despegue y vuelo 360 grados",
+      "paragraphs": [
+        "Coloca la cometa boca arriba con las líneas cortas sin flojedad. Da un paso atrás decidido con un toque suave de muñecas: subirá a tu vertical y comenzará a planear mientras mantienes una cadencia constante.",
+        "Al llegar al borde de la pista gira despacio sobre ti mismo en 360 grados manteniendo las manos cerca del cuerpo. Encadenando vueltas puedes volar sin interrupciones en cualquier pabellón estándar."
+      ],
+      "bullets": [
+        "Cierra puertas y apaga extractores: una corriente arruina el planeo.",
+        "Usa calzado plano y revisa el espacio detrás antes de retroceder.",
+        "Evita tirones bruscos: estancan la vela y provocan caída de cola."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Ventana de viento explicada",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "materiales-membranas-y-varillas-ultraligeras",
+      "heading": "3. Materiales específicos: por qué el equipo estándar se queda corto",
+      "paragraphs": [
+        "Las velas indoor usan Mylar fino o poliéster Icarex PC31 (31–37 g/m²) con carbono micro-tubular de 2–3 mm, eliminando refuerzos pesados de Dacron en la cola.",
+        "En líneas se corta Dyneema o Spectra de 20–30 lb a solo 3–8 metros: un hilo largo de poliéster forma comba y hunde el ala antes de despegar."
+      ],
+      "callout": {
+        "label": "Regla de los 100 gramos en cuatro líneas indoor",
+        "text": "En modelos quad ligeros puedes volar casi quieto usando muñecas opuestas: por debajo de 90 g responden a un leve abanico de brazo."
+      },
+      "inlineLinks": [
+        {
+          "label": "Varillas de fibra de carbono vs vidrio",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        },
+        {
+          "label": "Dyneema vs Dacron vs Kevlar en líneas",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "seguridad-en-pabellones-y-alternativas",
+      "heading": "4. Seguridad en pabellones y cómo entrenar fuera",
+      "paragraphs": [
+        "Revisa canastas, focos y relojes antes de despegar, dejando siempre margen hasta las gradas y vigas del techo.",
+        "Sin pabellón disponible, practica al atardecer con viento bajo de 6 km/h usando una delta ligera para afinar el retroceso y la tensión."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo volar cualquier cometa acrobática normal dentro de un gimnasio?",
+      "answer": "No resulta práctico. Una acrobática estándar de 200 gramos necesita caminar muy deprisa o incluso trotar hacia atrás para mantenerse arriba, lo que agota en segundos y provoca caídas bruscas. Las indoor reales suelen pesar entre 30 y 80 gramos."
+    },
+    {
+      "question": "¿Cuánta longitud de hilo se usa para vuelo indoor?",
+      "answer": "Lo habitual es emplear entre 3 y 6 metros de Dyneema o Spectra muy fina (20–30 lb), o hasta 8 metros en pabellones altos. Líneas más largas generan demasiada comba y complican los giros antes de llegar a la pared."
+    },
+    {
+      "question": "¿Son más difíciles de aprender las cometas indoor de 2 líneas o las de 4?",
+      "answer": "Para empezar a flotar en círculos suaves, una delta indoor de 2 líneas resulta muy intuitiva. Las quad indoor permiten despegues y paradas más precisos en espacios pequeños, pero exigen dominar primero el control independiente de muñecas."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

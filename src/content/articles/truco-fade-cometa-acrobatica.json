@@ -1,0 +1,206 @@
+{
+  "id": "info-31",
+  "slug": "truco-fade-cometa-acrobatica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Entrar y Mantener un Fade Boca Arriba con Tu Acrobática",
+  "metaDescription": "Cómo Entrar y Mantener un Fade Boca Arriba con Tu Acrobática. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "truco fade cometa acrobatica",
+  "secondaryKeywords": [
+    "truco fade cometa acrobatica guia",
+    "consejos cometas acrobáticas",
+    "truco fade cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre truco fade cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Rígida varillas 155 – 220 cm",
+    "windRange": "8 – 22 km/h (flujo suave)",
+    "lines": "2 líneas · Dyneema 25 m (slackline)",
+    "skillLevel": "Intermedio a Freestyle"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min",
+  "wordCount": 1039,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El fade es una figura clave del vuelo acrobático en la que la cometa flota horizontal boca arriba, con el morro apuntando hacia ti y el aire pasando bajo las alas. Requiere una cometa rígida de varillas, brisa suave de 8 a 20 km/h y un toque firme seguido de avance para crear holgura en las líneas.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Entrada a trucos",
+      "bestFor": "Pilotos que pasan de ochos básicos a sus primeras entradas de Axel y Fade",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m (85 ft)",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Armazón híbrido de varillas de carbono y fibra",
+        "Permite aprender el movimiento básico de holgura",
+        "Tamaño contenido muy ágil en brisas limpias"
+      ],
+      "pros": [
+        "Rígida y resistente a impactos mientras practicas entradas",
+        "Excelente escalón previo a cometas freestyle de 220 cm"
+      ],
+      "cons": [
+        "Más nerviosa que una freestyle grande para mantener el fade largo",
+        "Agradece cambiar el hilo de serie a Dyneema fino para trucos"
+      ],
+      "analysis": "La Prism Jazz 2.0 no sustituye a una freestyle de competición de más de 2 metros, pero sí te permite entender la física real del fade (empujón hacia delante y pérdida de presión) que resulta imposible en una foil blanda sin varillas.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica varillas",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Para entrenar ventana",
+      "bestFor": "Dominar memoria muscular, bordes de ventana y giros antes de pasar a rígida",
+      "wingspanSpec": "135 – 140 cm (53\") · Sin varillas",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Foil blanda ram-air prácticamente irrompible",
+        "Respuesta muy rápida al control de muñecas",
+        "Ideal para calentar y leer rachas antes de montar carbono"
+      ],
+      "pros": [
+        "Cero riesgo de partir varillas en sesiones de brisa fuerte",
+        "Portabilidad máxima en cualquier mochila"
+      ],
+      "cons": [
+        "No realiza trucos slackline como el fade o backflip",
+        "Sin rigidez para flotar con el morro apuntando al piloto"
+      ],
+      "analysis": "Conviene ser claro: una cometa blanda tipo Synapse 140 no hace fade porque las líneas pierden rigidez y el ala se desinfla. Aun así, es la herramienta más práctica para perfeccionar la precisión en ambos lados de la ventana antes de dar el salto a una rígida.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-fade-y-como-reconocerlo",
+      "heading": "1. Qué es el fade y por qué solo lo hacen cometas rígidas",
+      "paragraphs": [
+        "En el fade, la cometa se tumba boca arriba casi paralela al suelo, con la nariz orientada directamente hacia el piloto y las líneas apoyadas sobre el borde de ataque (pasando bajo las alas). Mientras el viento empuja suavemente la barriga superior, tú puedes sostenerla suspendida durante varios segundos.",
+        "Para lograr esta postura hace falta un armazón rígido de varillas de carbono y líneas de muy baja elasticidad (Dyneema/Spectra). Una cometa parafoil blanda carece de esqueleto para mantener la forma cuando sueltas tensión, por lo que simplemente se desploma."
+      ],
+      "bullets": [
+        "Posición de la vela: panza hacia arriba, nariz hacia ti, cola alejándose en el viento.",
+        "Posición de las líneas: ambas tensan muy suave mientras rozan simétricamente el borde inferior.",
+        "Objetivo del truco: aprender a dar y recoger holgura (slackline) de forma simétrica."
+      ]
+    },
+    {
+      "id": "tabla-secuencia-entrada-fade",
+      "heading": "2. Fases de ejecución: desde la subida hasta sostener el fade",
+      "paragraphs": [
+        "La vía más intuitiva para principiantes es la entrada desde un descenso vertical (fade desde el suelo o desde un pancake). Divide el movimiento en cuatro gestos claros sin apresurar la mano."
+      ],
+      "table": {
+        "headers": [
+          "Fase del truco",
+          "Posición de la cometa",
+          "Acción de tus manos y pasos",
+          "Fallo habitual"
+        ],
+        "rows": [
+          [
+            "1. Preparación",
+            "Bajada vertical en el centro o borde",
+            "Pasos atrás suaves si falta brisa; brazos recogidos",
+            "Demasiada velocidad al llegar abajo"
+          ],
+          [
+            "2. Volteo (Pancake)",
+            "Horizontal boca abajo (nariz lejos)",
+            "Da 2 pasos rápidos adelante para quitar presión",
+            "No caminar lo suficiente hacia la cometa"
+          ],
+          [
+            "3. Tirón de entrada",
+            "Nariz se inclina y rota hacia arriba",
+            "Tirón simétrico firme y corto (20–30 cm) y suelta",
+            "Tirar más fuerte de una mano que de la otra"
+          ],
+          [
+            "4. Estabilización",
+            "Flotando boca arriba, nariz hacia ti",
+            "Tensión mínima de dedos; pequeños toques si balancea",
+            "Brazos rígidos atrás que la hacen salir disparada"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Ventana de viento en cometas acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "consejos-de-timing-y-viento",
+      "heading": "3. Ritmo de los brazos, holgura y condiciones de viento ideales",
+      "paragraphs": [
+        "La mayoría intenta forzar el fade con demasiado viento. Por encima de 22–25 km/h la cometa ejerce tanta presión en las líneas que resulta muy difícil caminar lo bastante rápido para volcarla y frenar el giro. Busca una tarde constante de 10 a 16 km/h donde puedas caminar despacio y leer cada reacción de la vela.",
+        "El secreto técnico está en la secuencia pop-and-give: un toque seco de ambas muñecas seguido al instante de llevar las manos delante de tu cintura. Si mantienes la mano rígida atrás tras el tirón, la cometa sobrepasa el punto horizontal y cae de golpe al suelo o inicia un medio giro lateral."
+      ],
+      "callout": {
+        "label": "Si siempre cae hacia un lado en la entrada",
+        "text": "Comprueba la longitud exacta de tus dos líneas atadas juntas en una estaca. Una diferencia de apenas 2 centímetros basta para torcer la entrada del fade y convertirla en un axel inclinado."
+      }
+    },
+    {
+      "id": "salir-del-fade-y-siguientes-trucos",
+      "heading": "4. Cómo salir del fade con elegancia y evitar nudos en las puntas",
+      "paragraphs": [
+        "Cuando consigas flotar dos o tres segundos, practica la salida antes de que el viento tire la cometa de espaldas. Un tirón suave y continuo de una sola mano hace rodar la cometa hacia un lateral para retomar el vuelo recto; un tirón firme y simétrico de ambas manos la obliga a recuperar la postura vertical hacia el cenit.",
+        "Mantener el fade limpio abre la puerta a casi todo el repertorio freestyle: desde el lateral-slide y el jacobs ladder hasta el backspin. Revisa siempre que tus líneas no se enganchen en las puntas del borde de salida (tip wrap) si el ala da media vuelta brusca."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Mejores cometas para trucos freestyle slackline",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no me sale el fade con una cometa foil como la Synapse o Symphony?",
+      "answer": "Porque las foils sin varillas necesitan tensión y flujo continuo por las celdas para conservar su forma. Cuando avanzas para dar holgura e intentar tumbarla boca arriba, el aire deja de inflar el ala y la cometa simplemente cae arrugada."
+    },
+    {
+      "question": "¿Sirven las líneas de poliéster para aprender el fade?",
+      "answer": "Puedes intentar los primeros gestos con poliéster trenzado, pero se estira como una goma y absorbe parte del tirón corto que voltea la vela. En cuanto quieras trucos fiables, el Dyneema o Spectra de 25 metros marca una diferencia enorme."
+    },
+    {
+      "question": "¿Es más fácil hacer fade en el centro de la ventana o cerca del borde?",
+      "answer": "Cerca del borde o ligeramente arriba del centro resulta mucho más sencillo al principio, porque la presión del viento es menor y te da tiempo para caminar adelante sin tener que esprintar."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

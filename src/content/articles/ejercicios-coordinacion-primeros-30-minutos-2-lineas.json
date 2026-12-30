@@ -1,0 +1,239 @@
+{
+  "id": "info-47",
+  "slug": "ejercicios-coordinacion-primeros-30-minutos-2-lineas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Rutina de 30 Minutos para Dominar una Cometa de 2 Hilos sin Estrellarla",
+  "metaDescription": "Rutina de 30 Minutos para Dominar una Cometa de 2 Hilos sin Estrellarla. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "practicar cometa dos lineas",
+  "secondaryKeywords": [
+    "practicar cometa dos lineas guia",
+    "consejos cometas acrobáticas",
+    "practicar cometa dos lineas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre practicar cometa dos lineas.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Óptimo para aprender: 10 – 22 km/h (F3)",
+    "lines": "2 líneas iguales (18 – 26 m)",
+    "skillLevel": "Principiante absoluto (2 hilos)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "6 min",
+  "wordCount": 1024,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Esta rutina de 30 minutos divide tus primeros vuelos con cometa de dos hilos en seis bloques progresivos: despegue controlado, mantener el cenit, giros suaves con las manos al frente, ochos horizontales, bordes de ventana y aterrizaje asistido. Trabajar con viento constante de 10 a 22 km/h evita los clásicos picados en barrena contra la arena.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Cero Varillas para Aprender",
+      "bestFor": "Primera media hora de práctica sin miedo a romper tubos de carbono en los primeros choques",
+      "wingspanSpec": "135 – 140 cm (53\")",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Construcción ram-air sin varillas rígidas que sobrevive a impactos frontales",
+        "Líneas de 18 m que aceleran la respuesta y acotan el área de práctica",
+        "Bordes de color bien diferenciados para leer si va recta o invertida"
+      ],
+      "pros": [
+        "Quita presión psicológica durante los primeros aterrizajes bruscos",
+        "Despliegue en menos de dos minutos sin piezas pequeñas que perder"
+      ],
+      "cons": [
+        "Al ser rápida, exige movimientos de muñeca todavía más cortos",
+        "Menos precisa para dibujar rectas geométricas perfectas que una delta rígida"
+      ],
+      "analysis": "Si vas a practicar en solitario y sabes que habrá varios impactos inevitables, la Synapse 140 te permite dedicar los 30 minutos completos a ganar reflejos en lugar de cambiar varillas.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Delta Noble para Trazadas",
+      "bestFor": "Aprender giros limpios, bordes de ventana y el tacto real de una cometa acrobática con varillas",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Morro reforzado que amortigua picados moderados en césped o arena",
+        "Líneas largas de 25,9 m que amplían el margen de reacción",
+        "Armazón híbrido ligero pensado para brisas de parque desde 8 km/h"
+      ],
+      "pros": [
+        "Dibuja rectas y esquinas con mayor nobleza que una foil diminuta",
+        "Más tiempo de reacción antes de tocar el suelo gracias a los casi 26 m de línea"
+      ],
+      "cons": [
+        "Un picado vertical fuerte en tierra dura puede fisurar un separador",
+        "El poliéster cede ligeramente si luego buscas trucos rápidos"
+      ],
+      "analysis": "La Jazz 2.0 es una escuela fantástica en playas con viento suave y regular: te obliga a respetar el plano de los brazos y recompensa cada corrección sutil con curvas muy limpias.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cronograma-rutina-30-minutos",
+      "heading": "1. Plan minuto a minuto para tu primera sesión con 2 líneas",
+      "paragraphs": [
+        "El fallo más común del principiante no es falta de reflejos, sino tirar con demasiada fuerza y aguantar el giro demasiado tiempo. Cuando dejas una mano atrás más de dos segundos, la cometa completa un looping descontrolado y acelera de cabeza contra el suelo.",
+        "Antes de empezar, colócate de espaldas al viento, estira ambas líneas con tensión pareja y coloca las manos junto a la cintura con los codos pegados al cuerpo. Sigue exactamente estos seis bloques."
+      ],
+      "table": {
+        "caption": "Bloques progresivos para tus primeros 30 minutos de coordinación",
+        "headers": [
+          "Tramo",
+          "Ejercicio clave",
+          "Movimiento de manos",
+          "Objetivo de control"
+        ],
+        "rows": [
+          [
+            "Min 0 – 5",
+            "Despegue y parada al cenit",
+            "Pasos atrás suaves + brazos paralelos arriba",
+            "Mantenerla estable a las 12 en punto sin girar"
+          ],
+          [
+            "Min 5 – 10",
+            "Reloj de 11 a 1 (péndulo)",
+            "Tirones cortos de 5 cm; volver al centro enseguida",
+            "Sentir que mano izquierda = giro izquierda"
+          ],
+          [
+            "Min 10 – 15",
+            "Ochos horizontales altos",
+            "Girar hacia arriba al acercarte a cada borde",
+            "Desenroscar líneas antes de acumular vueltas"
+          ],
+          [
+            "Min 15 – 20",
+            "Rectas bajas a media ventana",
+            "Igualar manos en cuanto el morro apunta horizontal",
+            "Trazar líneas paralelas al horizonte sin caer"
+          ],
+          [
+            "Min 20 – 25",
+            "Aparcar en los bordes (3 y 9)",
+            "Llevarla despacio al extremo y quitar presión",
+            "Aprender a detener la potencia para descansar"
+          ],
+          [
+            "Min 25 – 30",
+            "Pasadas de borde y aterrizaje",
+            "Bajar suavemente por el lateral hacia el suelo",
+            "Posar la cometa sin golpear el morro"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Ventana de viento: zona de potencia, borde y cenit",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "regla-del-centro-y-manos-iguales",
+      "heading": "2. El truco que salva el 90 % de los choques: «girar y devolver»",
+      "paragraphs": [
+        "En lugar de pensar en las asas como un volante de coche que giras y sostienes, imagínalas como las riendas de una bicicleta: das un toque de 5 centímetros con una muñeca y al instante devuelves ambas manos al mismo plano horizontal. Ese gesto breve indica la dirección y detiene la rotación antes de que se enrosque.",
+        "Otro secreto útil es mirar el morro y no el ángulo de las alas. Si va bajando invertida, tirar del lado aparentemente más bajo suele clavar el picado. Da un paso firme adelante para quitar presión si pierdes la referencia."
+      ],
+      "callout": {
+        "label": "Freno de emergencia en 1 segundo",
+        "text": "Ante un picado rápido, da dos zancadas hacia la cometa con las manos al frente. Al aflojar los hilos pierde velocidad y suele caer suave sin romper varillas."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Nudo cabeza de alondra (Lark's Head) para cometas",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "deshacer-vueltas-y-ochos-horizontales",
+      "heading": "3. Cómo contar vueltas en las líneas y evitar que se frenen",
+      "paragraphs": [
+        "Cada giro de 360° cruza los hilos una vez. El Dyneema soporta tres o cuatro vueltas sin problema, pero desde seis o siete el rozamiento retrasa las órdenes.",
+        "Los ochos horizontales entrenan el hábito opuesto: giras a derecha en un borde y a izquierda en el otro. Cada cinco minutos aparca en el cenit y deshaz los cruces acumulados."
+      ],
+      "bullets": [
+        "Gira siempre hacia arriba en los bordes del ocho.",
+        "No cruces las asas: izquierda con mano izquierda.",
+        "Mantén los codos cerca de las costillas para tirones cortos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Comparativa de líneas Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "donde-practicar-y-siguiente-paso",
+      "heading": "4. Dónde hacer la sesión y cuándo pasar a trucos o 4 líneas",
+      "paragraphs": [
+        "Evita parques rodeados de árboles que crean turbulencia. Una playa en marea baja o un campo abierto con 12 a 20 km/h constantes reduce a la mitad las caídas iniciales.",
+        "Cuando puedas aparcar en ambos bordes durante diez segundos y posar la cometa suave sobre la punta, ya estás listo para probar paradas, axels o cuatro hilos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        },
+        {
+          "label": "Mejores cometas de trucos freestyle",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que las líneas sigan funcionando con dos o tres vueltas cruzadas?",
+      "answer": "Sí, hasta tres o cuatro cruces apenas afectan a la dirección en líneas lisas de Dyneema o poliéster trenzado. Solo procura alternar giros a izquierda y derecha para evitar acumular más de cinco vueltas."
+    },
+    {
+      "question": "¿Por qué mi cometa gira sola hacia un lado nada más despegar?",
+      "answer": "En casi todos los casos una línea es unos centímetros más larga que la otra, o la brida se enganchó en el conector equivocado. Igualar ambos extremos clavando los dos lazos en una estaca resuelve el problema en un minuto."
+    },
+    {
+      "question": "¿Qué hago si la cometa se cae boca abajo lejos de mí?",
+      "answer": "Evita arrastrarla con fuerza sobre grava o conchas. En foils blandas, un tirón seco suele inflarlas de nuevo; en deltas rígidas, camina para darle la vuelta a mano antes de relanzar."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

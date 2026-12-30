@@ -1,0 +1,225 @@
+{
+  "id": "info-65",
+  "slug": "como-plegar-cometa-foil-sin-enredar-bridas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Cómo Recoger y Plegar una Cometa Foil sin Enredar Nunca las Bridas",
+  "metaDescription": "Cómo Recoger y Plegar una Cometa Foil sin Enredar Nunca las Bridas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como doblar cometa foil bridas",
+  "secondaryKeywords": [
+    "como doblar cometa foil bridas guia",
+    "consejos cometas de tracción",
+    "como doblar cometa foil bridas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como doblar cometa foil bridas.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Cualquier viento (clave en F3 – F5)",
+    "lines": "2 a 4 líneas · Bridas múltiples y sleeving",
+    "skillLevel": "Todos los niveles (hábito esencial)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "5 min",
+  "wordCount": 977,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para plegar una cometa foil sin enredar nunca las bridas, extiende la vela limpia boca abajo, junta todas las coletas de la brida estiradas en un único haz mediante una lazada suave o cinta con velcro, dobla primero las puntas hacia el centro sacando el aire hacia las bocas abiertas y enrolla siempre desde el borde de fuga.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Brida Noble de 2 Líneas",
+      "bestFor": "Aprender el método de plegado concertina en una foil de celdas abiertas compacta y manejable en playa",
+      "wingspanSpec": "180 × 60 cm · Sin varillas",
+      "windRangeSpec": "8 – 48 km/h (3 – 5 Bft)",
+      "lineSpec": "2 × 25 m poliéster 70 kg en winder",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Brida sencilla de dos ramales muy intuitiva de agrupar",
+        "Ripstop poliéster ligero que expulsa el aire en segundos",
+        "Bolsa con cremallera y espacio para devanadera y correas"
+      ],
+      "pros": [
+        "Baja densidad de bridas frente a una foil de 4 líneas de carrera",
+        "Permite despegar rápido tras un plegado ordenado"
+      ],
+      "cons": [
+        "Cuidado con guardar la arena dentro de las bocas de entrada",
+        "Conviene sustituir las gomas domésticas por velcro ancho"
+      ],
+      "analysis": "Ideal para practicar el hábito de guardar las líneas y la brida por separado antes de dar el salto a alas más grandes de 3 o 4 metros con decenas de ramales finos.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa traccion",
+      "queryUS": "HQ Symphony Beach III 1.8 Parafoil Kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 2.0",
+      "badge": "Single Skin Sin Celdas",
+      "bestFor": "Pilotos cansados de vaciar arena o aire de celdas interiores y que buscan empaquetado ultrarrápido",
+      "wingspanSpec": "292 cm (2,0 m²)",
+      "windRangeSpec": "9 – 43 km/h (5 – 23 nudos)",
+      "lineSpec": "Dyneema 200 daN · 18 m + barra",
+      "priceRange": "135 – 160 €/$",
+      "keySpecs": [
+        "Construcción monocapa que no acumula arena en cámaras cerradas",
+        "Se pliega mucho más pequeña que una foil de doble piel",
+        "Barra de control de 2 líneas lista para enrollar en ocho"
+      ],
+      "pros": [
+        "Empaquetado rápido tras una sesión en la costa",
+        "Brida robusta fácil de peinar y ordenar"
+      ],
+      "cons": [
+        "Precio notablemente mayor que una Symphony o Cross Kites",
+        "Sigue exigiendo recoger la brida separada de la tela"
+      ],
+      "analysis": "Al eliminar la tela inferior, la Uniq TR 2.0 reduce el volumen de plegado y simplifica el sacudido de arena, aunque el paso de agrupar la brida en una lazada suelta sigue siendo obligatorio.",
+      "queryES": "Peter Lynn Uniq Trainer 2.0 cometa kitesurf",
+      "queryUS": "Peter Lynn UNIQ TR 2.0 Trainer Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-metodos-plegado-foil",
+      "heading": "1. Comparativa de métodos para recoger una foil",
+      "paragraphs": [
+        "Quien pierde veinte minutos desenredando bridas en la playa casi siempre cometió el mismo error la tarde anterior: meter la cometa hecha un ovillo en la funda con los hilos todavía colgando sueltos. En cuanto mueves la mochila en el maletero, los lazos de la brida pasan por dentro de los extremos de las líneas formando nudos ciegos.",
+        "Existen cuatro formas fiables de guardar una cometa foil; el truco reside en adaptar el método al número de celdas y al viento presente en el momento de recoger."
+      ],
+      "table": {
+        "headers": [
+          "Método de plegado",
+          "Tipo de foil ideal",
+          "Riesgo de enredo",
+          "Tiempo aprox.",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "Envoltura de haz + doblado al centro",
+            "2 líneas / 1,3 – 2,5 m²",
+            "Muy bajo",
+            "1 – 2 min",
+            "Rápido y válido incluso con brisa"
+          ],
+          [
+            "Concertina (costilla sobre costilla)",
+            "4 líneas / celdas cerradas",
+            "Mínimo",
+            "3 – 4 min",
+            "Cuida refuerzos y perfiles internos"
+          ],
+          [
+            "Recogida en «paquete» (punta a punta)",
+            "Cualquier foil con viento fuerte",
+            "Bajo",
+            "2 min",
+            "Permite recoger solo sin que vuele"
+          ],
+          [
+            "Enrollar líneas unidas en la vela (NO)",
+            "Ninguno recomendado",
+            "Muy alto",
+            "30 s (luego 20 min)",
+            "Solo arruina la siguiente sesión"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Diferencia entre foil de celdas abiertas y cerradas",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        },
+        {
+          "label": "Guía de iniciación al power kiting",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        }
+      ]
+    },
+    {
+      "id": "paso-a-paso-bridas-sin-enredos",
+      "heading": "2. Protocolo en 5 pasos para guardar bridas impecables",
+      "paragraphs": [
+        "Asegura el aterrizaje con arena sobre el borde de fuga. Desconecta las líneas y enróllalas aparte en ocho sobre la devanadera: eso elimina la mitad de los enredos.",
+        "Agrupa las terminaciones de las bridas, peina los ramales hacia la tela y sujeta el haz con una cinta de velcro ancha o lazada floja."
+      ],
+      "bullets": [
+        "1. Sacude arena y aire desde el borde de fuga.",
+        "2. Pliega las orejas hacia el centro con las bridas dentro.",
+        "3. Sujeta el haz de bridas sin apretar.",
+        "4. Dobla al centro dejando bocas abiertas hacia fuera.",
+        "5. Enrolla desde el borde de fuga expulsando el aire."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis de la HQ Symphony Beach III 1.8",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "que-hacer-con-viento-fuerte-en-solitario",
+      "heading": "3. Cómo recoger solo con viento F4–F5",
+      "paragraphs": [
+        "Mantén la vela clavada con arena en una esquina, desconecta primero las líneas y enrolla cada ala hacia el centro colocándote a sotavento.",
+        "Si el viento empuja mucho, guárdala provisional en bolsa grande y ordena en concertina en casa."
+      ],
+      "callout": {
+        "label": "Evita nudos apretados en la brida",
+        "text": "Una lazada apretada en salitre húmedo se bloquea y al día siguiente estira los hilos."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir tamaño de cometa de tracción",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        }
+      ]
+    },
+    {
+      "id": "como-desliar-rapido-si-ya-hay-nudo",
+      "heading": "4. Qué hacer si ya llegas a la playa con una madeja de bridas",
+      "paragraphs": [
+        "Si abres la funda y encuentras un enredo severo, no tires nunca de las puntas hacia atrás: solo apretarás las vueltas. Coloca la cometa estirada en la hierba, suelta por completo el velcro o nudo de transporte y localiza las bridas principales (las más gruesas con funda que conectan con la barra o correas).",
+        "Separa primero las coletas izquierda y derecha dejándolas estiradas a ambos lados, y sacude suavemente el borde de ataque hacia arriba y abajo. El noventa por ciento de los cruces aparentes son simples bucles flojos que caen por su propio peso cuando se deja de tirar en dirección equivocada."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de tracción (power kites)",
+          "href": "/mejores-cometas-traccion-power-kites/"
+        },
+        {
+          "label": "Análisis de Peter Lynn Uniq Trainer",
+          "href": "/peter-lynn-uniq-trainer-analisis-opiniones/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo desconectar las líneas de vuelo cada vez que guardo la foil?",
+      "answer": "Es muy recomendable, sobre todo en cometas de más de 1,8 m o de 4 líneas. Guardar líneas y cometa separados en la misma bolsa evita el 80 % de los nudos de transporte y te permite revisar el estado de las fundas y nudos en el siguiente montaje."
+    },
+    {
+      "question": "¿Es malo guardar la cometa foil comprimida al máximo dentro de una bolsa pequeña?",
+      "answer": "En foils recreativas de ripstop sin varillas internas puedes doblarla compacta para viajar. Sin embargo, si tu vela incluye varillas plásticas rígidas de refuerzo en las bocas (típicas en alas cerradas de alto rendimiento), usa el método concertina para no marcar pliegues permanentes."
+    },
+    {
+      "question": "¿Cómo saco la arena fina atrapada en las celdas interiores?",
+      "answer": "No golpees la tela ni la metas en la lavadora. En casa, con la vela completamente seca, despliega la cometa boca abajo y sacude las puntas de las orejas hacia el exterior; en la mayoría de foils existen pequeños agujeros o velcros de drenaje en los extremos del borde de fuga."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

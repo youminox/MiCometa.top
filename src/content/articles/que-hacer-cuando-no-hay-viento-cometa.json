@@ -1,0 +1,210 @@
+{
+  "id": "info-11",
+  "slug": "que-hacer-cuando-no-hay-viento-cometa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Qué Hacer si Hay Poco Viento: Trucos para Elevar tu Cometa",
+  "metaDescription": "Qué Hacer si Hay Poco Viento: Trucos para Elevar tu Cometa. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "volar cometa poco viento",
+  "secondaryKeywords": [
+    "volar cometa poco viento guia",
+    "consejos cometas infantiles y familiares",
+    "volar cometa poco viento paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre volar cometa poco viento.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "5 – 12 km/h (1–2 Bft)",
+    "lines": "Hilo fino ligero 20 – 50 lb",
+    "skillLevel": "Familiar / Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min",
+  "wordCount": 1104,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando hay muy poco viento no conviene correr en círculos: basta elegir una cometa delta ligera sin cola pesada, usar hilo fino y aprovechar la técnica de bombeo y suelta larga a 20 o 30 metros donde la brisa es más estable. Retirar colas extra, subir el punto de brida y buscar espacios abiertos multiplica el éxito.",
+  "products": [
+    {
+      "name": "Mint's Colorful Life Delta",
+      "badge": "Gran Sustentación",
+      "bestFor": "Familias que suelen volar en parques de interior o tardes con brisa floja de 6 a 12 km/h",
+      "wingspanSpec": "160 × 80 cm (aprox. 63\")",
+      "windRangeSpec": "8 – 29 km/h (sube desde brisa suave)",
+      "lineSpec": "Bobina con 100 m de hilo ligero incluido",
+      "priceRange": "14 – 24 €/$",
+      "keySpecs": [
+        "Geometría delta ancha con buena superficie de sustentación",
+        "Varillas de resina ligeras de montaje sencillo",
+        "Cintas de cola extraíbles si necesitas ahorrar peso"
+      ],
+      "pros": [
+        "Capta la más mínima racha térmica mucho mejor que una diamante pequeña",
+        "Excelente relación calidad-precio para vuelos familiares"
+      ],
+      "cons": [
+        "Las cintas largas frenan un poco en calma casi total si no se retiran"
+      ],
+      "analysis": "Si vas al parque y el aire apenas mueve las hojas, una cometa delta ancha como la Mint's levanta el vuelo con la mitad de esfuerzo que una cometa infantil de plástico pequeño gracias a su perfil triangular.",
+      "queryES": "Mint's Colorful Life cometa delta arcoiris",
+      "queryUS": "Mint's Colorful Life Delta Kite Rainbow"
+    },
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Alternativa Amplia",
+      "bestFor": "Despegar con estabilidad en brisa débil gracias a una buena envergadura y quilla simple",
+      "wingspanSpec": "152 × 76 cm (aprox. 60\")",
+      "windRangeSpec": "8 – 29 km/h (2 – 4 Beaufort)",
+      "lineSpec": "Carrete con línea de 100 m incluida",
+      "priceRange": "16 – 26 €/$",
+      "keySpecs": [
+        "Poliéster ripstop ligero y resistente a desgarros",
+        "Despliegue rápido sin nudos complicados",
+        "Cola opcional con anclaje simple"
+      ],
+      "pros": [
+        "Estable en zonas con corrientes suaves y cambiantes",
+        "Mantiene muy bien la altitud al alcanzar los 25–30 metros"
+      ],
+      "cons": [
+        "En calma absoluta requiere lanzamiento a dos personas o bombeo"
+      ],
+      "analysis": "La HONBO Large Delta ofrece un rendimiento muy parecido en brisa escasa y destaca por lo fácil que resulta reducir peso quitando las cintas adicionales antes de soltar línea.",
+      "queryES": "HONBO cometa delta grande facil volar",
+      "queryUS": "HONBO Large Delta Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-correr-no-sirve-y-gradiente-viento",
+      "heading": "1. Por qué correr no funciona y dónde se esconde la brisa real",
+      "paragraphs": [
+        "Cuando no hace viento en la hierba, la reacción habitual consiste en salir corriendo con el brazo en alto. Aunque esa carrera logra levantar la cometa unos segundos, apenas te detienes se desploma porque no existe corriente continua que la sostenga a ras de suelo.",
+        "La razón es física: árboles, edificios y la propia rugosidad del terreno frenan los primeros 10 a 15 metros de aire (gradiente de viento). A partir de 20 o 30 metros de altura suele circular una brisa notablemente más rápida y uniforme. Tu único objetivo con viento escaso es hacer llegar la cometa hasta ese piso superior sin agotar los brazos."
+      ],
+      "table": {
+        "headers": [
+          "Nivel de viento",
+          "Señal visual",
+          "Ajuste recomendado",
+          "Cometa más eficaz"
+        ],
+        "rows": [
+          [
+            "Calma (0 – 2 km/h)",
+            "Humo recto, hojas quietas",
+            "No volar en exterior (o vuelo indoor)",
+            "Ultraligera sin varillas rígidas"
+          ],
+          [
+            "Ventolina (3 – 6 km/h)",
+            "Humo se inclina levemente",
+            "Quitar colas, hilo 20–30 lb y bombeo",
+            "Delta ancha o Rokkaku ligera"
+          ],
+          [
+            "Brisa débil (7 – 12 km/h)",
+            "Hojas rozan y se nota en la cara",
+            "Suelta a 25–30 m, brida algo baja",
+            "Delta 150–180 cm"
+          ],
+          [
+            "Brisa suave (13 – 19 km/h)",
+            "Banderas pequeñas extendidas",
+            "Configuración estándar con cola",
+            "Cualquier delta, diamante o parafoil"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        },
+        {
+          "label": "Cometa delta vs diamante: diferencias en viento",
+          "href": "/cometa-delta-vs-diamante-diferencias/"
+        }
+      ]
+    },
+    {
+      "id": "tecnica-bombeo-y-lanzamiento-en-dos-pasos",
+      "heading": "2. Técnica de lanzamiento largo y bombeo progresivo (pump & release)",
+      "paragraphs": [
+        "En lugar de correr por todo el campo, pide a un compañero que sostenga la cometa levantada a 20 o 30 metros en la dirección hacia la que sople el más ligero aliento. Cuando estés listo, avisa para que simplemente la suelte sin lanzarla hacia arriba y da dos o tres pasos hacia atrás recogiendo hilo al mismo tiempo.",
+        "Una vez que el ala empieza a ganar ángulo, alterna dos gestos suaves: tira de la cuerda unos dos metros hacia ti para darle velocidad aparente y, justo cuando el morro suba vertical, cede línea sin dejarla completamente floja. Repetir este ritmo te permite escalar hasta la capa de aire limpio en menos de un minuto."
+      ],
+      "bullets": [
+        "Usa un hilo fino de 20 a 40 lb: una cuerda gruesa de 100 lb pesa tanto que hunde la cometa en brisa débil.",
+        "Vigila la dirección de las nubes o banderas lejanas para detectar la ráfaga térmica segundos antes de que llegue.",
+        "Aprovecha las térmicas suaves de parques soleados entre media mañana y el atardecer."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas para adultos principiantes",
+          "href": "/mejores-cometas-adultos-principiantes/"
+        }
+      ]
+    },
+    {
+      "id": "aligerar-cometa-colas-y-ajuste-brida",
+      "heading": "3. Cómo aligerar tu cometa en 30 segundos: colas, esmerillones y brida",
+      "paragraphs": [
+        "Muchos padres dejan puestas todas las colas decorativas y un mosquetón metálico pesado aunque el día esté casi parado. Cada gramo extra cerca de la cola baja el ángulo de vuelo y obliga a la vela a generar más sustentación para no caer de panza. Retira colas secundarias o deja únicamente un lazo mínimo si el fabricante lo permite.",
+        "Si tu cometa incorpora nudo de brida regulable, desplazar el punto de enganche apenas 5 a 10 milímetros hacia arriba (más cerca de la nariz) reduce el ángulo de ataque y disminuye el arrastre, ayudando a que planee con menos aire. Eso sí, si se vuelve inestable y gira de lado, devuélvelo a su marca central."
+      ],
+      "callout": {
+        "label": "Cuándo merece la pena posponer el vuelo",
+        "text": "Si ni las copas altas de los árboles se mueven y una brizna de hierba seca cae vertical sin desviarse, ni la mejor delta recreativa subirá. Cambiar de hora —en playa suelen entrar brisas térmicas a partir de las 13:00— ahorra frustración a los niños."
+      }
+    },
+    {
+      "id": "elegir-ubicacion-y-cometa-adecuada",
+      "heading": "4. Dónde colocarte para ganar viento limpio y qué cometas no fallan",
+      "paragraphs": [
+        "Incluso un seto de tres metros crea detrás de sí una zona turbulenta de aire muerto que se extiende hasta diez veces su altura. Aléjate siempre de muros, bosques, dunas altas y gradas de campo deportivo. Un descampado plano, una loma suave despejada o la orilla abierta junto al mar rinden mucho mejor.",
+        "En días sistemáticamente tranquilos, los modelos con varillas ligeras y vela amplia (deltas de 150 a 220 cm) superan por goleada a las cometas tipo parafoil blando o pulpo, que necesitan al menos 12 km/h solo para inflar las celdas internas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "A qué edad pueden volar cometa los niños con seguridad",
+          "href": "/mejor-edad-cometa-ninos-seguridad/"
+        },
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo correr con una cometa para que vuele?",
+      "answer": "No daña la cometa, pero suele provocar caídas bruscas cuando te paras, además de que los niños acaban exhaustos y tropiezan mirando hacia atrás. Es mucho más eficaz soltar 20 metros de hilo, quitar colas pesadas y esperar una ráfaga en campo abierto."
+    },
+    {
+      "question": "¿Por qué las cometas pulpo o sin varillas no suben con poco viento?",
+      "answer": "Los modelos blandos (parafoil) carecen de esqueleto rígido y necesitan presión interna de aire para adoptar forma de ala. Con menos de 10–12 km/h las bocas no se inflan y el tejido cae doblado sobre la arena."
+    },
+    {
+      "question": "¿Qué cometa aguanta mejor en un parque de ciudad con poca brisa?",
+      "answer": "Una cometa delta ligera de 150 a 180 cm hecha en poliéster ripstop con armazón fino. Su proporción triangular ofrece gran superficie alar y un deslizamiento natural excelente incluso cuando el aire apenas sopla a 7–10 km/h."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-delta-vs-diamante-diferencias",
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejor-edad-cometa-ninos-seguridad",
+    "mejores-cometas-adultos-principiantes"
+  ]
+}

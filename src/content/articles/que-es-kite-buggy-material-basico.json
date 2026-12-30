@@ -1,0 +1,213 @@
+{
+  "id": "info-55",
+  "slug": "que-es-kite-buggy-material-basico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Qué Es el Kite Buggy: Viento, Terreno y Cometa Ideal para Empezar",
+  "metaDescription": "Qué Es el Kite Buggy: Viento, Terreno y Cometa Ideal para Empezar. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "que es kite buggy iniciacion",
+  "secondaryKeywords": [
+    "que es kite buggy iniciacion guia",
+    "consejos cometas de tracción",
+    "que es kite buggy iniciacion paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre que es kite buggy iniciacion.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "2,0 – 4,0 m² (cometa de iniciación)",
+    "windRange": "12 – 32 km/h (F3 – F5)",
+    "lines": "2/3 líneas (entrenamiento) o 4 líneas quad",
+    "skillLevel": "Iniciación a Intermedio",
+    "frame": "Buggy de 3 ruedas en acero o inoxidable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min",
+  "wordCount": 1126,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El kite buggy es un deporte de tracción terrestre donde pilotas un carro ligero de tres ruedas sentado mientras una cometa foil tira de ti. Se dirige con los pies en el eje delantero y funciona en playas anchas o lagos secos, empezando con cometas de 2 a 3 m², casco y viento estable.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Fase 1: Control estático",
+      "bestFor": "Aprender la ventana de viento y la coordinación de brazos antes de subirse al buggy",
+      "wingspanSpec": "180 cm (aprox. 71\")",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Construcción ram-air sin varillas resistente a golpes",
+        "Correas acolchadas y líneas de 25 metros listas para volar",
+        "Excelente relación tamaño-precio para primeras tardes en playa"
+      ],
+      "pros": [
+        "Tracción predecible y noble para practicar ochos sin mirar la vela",
+        "Ideal para entender la zona de potencia sin asumir riesgos altos"
+      ],
+      "cons": [
+        "Se queda corta para mover un buggy con viento inferior a 25 km/h",
+        "No incorpora frenos de cuatro líneas"
+      ],
+      "analysis": "Antes de invertir en un buggy y una quad foil de 3 a 4 m², todo piloto necesita pilotar sin mirar la cometa. La Symphony Beach III 1.8 cubre esa primera etapa a bajo coste y después sigue siendo una excelente cometa recreativa de viento fuerte.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa",
+      "queryUS": "HQ Symphony Beach III 1.8 kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 2.0",
+      "badge": "Entrenamiento avanzado",
+      "bestFor": "Volar sentado en la arena con tracción firme y control de seguridad tipo barra",
+      "wingspanSpec": "292 cm (2,0 m² monocapa)",
+      "windRangeSpec": "9 – 43 km/h (5 – 23 nudos)",
+      "lineSpec": "Dyneema 200 daN · 18 m + barra fija",
+      "priceRange": "135 – 160 €/$",
+      "keySpecs": [
+        "Perfil single-skin ultrarresistente a impactos",
+        "Incluye leash de seguridad que mata la tracción al soltar",
+        "Estabilidad destacada ante rachas costeras irregulares"
+      ],
+      "pros": [
+        "Entrega empuje serio para sus 2,0 m² reales",
+        "Excelente paso intermedio hacia foils quad específicas de buggy"
+      ],
+      "cons": [
+        "Menor capacidad de frenado fino que unas manijas de 4 líneas"
+      ],
+      "analysis": "Gracias a su diseño monocapa, la Uniq Trainer 2.0 genera mucha más tracción por metro cuadrado que una foil básica de dos telas y tolera caídas repetidas sobre arena dura sin reventar celdas.",
+      "queryES": "Peter Lynn Uniq Trainer 2.0 cometa",
+      "queryUS": "Peter Lynn Uniq TR 2.0 trainer kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-kite-buggy-y-como-se-dirige",
+      "heading": "1. Cómo funciona un buggy de tracción y por qué engancha",
+      "paragraphs": [
+        "Un kite buggy combina un chasis triangular muy bajo —normalmente de acero galvanizado o inoxidable—, un asiento textil suspendido con protecciones laterales, dos ruedas traseras anchas y una rueda delantera giratoria apoyada en dos estriberas. Mientras tus pies orientan el rumbo del carro, las manos controlan la cometa de tracción por separado.",
+        "La ventaja frente al kitesurf o al mountainboard es la curva de aprendizaje mucho más amable: no hay que mantener el equilibrio sobre una tabla ni lidiar con olas. En una primera tarde con viento de través (side-shore), la mayoría de principiantes ya logra rodar decenas de metros en línea recta y ejecutar sus primeros giros amplios a favor del viento."
+      ],
+      "bullets": [
+        "Eje delantero con los pies: empujas con el pie izquierdo para girar a la izquierda y con el derecho para ir a la derecha.",
+        "Ruedas anchas (bigfoot o midi): evitan hundirse en arena blanda o irregular.",
+        "Centro de gravedad bajo: reduce el riesgo de vuelco si la cometa tira en ángulo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        },
+        {
+          "label": "Cuánto sirve una trainer kite antes del kitesurf",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        }
+      ]
+    },
+    {
+      "id": "tamano-de-cometa-y-viento-tabla",
+      "heading": "2. Tamaño de cometa recomendado según viento y terreno",
+      "paragraphs": [
+        "El mayor error al iniciarse en buggy es sacar una cometa de 5 m² el primer día pensando que más tela equivale a más diversión. En realidad, la rodadura de un carro ofrece muy poca fricción: sobre arena compacta o pista dura, una foil de 3 m² con 20 km/h alcanza fácilmente velocidades que intimidan a un novato.",
+        "Si el terreno tiene hierba algo alta o arena seca suelta, necesitarás aproximadamente entre un 25 % y un 40 % más de superficie de vela para vencer el rozamiento de las ruedas que sobre playa húmeda firme."
+      ],
+      "table": {
+        "headers": [
+          "Viento (Beaufort)",
+          "Playa dura / lago seco",
+          "Césped corto / tierra firme",
+          "Nivel recomendado"
+        ],
+        "rows": [
+          [
+            "12 – 18 km/h (F3)",
+            "3,0 – 4,0 m²",
+            "4,0 – 5,0 m²",
+            "Ideal para primeras rodadas lentas"
+          ],
+          [
+            "19 – 28 km/h (F4)",
+            "2,0 – 3,0 m²",
+            "3,0 – 3,5 m²",
+            "Rango óptimo con casco y control previo"
+          ],
+          [
+            "29 – 38 km/h (F5)",
+            "1,5 – 2,2 m²",
+            "2,0 – 2,5 m²",
+            "Solo con dominio de frenos de 4 líneas"
+          ],
+          [
+            "> 38 km/h (F6)",
+            "< 1,5 m² o pausa",
+            "< 1,8 m² o pausa",
+            "Desaconsejado en etapa de iniciación"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo calcular el tamaño de una power kite",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "terreno-y-equipo-de-seguridad",
+      "heading": "3. Dónde rodar y equipamiento de protección imprescindible",
+      "paragraphs": [
+        "El spot perfecto combina amplitud sin obstáculos a sotavento (al menos 150–200 metros libres), superficie llana y viento limpio que entre paralelo o en diagonal a la zona de rodadura. En España y Europa destacan playas anchas con marea baja y explanadas de aeródromos abandonados o campas habilitadas, respetando siempre las normativas municipales sobre tracción terrestre.",
+        "Nunca ruedes sin casco —incluso a 15 km/h un vuelco lateral golpea con fuerza contra la arena compacta—. Completa el equipo con gafas envolventes contra la proyección de arena de la rueda delantera, guantes con palma reforzada, calzado cerrado que no resbale en las estriberas y una suelta rápida (kite killer o leash) conectada a las muñecas si vuelas con manijas quad."
+      ],
+      "callout": {
+        "label": "Norma básica de los primeros días",
+        "text": "Antes de engancharte a un arnés, aprende a rodar únicamente sujetando la cometa a pulso (unhooked). De ese modo puedes soltar la tracción en una décima de segundo si una ráfaga intenta levantarte o sacarte lateralmente del asiento."
+      },
+      "inlineLinks": [
+        {
+          "label": "Diferencia entre foil de celdas abiertas y cerradas",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        }
+      ]
+    },
+    {
+      "id": "progresion-estatica-a-buggy",
+      "heading": "4. De cometa de 2 líneas a manijas quad de 4 líneas",
+      "paragraphs": [
+        "El aprendizaje más rápido se divide en dos pasos claros. Primero, acumula varias horas de pie y luego sentado directamente en la arena usando una cometa de dos o tres líneas sin carro, practicando ochos continuos y despegues laterales sin desviar la vista del horizonte.",
+        "Cuando seas capaz de aparcar la vela quieta en el borde de la ventana y en el cenit, el salto al buggy con una foil de celdas abiertas de 4 líneas y manijas quad resulta natural. Esas dos líneas traseras adicionales permiten frenar el borde de fuga para reducir velocidad al entrar en un giro cerrado, aterrizar solo o relanzar la cometa marcha atrás sin bajar del asiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un arnés desde el primer día en kite buggy?",
+      "answer": "No. Conviene empezar sin arnés, sujetando las manijas o la barra con las manos, para poder soltar al instante ante cualquier racha. El arnés se incorpora más adelante cuando ya controlas frenos y suelta rápida con reflejo automático."
+    },
+    {
+      "question": "¿Qué diferencia hay entre usar barra y manijas quad dentro del buggy?",
+      "answer": "Con manijas quad de 4 líneas dispones de frenado independiente mucho más fino, mayor giro en vientos flojos y relanzamiento marcha atrás sin salir del carro. Por eso la inmensa mayoría de pilotos de buggy prefiere cuatro líneas frente a barra fija."
+    },
+    {
+      "question": "¿Cuánto cuesta un equipo básico completo para iniciarse?",
+      "answer": "Un buggy de iniciación nuevo oscila entre 350 y 600 €, mientras que una cometa foil quad de 2,5 a 3,5 m² ronda los 180–300 €, más casco y protecciones (60–100 €). Comenzar alquilando o con una cometa de 2 líneas económica permite confirmar si te apasiona antes de invertir."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

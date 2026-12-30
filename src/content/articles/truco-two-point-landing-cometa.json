@@ -1,0 +1,202 @@
+{
+  "id": "info-34",
+  "slug": "truco-two-point-landing-cometa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Lograr un Aterrizaje de Dos Puntos (Two-Point Landing)",
+  "metaDescription": "Cómo Lograr un Aterrizaje de Dos Puntos (Two-Point Landing). Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "two point landing cometa",
+  "secondaryKeywords": [
+    "two point landing cometa guia",
+    "consejos cometas acrobáticas",
+    "two point landing cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre two point landing cometa.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "10 – 26 km/h (viento estable)",
+    "lines": "2 líneas · Dyneema/Spectra 20–25 m",
+    "skillLevel": "Intermedio (cometa rígida)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min",
+  "wordCount": 1062,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El aterrizaje de dos puntos (two-point landing) consiste en posar una cometa acrobática rígida erguida sobre ambas puntas de ala en pleno borde de la ventana. Se logra descendiendo despacio desde el centro hacia el lateral, haciendo un breve giro para nivelar el morro arriba y soltando la tensión con un paso firme hacia delante justo antes del suelo.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Rígida para Practicar",
+      "bestFor": "Iniciarse en aterrizajes de precisión y dos puntos con un ala robusta y manejable",
+      "wingspanSpec": "145 cm (57\")",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 90 lb · 2 × 25,9 m",
+      "priceRange": "55 – 70 €/$",
+      "keySpecs": [
+        "Armazón compuesto resistente de carbono y vidrio",
+        "Puntas reforzadas para apoyar sobre césped o arena",
+        "Respuesta viva para ensayar nivelación lateral"
+      ],
+      "pros": [
+        "Tamaño contenido muy fácil de frenar con un solo paso hacia delante",
+        "Soporta pequeños rebotes durante los primeros intentos"
+      ],
+      "cons": [
+        "Al ser rápida exige anticipar el freno unos metros antes en viento fuerte"
+      ],
+      "analysis": "El two-point landing requiere obligatoriamente una cometa de varillas con puntas definidas que puedan apoyarse erguidas en el terreno. La Prism Jazz 2.0 permite ensayar la mecánica de borde y stall a precio contenido, aunque las acrobáticas de 180 a 220 cm con Dyneema ofrecen un aterrizaje aún más lento y elegante.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 dual line stunt kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Entrenamiento de Ventana",
+      "bestFor": "Dominar el borde de la ventana y el control de potencia suave sin riesgo de romper varillas",
+      "wingspanSpec": "140 cm · Parafoil sin varillas",
+      "windRangeSpec": "13 – 40 km/h (8 – 25 mph)",
+      "lineSpec": "Poliéster 80 lb · 2 × 18 m",
+      "priceRange": "42 – 55 €/$",
+      "keySpecs": [
+        "Celdas blandas irrompibles ideales para aprender geografía del viento",
+        "Muy estable aparcada en el borde izquierdo o derecho",
+        "Empaque ultracompacto de bolsillo"
+      ],
+      "pros": [
+        "Cero varillas que astillar mientras automatizas el borde de ventana",
+        "Buen control de descenso progresivo"
+      ],
+      "cons": [
+        "Por ser foil blanda no puede mantenerse vertical en two-point landing real"
+      ],
+      "analysis": "Si todavía bajas demasiado rápido hacia el centro de la ventana, una foil blanda como la Synapse 140 te permite aprender sin estrés a aparcar en los extremos y caminar hacia el ala para matar la tracción antes de intentar el aterrizaje de dos puntos con una delta rígida.",
+      "queryES": "Prism Synapse 140 cometa parafoil",
+      "queryUS": "Prism Synapse 140 dual line parafoil kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-y-requisitos-del-equipo",
+      "heading": "1. Qué es el two-point landing y qué necesitas para que salga limpio",
+      "paragraphs": [
+        "En competición de precisión y vuelo deportivo, el two-point landing marca la diferencia entre clavar la cometa en el césped o dejarla descansar en posición vertical lista para despegar de nuevo en el mismo segundo. Es el movimiento hermano del stall (entrada en pérdida): cuando el ala se queda prácticamente sin presión de aire en el borde de la ventana, ambos extremos de ala se apoyan suavemente en la arena o hierba mientras el morro mira al cielo.",
+        "Solo funciona bien con cometas acrobáticas rígidas (delta de 2 líneas) porque necesitan estructura de bordes de ataque y standoffs que sostengan la vela en pie al cesar la sustentación. Las líneas de bajo estiramiento como Dyneema o Spectra facilitan enormemente sentir el instante exacto en el que la vela flota sin tracción."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Ventana de viento explicada para acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "secuencia-paso-a-paso-por-fases",
+      "heading": "2. Secuencia paso a paso y tiempos de mano",
+      "paragraphs": [
+        "El error más frecuente es intentar frenar en plena zona de potencia (justo en el centro frente a ti), donde el viento empuja demasiado fuerte. Todo el secreto está en preparar el ángulo en el borde lateral, donde el aire ya llega casi rasante a la vela."
+      ],
+      "table": {
+        "headers": [
+          "Fase",
+          "Zona de la ventana",
+          "Acción de manos y pies",
+          "Qué debe hacer la cometa"
+        ],
+        "rows": [
+          [
+            "1. Aproximación",
+            "Del centro al borde (2–3 m de altura)",
+            "Vuela horizontal hacia el extremo sin acelerar",
+            "Desacelerar gradualmente al rozar el borde"
+          ],
+          [
+            "2. Nivelación (Push-turn)",
+            "Borde lateral (1–1,5 m de altura)",
+            "Empuja suavemente la mano superior hacia delante",
+            "Girar morro arriba paralela al suelo"
+          ],
+          [
+            "3. Flotación (Stall)",
+            "A 30–60 cm de la hierba o arena",
+            "Ambas manos juntas al frente; quietud total",
+            "Perder empuje y flotar vertical despacio"
+          ],
+          [
+            "4. Posado",
+            "Contacto con el suelo",
+            "Da 1–2 pasos rápidos hacia la cometa",
+            "Apoyar las dos puntas sin volcar atrás"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-corregir-viento-fuerte-y-viento-suave",
+      "heading": "3. Cómo adaptar el timing al viento real del día",
+      "paragraphs": [
+        "En brisa ligera (8 a 14 km/h) el two-point landing parece casi a cámara lenta: basta adelantar los brazos para que el ala se detenga en el aire y baje por su propio peso hasta apoyarse con suavidad. Cuidado con caminar demasiado hacia ella o la vela caerá de espaldas hacia ti.",
+        "Cuando superas los 20 km/h el borde real de la ventana se desplaza ligeramente hacia atrás respecto a tus pies y el aire mantiene el ala viva hasta el último centímetro. Necesitarás ejecutar el push-turn más lejos hacia el lateral (a unos 80–85° respecto al eje del viento), dar dos pasos ágiles hacia la cometa nada más nivelarla y mantener un mínimo contacto táctil en las líneas para que las ráfagas no la vuelquen."
+      ],
+      "callout": {
+        "label": "Ejercicio previo de 5 minutos",
+        "text": "Antes de probar junto al suelo, practica el stall a 4 o 5 metros de altura en el borde izquierdo y derecho. Cuando logres congelar el ala morro arriba durante dos segundos seguidos sin que caiga de lado, baja la práctica a medio metro del suelo."
+      }
+    },
+    {
+      "id": "errores-tipicos-al-aterrizar-y-como-arreglarlos",
+      "heading": "4. Los tres fallos típicos (y cómo diagnosticar cada uno)",
+      "paragraphs": [
+        "La mayoría de pilotos aprende el two-point landing en una o dos sesiones si corrige el gesto exacto en vez de repetir el fallo. Fíjate en qué punta toca primero y hacia dónde cae la vela."
+      ],
+      "bullets": [
+        "Se clava solo la punta inferior: entraste demasiado bajo y no empujaste con decisión la mano superior para poner el ala horizontal.",
+        "La cometa sale disparada hacia el cielo al tocar: retrocediste el cuerpo o diste un tirón involuntario justo al rozar la hierba; recuerda terminar con un paso hacia delante.",
+        "Se desploma plana de espaldas (o boca abajo): te pasaste caminando hacia ella y dejaste las líneas completamente muertas antes de tiempo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Mejores cometas de trucos freestyle y slackline",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor aterrizar hacia el borde izquierdo o el derecho?",
+      "answer": "La técnica es simétrica, pero conviene dominar ambos lados para adaptarse a rachas o espectadores en la playa. Suele resultar más cómodo empezar en el borde donde notas menos turbulencia de árboles o edificios."
+    },
+    {
+      "question": "¿Si la cometa cae siempre hacia atrás en viento fuerte, qué estoy haciendo mal?",
+      "answer": "Lo más habitual es dar demasiada cuerda floja justo antes de posarla o entrar demasiado dentro de la ventana. Prueba a aterrizar un metro más lejos hacia el lateral y da un paso corto manteniendo las puntas asentadas."
+    },
+    {
+      "question": "¿Puedo hacer two-point landing con una cometa parafoil de 2 líneas?",
+      "answer": "No de forma real: al no tener varillas, una foil pierde forma y se pliega en el suelo al quitarle presión. Con ella el equivalente correcto es aterrizar por deslizamiento lateral en el extremo de la ventana."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "info-60",
+  "slug": "como-evitar-lofting-en-viento-racheado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Qué Es el Lofting en Power Kites y Cómo Evitar Ráfagas Peligrosas",
+  "metaDescription": "Qué Es el Lofting en Power Kites y Cómo Evitar Ráfagas Peligrosas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "evitar lofting cometa traccion",
+  "secondaryKeywords": [
+    "evitar lofting cometa traccion guia",
+    "consejos cometas de tracción",
+    "evitar lofting cometa traccion paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre evitar lofting cometa traccion.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "9 – 45 km/h (precaución en rachas >30 %)",
+    "lines": "2–3 líneas con leash o 4 líneas con kite killers",
+    "skillLevel": "Seguridad esencial en power kiting"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min",
+  "wordCount": 1119,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El lofting es el levantamiento vertical involuntario del piloto provocado cuando una cometa de tracción aparcada en el cenit recibe una ráfaga ascendente o un giro de frente tormentoso. Para evitarlo, nunca descanses con el ala sobre tu cabeza, baja la cometa al borde lateral de la ventana, dimensiona según la racha máxima y usa sistema de liberación rápida.",
+  "products": [
+    {
+      "name": "Peter Lynn Uniq Trainer 1.5",
+      "badge": "Seguridad con 3.ª Línea",
+      "bestFor": "Aprender power kiting y preparación de kitesurf minimizando el riesgo de arrastre y lofting",
+      "wingspanSpec": "237 cm · 1,5 m² monocapa",
+      "windRangeSpec": "11 – 50 km/h (6 – 27 nudos)",
+      "lineSpec": "Dyneema 18 m + barra fija con leash",
+      "priceRange": "95 – 130 €/$",
+      "keySpecs": [
+        "Superficie moderada de 1,5 m² muy noble en vientos alegres",
+        "Barra con tercera línea central de seguridad unida a la muñeca",
+        "Construcción single-skin ligera sin cámaras que estallen al caer"
+      ],
+      "pros": [
+        "Al soltar la barra la cometa pierde tracción de inmediato y cae",
+        "Excelente control para practicar aparcamiento lateral en el borde"
+      ],
+      "cons": [
+        "No incluye casco ni protecciones; siempre se recomiendan con viento fuerte"
+      ],
+      "analysis": "Reducir metros cuadrados y contar con tercera línea de seguridad es la barrera física más eficaz contra el lofting cuando todavía estás aprendiendo a leer las rachas de playa. Su respuesta predecible te deja practicar la bajada al borde sin sorpresas.",
+      "queryES": "Peter Lynn Uniq Trainer cometa barra",
+      "queryUS": "Peter Lynn Uniq Trainer Kite Bar"
+    },
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Tamaño Controlado",
+      "bestFor": "Iniciación recreativa en tierra para sentir la tracción progresiva antes de subir de área",
+      "wingspanSpec": "180 cm (aprox. 71\")",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Foil ram-air sin varillas de 1,8 m de envergadura",
+        "Correas acolchadas independientes de fácil agarre",
+        "Vuelo estable en el borde lateral de la ventana"
+      ],
+      "pros": [
+        "Mucha diversión en fuerza 3–4 Beaufort sin capacidad de elevar a un adulto",
+        "Ideal para entender cómo crece el tirón cerca del centro"
+      ],
+      "cons": [
+        "Al carecer de tercera línea o kite killers, nunca debe usarse en rachas de temporal"
+      ],
+      "analysis": "Una de las causas clásicas de lofting es empezar directamente con una foil de 3,5 o 4 m² en días de viento cambiante. Volar primero una 1,8 m como la Symphony Beach III te enseña cuánto multiplica la fuerza cada salto de 10 km/h.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa",
+      "queryUS": "HQ Symphony Beach III 1.8 Foil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-lofting-por-que-sucede-en-el-cenit",
+      "heading": "1. Qué es exactamente el lofting y por qué ocurre incluso sin volar",
+      "paragraphs": [
+        "Muchos principiantes creen que el cenit (las 12 en punto directamente sobre la cabeza) es el lugar más seguro para descansar con una cometa de tracción. En viento laminar constante puede parecer tranquilo, pero en realidad es una trampa peligrosa cuando el cielo está inestable: al entrar una ráfaga súbita, un cambio de dirección de 20° o una corriente térmica ascendente antes de una nube oscura, la cometa tira directamente hacia arriba y puede despegar al piloto del suelo varios metros en un segundo.",
+        "El daño grave rara vez ocurre en el ascenso, sino al caer de golpe cuando la racha cesa o el ala sobrevuela al piloto y colapsa (lo que en argot se llama luffing o colapso de borde). Al ir anclado a un arnés o aferrado por miedo a las manijas, el impacto contra arena dura o césped suele terminar en lesiones de tobillo, muñeca o columna."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Iniciación al power kiting: qué esperar de tu primera cometa",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        },
+        {
+          "label": "Cómo calcular los m² de una power kite según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        }
+      ]
+    },
+    {
+      "id": "senales-de-riesgo-y-como-actuar",
+      "heading": "2. Señales de viento racheado y respuesta inmediata por escenario",
+      "paragraphs": [
+        "Antes de sacar la cometa de la bolsa conviene mirar las ráfagas máximas, la forma de las nubes y la presencia de obstáculos a barlovento. La siguiente tabla resume los umbrales de peligro más habituales en tierra."
+      ],
+      "table": {
+        "headers": [
+          "Situación observada",
+          "Nivel de riesgo",
+          "Qué provoca el lofting",
+          "Acción preventiva inmediata"
+        ],
+        "rows": [
+          [
+            "Racha > 30–35 % sobre la media",
+            "Alto",
+            "Pico súbito de sustentación (la fuerza crece al cuadrado)",
+            "Bajar una talla de cometa o aterrizar y esperar"
+          ],
+          [
+            "Cúmulos oscuros / frente frío cercano",
+            "Crítico",
+            "Corrientes ascendentes violentas y giro brusco del viento",
+            "Recoger por completo al menos 15 min antes de su llegada"
+          ],
+          [
+            "Viento interior tras edificios o árboles",
+            "Alto",
+            "Rotores turbulentos y calmas seguidas de golpes secos",
+            "Cambiar a descampado amplio o usar foil pequeña"
+          ],
+          [
+            "Cometa aparcada fija a las 12 (cenit)",
+            "Moderado–Alto",
+            "Vector de tracción 100 % vertical sobre el piloto",
+            "Mantenerla siempre baja a 10 o 2 en el borde lateral"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-anti-lofting-en-tierra",
+      "heading": "3. Cinco reglas de campo para evitar despegar involuntariamente",
+      "paragraphs": [
+        "Recuerda que la potencia de una cometa no aumenta de forma lineal con la velocidad del viento, sino aproximadamente con el cuadrado de esa velocidad: si una racha pasa de 20 a 30 km/h (un 50 % más rápido), la fuerza de tracción se multiplica por 2,25. Ese salto brutal pilla desprevenido a quien elige el tamaño guiándose solo por la media.",
+        "Durante las pausas, lleva siempre la cometa hacia un lateral cerca de las 2 o las 10 en punto, a unos dos o tres metros del suelo, donde cualquier golpe de aire empuja de lado (permitiendo absorberlo con las piernas) en vez de levantarte verticalmente. Si vuelas con arnés en buggy o landboard, asegúrate de entrenar a ciegas la suelta rápida antes de salir con fuerza 4 Beaufort."
+      ],
+      "callout": {
+        "label": "Si ya notas que los pies pierden suelo",
+        "text": "Nunca sueltes la cometa cuando ya estés suspendido a dos o tres metros de altura: caerás a plomo. Si el despegue ocurrió con las líneas en mano a ras de suelo, suelta inmediatamente al primer tirón (si llevas leash o kite killers) para que el ala se apague en tierra."
+      }
+    },
+    {
+      "id": "equipo-y-dimensionado-seguro",
+      "heading": "4. Dimensionado por ráfaga máxima y equipo de protección",
+      "paragraphs": [
+        "La prevención real empieza en la mochila antes de montar el equipo. Llevar al menos dos tamaños distintos o desistir en jornadas de temporal ahorra más lesiones que cualquier maniobra avanzada."
+      ],
+      "bullets": [
+        "Dimensiona siempre para el pico de racha previsto, nunca para la calma media de la hora.",
+        "Mantén una distancia libre de sotavento equivalente a tres veces la longitud de tus líneas (sin vallas, rocas ni carreteras).",
+        "No ates nunca las manijas ni la barra con vueltas alrededor de la muñeca; confía solo en leash homologado o kite killers probados.",
+        "Usa casco ligero y guantes si vas a volar en tierra con vientos superiores a 25 km/h o usando cometas de más de 2,5 m²."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Mejores cometas de tracción (power kites)",
+          "href": "/mejores-cometas-traccion-power-kites/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puede ocurrir lofting en la playa con viento constante desde el mar?",
+      "answer": "Es menos frecuente que en parques interiores rodeados de árboles, pero sigue pasando cuando se acerca un chubasco, una línea de turbonada o una racha súbita junto a dunas y espigones que redirigen el aire hacia arriba."
+    },
+    {
+      "question": "¿Qué diferencia hay entre arrastre (drag) y lofting?",
+      "answer": "El arrastre te desliza horizontalmente sobre la arena o la hierba cuando la cometa cruza la zona de potencia; el lofting te levanta verticalmente del suelo con la cometa sobre tu cabeza, lo que implica riesgo alto de caída de impacto."
+    },
+    {
+      "question": "¿Un modelo de celdas abiertas tiene menos riesgo de lofting que uno de celdas cerradas?",
+      "answer": "Cualquier foil de gran superficie puede generar lofting si está sobredimensionada para la racha. La ventaja de las celdas abiertas y las single-skin en tierra es que, al accionar los frenos o soltar el leash, vacían presión y caen mucho más rápido."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

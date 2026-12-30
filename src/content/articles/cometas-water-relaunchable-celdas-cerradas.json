@@ -1,0 +1,264 @@
+{
+  "id": "tx-80",
+  "slug": "cometas-water-relaunchable-celdas-cerradas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Cometas de Celdas Cerradas Relanzables en Agua",
+  "metaDescription": "Modelos cerrados tipo foil con válvulas antirretorno para entrenar en la orilla del mar sin arriesgarse a inundar las celdas.",
+  "primaryKeyword": "cometas celdas cerradas agua kitesurf",
+  "secondaryKeywords": [
+    "cometas celdas cerradas agua kitesurf amazon",
+    "hq4 hydra ii 300",
+    "cometas de tracción",
+    "opiniones cometas celdas cerradas agua kitesurf"
+  ],
+  "searchIntentSummary": "Comparativa comercial de la subcategoría cometas celdas cerradas agua kitesurf con modelos reales.",
+  "amazonBrandsModels": [
+    "HQ4 Hydra II 300",
+    "HQ4 Hydra II 350",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "307 – 354 cm (2,6 – 3,4 m² reales)",
+    "windRange": "6 – 45 km/h (óptimo 10 – 28 km/h)",
+    "lines": "Dyneema 220 kp · 3 × 20 m + barra 50 cm",
+    "skillLevel": "Principiante a Intermedio",
+    "frame": "Foil celdas cerradas con válvulas (sin varillas)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min",
+  "wordCount": 1209,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cometas de celdas cerradas relanzables en agua sustituyen las bocas abiertas por válvulas antirretorno que retienen el aire interior si la vela cae al mar. Para entrenar body drag y preparación de kitesurf en la orilla, la HQ4 Hydra II 300 (2,6 m² reales) ofrece el mejor equilibrio entre control y empuje; la Hydra II 350 añade tracción para pilotos pesados o viento flojo.",
+  "comparisonTable": {
+    "caption": "Comparativa de trainers anfibias de celdas cerradas y alternativa terrestre",
+    "headers": [
+      "Modelo",
+      "Tipo de vela",
+      "Área / Envergadura",
+      "Líneas y barra",
+      "Relanza en agua",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "HQ4 Hydra II 300",
+        "Celdas cerradas (15 celdas)",
+        "2,6 m² · 307 cm",
+        "3 × 20 m Dyneema 220 kp + barra 50 cm",
+        "Sí (válvulas + cremallera)",
+        "295 – 360 €/$"
+      ],
+      [
+        "HQ4 Hydra II 350",
+        "Celdas cerradas (15 celdas)",
+        "3,4 m² · 354 cm",
+        "3 × 20 m Dyneema 220 kp + barra 50 cm",
+        "Sí (válvulas + cremallera)",
+        "360 – 395 €/$"
+      ],
+      [
+        "Peter Lynn Uniq Trainer 2.0",
+        "Single skin (monocapa)",
+        "2,0 m² · 292 cm",
+        "2 × 18 m Dyneema 200 daN + barra",
+        "No (solo tierra)",
+        "135 – 160 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HQ4 Hydra II 300",
+      "badge": "Más Equilibrada",
+      "bestFor": "Pilotos de 55 a 85 kg que quieren practicar body drag, control con barra y relanzamiento en orilla con seguridad",
+      "wingspanSpec": "307 × 102 cm · 2,6 m² reales (15 celdas)",
+      "windRangeSpec": "6 – 45 km/h (óptimo 10 – 28 km/h)",
+      "lineSpec": "Dyneema 220 kp · 3 × 20 m + barra 50 cm y leash",
+      "priceRange": "295 – 360 €/$",
+      "keySpecs": [
+        "15 celdas cerradas con válvulas unidireccionales y cremallera de vaciado",
+        "Aspect Ratio 3,62 para vuelo estable y predecible",
+        "Tercera línea central para matar potencia y relanzar en marcha atrás",
+        "Brida reducida que disminuye arrastre y enredos en la espuma"
+      ],
+      "pros": [
+        "Flota y relanza desde el agua sin llenarse en cada caída",
+        "Sirve tanto en arena para dominar la ventana como en mar somero",
+        "El tamaño 300 evita tirones excesivos cuando sube la brisa a 20 – 25 km/h"
+      ],
+      "cons": [
+        "Precio claramente superior al de una trainer abierta terrestre",
+        "No es una cometa de kitesurf con depower para navegar con tabla"
+      ],
+      "analysis": "La Hydra II 300 es la referencia anfibia para quienes desean ahorrar horas de escuela practicando en agua poco profunda. En comparación con foils abiertas que mueren en el primer chapuzón, su válvula antirretorno conserva presión suficiente para volver a despegar tirando de un extremo de la barra o de la tercera línea.",
+      "queryES": "HQ4 Hydra II 300 cometa trainer agua",
+      "queryUS": "HQ4 Hydra II 300 Water Relaunch Trainer Kite"
+    },
+    {
+      "name": "HQ4 Hydra II 350",
+      "badge": "Mayor Empuje",
+      "bestFor": "Pilotos de más de 80 kg o zonas con brisas suaves constantes de 10 a 18 km/h",
+      "wingspanSpec": "354 × 116 cm · 3,4 m² planos (15 celdas)",
+      "windRangeSpec": "6 – 34 km/h (3 – 18 nudos)",
+      "lineSpec": "Dyneema 220 kp · 3 × 20 m + barra 50 cm",
+      "priceRange": "360 – 395 €/$",
+      "keySpecs": [
+        "15 celdas con refuerzos diagonales internos para mayor rigidez",
+        "Flat AR de 3,69 y peso aproximado de 750 g",
+        "Cremallera estanca para drenar y desinflar con rapidez",
+        "Barra de seguridad de 3 líneas de 50 cm con muñequera leash"
+      ],
+      "pros": [
+        "Genera empuje real suficiente para body drag en brisas suaves de 12 a 18 km/h",
+        "Tacto de barra más contundente que la 300 en giros bajos"
+      ],
+      "cons": [
+        "Puede resultar excesiva por encima de 25 km/h para pilotos ligeros",
+        "Más cara y ligeramente más lenta de girar que la versión 300"
+      ],
+      "analysis": "Cuando tu playa rara vez supera los 14 a 18 km/h o tu peso corporal pasa de 80 – 85 kg, la Hydra II 350 entrega el extra de potencia necesario para sentir verdadera tracción dentro del agua sin cambiar de categoría.",
+      "queryES": "HQ4 Hydra II 350 cometa trainer agua",
+      "queryUS": "HQ4 Hydra II 350 Water Relaunch Trainer Kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 2.0",
+      "badge": "Alternativa Económica Tierra",
+      "bestFor": "Quienes prefieren entrenar únicamente en arena y ahorrar más de la mitad antes del curso",
+      "wingspanSpec": "292 cm (2,0 m² monocapa)",
+      "windRangeSpec": "9 – 43 km/h (5 – 23 nudos)",
+      "lineSpec": "Dyneema 200 daN · 2 × 18 m + barra",
+      "priceRange": "135 – 160 €/$",
+      "keySpecs": [
+        "Diseño monocapa (single skin) sin cámaras que inflar",
+        "Muy compacta y ligera para viajes",
+        "Resistencia excelente frente a impactos secos en playa"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que una Hydra II de celdas cerradas",
+        "Despega al instante sin esperar llenado de aire"
+      ],
+      "cons": [
+        "No flota ni es apta para relanzamiento en agua",
+        "Carece de tercera línea de seguridad central"
+      ],
+      "analysis": "Incluimos la Uniq Trainer 2.0 como contrapunto realista: si no necesitas entrar al agua y solo quieres interiorizar la ventana de viento en arena seca antes de contratar monitor, no tiene sentido pagar el sobreprecio de las válvulas cerradas.",
+      "queryES": "Peter Lynn Uniq Trainer 2.0 cometa kitesurf",
+      "queryUS": "Peter Lynn UNIQ TR 2.0 Trainer Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-valvulas-celdas-cerradas",
+      "heading": "Cómo retienen el aire las celdas cerradas en el agua",
+      "paragraphs": [
+        "Una parafoil abierta se inunda al tocar el mar y resulta casi imposible de levantar. En cambio, una cometa de celdas cerradas lleva válvulas textiles unidireccionales en el borde de ataque: el aire entra al volar y se sella si el morro cae al agua.",
+        "Una cremallera estanca posterior permite desinflarla al recoger. Aunque una ola grande acaba filtrando humedad tras varios minutos, en caídas normales flota el tiempo suficiente para relanzarla desde la barra."
+      ],
+      "bullets": [
+        "Válvulas unidireccionales que frenan la entrada de agua.",
+        "Refuerzos internos diagonales sin necesidad de bomba.",
+        "Tercera línea central para despegar en reversa y neutralizar."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Foil de celdas abiertas vs celdas cerradas vs hinchables (LEI)",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        },
+        {
+          "label": "Cuánto ayuda practicar con una trainer kite antes del curso",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        }
+      ]
+    },
+    {
+      "id": "hydra-300-vs-350-que-tamano-elegir",
+      "heading": "HQ4 Hydra II 300 o 350: elegir por peso y viento",
+      "paragraphs": [
+        "Entre ambos tamaños hay 0,8 m² planos de diferencia, algo muy perceptible por encima de 20 km/h. La 350 genera empuje firme para body drag en brisa suave, aunque conviene respetar su techo de 34 km/h.",
+        "La Hydra II 300 es la opción más polivalente para pilotos ligeros o medios y playas donde predominan térmicas de 18 a 28 km/h."
+      ],
+      "callout": {
+        "label": "Límite de uso de una trainer anfibia",
+        "text": "Ni la 300 ni la 350 sustituyen a una LEI con depower de 7 a 12 m² para navegar con tabla. Úsalas siempre sin arnés fijo y donde hagas pie."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo calcular los m² de una power kite según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Mejores cometas Invento HQ y HQ4",
+          "href": "/mejores-cometas-invento-hq-hq4/"
+        }
+      ]
+    },
+    {
+      "id": "maniobra-relanzamiento-en-agua",
+      "heading": "Relanzamiento y seguridad en orilla",
+      "paragraphs": [
+        "Si la vela cae boca arriba no tires de ambos extremos de la barra. Tira con suavidad de la tercera línea central para elevar el borde de fuga en reversa y gira después hacia el lateral de la ventana.",
+        "Ante una racha imprevista, soltar la barra deja solo el leash conectado a la tercera línea y la vela pierde potencia al instante. Verifica siempre que no haya bañistas a sotavento."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Guía de iniciación al power kiting",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento-salitre-y-cremallera",
+      "heading": "Mantenimiento tras el mar: arena y cremallera",
+      "paragraphs": [
+        "La arena fina en la cremallera y las válvulas desgasta más que el salitre. Tras cada sesión, aclara con agua dulce, revisa las bocas y seca siempre a la sombra antes de plegar.",
+        "Evita el sol directo durante horas porque degrada el recubrimiento del nylon y acelera la pérdida de estanqueidad."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas trainer para aprender kitesurf en tierra",
+          "href": "/mejores-cometas-trainer-kitesurf/"
+        },
+        {
+          "label": "Análisis de Peter Lynn Uniq Trainer",
+          "href": "/peter-lynn-uniq-trainer-analisis-opiniones/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿merece la pena pagar por celdas cerradas?",
+    "paragraphs": [
+      "Elige una HQ4 Hydra II si vives en costa y quieres entrenar body drag y relanzamiento acuático antes del curso. La 300 cubre la mayoría de pesos y vientos; la 350 encaja con brisas flojas o pilotos pesados.",
+      "Si solo entrenarás en arena seca, una foil terrestre o la Peter Lynn Uniq Trainer 2.0 cumplen el objetivo por menos de la mitad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una HQ4 Hydra II se hunde si cae al agua en olas pequeñas?",
+      "answer": "En caídas normales sobre agua plana o chop suave flota gracias a sus válvulas antirretorno y se relanza con facilidad. Si la pilla una ola rompiente grande puede acabar entrando agua; en ese caso hay que recuperarla con calma y vaciarla por la cremallera en la orilla."
+    },
+    {
+      "question": "¿Puedo navegar con tabla de kitesurf usando la Hydra II 350?",
+      "answer": "No es su propósito. La Hydra II 350 no tiene sistema depower ni tamaño suficiente para planear de forma sostenida con un adulto; se utiliza para entrenamiento, body drag y diversión en playa o snowkite ligero."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Hydra II y una cometa hinchable LEI de kitesurf?",
+      "answer": "Las LEI llevan un borde de ataque hinchable con bomba, barra de 4 líneas con depower completo y se usan enganchadas al arnés desde 7 a 14 m². La Hydra II no requiere bomba, va con 3 líneas fijas y cuesta mucho menos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

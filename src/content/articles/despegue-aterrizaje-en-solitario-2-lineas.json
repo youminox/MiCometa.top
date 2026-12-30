@@ -1,0 +1,209 @@
+{
+  "id": "info-26",
+  "slug": "despegue-aterrizaje-en-solitario-2-lineas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Despegar y Aterrizar una Cometa Acrobática en Solitario",
+  "metaDescription": "Cómo Despegar y Aterrizar una Cometa Acrobática en Solitario. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "despegar cometa acrobatica solo",
+  "secondaryKeywords": [
+    "despegar cometa acrobatica solo guia",
+    "consejos cometas acrobáticas",
+    "despegar cometa acrobatica solo paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre despegar cometa acrobatica solo.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 35 km/h",
+    "lines": "2 líneas (rígida o foil)",
+    "skillLevel": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min",
+  "wordCount": 1012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para despegar una cometa acrobática de dos líneas sin ayuda, apóyala boca arriba sobre el suelo (en rígidas, morro al cielo; en foils, entradas de aire mirando hacia ti y un puñado de arena sobre el borde de fuga). Retrocede hasta tensar ambos hilos por igual y da un tirón simétrico firme. Para aterrizar, baja por el borde lateral.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Fácil de apoyar y despegar",
+      "bestFor": "Aprendizaje de despegues y aterrizajes de ala en borde con varillas nobles",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Estructura híbrida fibra y carbono equilibrada",
+        "Vuelo estable en el borde lateral de la ventana",
+        "Listo para volar con correas y devanaderas"
+      ],
+      "pros": [
+        "Mantiene muy bien la postura vertical sobre el césped antes del tirón",
+        "Permite practicar aterrizajes limpios de punta sin vibraciones"
+      ],
+      "cons": [
+        "Exige comprobar que el suelo no tenga piedras ni ramas afiladas"
+      ],
+      "analysis": "Su peso contenido y líneas de 25,9 m dan tiempo extra para nivelar las manos justo después del despegue en solitario y corregir un ala caída antes de que el morro golpee la hierba.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Foil Sin Riesgo de Rotura",
+      "bestFor": "Practicar lanzamientos autónomos en playa con arena fina",
+      "wingspanSpec": "135–140 cm (53\") · Bolsa 28 × 13 × 8 cm",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Diseño parafoil sin varillas rígidas",
+        "Borde de fuga muy cómodo para lastrar con arena seca",
+        "Recuperación rápida tras colapsos"
+      ],
+      "pros": [
+        "No sufre daños si se vuelca antes de inflarse del todo",
+        "Lista para despegar en menos de un minuto"
+      ],
+      "cons": [
+        "Con rachas muy fuertes conviene añadir más arena para evitar el autodespegue"
+      ],
+      "analysis": "Practicar el lanzamiento con un poco de arena sobre el borde de fuga en una foil elimina el miedo a romper una varilla y hace que puedas salir a volar solo cualquier tarde.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Foil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparar-el-suelo-y-las-lineas",
+      "heading": "1. Preparación en solitario: estaca auxiliar y líneas simétricas",
+      "paragraphs": [
+        "Cuando vuelas sin acompañante, tu mejor aliado es una estaca de suelo pequeña (un piquete de acero o aluminio clavado ligeramente inclinado contra el viento) o el peso de tu propia mochila. Desenrolla las dos líneas desde la cometa hacia ti, coloca ambas correas en la estaca y solo después ve a posicionar el ala.",
+        "Ese orden ahorra carreras inútiles y evita que una racha arrastre la cometa mientras desenredas los winders. Verifica además que ninguna brida haya dado la vuelta por encima de la punta del ala y que los dos hilos corran paralelos sin cruzarse sobre la arena o la hierba."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Nudo cabeza de alondra paso a paso",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "despegue-rigida-vs-foil-tabla",
+      "heading": "2. Postura correcta según el tipo de cometa: rígida frente a foil",
+      "paragraphs": [
+        "Apoyar mal una cometa antes de tirar es la causa del 80 % de los despegues fallidos en solitario. Mientras las delta acrobáticas rígidas necesitan inclinación hacia atrás apoyando el borde de fuga, las foils sin varillas se hinchan a partir de las bocas de entrada orientadas hacia el viento."
+      ],
+      "table": {
+        "headers": [
+          "Tipo / Condición",
+          "Colocación en el suelo",
+          "Lastre recomendado",
+          "Técnica de tirón"
+        ],
+        "rows": [
+          [
+            "Rígida (viento 8–20 km/h)",
+            "De espaldas al viento, morro arriba, panza atrás",
+            "Ninguno (hierba corta frena las puntas)",
+            "Tirón corto y simétrico + 2 pasos atrás"
+          ],
+          [
+            "Rígida (viento >22 km/h)",
+            "Puntas ligeramente metidas en la brisa lateral",
+            "Cuidado: puede caerse de cara",
+            "Despegue en borde de ventana (9 o 3 h)"
+          ],
+          [
+            "Foil (playa con arena)",
+            "Vela extendida, bocas de aire mirando hacia ti",
+            "Un puñado fino de arena seca en borde trasero",
+            "Tensión lenta para inflar + tirón firme"
+          ],
+          [
+            "Foil (césped húmedo)",
+            "Borde de fuga sujeto con tu bolsa pequeña",
+            "Una tira de arena en bolsa o ramita lisa",
+            "Tirón continuo hasta soltar el peso"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-recuperar-cometa-caida-sin-caminar",
+      "heading": "3. Cómo relanzar una cometa tumbada sin caminar 25 metros",
+      "paragraphs": [
+        "En una rígida que cae de morro (nariz clavada en el suelo), evita pegar un tirón violento desde lejos: podría partir la espina central. En vez de eso, usa la maniobra de giro de ala (wing-tip launch) tirando de una línea poco a poco para hacerla rodar suavemente sobre su costado hasta apoyar ambas puntas abajo.",
+        "En el instante en que el borde de ataque se despegue del suelo y mire ligeramente al cielo, nivela las manos y realiza un tirón suave hacia atrás. Con práctica en brisa constante aprenderás incluso el fade-launch o el despegue desde atrás, ahorrándote docenas de paseos por la playa."
+      ],
+      "callout": {
+        "label": "Cuándo sí conviene caminar hacia la cometa",
+        "text": "Si notas una línea enredada alrededor de la punta del ala, si el viento supera los 30 km/h sobre suelo rocoso o si la cometa cayó invertida y no cede con una tracción ligera, acércate y colócala a mano antes de insistir."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "aterrizaje-suave-borde-de-ventana",
+      "heading": "4. Aterrizaje limpio en el borde de la ventana y recogida",
+      "paragraphs": [
+        "Nunca aterrices una cometa de dos líneas picando hacia abajo por el centro de la ventana: allí es donde desarrolla máxima velocidad e impacto. Lleva siempre el ala hasta las 9 o las 3 en punto (borde neutro), donde la tracción se reduce al mínimo."
+      ],
+      "bullets": [
+        "Desciende despacio rozando el borde lateral con el morro horizontal respecto al horizonte.",
+        "A medio metro del suelo, da un paso rápido hacia delante con el cuerpo para quitar presión a la vela.",
+        "Deja apoyar primero la punta inferior y luego gira suavemente para posar ambas alas sin golpear el morro.",
+        "Si hay viento fuerte en una foil, llévala hacia el borde y tira de una sola línea hasta que colapse plana."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Ventana de viento en cometas acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La arena sobre el borde de fuga estropea una cometa foil al despegar?",
+      "answer": "No si usas arena fina y seca en poca cantidad (nunca piedras ni arena mojada pegajosa). Al tensar las líneas la vela se eleva y sacude la arena al instante; al terminar la sesión vacía los extremos de evacuación."
+    },
+    {
+      "question": "¿Por qué mi cometa rígida cae siempre de morro antes de llegar a las correas?",
+      "answer": "En la mayoría de casos se debe a que la colocaste demasiado vertical o con rachas laterales que golpean la cara delantera. Apoya las puntas algo más atrás para que el viento presione la parte frontal y mantenla ligeramente orientada al centro."
+    },
+    {
+      "question": "¿Cómo impido que una foil salga volando sola mientras camino hacia las correas?",
+      "answer": "Usa un puñado de arena sobre el centro del borde trasero (no en las puntas) y asegúrate de dejar la cometa orientada justo a favor del viento con las bocas plegadas. No quites la vista de la bolsa hasta llegar a tus manijas."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

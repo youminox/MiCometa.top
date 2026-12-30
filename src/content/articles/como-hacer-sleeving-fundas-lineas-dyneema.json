@@ -1,0 +1,212 @@
+{
+  "id": "info-99",
+  "slug": "como-hacer-sleeving-fundas-lineas-dyneema",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Cómo Colocar Fundas Protectoras (Sleeving) en Líneas Dyneema y Spectra",
+  "metaDescription": "Cómo Colocar Fundas Protectoras (Sleeving) en Líneas Dyneema y Spectra. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como poner fundas sleeving lineas",
+  "secondaryKeywords": [
+    "como poner fundas sleeving lineas guia",
+    "consejos carretes, líneas y accesorios",
+    "como poner fundas sleeving lineas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como poner fundas sleeving lineas.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Fundas de 15 – 25 cm por extremo",
+    "windRange": "8 – 50 km/h (todas las condiciones)",
+    "lines": "Dyneema / Spectra 50 – 500 lb",
+    "skillLevel": "Intermedio / Taller"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "7 min",
+  "wordCount": 1098,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar sleeving en líneas Dyneema o Spectra, introduce entre 15 y 25 cm de funda trenzada hueca de poliéster o Dacron usando una aguja roma o alambre fino doblado. Pasa el extremo, forma una lazada con nudo en figura de ocho bien apretado dentro de la funda y quema suavemente las puntas para evitar que se deshilachen.",
+  "products": [
+    {
+      "name": "Emma Kites UHMWPE / Dyneema Braided Line",
+      "badge": "Línea base ideal",
+      "bestFor": "Preparar juegos a medida con fundas protectoras e igualar longitudes",
+      "wingspanSpec": "220 – 1000 lb · 0,8 – 2,0 mm",
+      "windRangeSpec": "8 – 50 km/h",
+      "lineSpec": "UHMWPE trenzado < 1% elongación",
+      "priceRange": "13 – 32 €/$",
+      "keySpecs": [
+        "Superficie ultrasuave de baja fricción",
+        "No absorbe agua",
+        "Admite funda externa o empalme hueco"
+      ],
+      "pros": [
+        "Al añadir sleeving conserva entre el 80 y el 90% de su fuerza nominal",
+        "Ideal para fabricar líneas de repuesto exactas en casa"
+      ],
+      "cons": [
+        "No incluye fundas ni aguja pasahilos de serie",
+        "Sin funda resbala con facilidad en nudos simples"
+      ],
+      "analysis": "Las bobinas continuas de Dyneema/UHMWPE salen mucho más baratas que los juegos premontados, pero requieren colocar tus propias fundas de Dacron o empalmes en ambos extremos para evitar pérdidas de resistencia por estrangulamiento.",
+      "queryES": "Emma Kites linea Dyneema UHMWPE cometa",
+      "queryUS": "Emma Kites Dyneema Spectra Kite Line"
+    },
+    {
+      "name": "Emma Kites ABS 8.7 inch (22 cm)",
+      "badge": "Recogida segura",
+      "bestFor": "Evitar abrasiones al soltar o recoger trenzados finos con carga",
+      "wingspanSpec": "22 cm (8.7\") · ~414 g",
+      "windRangeSpec": "F2 – F5",
+      "lineSpec": "Compatible con Dacron y Dyneema grueso",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Rodamiento sellado suave",
+        "Freno mecánico de 3 posiciones",
+        "Anillo guía cerámico antidesgaste"
+      ],
+      "pros": [
+        "Protege el trenzado y la funda frente a quemaduras de fricción",
+        "Facilita igualar y tensar al recoger líneas de un hilo"
+      ],
+      "cons": [
+        "Pensado para cometas estáticas/grandes, no para acrobáticas de 2 hilos",
+        "Excesivo para cometas infantiles muy pequeñas"
+      ],
+      "analysis": "Un buen guía-hilos cerámico evita que el Dyneema se dañe justo antes de la funda en ráfagas fuertes y alarga la vida útil de cualquier lazo recién enfundado.",
+      "queryES": "Emma Kites carrete ABS 8.7 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-dyneema-necesita-sleeving",
+      "heading": "1. Por qué un nudo directo en Dyneema pierde casi la mitad de su fuerza",
+      "paragraphs": [
+        "Las fibras UHMWPE como Dyneema y Spectra son tan resbaladizas y finas que estrangulan sus propios filamentos cuando se someten a un radio de curvatura muy cerrado. Un nudo simple hecho directamente sobre Dyneema sin protección puede caer hasta un 40 o 50 % de su resistencia de catálogo y deslizarse bajo una racha brusca.",
+        "La funda o sleeving —un cordel tubular hueco de poliéster/Dacron algo más grueso— cumple tres funciones a la vez: aumenta el radio de giro en el nudo, aporta rozamiento para que el cabeza de alondra no patine sobre la brida y absorbe la abrasión del suelo, la arena y los cruces de línea cerca de las correas."
+      ],
+      "bullets": [
+        "Retención real: un lazo enfundado bien ejecutado conserva en torno al 80–90 % de la carga nominal.",
+        "Código de color: usar fundas distintas en línea izquierda y derecha acelera el montaje en playa.",
+        "Igualado rápido: permite ajustar la simetría exacta de un par de líneas acrobáticas al milímetro."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Comparativa Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        },
+        {
+          "label": "Qué significan lb, kp y daN en líneas de cometa",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "paso-a-paso-sleeving-manual",
+      "heading": "2. Paso a paso para enfundar una línea en cinco minutos",
+      "paragraphs": [
+        "Necesitarás funda tubular de Dacron del diámetro correcto, una aguja roma de tapicería o un trozo de alambre fino doblado en horquilla, tijeras afiladas y un mechero. Trabaja sobre una mesa clara para no perder el cabo."
+      ],
+      "bullets": [
+        "Paso 1: Corta entre 18 y 22 cm de funda hueca y sella ligeramente sus dos bordes con calor sin cerrarlos.",
+        "Paso 2: Pasa el alambre en horquilla (o aguja) por el interior de la funda empuñándola en acordeón para que avance recto.",
+        "Paso 3: Engancha la punta del Dyneema en el ojo del alambre y tira con suavidad hasta sacarla por el otro extremo dejando 3 cm de sobra.",
+        "Paso 4: Dobla el tramo enfundado en U dejando una lazada útil de 3 a 4 cm para el cabeza de alondra.",
+        "Paso 5: Haz un nudo doble (figura de ocho o nudo simple reforzado) asegurándote de que ambos tramos dentro del nudo estén cubiertos por la funda, y funde una pequeña bola tope en el cabo libre."
+      ]
+    },
+    {
+      "id": "tabla-diametros-funda-segun-linea",
+      "heading": "3. Qué grosor de funda usar según la resistencia del Dyneema",
+      "paragraphs": [
+        "Una funda demasiado estrecha resulta imposible de pasar; una demasiado holgada se arruga dentro del nudo y resbala. Usa esta referencia aproximada para elegir cordel hueco de poliéster/Dacron."
+      ],
+      "table": {
+        "headers": [
+          "Resistencia Dyneema",
+          "Diámetro aprox. línea",
+          "Funda recomendada",
+          "Longitud de funda"
+        ],
+        "rows": [
+          [
+            "50 – 90 lb (23 – 41 kp)",
+            "0,4 – 0,6 mm",
+            "Dacron hueco ~1,0 mm (50–80 lb)",
+            "15 – 18 cm"
+          ],
+          [
+            "100 – 150 lb (45 – 68 kp)",
+            "0,6 – 0,8 mm",
+            "Dacron hueco ~1,3 mm (100–150 lb)",
+            "18 – 22 cm"
+          ],
+          [
+            "200 – 300 lb (91 – 136 kp)",
+            "0,8 – 1,0 mm",
+            "Dacron hueco ~1,8 mm (200–250 lb)",
+            "22 – 25 cm"
+          ],
+          [
+            "350 – 500 lb (159 – 227 kp)",
+            "1,0 – 1,3 mm",
+            "Empalme hueco (Brummel) o funda 2,5 mm",
+            "25 – 30 cm"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Tabla maestra de grosor según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    },
+    {
+      "id": "igualar-lineas-y-alternativa-splice",
+      "heading": "4. Cómo igualar dos líneas al milímetro y cuándo usar empalme hueco",
+      "paragraphs": [
+        "En cometas acrobáticas de dos o cuatro líneas, una diferencia de apenas 2 cm entre izquierda y derecha provoca que el ala vire sola. Antes de apretar el nudo final en el segundo extremo, sujeta ambos cabos iniciales en una estaca o pomo firme, estira el par en paralelo con tensión uniforme, marca exactamente el punto del lazo con rotulador permanente y cierra el sleeving en la misma marca.",
+        "Si trabajas con trenzados de 8 o 12 cabos de núcleo hueco a partir de 200 lb (como en lifters gigantes o barras de kitesurf), el empalme embutido tipo Brummel elimina la funda externa por completo y llega a retener más del 90 % de la fuerza sin bultos. Para líneas finas de 50 a 150 lb, en cambio, el sleeving cosido o anudado sigue siendo el método más rápido y fiable."
+      ],
+      "callout": {
+        "label": "Cuidado con el mechero",
+        "text": "El Dyneema funde a ~145–150 °C, más de 100 °C por debajo del poliéster. Aleja la llama azul y solo acerca el borde lateral durante medio segundo para redondear la punta sin quemar la parte que soporta carga."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo quitar el alma de un cordel de Dacron o paracord fino para hacer sleeving?",
+      "answer": "Sí, muchos constructores extraen los filamentos centrales de cordón de poliéster fino o micro-paracord con alma móvil y aprovechan la vaina exterior trenzada como funda protectora económica para sus líneas de vuelo."
+    },
+    {
+      "question": "¿Se debe coser la funda además de hacer el nudo?",
+      "answer": "Para uso recreativo en 1 o 2 líneas basta un nudo en figura de ocho bien azocado, dejando unos 2 cm extra de funda por seguridad. En cometas de competición o tracción fuerte, unas puntadas con hilo de poliéster evitan que la vaina se deslice al manipularla."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene sustituir las fundas protectoras?",
+      "answer": "Inspecciona las puntas cada cinco o diez sesiones de playa. Si observas pelusa rota, hilos cortados o rigidez por arena cristalizada, corta 25 cm desde el extremo afectado y coloca una funda nueva antes del siguiente despegue."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

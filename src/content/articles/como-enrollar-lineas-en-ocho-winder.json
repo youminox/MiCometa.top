@@ -1,0 +1,216 @@
+{
+  "id": "info-101",
+  "slug": "como-enrollar-lineas-en-ocho-winder",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Cómo Enrollar Líneas Acrobáticas en Figura de Ocho sin Torsión",
+  "metaDescription": "Cómo Enrollar Líneas Acrobáticas en Figura de Ocho sin Torsión. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "enrollar lineas figura ocho winder",
+  "secondaryKeywords": [
+    "enrollar lineas figura ocho winder guia",
+    "consejos carretes, líneas y accesorios",
+    "enrollar lineas figura ocho winder paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre enrollar lineas figura ocho winder.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Cualquier condición (recogida y almacenaje)",
+    "lines": "Dyneema / Spectra / Poliéster (2 y 4 líneas)",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min",
+  "wordCount": 1109,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Enrollar líneas acrobáticas en figura de ocho sobre un winder consiste en cruzarlas alternativamente de un cuerno al opuesto manteniendo ambos cabos juntos y paralelos. Cada vuelta invierte el sentido de giro de la anterior, anulando la torsión acumulada para que el despliegue en la siguiente sesión salga limpio y sin nudos.",
+  "products": [
+    {
+      "name": "Emma Kites UHMWPE / Dyneema Braided Line",
+      "badge": "Repuesto sin torsión",
+      "bestFor": "Sustituir juegos gastados o armar un set doble de precisión con mínima elongación",
+      "wingspanSpec": "220 – 1000 lb · 0,8 – 2,0 mm",
+      "windRangeSpec": "8 – 50 km/h",
+      "lineSpec": "UHMWPE trenzado < 1% elongación",
+      "priceRange": "13 – 32 €/$",
+      "keySpecs": [
+        "0,8 mm / 220 lb (99,8 kp)",
+        "1,0 mm / 350 lb (158,8 kp)",
+        "No absorbe agua salada ni humedad"
+      ],
+      "pros": [
+        "Superficie resbaladiza que reduce la fricción en giros múltiples",
+        "Permite igualar longitudes con gran exactitud"
+      ],
+      "cons": [
+        "Se vende en bobina industrial sin winder incluido",
+        "Exige funda (sleeving) en los extremos para los nudos"
+      ],
+      "analysis": "Cuanto más fino y resbaladizo es el trenzado UHMWPE/Dyneema, más se agradece enrollarlo en ocho desde el primer día. Un solo descuido en círculo con 25 metros dobles acaba creando rizos rebeldes que cuesta diez minutos deshacer en la playa.",
+      "queryES": "Emma Kites linea Dyneema UHMWPE cometa",
+      "queryUS": "Emma Kites Dyneema Spectra Kite Line"
+    },
+    {
+      "name": "Emma Kites ABS 8.7 inch (22 cm)",
+      "badge": "Para 1 línea pesada",
+      "bestFor": "Deltas XL y parafoils grandes de una sola línea donde no se usa winder en ocho",
+      "wingspanSpec": "22 cm (8.7\") · ~414 g",
+      "windRangeSpec": "F2 – F5",
+      "lineSpec": "Aloja 155 m de Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Rodamiento de bolas sellado",
+        "Freno de 3 posiciones",
+        "Anillo cerámico antidesgaste"
+      ],
+      "pros": [
+        "Cero torsión porque el carrete gira en su eje al soltar",
+        "Protege las manos frente a tirones en fuerza 4–5"
+      ],
+      "cons": [
+        "No sirve para recoger simultáneamente dos o cuatro líneas acrobáticas"
+      ],
+      "analysis": "Cuando pasas a una sola línea de gran tracción, un carrete circular con rodamiento sí elimina la torsión siempre que desenrolles girando el disco (nunca sacando vueltas por el lateral). Para sets dobles o quad, el winder en ocho sigue siendo imbatible.",
+      "queryES": "Emma Kites carrete ABS 8.7 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-ocho-elimina-la-torsion",
+      "heading": "1. Por qué enrollar en círculo arruina las líneas acrobáticas",
+      "paragraphs": [
+        "Si coges un winder plano y enrollas dos líneas dando vueltas continuas en sentido horario, introduces una vuelta completa de torsión por cada ciclo al desenrollarlas lateralmente. Tras veinticinco metros de cuerda, acumulas decenas de giros ocultos que hacen que el Dyneema se enrolle sobre sí mismo en tirabuzones (colas de cerdo) nada más quedar flojo sobre la hierba.",
+        "La figura de ocho resuelve el problema desde la geometría básica: una mitad de la pasada gira en sentido horario y la segunda mitad gira exactamente el mismo ángulo en sentido antihorario. Al desenrollar caminando hacia atrás desde las correas o desde la cometa, las vueltas se cancelan una a una y el hilo cae totalmente plano."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Dyneema vs Dacron vs Kevlar en cometas",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        },
+        {
+          "label": "Equivalencia entre libras, kp y daN",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "comparativa-metodos-de-recogida",
+      "heading": "2. Comparativa: winder en ocho, bobina circular y carrete ABS",
+      "paragraphs": [
+        "No todas las cometas comparten método de recogida. La siguiente tabla resume qué técnica conviene según el número de líneas y el calibre utilizado."
+      ],
+      "table": {
+        "headers": [
+          "Método de enrollado",
+          "Torsión residual",
+          "Líneas compatibles",
+          "Velocidad de despliegue",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Figura de ocho en winder",
+            "Prácticamente nula",
+            "2 líneas y 4 líneas quad",
+            "Muy rápida (sin enredos)",
+            "Estándar obligatorio en acrobáticas"
+          ],
+          [
+            "Vueltas circulares en winder plano",
+            "Muy alta (forma tirabuzones)",
+            "Solo emergencias o tramos cortos",
+            "Lenta por desenredado",
+            "Evitar con Dyneema o Spectra"
+          ],
+          [
+            "Enrollado en barra acolchada (en 8)",
+            "Nula si cruza extremos",
+            "2 o 3 líneas trainer",
+            "Rápida",
+            "Mantener tensión moderada y elásticos"
+          ],
+          [
+            "Carrete ABS con rodamientos",
+            "Nula al girar sobre su eje",
+            "1 sola línea (30 – 350 lb)",
+            "Progresiva y controlada",
+            "Deltas XL, pulpos y lifters"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Análisis de carretes ABS Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "paso-a-paso-figura-ocho",
+      "heading": "3. Secuencia exacta paso a paso sobre el winder (2 y 4 líneas)",
+      "paragraphs": [
+        "Antes de empezar a recoger, desengancha los cabos de la brida de la cometa y asegúrate de que la pareja (o el cuarteto) quede estirada y sin cruces de vuelo. Si diste cinco loopings hacia la derecha durante la tarde, suelta los extremos y deja que se desenrosquen antes de enrollar.",
+        "Sujeta el winder por su zona central con una mano y engancha las dos presillas del extremo de la cometa (o las correas de muñeca, según tu preferencia) en una muesca o alrededor de la cintura del winder. Con la mano libre junta ambas líneas como si fueran una sola."
+      ],
+      "bullets": [
+        "Paso 1: guía el haz por detrás del cuerno superior izquierdo y crúzalo en diagonal hacia el frente del cuerno inferior derecho.",
+        "Paso 2: rodea el cuerno inferior por detrás y cruza nuevamente en diagonal por delante hacia el cuerno superior derecho (o invierte lado si tu winder es simétrico en X/H).",
+        "Paso 3: mantén la tensión suave y constante —ni suelta ni tan tensa que deforme el winder o marque surcos en el plástico—.",
+        "Paso 4: al llegar a las asas o correas, fíjalas con una goma elástica ancha o cinta de velcro sobre el propio paquete para que no se deshaga la última cruz."
+      ],
+      "callout": {
+        "label": "Truco para sets de 4 líneas (quad)",
+        "text": "Agrupa las dos superiores y las dos inferiores manteniéndolas paralelas entre los dedos al caminar hacia las manijas. Engancha siempre primero el lado de la cometa y deja las manijas libres al final: en la próxima sesión podrás anclarlas en el suelo y desplegar hacia atrás en línea recta."
+      }
+    },
+    {
+      "id": "errores-frecuentes-y-mantenimiento",
+      "heading": "4. Errores comunes al guardar las líneas y cómo alargar su vida",
+      "paragraphs": [
+        "El error más habitual es recoger arrastrando arena húmeda entre las fibras de Dyneema. Al secarse, los microcristales de sal y sílice actúan como papel de lija interno cada vez que cruzas líneas en el aire. Pasa un trapo húmedo suave con los dedos mientras caminas recogiendo el haz o enjuaga el winder entero en agua dulce al volver de la playa.",
+        "También conviene alternar de vez en cuando el sentido desde el que desenrollas —y comprobar dos veces por temporada que ambas líneas midan exactamente lo mismo clavando las presillas en una estaca y comparando la longitud en tensión—. Un simple nudo cabeza de alondra rehecho en un extremo compensa el estiramiento natural tras decenas de sesiones."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor empezar a enrollar desde las correas o desde la cometa?",
+      "answer": "Muchos pilotos prefieren fijar primero las presillas del extremo de la cometa y enrollar caminando hacia las correas, porque al volver a volar solo tienen que atar las asas a una estaca y alejarse desplegando hacia el viento. Ambas opciones funcionan si eres constante."
+    },
+    {
+      "question": "¿Sirve la figura de ocho para cuerdas trenzadas de poliéster barato?",
+      "answer": "Sí, incluso mejora muchísimo el comportamiento del poliéster. Aunque el poliéster es más grueso y menos propenso a hacer nudos diminutos que el Dyneema fino, eliminar la torsión evita que las líneas se froten durante los giros acrobáticos."
+    },
+    {
+      "question": "¿Cómo quito los giros acumulados tras hacer muchos loopings hacia un mismo lado?",
+      "answer": "Gira en el aire el mismo número de vueltas hacia el lado contrario o, en tierra, suelta un extremo de la cometa y desliza tus dedos suavemente desde las asas hacia el final del cabo dejando que las puntas giren libres para liberar la torsión."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

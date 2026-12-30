@@ -1,0 +1,239 @@
+{
+  "id": "info-95",
+  "slug": "conversor-unidades-viento-kmh-mph-nudos-ms",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Cómo Convertir Velocidad del Viento: km/h, mph, Nudos y m/s",
+  "metaDescription": "Cómo Convertir Velocidad del Viento: km/h, mph, Nudos y m/s. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "convertir nudos mph kmh viento",
+  "secondaryKeywords": [
+    "convertir nudos mph kmh viento guia",
+    "consejos carretes, líneas y accesorios",
+    "convertir nudos mph kmh viento paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre convertir nudos mph kmh viento.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "0 – 50 km/h (0 – 6 Bft)",
+    "lines": "Referencia universal de vuelo",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "5 min",
+  "wordCount": 976,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para convertir unidades de viento rápido multiplica los metros por segundo (m/s) por 3,6 para obtener km/h, los nudos por 1,852 y las millas por hora (mph) por 1,609. En la práctica, 10 mph equivalen a 16 km/h y 10 nudos rondan 18,5 km/h; dominar estas equivalencias evita confundir fichas americanas y europeas al despegar.",
+  "products": [
+    {
+      "name": "Emma Kites ABS Reel",
+      "badge": "Control en Viento Medio-Fuerte",
+      "bestFor": "Gestionar líneas de cometas medianas y grandes entre 8 y 40 km/h con freno progresivo",
+      "wingspanSpec": "20 – 24 cm (8\" a 9.5\")",
+      "windRangeSpec": "Fuerza 2 a 5 Beaufort (6 – 38 km/h)",
+      "lineSpec": "Compatible Dacron 60 – 150 lb",
+      "priceRange": "20 – 45 €/$",
+      "keySpecs": [
+        "Cuerpo ABS resistente a golpes, arena y salitre",
+        "Rodamientos sellados para recoger línea sin tirones",
+        "Bloqueo de seguridad y freno de pulgar preciso"
+      ],
+      "pros": [
+        "Evita quemaduras cuando una racha pasa de 12 a 22 nudos",
+        "Facilita soltar metros con una sola mano"
+      ],
+      "cons": [
+        "Resulta voluminoso para niños menores de 8 años",
+        "Más pesado que un mango plano básico"
+      ],
+      "analysis": "Cuando aprendes a leer las rachas reales en nudos o km/h comprendes rápido por qué un carrete con freno marca la diferencia. El modelo ABS de Emma Kites aguanta subidas repentinas de viento sin patinar en las palmas ni bloquearse.",
+      "queryES": "Emma Kites carrete ABS freno rodamientos cometa",
+      "queryUS": "Emma Kites ABS Kite Reel Winder Lock"
+    },
+    {
+      "name": "Emma Kites Dyneema Spectra",
+      "badge": "Baja Elasticidad y Fino Perfil",
+      "bestFor": "Reducir el arrastre del viento en brisas suaves (2–4 m/s) y mejorar el mando en acrobáticas",
+      "wingspanSpec": "Bobinas 50 – 300 m · Ø 0,6 – 1,5 mm",
+      "windRangeSpec": "Desde 6 hasta 45 km/h",
+      "lineSpec": "Trenzado UHMWPE 45 – 300 lb",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Estiramiento inferior al 2% frente al 10–15% del poliéster",
+        "Menor grosor para la misma resistencia en libras o kp",
+        "Trenzado compacto resistente a la abrasión"
+      ],
+      "pros": [
+        "Permite despegar con menos metros por segundo de aire",
+        "Transmite órdenes instantáneas en dos y cuatro líneas"
+      ],
+      "cons": [
+        "Puede cortar la piel si se desliza sin guantes en rachas",
+        "No tolera rozamiento contra otras líneas calientes"
+      ],
+      "analysis": "Al comparar cometas en fichas americanas (mph) y europeas (m/s o Beaufort) conviene ajustar también el hilo. Una línea Dyneema fina corta mucho mejor el aire entre 6 y 15 km/h que un cordel grueso trenzado.",
+      "queryES": "Emma Kites linea hilo Dyneema cometa",
+      "queryUS": "Emma Kites Braided Dyneema Spectra Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "factores-conversion-exactos",
+      "heading": "1. Fórmulas exactas y tabla de equivalencias rápidas (Beaufort incluida)",
+      "paragraphs": [
+        "Cada fabricante y aplicación meteorológica usa una escala distinta: las marcas estadounidenses como Prism imprimen sus rangos en mph, los portales náuticos y apps como Windy o Windguru muestran nudos o m/s, y en España y Latinoamérica predominan los km/h y la escala Beaufort.",
+        "Las fórmulas exactas parten de una base sencilla: 1 m/s equivale a 3,6 km/h, 1 nudo (milla náutica por hora) son exactamente 1,852 km/h y 1 mph corresponde a 1,609 km/h. Si necesitas calcularlo de cabeza en la playa sin abrir el móvil, suma la mitad y casi otro tanto: multiplicar m/s por 3,5, nudos por 2 menos un 7% y mph por 1,6 te deja a menos de 1 km/h del valor real."
+      ],
+      "table": {
+        "headers": [
+          "Escala Beaufort",
+          "m/s",
+          "km/h",
+          "mph",
+          "Nudos (kt)",
+          "Cometa ideal"
+        ],
+        "rows": [
+          [
+            "F1 · Ventolina",
+            "0,3 – 1,5",
+            "1 – 5",
+            "1 – 3",
+            "1 – 3",
+            "Ultraligera indoor / cero viento"
+          ],
+          [
+            "F2 · Flojito",
+            "1,6 – 3,3",
+            "6 – 11",
+            "4 – 7",
+            "4 – 6",
+            "Delta grande y viento suave"
+          ],
+          [
+            "F3 · Flojo",
+            "3,4 – 5,4",
+            "12 – 19",
+            "8 – 12",
+            "7 – 10",
+            "Cualquier cometa familiar"
+          ],
+          [
+            "F4 · Bonancible",
+            "5,5 – 7,9",
+            "20 – 28",
+            "13 – 17",
+            "11 – 16",
+            "Parafoils, acrobáticas y trainer"
+          ],
+          [
+            "F5 · Fresquito",
+            "8,0 – 10,7",
+            "29 – 38",
+            "18 – 24",
+            "17 – 21",
+            "Solo foils pequeñas o reforzadas"
+          ],
+          [
+            "F6 · Fresco",
+            "10,8 – 13,8",
+            "39 – 49",
+            "25 – 31",
+            "22 – 27",
+            "Recoger deltas infantiles y rígidas"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "errores-frecuentes-fichas-amazon",
+      "heading": "2. Por qué confundir mph con km/h provoca roturas",
+      "paragraphs": [
+        "El fallo más frecuente ocurre con fichas traducidas de Amazon USA. Leer «5 a 20 mph» como si fuesen km/h lleva a recoger la cometa antes de tiempo o, peor, volar una vela de viento flojo etiquetada como «2–12 mph» en una playa de 18 km/h.",
+        "También ocurre en partes náuticos: ver «15» en nudos no son 15 km/h suaves, sino casi 28 km/h (fuerza 4 alta). Comprueba siempre viento medio y rachas máximas por separado."
+      ],
+      "bullets": [
+        "10 kt = 18,5 km/h: brisa limpia para parafoils y acrobáticas.",
+        "15 mph = 24,1 km/h: tracción firme en foils de 1,8 a 2,2 m.",
+        "20 kt = 37 km/h: casi fuerza 6, excesivo para niños.",
+        "8 m/s = 28,8 km/h: multiplica m/s × 3,6 antes de despegar."
+      ],
+      "callout": {
+        "label": "Configura tus apps",
+        "text": "Usa km/h en Windy o Windguru para vuelo familiar y nudos si practicas tracción o trainer kite."
+      }
+    },
+    {
+      "id": "medicion-real-y-efecto-altura",
+      "heading": "3. Del pronóstico a la lectura real en el campo",
+      "paragraphs": [
+        "Los partes estiman el viento a 10 metros de altura. En un parque rodeado de árboles el suelo frena el aire: puedes medir 2 m/s abajo mientras a 30 metros corre una corriente limpia de 5 m/s (18 km/h).",
+        "Con un anemómetro de bolsillo, levántalo lejos de muros o coches durante 30 segundos para captar la media y la racha máxima."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir el tamaño de cometa de tracción según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Mejores accesorios y anemómetros para cometas",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "elegir-carrete-y-linea-por-rango",
+      "heading": "4. Cómo adaptar hilo y carrete según la velocidad medida",
+      "paragraphs": [
+        "La fuerza aerodinámica no crece en línea recta: al duplicar el viento (de 12 a 24 km/h), la tracción sobre la vela se multiplica aproximadamente por cuatro.",
+        "Bajo 12 km/h usa líneas ligeras de 30 a 50 lb o Dyneema fino. Desde 25 km/h (13,5 kt) sube a 80–150 lb con carrete de freno firme y guantes en velas grandes."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Diferencia entre libras (lb), kp y daN en líneas",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        },
+        {
+          "label": "Cómo elegir el grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la fórmula más rápida para pasar de nudos a km/h sin calculadora?",
+      "answer": "Duplica los nudos y réstales un 10% aproximado. Por ejemplo, para 15 nudos: 15 × 2 = 30; menos 3 da 27 km/h (el valor exacto es 27,8 km/h)."
+    },
+    {
+      "question": "¿Cuántos km/h son 5 a 25 mph en las especificaciones de cometas Prism?",
+      "answer": "Multiplicando por 1,609 obtienes entre 8 y 40 km/h (desde fuerza 2 suave hasta fuerza 5 alta). Es el rango habitual en deltas medianas y acrobáticas allround."
+    },
+    {
+      "question": "¿Qué unidad de viento usan habitualmente las escuelas de kitesurf y power kiting?",
+      "answer": "En la costa y escuelas de kitesurf el estándar son los nudos (knots), porque las tablas de mareas y avisos marítimos trabajan en esa unidad. En tiendas europeas de cometas recreativas predominan km/h y escala Beaufort."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

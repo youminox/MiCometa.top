@@ -1,0 +1,217 @@
+{
+  "id": "info-78",
+  "slug": "que-es-efecto-magnus-cometa-rotor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "El Efecto Magnus en Cometas Giratorias y Cilíndricas (Rotores)",
+  "metaDescription": "El Efecto Magnus en Cometas Giratorias y Cilíndricas (Rotores). Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "efecto magnus cometa rotor",
+  "secondaryKeywords": [
+    "efecto magnus cometa rotor guia",
+    "consejos cometas gigantes y parafoil",
+    "efecto magnus cometa rotor paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre efecto magnus cometa rotor.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "60 – 150 cm (cilindro típico de rotor)",
+    "windRange": "12 – 32 km/h (F3 – F5)",
+    "lines": "1 línea · 50 – 100 lb según tamaño",
+    "skillLevel": "Intermedio / Curiosidad científica",
+    "frame": "Estructura ligera con placas laterales y eje giratorio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min",
+  "wordCount": 1143,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El efecto Magnus explica cómo un cilindro o tambor que gira sobre su eje dentro de una corriente de aire genera sustentación perpendicular al viento, igual que una pelota de fútbol con efecto. En las cometas rotor, dos placas laterales mantienen el cilindro girando hacia atrás para elevarse sin alas planas ni varillas tradicionales de delta.",
+  "products": [
+    {
+      "name": "Hengda Soft Octopus 4 m",
+      "badge": "Alternativa 3D sin varillas",
+      "bestFor": "Vuelo espectacular de una línea cuando buscas volumen y estabilidad sin fabricar un rotor",
+      "wingspanSpec": "Cabeza 71–80 cm · 4 m de longitud",
+      "windRangeSpec": "12 – 35 km/h",
+      "lineSpec": "Recomendado Dacron 60 – 90 lb aparte",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Diseño blando de aire forzado (ram-air) sin piezas rígidas",
+        "Tentáculos flotantes que estabilizan la trayectoria en ráfagas",
+        "Muy popular en festivales familiares por su precio"
+      ],
+      "pros": [
+        "Despegue inmediato sin ejes ni rodamientos que puedan atascarse",
+        "Se guarda en una bolsa mínima de playa"
+      ],
+      "cons": [
+        "No incluye carrete de alta resistencia para vientos fuertes"
+      ],
+      "analysis": "Las cometas rotor comerciales suelen agotarse o limitarse a talleres científicos y constructores artesanales. Si buscas una alternativa lista para volar con una presencia llamativa en el aire, el pulpo blando de Hengda ofrece un despliegue visual impactante usando sustentación clásica por perfil inflable en lugar de rotación Magnus.",
+      "queryES": "Hengda Soft Octopus cometa pulpo 4m",
+      "queryUS": "Hengda Soft Octopus Parafoil Kite 4m"
+    },
+    {
+      "name": "Prism Bora 7",
+      "badge": "Estable en viento alegre",
+      "bestFor": "Referencia de una sola línea fiable para tardes de costa con brisa sostenida",
+      "wingspanSpec": "124 × 81 cm (49\" × 32\") + cola larga",
+      "windRangeSpec": "9,5 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 80 lb · 91,5 m (300 ft)",
+      "priceRange": "45 – 65 €/$",
+      "keySpecs": [
+        "Parafoil de celdas abiertas listo para despegar en segundos",
+        "Cuerda y winder circular ergonómico incluidos",
+        "Excelente rango de viento sin colapsar en rachas"
+      ],
+      "pros": [
+        "Estabilidad sobresaliente frente a modelos rígidos básicos",
+        "Gran durabilidad textil para playa y viajes"
+      ],
+      "cons": [
+        "Precio superior al de una cometa recreativa convencional"
+      ],
+      "analysis": "Si te atrae la aerodinámica eficiente de las cometas sin esqueleto pero prefieres una unidad comercial que suba alto sin depender de la velocidad de rotación inicial, la Prism Bora 7 entrega un ángulo de vuelo muy limpio y constante.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-efecto-magnus",
+      "heading": "1. Cómo un cilindro giratorio produce sustentación en el cielo",
+      "paragraphs": [
+        "Formulado por el físico alemán Heinrich Gustav Magnus en 1852, el fenómeno describe la fuerza transversal que aparece sobre un cuerpo en rotación sumergido en un fluido. Imagina una cometa cilíndrica horizontal (similar a un rodillo de papel o un tambor de tela ligera) cuya parte superior gira en la misma dirección que el viento y cuya parte inferior avanza contra la corriente.",
+        "En la cara superior, la superficie acompaña al aire, la capa límite se acelera y la presión estática desciende. En la cara inferior, el giro frena el flujo y la presión aumenta. Esa diferencia de presiones empuja al cilindro hacia arriba, generando un vector de sustentación capaz de vencer su propio peso y mantener tensa la línea de sujeción sin necesidad de ángulo de ataque ni ala delta."
+      ],
+      "bullets": [
+        "Dirección de giro obligatoria: el borde superior debe moverse hacia sotavento (a favor del viento) para subir.",
+        "Si el cilindro gira al revés, el efecto Magnus se invierte y empuja violentamente la cometa contra el suelo.",
+        "Los discos laterales (endplates) evitan que el aire escape por los lados y estabilizan el eje durante el ascenso."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica de cometas: cómo vuelan y sustentan",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Qué es una cometa piloto o lifter",
+          "href": "/que-es-una-cometa-piloto-lifter/"
+        }
+      ]
+    },
+    {
+      "id": "comparativa-rotor-vs-delta-vs-parafoil",
+      "heading": "2. Rotor Magnus frente a cometas delta y parafoil convencionales",
+      "paragraphs": [
+        "Aunque una cometa rotor (también llamada Flettner kite en honor a los rotores navales de Anton Flettner) asombra en la playa por girar continuamente sobre sí misma, sus prestaciones aerodinámicas difieren mucho de una vela estática o inflable.",
+        "Al depender de la rotación constante, exige más viento mínimo para arrancar y genera una resistencia aerodinámica (arrastre) mayor, lo que se traduce en un ángulo de vuelo más bajo respecto al horizonte que una delta ligera o un parafoil."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de cometa",
+          "Origen de sustentación",
+          "Viento mínimo típico",
+          "Estabilidad en ráfagas",
+          "Ángulo de vuelo aproximado"
+        ],
+        "rows": [
+          [
+            "Rotor Magnus / Flettner",
+            "Giro de cilindro + diferencia de presión",
+            "12 – 15 km/h",
+            "Media (sensible a calma súbita)",
+            "30° – 48° sobre el suelo"
+          ],
+          [
+            "Delta con varillas",
+            "Perfil triangular + quilla + ángulo de ataque",
+            "6 – 8 km/h",
+            "Muy alta en brisa uniforme",
+            "55° – 75° sobre el suelo"
+          ],
+          [
+            "Parafoil sin varillas",
+            "Celdas ram-air presurizadas como ala curva",
+            "9 – 11 km/h",
+            "Alta (no rompe estructura)",
+            "45° – 65° sobre el suelo"
+          ],
+          [
+            "Cometa pulpo / 3D blanda",
+            "Cámara inflable + cola de estabilización",
+            "12 – 14 km/h",
+            "Alta con viento constante",
+            "35° – 55° sobre el suelo"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cometas pulpo gigantes sin varillas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        },
+        {
+          "label": "Mejores cometas parafoil sin varillas",
+          "href": "/mejores-cometas-parafoil-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "brida-y-mecanismo-de-lanzamiento",
+      "heading": "3. Cómo funciona la brida giratoria y cómo despegarla",
+      "paragraphs": [
+        "A diferencia de una cometa convencional, el hilo de un rotor no se ata al tejido que gira —pues se retorcería en segundos—, sino a una horquilla rígida en forma de U o a un par de anillas montadas con quitavueltas (eslabones giratorios) o rodamientos pequeños en los extremos del eje central.",
+        "Al lanzarla necesitas impartir una rotación inicial rápida hacia atrás. Muchos modelos antiguos usaban una cuerda de lanzamiento tipo peonza o un ayudante que daba un impulso firme con las palmas antes de soltar el tambor al aire. En cuanto alcanza suficiente velocidad angular en la corriente de viento, el propio rozamiento del aire en los palos transversales o en el cilindro acanalado mantiene la rotación viva."
+      ],
+      "callout": {
+        "label": "Consejo práctico de diseño",
+        "text": "Las cometas rotor comerciales suelen añadir pequeñas aletas longitudinales o una sección en S (tipo turbina Savonius) a lo largo del tambor. Ese detalle permite que el viento acelere el cilindro por sí solo sin perder revoluciones en cada micro-calma."
+      }
+    },
+    {
+      "id": "seguridad-y-construccion-casera",
+      "heading": "4. Qué vigilar al experimentar con un rotor o cometa cilíndrica",
+      "paragraphs": [
+        "Quien se anima a construir un rotor Magnus escolar con vasos de papel pegados por su base, cartulina o plástico ligero descubre rápido el punto crítico: el equilibrio del eje. Si el cilindro pesa más de un lado, vibra en el aire y cabecea hasta caer en barrena.",
+        "En versiones de tela o ripstop con discos de fibra de carbono de 80 cm o más, la resistencia frontal del tambor es considerable cuando sopla fuerza 4 o 5. Emplea siempre una línea de Dacron de 60 a 100 lb, evita colocarla cerca de cables eléctricos o árboles y ancla correctamente la bobina si decides dejarla girando fija en la playa."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar cometas gigantes con anclaje y estaca",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la cometa rotor solo sube si gira hacia atrás?",
+      "answer": "Al girar la parte superior en la misma dirección que el viento, el aire se acelera arriba (menor presión) y se frena abajo (mayor presión). Esa diferencia crea sustentación hacia arriba; si gira al revés, la presión superior sube y empuja la cometa contra la arena."
+    },
+    {
+      "question": "¿Se puede hacer una cometa Magnus casera que funcione en un parque?",
+      "answer": "Sí. Un diseño muy popular une dos vasos ligeros por la base o enrolla cartulina fina con dos discos de mayor diámetro en los extremos. Se lanza enrollando el hilo alrededor del cilindro y tirando hacia atrás al soltarla en viento de 12 a 20 km/h."
+    },
+    {
+      "question": "¿Tienen más fuerza de tracción que un parafoil del mismo ancho?",
+      "answer": "Para el mismo ancho frontal generan menos ángulo de vuelo vertical pero mucho arrastre hacia atrás. En ráfagas fuertes tiran de forma seca y horizontal, por lo que requieren líneas algo más gruesas de lo que sugiere su peso."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "info-54",
+  "slug": "como-aterrizar-power-kite-en-solitario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Cómo Aterrizar y Anclar una Power Kite en Solitario con Seguridad",
+  "metaDescription": "Cómo Aterrizar y Anclar una Power Kite en Solitario con Seguridad. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "aterrizar power kite solo",
+  "secondaryKeywords": [
+    "aterrizar power kite solo guia",
+    "consejos cometas de tracción",
+    "aterrizar power kite solo paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre aterrizar power kite solo.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "10 – 45 km/h (F2 – F6)",
+    "lines": "2, 3 o 4 líneas · Dyneema / Poliéster",
+    "skillLevel": "Todos los niveles (seguridad)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "5 min",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aterrizar una power kite en solitario con seguridad, condúcela siempre al borde lateral de la ventana de viento —nunca al centro— y baja despacio hasta apoyar una punta en tierra. En foils de 3 o 4 hilos acciona el freno o leash, asegura las líneas en una estaca y lastra el borde.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "2 líneas noble y ligera",
+      "bestFor": "Practicar aterrizajes laterales por el borde de ventana en playa sin barra ni arnés",
+      "wingspanSpec": "180 cm · Alt. ~60–64 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Celdas abiertas sin varillas resistentes a apoyos bruscos",
+        "Correas de muñeca fáciles de soltar con viento fuerte",
+        "Tamaño moderado que permite caminar hacia la vela sin arrastrarte"
+      ],
+      "pros": [
+        "Tracción predecible ideal para automatizar la maniobra de bajada",
+        "Ligera y fácil de lastrar con dos puñados de arena seca"
+      ],
+      "cons": [
+        "Al ser de 2 hilos no lleva línea de freno ni leash de suelta rápida",
+        "Si la dejas suelta en ráfaga puede rodar por la playa"
+      ],
+      "analysis": "En una cometa de 2 líneas como la Symphony Beach III 1.8 resulta fundamental bajar siempre por el borde neutro antes de quitarse las correas.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa",
+      "queryUS": "HQ Symphony Beach III 1.8 kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer",
+      "badge": "3 líneas con leash",
+      "bestFor": "Aprender el aterrizaje de emergencia real de una cometa de tracción con barra",
+      "wingspanSpec": "237 cm (1.5 m²) / 292 cm (2.0 m²)",
+      "windRangeSpec": "9 – 50 km/h (5 – 27 nudos)",
+      "lineSpec": "Dyneema 18 m + barra fija y tercera línea",
+      "priceRange": "95 – 160 €/$",
+      "keySpecs": [
+        "Tercera línea de seguridad conectada al borde de fuga",
+        "Leash de muñeca que mata la potencia en menos de dos segundos",
+        "Perfil de piel simple ultraligero que cae sin rebote violento"
+      ],
+      "pros": [
+        "Permite aterrizar solo incluso en rachas intensas soltando la barra",
+        "Ideal para preparar un curso de kitesurf o landkiting"
+      ],
+      "cons": [
+        "Precio muy superior al de una foil recreativa de 2 líneas",
+        "Al volver a la vela debes caminar con cuidado por el lado despejado"
+      ],
+      "analysis": "La tercera línea de la Uniq Trainer cambia la seguridad en solitario: sueltas la barra, la vela pierde potencia y avanzas sujeto a ella.",
+      "queryES": "Peter Lynn Uniq Trainer cometa",
+      "queryUS": "Peter Lynn Uniq Trainer kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-borde-neutro",
+      "heading": "1. Regla número uno: evita aterrizar en la zona de potencia",
+      "paragraphs": [
+        "La mayoría de sustos al volar solo ocurren durante los últimos dos minutos, cuando el piloto intenta bajar la cometa por el centro inferior de la ventana. Allí el viento incide de lleno y el tirón se dispara justo al acercarse al suelo.",
+        "La maniobra segura aprovecha el borde lateral neutro (posición de las 3 o las 9 del reloj), donde la tracción cae al mínimo. Desciende despacio hasta apoyar una punta en tierra y quita tensión dando dos pasos rápidos hacia la vela."
+      ],
+      "table": {
+        "headers": [
+          "Configuración de la cometa",
+          "Técnica de aterrizaje en solitario",
+          "Sistema de freno / anclaje",
+          "Nivel de riesgo en racha"
+        ],
+        "rows": [
+          [
+            "2 líneas (correas)",
+            "Bajar por el borde lateral y dar 2 pasos",
+            "Soltar una correa / asegurar asa en estaca",
+            "Medio-alto si no se lastra rápido"
+          ],
+          [
+            "2–3 líneas (barra + leash)",
+            "Soltar barra dejando actuar el leash",
+            "Tercera línea mata potencia; avanzar por ella",
+            "Bajo (método más seguro)"
+          ],
+          [
+            "4 líneas (manetas)",
+            "Tirar simétricamente de ambos frenos abajo",
+            "Estaca (kite stake) clavada a través de los frenos",
+            "Bajo si las líneas de freno tensan"
+          ],
+          [
+            "Foil grande > 3,5 m²",
+            "Frenar + anclar a tierra + caminar rápido",
+            "Estaca robusta + lastre de arena en borde",
+            "Alto por encima de 25 km/h"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        },
+        {
+          "label": "Cómo calcular el tamaño según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        }
+      ]
+    },
+    {
+      "id": "maniobra-segun-numero-de-lineas",
+      "heading": "2. Paso a paso según vueles con 2, 3 o 4 hilos",
+      "paragraphs": [
+        "En una foil de 4 líneas con manetas, tira de forma simétrica de ambos frenos inferiores para posar la vela suavemente sobre el borde de fuga. Después clava la estaca pasando ambas lazadas de freno por ella para bloquear cualquier re-despegue.",
+        "Con 3 líneas y barra, baja hasta el borde de ventana y suelta la barra dejando que la tercera línea (leash) colapse la vela sin tracción. En 2 líneas sin frenos, asegura una sola correa en una estaca o libera ambas líneas únicamente si hay espacio libre a sotavento."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Foil de celdas abiertas vs celdas cerradas",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        }
+      ]
+    },
+    {
+      "id": "avanzar-hacia-la-vela-y-lastrar",
+      "heading": "3. Cómo llegar hasta la cometa y lastrarla con seguridad",
+      "paragraphs": [
+        "Nunca camines distraído hacia una cometa posada: una racha lateral puede reinflar las celdas y tensar las líneas a la altura del cuello o la cara. Desliza siempre la mano por el leash o freno manteniéndolo ligeramente tenso hasta alcanzar la brida.",
+        "Al llegar, voltéala boca arriba si estaba al revés para que el viento la aplaste contra el suelo y coloca dos o tres puñados firmes de arena seca sobre el borde. En pradera de césped lleva una bolsa de lastre (sandbag) o dobla las puntas hacia dentro."
+      ],
+      "callout": {
+        "label": "No ancles sobre mochilas ligeras ni botellas",
+        "text": "Una racha de fuerza 5 arrastra cualquier mochila en segundos. Clava una estaca de aluminio redondeada a 45° en dirección contraria al tiro o lastra directamente la tela."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo anclar cometas grandes con estaca",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "recogida-sin-enredos-y-mantenimiento",
+      "heading": "4. Cómo enrollar las líneas en ocho para la próxima salida",
+      "paragraphs": [
+        "Con la vela asegurada y plegada, regresa a las manetas o la barra y recoge siempre dibujando una figura en ocho sobre el winder, nunca en círculos planos: esto evita torsión acumulada y nudos en el siguiente lanzamiento.",
+        "Antes de guardarla, sacude la arena fina por las salidas de las puntas, inspecciona visualmente bridas y nudos por posibles roces y aclara con agua dulce fría secando a la sombra si se mojó con salitre."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de tracción (power kites)",
+          "href": "/mejores-cometas-traccion-power-kites/"
+        },
+        {
+          "label": "Cuánto sirve una trainer kite antes del kitesurf",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo aterrizar solo una power kite de 2 líneas con 35 km/h de viento?",
+      "answer": "Es posible, pero exige máxima precaución: llévala despacio al extremo del borde de la ventana hasta apoyar una punta en la arena y descarga tensión avanzando hacia ella. Si te supera la racha, suelta una correa con el campo despejado a sotavento."
+    },
+    {
+      "question": "¿Para qué sirve exactamente la estaca o kite stake en las foils de 4 líneas?",
+      "answer": "Permite fijar las manetas al suelo tensando los dos frenos traseros para mantener la cometa quieta mientras caminas a recogerla, o para descansar unos minutos sin tener que doblarla por completo."
+    },
+    {
+      "question": "¿Por qué no debo enrollar las líneas en círculo en el winder?",
+      "answer": "Enrollar en círculo añade una vuelta de torsión por cada giro. Al desenrollar en la siguiente sesión las cuerdas tienden a rizarse y enredarse entre sí; hacerlo en ocho mantiene ambas líneas limpias y paralelas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

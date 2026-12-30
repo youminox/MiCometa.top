@@ -1,0 +1,222 @@
+{
+  "id": "info-116",
+  "slug": "mochilas-y-bolsas-tubo-transporte-cometas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Cómo Organizar Tu Bolsa de Cometas: Varillas, Estacas, Colas y Carrete",
+  "metaDescription": "Cómo Organizar Tu Bolsa de Cometas: Varillas, Estacas, Colas y Carrete. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "bolsa tubo transporte cometas",
+  "secondaryKeywords": [
+    "bolsa tubo transporte cometas guia",
+    "consejos carretes, líneas y accesorios",
+    "bolsa tubo transporte cometas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre bolsa tubo transporte cometas.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Longitudes habituales: 80 – 170 cm (varillas)",
+    "windRange": "Protección frente a arena, salitre e impactos",
+    "lines": "Carretes de 22 – 27 cm + bobinas Dyneema",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "5 min",
+  "wordCount": 1044,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una bolsa de tubo o funda larga acolchada protege las varillas de carbono y fibra de vidrio frente a golpes, arena y flexiones en el maletero. Para organizarla con orden, coloca las cometas enrolladas por separado, los carretes en bolsillos exteriores rígidos, las estacas envueltas en tela gruesa y el kit de cinta ripstop siempre accesible.",
+  "products": [
+    {
+      "name": "Emma Kites ABS Reel (8.7\" – 10.6\")",
+      "badge": "Carrete Principal",
+      "bestFor": "Ordenar 150 a 300 m de línea sin enredos en un bolsillo lateral o bolsa auxiliar",
+      "wingspanSpec": "22 cm (8.7\") a 26,9 cm (10.6\")",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Dacron 80 – 200 lb (según versión)",
+      "priceRange": "18 – 75 €/$ (según diámetro)",
+      "keySpecs": [
+        "Cuerpo ABS grueso resistente a golpes en transporte",
+        "Freno de bloqueo integrado para evitar que se desenrolle dentro de la bolsa",
+        "Rodamiento suave con guía metálica"
+      ],
+      "pros": [
+        "El bloqueo impide que el hilo suelto atrape varillas o cremalleras",
+        "Compacto y fácil de limpiar tras sesiones en la playa"
+      ],
+      "cons": [
+        "Por su diámetro exige un compartimento separado de las velas finas"
+      ],
+      "analysis": "Guardar un carrete suelto junto a velas con varillas finas suele acabar en conectores doblados. Combinar este ABS con una funda propia evita arañazos y ahorra minutos antes de despegar.",
+      "queryES": "Emma Kites carrete ABS freno rodamientos cometa",
+      "queryUS": "Emma Kites 10.6 inch ABS Kite Reel Winder"
+    },
+    {
+      "name": "Emma Kites Dyneema Line",
+      "badge": "Bobina de Repuesto Compacta",
+      "bestFor": "Llevar líneas de respaldo ultraligeras y ordenadas en estuche plano dentro de la mochila",
+      "wingspanSpec": "Bobina compacta para bolsillo interior",
+      "windRangeSpec": "Viento ligero a fuerte según resistencia elegida",
+      "lineSpec": "Dyneema trenzada · 50 – 250 lb (varios diámetros)",
+      "priceRange": "15 – 40 €/$",
+      "keySpecs": [
+        "Fibra de bajo estiramiento y diámetro mínimo",
+        "Ocupa una fracción del volumen del Dacron equivalente",
+        "Apta para juegos de 2 y 4 líneas o bridas de repuesto"
+      ],
+      "pros": [
+        "Permite llevar dos juegos de distintas resistencias sin añadir peso",
+        "No absorbe humedad ni salitre con facilidad"
+      ],
+      "cons": [
+        "Conviene guardarla en bolsa zip para que la arena no entre entre las vueltas"
+      ],
+      "analysis": "Un par de bobinas Dyneema etiquetadas por resistencia (por ejemplo, 50 lb y 150 lb) ocupan menos que una cartera y resuelven cualquier cambio brusco de viento.",
+      "queryES": "Emma Kites linea Dyneema cometa trenzada",
+      "queryUS": "Emma Kites Braided Dyneema Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-bolsas-y-mochilas",
+      "heading": "1. Bolsa de tubo, mochila rígida o funda enrollable: qué conviene",
+      "paragraphs": [
+        "Casi todas las roturas de varillas no ocurren durante una caída en el césped, sino al cerrar el maletero o apoyar una silla plegable encima de una funda de tela fina. Elegir el contenedor correcto depende de la longitud de tu varilla desmontada más larga y de si transportas cometas rígidas de carbono o foils blandas sin armazón.",
+        "Una funda enrollable larga (entre 140 y 170 cm) permite ver todo tu equipo abierto sobre el suelo y proteger cuatro o seis acrobáticas separadas en compartimentos individuales. Para viajar en transporte público o caminar un kilómetro hasta una playa virgen, una bolsa tubo con correa acolchada o una mochila de trekking con tubo PVC interior resulta mucho más cómoda."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de bolsa",
+          "Largo habitual",
+          "Ideal para",
+          "Protección contra golpes"
+        ],
+        "rows": [
+          [
+            "Funda enrollable (Roll bag)",
+            "150 – 175 cm",
+            "Acrobáticas 2 y 4 líneas en coche",
+            "Media (buena separación interna)"
+          ],
+          [
+            "Bolsa tubo con alma rígida",
+            "100 – 165 cm",
+            "Viajes, carbono fino UL/SUL y maletero lleno",
+            "Alta (evita aplastamientos)"
+          ],
+          [
+            "Mochila compacta 25 – 35 L",
+            "50 – 75 cm",
+            "Parafoils sin varillas y deltas plegables",
+            "Alta para telas, nula para varillas largas"
+          ],
+          [
+            "Bolsa de lona para playa",
+            "60 – 90 cm",
+            "Pulpos 3D, estacas pesadas y carretes ABS",
+            "Baja (mejor añadir estuche de accesorios)"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de viaje plegables",
+          "href": "/mejores-cometas-viaje-plegables/"
+        },
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "distribucion-interna-por-zonas",
+      "heading": "2. Cómo repartir el peso y aislar estacas y carretes",
+      "paragraphs": [
+        "El error más caro al hacer la bolsa es meter metal, plástico duro y ripstop en el mismo bolsillo principal. La punta de una estaca en espiral o el canto de un mosquetón metálico perfora fácilmente una vela de poliéster o nylon al vibrar en el coche.",
+        "Divide el interior en tres zonas independientes: la zona limpia para cometas y colas, la zona pesada con funda de lona o caja rígida para estacas y sacos de arena vacíos, y la zona de mando para carretes, correas y bobinas de línea etiquetadas."
+      ],
+      "bullets": [
+        "Mete las estacas con la punta protegida por un tapón de goma o dentro de un trozo corto de manguera vieja.",
+        "Cierra siempre cada cometa con sus propios velcros o su funda original antes de introducirla en la bolsa común.",
+        "Guarda los carretes grandes con el freno echado y dentro de una bolsa de malla que deje caer la arena residual.",
+        "Coloca las colas tubulares enrolladas sin nudos en un bolsillo superior de acceso rápido."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis de carretes ABS con freno Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        },
+        {
+          "label": "Mejores carretes para cometas con rodamientos y freno",
+          "href": "/mejores-carretes-cometas-rodamientos-freno/"
+        }
+      ]
+    },
+    {
+      "id": "kit-campo-imprescindible",
+      "heading": "3. Checklist del estuche pequeño que salva la jornada",
+      "paragraphs": [
+        "Además de velas y líneas, un estuche del tamaño de un neceser evita regresar a casa antes de tiempo por un conector partido o una pequeña rasgadura en la orilla. Lleva siempre tijeras romas, mechero cortavientos para sellar cabos, bridas de plástico finas, tape adhesivo de ripstop y un par de tapones de goma de repuesto.",
+        "Añadir unos guantes finos de trabajo (tipo piel sintética o vela) y un anemómetro de bolsillo ocupa menos de 200 gramos y te permite medir si el viento encaja con tus líneas antes de desplegar una cometa grande."
+      ],
+      "callout": {
+        "label": "Truco del tubo de protección casero",
+        "text": "Un tubo de cartón grueso de envío o de PVC fino de 50 mm con tapones en ambos extremos protege las varillas de carbono sueltas y las varillas de repuesto por una fracción del precio de un tubo técnico."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores accesorios y kits de reparación de cometas",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        },
+        {
+          "label": "Cómo anclar cometas gigantes en arena y césped",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "cuidados-tras-la-playa",
+      "heading": "4. Rutina de secado y limpieza al volver a casa",
+      "paragraphs": [
+        "Nunca guardes una bolsa cerrada durante días si el equipo volvió húmedo de rocío o con salitre fino. Dejar cremalleras cerradas acelera la corrosión de rodamientos y debilita los elásticos internos de las bolsas.",
+        "Al llegar, abre la funda en una habitación ventilada, sacude arena seca fuera de casa y enjuaga solo las piezas metálicas (estacas y mosquetones) con agua dulce tibia antes de secarlas con un paño."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Tabla maestra de grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede llevar una bolsa de tubo de cometas en avión?",
+      "answer": "Si mide menos de 55 cm suele entrar en cabina (ideal para foils sin varillas). Los tubos de 120 a 165 cm con varillas rígidas suelen facturarse como equipaje especial o tubo deportivo acolchado."
+    },
+    {
+      "question": "¿Conviene dejar las líneas puestas en la cometa dentro de la bolsa?",
+      "answer": "En cometas de 1 hilo con bobina rápida puede ser cómodo si proteges el gancho; en acrobáticas de 2 o 4 líneas es mejor desconectar y enrollar en winder para no retorcer la brida ni rasgar la vela."
+    },
+    {
+      "question": "¿Qué hago si entra arena dentro de los rodamientos del carrete?",
+      "answer": "No apliques aceite espeso ni grasa pegajosa porque atrapa más granos. Sopla primero con aire seco, gira el carrete despacio y, si persiste el roce, enjuaga con agua limpia y seca por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

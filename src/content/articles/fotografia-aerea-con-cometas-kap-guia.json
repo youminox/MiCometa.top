@@ -1,0 +1,208 @@
+{
+  "id": "info-74",
+  "slug": "fotografia-aerea-con-cometas-kap-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Fotografía Aérea con Cometas (KAP): Qué Cometa y Soporte Usar",
+  "metaDescription": "Fotografía Aérea con Cometas (KAP): Qué Cometa y Soporte Usar. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "fotografia aerea con cometas kap",
+  "secondaryKeywords": [
+    "fotografia aerea con cometas kap guia",
+    "consejos cometas gigantes y parafoil",
+    "fotografia aerea con cometas kap paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre fotografia aerea con cometas kap.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "12 – 32 km/h",
+    "lines": "1 línea Dacron 80–200 lb",
+    "skillLevel": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min",
+  "wordCount": 1047,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fotografía aérea con cometas (KAP, Kite Aerial Photography) consiste en colgar una cámara ligera de una línea de vuelo mediante una suspensión tipo picavet o péndulo que compensa los balanceos. Requiere cometas estables con buena sustentación vertical —como una delta amplia, un parafoil sólido o un lifter— y línea Dacron de alta resistencia.",
+  "products": [
+    {
+      "name": "Prism Bora 7",
+      "badge": "Muy estable para cámaras ligeras",
+      "bestFor": "Elevar cámaras de acción tipo GoPro con brisa costera moderada",
+      "wingspanSpec": "124 × 81 cm (49\" × 32\", 7 pies²)",
+      "windRangeSpec": "9,5 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster 80 lb · 91,5 m (300 ft)",
+      "priceRange": "58 – 68 €/$",
+      "keySpecs": [
+        "Parafoil sin varillas con cola integrada de 4,9 m",
+        "Bolsa compacta apta para mochila de ruta",
+        "El fabricante admite pequeñas cargas en línea"
+      ],
+      "pros": [
+        "Despliegue rapidísimo sin piezas rígidas que rompan",
+        "Gran tirón constante entre 16 y 30 km/h"
+      ],
+      "cons": [
+        "La cuerda de 80 lb de serie queda justa para cargas superiores a 350 g"
+      ],
+      "analysis": "La propia Prism menciona el uso de la Bora 7 para elevar pequeñas cámaras de acción o adornos de línea en viento medio. Si montas una GoPro o cámara compacta de unos 150 gramos en soporte picavet ligero, ofrece un vuelo noble y muy portable; para cámaras más pesadas conviene cambiar a Dacron de 150 a 200 lb.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    },
+    {
+      "name": "Hengda Soft Octopus 4 m",
+      "badge": "Alternativa económica vistosa",
+      "bestFor": "Pruebas recreativas de baja altura con cámara de acción ultraligera",
+      "wingspanSpec": "71 × 400 cm (28\" × 157\")",
+      "windRangeSpec": "12 – 35 km/h",
+      "lineSpec": "Cambiar hilo básico por Dacron 100–150 lb",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Cuerpo parafoil sin varillas con tentáculos de estabilidad",
+        "Plegado compacto sin piezas frágiles",
+        "Buena visibilidad desde tierra para controlar el ángulo"
+      ],
+      "pros": [
+        "Precio muy accesible para experimentar por primera vez",
+        "Los tentáculos amortiguan cabeceos bruscos"
+      ],
+      "cons": [
+        "Ángulo de vuelo más bajo que una delta o lifter específica"
+      ],
+      "analysis": "Aunque no iguala el ángulo de elevación vertical de una cometa piloto profesional, sus 4 metros de largo y sus colas frenan bien el balanceo en la playa. Nunca cuelgues equipo electrónico del hilo de serie: utiliza siempre Dacron trenzado de calidad y un buen carrete con freno.",
+      "queryES": "Hengda cometa pulpo gigante sin varillas 4m",
+      "queryUS": "Hengda Soft Octopus Kite 4m"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cometas-ideales-para-kap",
+      "heading": "1. Qué cometa elegir según el peso de la cámara y el viento",
+      "paragraphs": [
+        "En KAP no gana la cometa que tira más fuerte hacia delante, sino la que mantiene un ángulo alto y constante respecto al suelo para que la cámara gane altura vertical sin sobrevolar zonas peligrosas. Una buena sustentación estable reduce las vibraciones y permite soltar menos metros de cuerda.",
+        "Las cometas piloto (lifters) de 1,5 a 3 m² y las deltas amplias de 2 a 3 m de envergadura son las favoritas de los aficionados clásicos. Para cámaras de acción actuales de menos de 200 gramos, un parafoil compacto de calidad como el Bora 7 basta siempre que el viento sea limpio."
+      ],
+      "table": {
+        "headers": [
+          "Equipo fotográfico",
+          "Peso con soporte",
+          "Cometa recomendada",
+          "Línea Dacron mínima"
+        ],
+        "rows": [
+          [
+            "Cámara de acción (GoPro / similar)",
+            "120 – 220 g",
+            "Parafoil 0,6–1 m² o delta 1,8–2,2 m",
+            "90 – 120 lb (40 – 55 kp)"
+          ],
+          [
+            "Compacta ligera con intervalo",
+            "250 – 450 g",
+            "Delta 2,5 m o lifter de 1,5 m²",
+            "150 – 200 lb (70 – 90 kp)"
+          ],
+          [
+            "Mirrorless / rig motorizado",
+            "500 – 900 g",
+            "Lifter dedicada de 2 a 4 m²",
+            "250 – 350 lb (115 – 160 kp)"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Qué es una cometa piloto (lifter) y cómo eleva cargas",
+          "href": "/que-es-una-cometa-piloto-lifter/"
+        },
+        {
+          "label": "Aerodinámica básica de cometas",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        }
+      ]
+    },
+    {
+      "id": "suspension-picavet-vs-pendulo",
+      "heading": "2. Soportes picavet frente a péndulo: cómo estabilizar la imagen",
+      "paragraphs": [
+        "Atar una cámara directamente a la línea produce fotografías inclinadas y movidas cada vez que el viento cambia. La comunidad KAP emplea dos suspensiones mecánicas muy ingeniosas que mantienen el horizonte nivelado sin baterías ni motores complejos."
+      ],
+      "bullets": [
+        "Suspensión picavet: emplea una cruz rígida colgada de dos puntos separados de la línea mediante una cuerda continua que pasa por pequeñas poleas o anillas. Al distribuir la inclinación, amortigua los vaivenes laterales y mantiene la cámara estable.",
+        "Suspensión de péndulo: usa una única varilla corta colgando libremente de la cuerda con un punto de giro suave. Es más sencilla y ligera para cámaras de acción, aunque oscila más si la brisa entra en ráfagas."
+      ],
+      "callout": {
+        "label": "La distancia segura desde la cometa",
+        "text": "Nunca cuelgues el soporte pegado a la brida de la cometa. Despliega primero unos 15 a 30 metros de cuerda para que la vela alcance aire más laminar y estable, y engancha entonces la cámara sobre ese tramo firme."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo anclar cometas gigantes en arena o césped",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "carrete-linea-y-disparo",
+      "heading": "3. Carrete, línea adecuada y configuración de disparo automático",
+      "paragraphs": [
+        "Evita líneas elásticas muy finas y usa Dacron trenzado porque ofrece buen tacto con guantes, resiste rozamientos y permite añadir clips de línea (brokap o prusik) sin resbalar. Un carrete grande de ABS con bloqueo y rodamientos hace que recuperar el equipo resulte cómodo y seguro incluso bajo viento fresco.",
+        "Para tomar fotos sin llevar transmisor de radio, el modo más efectivo consiste en activar el disparador por intervalos (timelapse) cada 3 o 5 segundos con una velocidad de obturación rápida —de al menos 1/1000 s— para congelar el movimiento constante del aire."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Carretes ABS con freno y rodamientos Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        },
+        {
+          "label": "Tabla maestra de resistencia de línea",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    },
+    {
+      "id": "seguridad-aerea-y-normativa",
+      "heading": "4. Seguridad sobre el suelo, normativa local y guantes obligatorios",
+      "paragraphs": [
+        "En fotografía aérea con cometas manejas un objeto rígido suspendido a decenas de metros. Jamás vueles encima de calles transitadas, espectadores, cables eléctricos ni en las cercanías de aeropuertos o helipuertos, donde existen límites estrictos de altura para cometas cautivas (en muchos países rondan entre 60 y 100 metros o menos cerca de zonas urbanas).",
+        "Utiliza guantes de cuero o trabajo mecánico para manipular la cuerda bajo tensión y fija una estaca robusta o saco de lastre solo cuando necesites tener ambas manos libres para montar la cámara en la línea. Si notas nubes tormentosas o ráfagas bruscas, baja primero la cámara y recoge la vela sin demora."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas delta de viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta un permiso especial para hacer fotografía aérea con cometas?",
+      "answer": "Depende del país y de la altura de vuelo. Aunque las cometas cautivas no siempre siguen las mismas normas que los drones, suele prohibirse superar ciertos techos (como 60 a 100 m), volar cerca de aeródromos o elevar objetos sobre concentraciones de personas. Consulta siempre la normativa aérea local."
+    },
+    {
+      "question": "¿Se puede usar un teléfono móvil en lugar de una cámara de acción?",
+      "answer": "No se recomienda para empezar. Un smartphone moderno suele superar los 200 gramos, ofrece una gran superficie expuesta al viento y no soporta bien un aterrizaje brusco. Una cámara deportiva ligera de 100 a 150 gramos en carcasa protectora es mucho más segura."
+    },
+    {
+      "question": "¿Cómo se engancha el soporte de la cámara sin cortar ni desatar la línea?",
+      "answer": "Los aficionados emplean dos nudos corredizos tipo Prusik sobre la línea principal o clips metálicos/plásticos tipo brokap diseñados para sujetar el cordino sin dañar las fibras trenzadas. Así puedes quitar la cámara rápido si cambia el viento."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

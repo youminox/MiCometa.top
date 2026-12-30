@@ -1,0 +1,224 @@
+{
+  "id": "info-118",
+  "slug": "como-hacer-cometa-hexagonal-estrellas-cana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Cómo Hacer una Cometa Hexagonal o de Estrella con Caña y Papel de Seda",
+  "metaDescription": "Cómo Hacer una Cometa Hexagonal o de Estrella con Caña y Papel de Seda. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como hacer cometa hexagonal papel",
+  "secondaryKeywords": [
+    "como hacer cometa hexagonal papel guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "como hacer cometa hexagonal papel paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como hacer cometa hexagonal papel.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 22 km/h (F2 – F4)",
+    "lines": "1 línea · Algodón/poliéster 20 – 40 lb",
+    "skillLevel": "Bricolaje familiar y tradicional"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "5 min",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer una cometa hexagonal o de estrella estable usa tres varillas de caña o bambú de 70 cm cruzadas por el centro a 60 grados, unidas con hilo perimetral tenso antes de pegar papel de seda con solapas de 2 cm. Añade brida de tres puntos y cola de 4 metros para volar desde 8 km/h.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Tubes",
+      "badge": "Alternativa Moderna a la Caña",
+      "bestFor": "Conseguir simetría milimétrica en estrellas y hexagonales reutilizables sin astillas",
+      "wingspanSpec": "Ø 3 – 4 mm · Longitud 70 – 100 cm",
+      "windRangeSpec": "Brisa suave a moderada (6 – 26 km/h)",
+      "lineSpec": "3 mm maciza o 4 mm tubular",
+      "priceRange": "12 – 24 €/$",
+      "keySpecs": [
+        "Peso idéntico en las tres varillas del armazón",
+        "No se curva con la humedad ni se reseca con el sol",
+        "Fácil de cortar exactamente a 70 o 90 cm"
+      ],
+      "pros": [
+        "Equilibrio inmediato sin rebajar nudos de caña con cuchilla",
+        "Dura muchas temporadas frente al bambú sin curar"
+      ],
+      "cons": [
+        "Pierde el encanto artesanal de la caña cosechada",
+        "Requiere mascarilla al serrar o lijar"
+      ],
+      "analysis": "Si vas a repetir el taller en un colegio o quieres conservar la cometa hexagonal varios veranos, sustituir las cañas por varillas finas de carbono de 3 mm elimina el 90% de los problemas de inclinación lateral.",
+      "queryES": "9KM DWLIFE varillas fibra carbono 3mm 4mm cometa",
+      "queryUS": "9KM DWLIFE Carbon Fiber Rods 3mm 4mm Kite"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Tape",
+      "badge": "Refuerzos de Brida y Centro",
+      "bestFor": "Proteger los puntos donde la brida atraviesa el papel o una vela de plástico fino",
+      "wingspanSpec": "Ancho 5 cm × 10 m",
+      "windRangeSpec": "Resistente a UV y salitre",
+      "lineSpec": "Cinta adhesiva de refuerzo",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Adhesivo estable para reparar rasgaduras en minutos",
+        "Evita que el hilo de la brida raje las esquinas",
+        "Compatible tanto con plástico fino como ripstop ligero"
+      ],
+      "pros": [
+        "Aporta seguridad en las tres perforaciones de la vela",
+        "Permite arreglar accidentes de rama en plena tarde"
+      ],
+      "cons": [
+        "No conviene pegarla sobre papel de seda muy frágil sin cuidado",
+        "Añade algo más de peso que el papel kraft fino"
+      ],
+      "analysis": "En una cometa de papel de seda el refuerzo clásico es un trocito de papel engomado o cartulina ligera, pero en versiones de plástico reciclado o ripstop esta cinta de 5 cm resuelve los anclajes al instante.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Repair Tape Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-medidas-hexagonal-y-estrella",
+      "heading": "1. Geometría y medidas exactas: hexagonal clásica frente a estrella grande",
+      "paragraphs": [
+        "La cometa hexagonal —conocida como barrilete en el Río de la Plata, volantín en versiones chilenas o estrella de seis puntas cuando se añaden triángulos decorativos— es más estable en viento racheado que un rombo porque sus seis lados distribuyen mejor la presión del aire y ofrecen mayor superficie por longitud de varilla.",
+        "En todo hexágono regular cada lado mide exactamente igual que la mitad de la varilla (el radio). Así, con tres listones iguales de 70 cm consigues un diámetro de 70 cm, seis lados de 35 cm y una vela de aproximadamente 0,32 m² capaz de despegar con brisas suaves de parque."
+      ],
+      "table": {
+        "headers": [
+          "Elemento / Cota",
+          "Modelo base 70 cm (Niños)",
+          "Modelo estrella 90 cm (Playa)",
+          "Notas de montaje"
+        ],
+        "rows": [
+          [
+            "3 varillas iguales",
+            "70 cm (caña Ø 4–5 mm)",
+            "90 cm (caña Ø 5–6 mm)",
+            "Cruzar exacto por la mitad (35 / 45 cm)"
+          ],
+          [
+            "Ángulo entre varillas",
+            "60° simétricos",
+            "60° simétricos",
+            "Plantilla de reloj o cartón previo"
+          ],
+          [
+            "Lado del hexágono",
+            "35 cm × 6 lados",
+            "45 cm × 6 lados",
+            "Hilo perimetral total: 210 / 270 cm"
+          ],
+          [
+            "Área aproximada de vela",
+            "0,32 m²",
+            "0,53 m²",
+            "Papel de seda de 18–22 g/m²"
+          ],
+          [
+            "Tirantes de brida (×3)",
+            "45 cm + 45 cm + 47 cm",
+            "58 cm + 58 cm + 60 cm",
+            "Punto unión a ~1/3 bajo el borde sup."
+          ],
+          [
+            "Cola estabilizadora",
+            "3,5 – 4,5 m (con lazos)",
+            "5,0 – 6,5 m (con lazos)",
+            "Aumentar si pasa de 18 km/h"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer cometa tradicional de rombo paso a paso",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        },
+        {
+          "label": "Nombres de la cometa en España y Latinoamérica",
+          "href": "/nombres-cometa-espana-latinoamerica/"
+        }
+      ]
+    },
+    {
+      "id": "materiales-cana-papel-y-pegamento",
+      "heading": "2. Caña, papel de seda y pegamento sin exceso de peso",
+      "paragraphs": [
+        "La clave de un barrilete ligero está en la simetría. Elige caña brava, carrizo o bambú seco y corta tiras homogéneas: si un extremo pesa más por un nudo grueso, líjalo hasta equilibrar el centro.",
+        "El papel de seda (18–22 g/m²) es ideal por su bajo peso. Pega con cola blanca rebajada en agua o engrudo fino; evita cinta gruesa en los bordes porque añade demasiado peso."
+      ],
+      "bullets": [
+        "Dos pliegos de color permiten diseños geométricos o de estrella.",
+        "En playa húmeda puedes sustituir papel por polietileno fino.",
+        "Cordel de algodón encerado para contorno y tijera afilada."
+      ]
+    },
+    {
+      "id": "armado-marco-hilo-perimetral-y-vela",
+      "heading": "3. Cruce a 60 grados, muescas y pegado de la vela",
+      "paragraphs": [
+        "Marca el centro exacto de las tres varillas y átalas a 60 grados comprobando que la distancia entre puntas vecinas sea idéntica (35 cm en el modelo de 70 cm).",
+        "Haz muescas a 5 mm de cada punta y rodea el contorno con hilo tenso. Apoya el marco sobre el papel, deja solapas de 2 cm, recorta en «V» los vértices y pega las pestañas sobre el hilo. Para formato estrella, añade triángulos exteriores o flecos."
+      ],
+      "callout": {
+        "label": "Evita tensiones asimétricas",
+        "text": "El papel debe secarse plano y ligeramente holgado; si tira más de un lado, la cometa girará en espiral."
+      },
+      "inlineLinks": [
+        {
+          "label": "Planos y medidas para cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        }
+      ]
+    },
+    {
+      "id": "brida-tres-puntos-cola-y-ajuste",
+      "heading": "4. Brida de tres puntos, cola y primer vuelo",
+      "paragraphs": [
+        "Ata dos hilos superiores iguales a las esquinas altas y un tercero central unos 2–3 cm más largo en el cruce de varillas, rodeando siempre la madera sobre un pequeño refuerzo para no rajar el papel.",
+        "Cuelga la cola en la base con tiras de tela o papel crepé con moños cada 25 cm. Si cabecea al despegar, alarga la cola; si cae hacia atrás sin subir, adelanta el nudo de tiro unos milímetros hacia arriba."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        },
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra en cometas",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre una cometa hexagonal y una de estrella?",
+      "answer": "La estructura interna de tres varillas cruzadas a 60° es idéntica. La hexagonal cierra los seis lados rectos; en la de estrella se proyectan seis puntas exteriores (con papel recortado o flecos) o se usa papel bicolor radial para resaltar las aristas."
+    },
+    {
+      "question": "¿Por qué mi barrilete hexagonal da vueltas en círculo al despegar?",
+      "answer": "Casi siempre ocurre por dos causas: una de las dos patas superiores de la brida quedó unos milímetros más corta que la otra, o la cola es demasiado corta para el viento del día. Iguala primero ambos hilos superiores y añade otro metro de cola."
+    },
+    {
+      "question": "¿Se puede usar hilo de pescar (nylon monofilamento) para volarla?",
+      "answer": "No es recomendable. El sedal invisible corta con facilidad los dedos, se enreda sin remedio en parques y supone un peligro para aves y transeúntes. Utiliza hilo trenzado de algodón grueso o poliéster visible de 20 a 40 lb."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

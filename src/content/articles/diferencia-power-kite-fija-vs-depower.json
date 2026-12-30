@@ -1,0 +1,215 @@
+{
+  "id": "info-63",
+  "slug": "diferencia-power-kite-fija-vs-depower",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Brida Fija (Fixed Bridle) vs Depower: Cuál Necesitas en Tu Progresión",
+  "metaDescription": "Brida Fija (Fixed Bridle) vs Depower: Cuál Necesitas en Tu Progresión. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "brida fija vs depower cometa",
+  "secondaryKeywords": [
+    "brida fija vs depower cometa guia",
+    "consejos cometas de tracción",
+    "brida fija vs depower cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre brida fija vs depower cometa.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Brida fija: simple · Depower: rango amplio",
+    "windRange": "10 – 45 km/h (según área y nivel)",
+    "lines": "2–4 líneas fijas vs barra depower con arnés",
+    "skillLevel": "Iniciación a avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min",
+  "wordCount": 1049,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una power kite de brida fija mantiene un ángulo de ataque constante y resulta económica, intuitiva y segura para iniciarse con correas o barra sencilla sin arnés. Un sistema depower varía el ángulo al empujar o tirar la barra enganchado al arnés, multiplicando el rango de viento y la absorción de rachas en progresión avanzada.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Iniciación Brida Fija",
+      "bestFor": "Sentir la tracción controlada por primera vez en playa sin invertir en arnés ni barras complejas",
+      "wingspanSpec": "180 cm · Alt. ~60–64 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Foil de celdas abiertas con brida fija robusta",
+        "Correas cómodas con manejo directo",
+        "Lista para abrir y volar desde el minuto uno"
+      ],
+      "pros": [
+        "Precio muy asequible para validar tu interés en el power kiting",
+        "Sin varillas ni poleas que puedan atascarse con arena"
+      ],
+      "cons": [
+        "No permite regular potencia en plena racha mediante barra depower"
+      ],
+      "analysis": "Para aprender qué zonas de la ventana entregan empuje y cómo aparcar la vela en el borde, la Symphony Beach III 1.8 cumple con creces antes de plantearte un arnés.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa",
+      "queryUS": "HQ Symphony Beach III 1.8 kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 1.5 (PLKB Uniq TR)",
+      "badge": "Trainer con Barra",
+      "bestFor": "Transición hacia cursos de kitesurf con barra de 2 líneas y práctica de seguridad",
+      "wingspanSpec": "237 cm (1.5 m²)",
+      "windRangeSpec": "11 – 50 km/h (6 – 27 nudos)",
+      "lineSpec": "Dyneema 18 m + barra fija de 2 líneas",
+      "priceRange": "95 – 130 €/$",
+      "keySpecs": [
+        "Perfil monocapa ultrarresistente a impactos frontales",
+        "Incluye barra acolchada de dos hilos y líneas Dyneema",
+        "Inflado inmediato incluso tras caídas repetidas"
+      ],
+      "pros": [
+        "Prácticamente indestructible al chocar de morro contra la arena",
+        "Fomenta la memoria muscular de manos que usarás en un sistema depower"
+      ],
+      "cons": [
+        "Sigue siendo brida fija: en el agua tendrás que aprender el empuje-tiro del arnés"
+      ],
+      "analysis": "Aunque no incorpora poleas depower, la Uniq TR 1.5 acerca la ergonomía de la barra y la respuesta limpia del Dyneema para que el paso posterior al curso de kitesurf o snowkite sea fluido.",
+      "queryES": "Peter Lynn Uniq Trainer 1.5 cometa",
+      "queryUS": "Peter Lynn Uniq TR 1.5 single skin trainer kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-mecanica-fija-vs-depower",
+      "heading": "1. Diferencia mecánica: ángulo fijo frente a regulación continua",
+      "paragraphs": [
+        "En una cometa de brida fija (fixed bridle), la distancia entre las filas delanteras (A/B) y las traseras (freno) queda fijada por la costura y los nudos de fábrica. La vela siempre vuela aproximadamente con el mismo ángulo de ataque: si entra una ráfaga de 10 km/h extra, la potencia sube de golpe y solo puedes reducirla desplazando la cometa hacia el borde de la ventana o el cenit.",
+        "Un sistema depower conecta las líneas centrales a un arnés en la cintura del piloto y utiliza poleas en la brida (mixer) para variar la curvatura y el ángulo del ala en tiempo real. Al alejar la barra hacia arriba abres el ángulo de salida, la vela descarga parte del viento y la tracción cae de golpe; al acercar la barra al cuerpo potencias el perfil para traccionar o despegar sobre ruedas, nieve o agua."
+      ],
+      "table": {
+        "headers": [
+          "Criterio",
+          "Brida fija (fixed bridle)",
+          "Depower (con barra y arnés)"
+        ],
+        "rows": [
+          [
+            "Control de potencia",
+            "Por posición en ventana (y frenos en 4h)",
+            "Instantáneo alejando/acercando la barra"
+          ],
+          [
+            "Equipo necesario",
+            "Cometa + correas o barra sencilla",
+            "Cometa + barra depower + arnés + suelta rápida"
+          ],
+          [
+            "Absorción de rachas",
+            "Baja (va directa a los brazos)",
+            "Alta (la barra absorbe parte del tirón)"
+          ],
+          [
+            "Rango útil de una talla",
+            "Moderado (necesitas varias tallas)",
+            "Amplio (cubre fácilmente el doble de nudos)"
+          ],
+          [
+            "Coste completo",
+            "45 – 280 €/$",
+            "550 – 1.500 €/$ (con arnés)"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        },
+        {
+          "label": "Foil de celdas abiertas vs celdas cerradas vs LEI",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        }
+      ]
+    },
+    {
+      "id": "ventajas-brida-fija-en-iniciacion",
+      "heading": "2. Por qué casi todos empezamos con una cometa de brida fija",
+      "paragraphs": [
+        "Antes de engancharte un arnés a la cintura necesitas una memoria muscular infalible: saber en qué milímetro de la ventana está la vela sin mirarla y reaccionar con calma ante un colapso. Con una brida fija de 2 o 4 líneas no dependes de poleas, trimmers ni sistemas de suelta rápida complejos; si la fuerza te supera, sueltas las correas (o dejas actuar el leash de muñeca) y el peligro desaparece al instante.",
+        "Además, en áreas pequeñas de 1,5 a 3 m², las cometas fijas generan muy buena potencia por metro cuadrado con viento suave, ocupan poquísimo en la mochila y permiten sesiones muy divertidas de buggy o juego estático en la playa con un presupuesto modesto."
+      ],
+      "bullets": [
+        "Ideal para entender la física real de la ventana de viento y practicar relanzamientos.",
+        "En formato de 4 líneas con manetas (por ejemplo, una 2.5 o 3.0 m²), los frenos traseros matan la potencia y permiten despegar marcha atrás.",
+        "Prácticamente nulo mantenimiento: solo sacudir la arena seca y revisar desgaste en las puntas de brida."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis de la HQ Symphony Beach III 1.8",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "cuando-tiene-sentido-dar-el-salto-a-depower",
+      "heading": "3. Cuándo pasar a un sistema depower y qué seguridad exige",
+      "paragraphs": [
+        "El depower compensa cuando practicas modalidades de desplazamiento (kitesurf, snowkite o landboard) en viento racheado. Una sola vela de 8–10 m² cubre un amplio rango tirando del trim o alejando la barra, ahorrando cargar tres cometas fijas.",
+        "Nunca compres una depower grande para estrenarte solo en un parque. Al ir enganchado al arnés (chicken loop), un error no se resuelve soltando los dedos: practica antes la suelta rápida en seco y apúntate a un curso certificado."
+      ],
+      "callout": {
+        "label": "Progresión paso a paso",
+        "text": "Empieza con una fija de 1,5–2,2 m². Para arena en estático o buggy recreativo, una fixed bridle de 4 líneas sobra durante años; pasa al depower solo con formación supervisada."
+      }
+    },
+    {
+      "id": "comparacion-entrenamiento-y-tamano",
+      "heading": "4. Calcular el tamaño adecuado según escenario",
+      "paragraphs": [
+        "El área no equivale igual en ambos mundos: una brida fija de 4 m² entrega tracción muy brusca en viento medio, mientras que una depower de 6–8 m² descarga fuerza al alejar la barra.",
+        "Para vacaciones esporádicas en costa, una foil compacta de brida fija ofrece mejor equilibrio entre disfrute, sencillez y seguridad."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo calcular los metros cuadrados de una power kite",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Cuánto ayuda una trainer kite antes del curso de kitesurf",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        },
+        {
+          "label": "Análisis de la Peter Lynn Uniq Trainer",
+          "href": "/peter-lynn-uniq-trainer-analisis-opiniones/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede convertir una cometa de brida fija en depower añadiendo una barra?",
+      "answer": "No. Montar una barra depower sobre una brida fija no cambia la geometría ni añade las poleas internas necesarias para variar el ángulo de ataque de forma segura. Solo puedes adaptar una fija de dos hilos a una barra fija simple."
+    },
+    {
+      "question": "¿Qué tira más, una brida fija de 4 m² o una depower de 4 m²?",
+      "answer": "Con el mismo viento, la brida fija de 4 m² suele sentirse más directa y potente por defecto en la zona media, mientras que la depower puede descargar fuerza soltando la barra y ofrece una tracción mucho más suave y dosificable."
+    },
+    {
+      "question": "¿Puedo aprender kitesurf practicando primero con una brida fija?",
+      "answer": "Sí, resulta muy recomendable durante las primeras horas en playa (tipo trainer de 1,5 a 2,5 m²). Te permitirá dominar el control direccional, la ventana de viento y el vuelo sin mirar la tela antes de añadir el arnés y el depower en tu escuela."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

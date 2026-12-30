@@ -1,0 +1,302 @@
+{
+  "id": "tx-89",
+  "slug": "manijas-correas-padded-straps-quad",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Manijas Quad-Line y Correas Acolchadas (Wrist Straps)",
+  "metaDescription": "Comparativa de manijas curvadas de aluminio/carbono para 4 hilos y correas de muñeca acolchadas para acrobáticas de 2 líneas.",
+  "primaryKeyword": "manijas correas acolchadas cometa quad",
+  "secondaryKeywords": [
+    "manijas correas acolchadas cometa quad amazon",
+    "prism flight straps",
+    "carretes, líneas y accesorios",
+    "opiniones manijas correas acolchadas cometa quad"
+  ],
+  "searchIntentSummary": "Comparativa comercial de la subcategoría manijas correas acolchadas cometa quad con modelos reales.",
+  "amazonBrandsModels": [
+    "Prism Flight Straps",
+    "Revolution Handles",
+    "9KM DWLIFE Quad Handles"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Correas ~25–30 cm · Manijas 28–33 cm",
+    "windRange": "Todos los rangos (según cometa)",
+    "lines": "Compatibles 2 hilos y 4 hilos (quad)",
+    "skillLevel": "Iniciación a Avanzado",
+    "frame": "Neopreno / Aluminio / Carbono"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "7 min",
+  "wordCount": 1332,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las correas acolchadas (como las Prism Flight Straps) son el agarre más cómodo para acrobáticas de 2 líneas al repartir la tensión sin dañar la piel. Las manijas curvadas quad (Revolution 13\" o 9KM DWLIFE) añaden palanca entre pulgar y meñique para controlar freno, hover y marcha atrás en 4 hilos.",
+  "comparisonTable": {
+    "caption": "Correas acolchadas (2 hilos) frente a manijas curvadas (4 hilos)",
+    "headers": [
+      "Modelo real",
+      "Tipo",
+      "Material / medida",
+      "Compatibilidad",
+      "Uso principal",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Prism Flight Straps",
+        "Correas muñeca",
+        "Cinta ancha acolchada",
+        "2 líneas (50–250 lb)",
+        "Acrobáticas y foils",
+        "14 – 24 €/$"
+      ],
+      [
+        "Revolution Handles (13\")",
+        "Manijas quad",
+        "33 cm · tubo + espuma",
+        "4 líneas precisión",
+        "EXP, Reflex, Mojo",
+        "55 – 75 €/$"
+      ],
+      [
+        "9KM DWLIFE Quad Handles",
+        "Manijas quad",
+        "30–33 cm · aluminio EVA",
+        "4 líneas precisión / foil",
+        "Opción económica quad",
+        "25 – 42 €/$"
+      ],
+      [
+        "9KM DWLIFE Wrist Straps",
+        "Correas muñeca",
+        "Poliéster + neopreno",
+        "2 líneas recreativas",
+        "Recambio barato asas",
+        "10 – 18 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Flight Straps",
+      "badge": "Referencia 2 Líneas",
+      "bestFor": "Volar acrobáticas delta o foils de 2 hilos sin rozaduras",
+      "wingspanSpec": "Cinta tubular acolchada ancha",
+      "windRangeSpec": "Todo rango (hasta tracción media)",
+      "lineSpec": "Lazo de alondra en 50 – 250 lb",
+      "priceRange": "14 – 24 €/$",
+      "keySpecs": [
+        "Tejido acolchado que evita marcas en rachas",
+        "Costuras reforzadas y cordón leader",
+        "Secado rápido en playa"
+      ],
+      "pros": [
+        "Salto claro frente a anillas rígidas de plástico",
+        "Buen tacto para trucos de holgura"
+      ],
+      "cons": [
+        "No sirven para cometas de 4 líneas",
+        "En foils grandes con fuerza 5 pide barra"
+      ],
+      "analysis": "Distribuyen la presión sobre el dorso de la mano y permiten sentir cuándo descarga la vela. Duran varias temporadas incluso con uso regular en arena.",
+      "queryES": "Prism Flight Straps correas cometa acolchadas",
+      "queryUS": "Prism Flight Straps Padded Kite Handles"
+    },
+    {
+      "name": "Revolution Handles (13\")",
+      "badge": "Estándar Quad",
+      "bestFor": "Pilotos de Revolution EXP, Reflex o HQ4 Mojo",
+      "wingspanSpec": "33 cm (13\") · curvatura clásica",
+      "windRangeSpec": "Ligero a fuerte (ajuste por líderes)",
+      "lineSpec": "4 líneas (dos arriba, dos abajo)",
+      "priceRange": "55 – 75 €/$",
+      "keySpecs": [
+        "Curva oficial Revolution Kites",
+        "Espuma de alta densidad antideslizante",
+        "Líderes con nudos progresivos"
+      ],
+      "pros": [
+        "Ángulo neutro que fatiga menos la muñeca",
+        "Trimado rápido y preciso de frenos"
+      ],
+      "cons": [
+        "Precio elevado para un par de tubos curvos",
+        "Los clips estándar pueden enganchar líneas"
+      ],
+      "analysis": "Las 13 pulgadas son el estándar polivalente para quad de 2,2 a 2,5 m. Facilitan sostener el hover sin forzar la muñeca y dan recorrido suficiente para frenar en seco.",
+      "queryES": "Revolution manijas 13 pulgadas cometa quad",
+      "queryUS": "Revolution 13 inch Quad Kite Handles"
+    },
+    {
+      "name": "9KM DWLIFE Quad Handles",
+      "badge": "Mejor Valor Quad",
+      "bestFor": "Segundo par económico para foils 4H o quad de entrada",
+      "wingspanSpec": "30 – 33 cm · aluminio con EVA",
+      "windRangeSpec": "Ligero a moderado-fuerte",
+      "lineSpec": "4 líneas codificadas por color",
+      "priceRange": "25 – 42 €/$",
+      "keySpecs": [
+        "Aleación de aluminio rígida con espuma",
+        "Líderes trenzados de colores",
+        "Compatibles con kite killers en foils"
+      ],
+      "pros": [
+        "Cuestan casi la mitad que unas Revolution",
+        "Aptas para rígidas básicas y foils"
+      ],
+      "cons": [
+        "Espuma menos resistente al salitre",
+        "Revisa simetría de nudos antes de volar"
+      ],
+      "analysis": "Solventan bien una reposición urgente o equipar una segunda cometa sin pagar 70 €/$. Solo conviene igualar los líderes con metro antes del estreno.",
+      "queryES": "9KM DWLIFE manijas cometa 4 lineas quad",
+      "queryUS": "9KM DWLIFE Quad Line Kite Handles"
+    },
+    {
+      "name": "9KM DWLIFE Padded Wrist Straps",
+      "badge": "Opción Ahorro 2H",
+      "bestFor": "Sustituir asas duras en deportivas básicas de 2 hilos",
+      "wingspanSpec": "Cinta ancha con neopreno/EVA",
+      "windRangeSpec": "Ligero a medio",
+      "lineSpec": "2 hilos hasta 150 lb",
+      "priceRange": "10 – 18 €/$",
+      "keySpecs": [
+        "Interior blando protector de nudillos",
+        "Lazo prehecho y peso mínimo"
+      ],
+      "pros": [
+        "Eliminan rozaduras de anillas plásticas",
+        "Muy baratas como repuesto"
+      ],
+      "cons": [
+        "Costuras más simples que Prism",
+        "No indicadas para foils >2,5 m²"
+      ],
+      "analysis": "La mejora de confort más barata para una cometa recreativa de dos líneas de vacaciones.",
+      "queryES": "9KM DWLIFE correas muñeca acolchadas cometa",
+      "queryUS": "9KM DWLIFE Padded Wrist Straps Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-correas-2-hilos-vs-manijas-quad",
+      "heading": "Por qué correas de 2 hilos y manijas quad no son intercambiables",
+      "paragraphs": [
+        "Una confusión frecuente al renovar accesorios consiste en comprar correas acolchadas de muñeca pensando en adaptarlas a una cometa de cuatro hilos. Las correas (wrist straps) transmiten un único vector de fuerza por brazo —izquierda o derecha— porque la acrobática de dos líneas solo se pilota adelantando o retrasando las manos respecto al cuerpo.",
+        "En una cometa quad rígida o en una foil de tracción de cuatro hilos, cada mano debe accionar dos líneas independientes con geometría de palanca: los hilos superiores de potencia (conectados al borde de ataque) y los inferiores de freno (conectados al borde de fuga). Esa diferencia obliga a usar una barra curva rígida de 28 a 38 cm donde los dedos superiores regulan la aceleración y el meñique aplica el freno al girar la muñeca."
+      ],
+      "bullets": [
+        "Correas acolchadas (2 hilos): comodidad máxima y libertad para relajar la mano en sesiones largas.",
+        "Manijas curvas quad (4 hilos): palanca real para frenar en seco, flotar en hover y volar marcha atrás.",
+        "Nunca mezcles ambos sistemas ni intentes anudar dos líneas distintas en la misma correa."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de cuatro líneas (quad)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "longitud-y-curvatura-manijas-quad",
+      "heading": "Cómo elegir la longitud ideal de unas manijas quad (11\", 13\" o 15\")",
+      "paragraphs": [
+        "La longitud de la palanca cambia por completo la sensibilidad de la cometa. Unas manijas cortas de 11 pulgadas (28 cm) ofrecen menos recorrido de freno y resultan muy cómodas en cometas rápidas, pequeñas o de interior donde un giro excesivo descoloca el ala. En el extremo opuesto, las de 15 pulgadas (38 cm) multiplican la acción de freno y se reservan para cometas grandes de más de 2,5 m o días de brisa escasa.",
+        "Por eso el formato de 13 pulgadas (33 cm) se ha convertido en el estándar más noble para aprender en modelos tipo Revolution EXP o HQ4 Mojo: equilibra precisión en el vuelo estacionario con control suave de la marcha atrás sin fatigar el antebrazo."
+      ],
+      "bullets": [
+        "11\" (28 cm): precisión fina en cometas rápidas, compactas o sesiones indoor.",
+        "13\" (33 cm): medida universal para aprender hover, marcha atrás y vuelo en equipo.",
+        "15\" (38 cm): extra de recorrido de freno para velas grandes o vientos suaves."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué grosor de línea elegir según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Comparativa de líneas Dyneema, Dacron y Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "trimado-nudos-y-union-cabeza-alondra",
+      "heading": "Unión cabeza de alondra y trimado preciso con los líderes",
+      "paragraphs": [
+        "Tanto las correas acolchadas como las manijas quad emplean un cordón corto de enlace llamado leader con varios nudos escalonados cada 2 o 3 cm. Ata siempre la línea principal mediante nudo cabeza de alondra (lark's head) sobre el nudo elegido: jamás uses un nudo ciego permanente si quieres cambiar de cometa o corregir el freno en cuestión de segundos.",
+        "Antes de despegar, verifica con los pies en la misma línea que todos los nudos queden simétricos. Si en fuerza 3 Beaufort la cometa se queda atrás y pierde velocidad de avance, adelanta las líneas superiores un nudo (o afloja las inferiores). Si por el contrario sobrevuela con demasiado empuje y cuesta frenarla en el aire, acorta un nudo la línea de freno inferior."
+      ],
+      "callout": {
+        "label": "Seguridad: nunca ates las correas a la muñeca",
+        "text": "Pasa la mano por el bucle natural de modo que puedas soltar el agarre de golpe si entra una ráfaga inesperada. En foils de 4 hilos con viento vivo, emplea siempre kite killers enganchados a la línea de freno trasera."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Diferencia entre libras (lb), kp y daN",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento-salitre-espuma-y-neopreno",
+      "heading": "Mantenimiento de espuma EVA, aluminio y neopreno tras la playa",
+      "paragraphs": [
+        "La arena fina actúa como lija cuando queda incrustada en los líderes de poliéster o entre el neopreno de las correas y tu piel. Tras volar en playa, enjuaga tanto las empuñaduras como los cordones de ajuste en agua dulce tibia sin detergentes fuertes y déjalos secar siempre a la sombra para evitar que la espuma se agriete con el sol.",
+        "Aprovecha esa limpieza para revisar cada nudo del leader: si detectas pelusilla, desgaste por fricción o fibras cortadas cerca de la funda (sleeving), sustituye el cordón completo por otro nuevo antes de volver a salir con viento de fuerza 4 Beaufort."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Carrete ABS Emma Kites con freno y rodamientos",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué agarre elegir según tus cometas",
+    "paragraphs": [
+      "Si vuelas acrobáticas o foils recreativas de 2 líneas, las Prism Flight Straps son la inversión más cómoda y duradera para sesiones largas sin rozaduras; las 9KM DWLIFE Padded Wrist Straps bastan como recambio económico de vacaciones.",
+      "Para equipos de 4 líneas, elige las Revolution Handles de 13\" si priorizas ergonomía exacta, nudos fiables y versiones sin ganchos que enganchen el hilo. Las 9KM DWLIFE Quad Handles cubren perfectamente foils de tracción o un segundo par sin pagar el doble."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las correas acolchadas para cometas de tracción grandes?",
+      "answer": "Resultan cómodas hasta foils de 1,4 a 1,8 m² en viento medio. Por encima de 2,0 m² o más de 25 km/h conviene pasar a barra con tercera línea o manijas quad con kite killers para poder matar la potencia al instante."
+    },
+    {
+      "question": "¿Qué diferencia hay entre manijas quad de aluminio y de carbono?",
+      "answer": "Ambas cumplen igual en rigidez básica; el aluminio resulta más económico y aguanta mejor golpes y caídas en arena dura, mientras que el carbono ahorra algunos gramos en precisión muy fina o vuelos indoor."
+    },
+    {
+      "question": "¿Por qué algunas manijas Revolution ya no traen clip metálico?",
+      "answer": "Se elimina el clip del leader porque suele atrapar una línea durante lanzamientos y giros cerrados. Un nudo cabeza de alondra bien asentado resulta igual de seguro y más limpio."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

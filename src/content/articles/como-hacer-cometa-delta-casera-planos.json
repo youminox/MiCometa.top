@@ -1,0 +1,232 @@
+{
+  "id": "info-119",
+  "slug": "como-hacer-cometa-delta-casera-planos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Planos y Medidas para Hacer una Cometa Delta Casera que Vuele Bien",
+  "metaDescription": "Planos y Medidas para Hacer una Cometa Delta Casera que Vuele Bien. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como hacer cometa delta casera planos",
+  "secondaryKeywords": [
+    "como hacer cometa delta casera planos guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "como hacer cometa delta casera planos paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como hacer cometa delta casera planos.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "6 – 26 km/h (F2 – F4)",
+    "lines": "1 línea · 30 – 60 lb (13,6 – 27,2 kp)",
+    "skillLevel": "Bricolaje intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min",
+  "wordCount": 1145,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Estos planos de cometa delta de 160 cm de envergadura por 80 cm de altura utilizan dos tubos de carbono de 100 cm en bordes de ataque, espina central de 80 cm y travesaño de 92 cm colocado a 48 cm del morro. Con vela de ripstop de 35 g/m² y quilla de 22 cm despega desde 6 km/h.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Fiber Tubes",
+      "badge": "Medida exacta 1000 mm",
+      "bestFor": "Bordes de ataque de 100 cm sin uniones y espina central ligera",
+      "wingspanSpec": "4 mm / 5 mm OD · Longitud 1000 mm",
+      "windRangeSpec": "Brisa muy ligera a media (6 – 26 km/h)",
+      "lineSpec": "4 mm OD para 160 cm · 5 mm OD para 200 cm",
+      "priceRange": "14 – 28 €/$",
+      "keySpecs": [
+        "Varilla de 100 cm lista para el borde de ataque",
+        "Relación rigidez-peso muy superior a fibra de vidrio",
+        "Permite volar con apenas 6–8 km/h de brisa"
+      ],
+      "pros": [
+        "Sin casquillos intermedios en el tamaño de 160 cm",
+        "Mantiene la geometría simétrica bajo rachas",
+        "Facilita escalar el plano a 200 cm en 5 mm"
+      ],
+      "cons": [
+        "Conviene añadir topes de vinilo en extremos abiertos",
+        "No admite golpes secos contra asfalto o piedra"
+      ],
+      "analysis": "El plano de 160 × 80 cm encaja al milímetro con tubos de 1000 mm en bordes de ataque. Con 4 mm OD la carga alar ronda 130 g/m² para despegar en brisa muy suave.",
+      "queryES": "9KM DWLIFE tubos fibra carbono 1000mm 4mm",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes 1000mm 4mm"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Repair Tape",
+      "badge": "Refuerzos de alta carga",
+      "bestFor": "Bolsillo del morro, salidas del travesaño y quilla",
+      "wingspanSpec": "Ancho 5 cm × 10 m",
+      "windRangeSpec": "Impermeable y UV",
+      "lineSpec": "Cinta ripstop/filamento",
+      "priceRange": "9 – 18 €/$",
+      "keySpecs": [
+        "Refuerza puntos de roce sin coser",
+        "Evita perforaciones en el morro",
+        "Útil para sellar y reparar"
+      ],
+      "pros": [
+        "Sustituye parches pesados de Dacron",
+        "Corte limpio con tijeras"
+      ],
+      "cons": [
+        "Pide limpiar con alcohol antes",
+        "Dura menos que costuras industriales"
+      ],
+      "analysis": "Enmarcar con cinta de 5 cm las salidas laterales del travesaño protege la vela incluso en cometas montadas en casa sin máquina de coser.",
+      "queryES": "9KM DWLIFE cinta ripstop refuerzo cometa 5cm",
+      "queryUS": "9KM DWLIFE Ripstop Repair Tape 5cm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plano-y-tabla-de-medidas-160x80",
+      "heading": "1. Planos exactos de una delta 160 × 80 cm (y escala a 200 cm)",
+      "paragraphs": [
+        "Una delta bien proporcionada supera a un rombo en brisa suave porque genera sustentación de ala sin exigir cola en viento moderado. La proporción 2:1 (envergadura doble que altura) fija un morro de 90° y borde diagonal de 113,1 cm.",
+        "La vela mide 0,64 m². Con ripstop de 35 g/m² y carbono hueco de 4 mm OD el peso queda entre 75 y 95 gramos. La tabla incluye también la escala al 125% para playa."
+      ],
+      "table": {
+        "headers": [
+          "Pieza / Cota",
+          "Plano base 160 × 80 cm",
+          "Escala 125% (200 × 100 cm)",
+          "Material y notas"
+        ],
+        "rows": [
+          [
+            "Envergadura total (ala a ala)",
+            "160 cm (80 cm × 2)",
+            "200 cm (100 cm × 2)",
+            "Triángulo isósceles · 90° en morro"
+          ],
+          [
+            "Espina central (larguero)",
+            "80 cm (800 mm)",
+            "100 cm (1000 mm)",
+            "Carbono 4 mm OD (5 mm en 200 cm)"
+          ],
+          [
+            "Bordes de ataque (×2)",
+            "100 cm (sobre 113,1 cm)",
+            "125 cm (sobre 141,4 cm)",
+            "Deja ~13 cm libres en cada punta"
+          ],
+          [
+            "Travesaño separador",
+            "92 cm (920 mm)",
+            "115 cm (1150 mm)",
+            "Carbono 4 o 5 mm · flexible"
+          ],
+          [
+            "Posición bolsillos travesaño",
+            "A 68 cm del morro*",
+            "A 85 cm del morro*",
+            "*Medido sobre borde de ataque"
+          ],
+          [
+            "Quilla (base × profundidad)",
+            "64 cm × 22 cm",
+            "80 cm × 27,5 cm",
+            "Inicia a 6 cm del morro"
+          ],
+          [
+            "Punto de tiro en quilla",
+            "26 cm desde el morro",
+            "32,5 cm desde el morro",
+            "Cateto ant: 30 cm / post: 49 cm"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo funciona la sustentación",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Comparativa con cometa rombo casera",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "armado-de-vela-bolsillos-y-quilla",
+      "heading": "2. Corte de la vela, fundas de borde de ataque y quilla triangular",
+      "paragraphs": [
+        "Traza el triángulo sobre ripstop de 30D o 35 g/m² respetando estrictamente la simetría entre la mitad izquierda y derecha. Añade 30 mm (3 cm) extra a lo largo de ambos bordes de ataque para plegar la tela sobre sí misma y formar los túneles donde entrarán las varillas de 100 cm, más 15 mm de margen en el borde de fuga trasero.",
+        "Un detalle decisivo del diseño delta es que las varillas de borde de ataque NO llegan hasta la esquina del ala: dejar los últimos 13 cm de tela libres permite que el extremo del ala flamee y libere exceso de presión cuando entra una racha fuerte. Recorta además una ventana triangular o semicircular de 4 × 4 cm a 68 cm del morro en cada túnel para acceder al soporte donde se apoya el travesaño, reforzando los contornos con doble capa de cinta ripstop."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reforzar y reparar ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        }
+      ]
+    },
+    {
+      "id": "montaje-varillas-y-punto-remolque",
+      "heading": "3. Cómo montar el travesaño y fijar el punto de enganche en la quilla",
+      "paragraphs": [
+        "La quilla sustituye a la brida de hilos de otras cometas: es un triángulo de la misma tela cosido o pegado de forma plana bajo la espina central, desde 6 cm detrás del morro hasta los 70 cm (64 cm de base). Su vértice inferior cae 22 cm bajo la vela, desplazado hacia delante para que la línea delantera mida aproximadamente 30 cm y la trasera 49 cm.",
+        "Refuerza ese vértice inferior con triple parche de cinta ripstop o retal de Dacron y coloca un ojal metálico de 5 o 6 mm, o bien un anillo de línea trenzada cosido. Si prevés volar con vientos muy distintos, coloca tres ojales separados 2 cm entre sí a lo largo de la quilla para adelantar o retrasar el centro de tiro en segundos sin desmontar nada."
+      ],
+      "callout": {
+        "label": "No ates el travesaño rígidamente a la espina",
+        "text": "En una delta clásica, el travesaño pasa ligeramente por debajo de la espina central guiado solo por una presilla holgada. Si lo fijas con un conector rígido, impides que las alas formen el diedro en V que estabiliza automáticamente el morro."
+      },
+      "inlineLinks": [
+        {
+          "label": "Sustituir y elegir varillas de carbono",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "estreno-y-ajuste-de-vuelo",
+      "heading": "4. Elección de línea, primer vuelo y corrección de cabeceos",
+      "paragraphs": [
+        "Para el modelo de 160 × 80 cm utiliza poliéster trenzado (Dacron) de 30 a 50 lb (13,6 a 22,7 kp) en brisa suave, o sube a 60 lb (27,2 kp) si el viento roza los 25 km/h. Lánzala con unos 15 metros desenrollados de espaldas al aire: por su baja carga alar suele despegar con apenas dos tirones breves sin necesidad de correr.",
+        "Si durante el vuelo se inclina y pierde altura siempre hacia el mismo lado, comprueba que los dos túneles laterales midan lo mismo y que la espina quede centrada. Si serpentea en viento racheado, reduce la longitud del travesaño en 2 o 3 cm para ganar holgura de vela o cuelga dos cintas ligeras de 2 metros en las puntas traseras."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        },
+        {
+          "label": "Grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué gramaje de tela ripstop conviene comprar para este plano?",
+      "answer": "Poliéster ripstop de 30D con recubrimiento PU de unos 35 a 42 g/m² ofrece el mejor compromiso entre ligereza en brisa suave y durabilidad frente a rayos UV y aterrizajes en césped o arena."
+    },
+    {
+      "question": "¿Por qué las varillas laterales miden 100 cm si el borde de ataque mide 113,1 cm?",
+      "answer": "Es intencionado. Dejar unos 13 cm de vela flexible en las esquinas permite que las puntas descarguen las rachas de forma progresiva, eliminando la necesidad de añadir colas largas para estabilizar la cometa."
+    },
+    {
+      "question": "¿Una delta casera necesita cola obligatoriamente?",
+      "answer": "No hasta unos 18–20 km/h si la quilla y la holgura del travesaño (92 cm sobre 96 cm planos) están bien calculadas. Por encima de 20 km/h añadir una cola tubular de 3 a 5 metros en la punta trasera evita balanceos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop",
+    "mejores-accesorios-reparacion-cometas"
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "tx-72",
+  "slug": "cometas-tiburon-orca-delfin-3d",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Cometas de Tiburón, Orca y Delfín 3D para la Playa",
+  "metaDescription": "Modelos marinos sin varillas e híbridos de gran tamaño para volar en familia sobre la orilla con brisa constante.",
+  "primaryKeyword": "cometas tiburon orca delfin 3d",
+  "secondaryKeywords": [
+    "cometas tiburon orca delfin 3d amazon",
+    "hengda 3d orca kite",
+    "cometas gigantes y parafoil",
+    "opiniones cometas tiburon orca delfin 3d"
+  ],
+  "searchIntentSummary": "Comparativa comercial de la subcategoría cometas tiburon orca delfin 3d con modelos reales.",
+  "amazonBrandsModels": [
+    "Hengda 3D Orca Kite",
+    "HONBO Large Shark Kite",
+    "Premier Kites Shark 21ft"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "1,9 m (familiar) hasta 6,4 m (21 ft)",
+    "windRange": "10 – 30 km/h (2 – 5 Bft)",
+    "lines": "30–60 m básico vs 250 lb aparte",
+    "skillLevel": "Familiar hasta exhibición con estaca",
+    "frame": "Sin varillas (3D) o híbrido fibra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "7 min",
+  "wordCount": 1219,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cometas marinas 3D se dividen en tres tipos: inflables sin varillas de ~2 m para volar a mano (Hengda 3D Orca), híbridas ligeras de varillas muy fáciles (HONBO Large Shark de 190 cm) y gigantes de festival de 6,4 m (Premier Kites Shark 21ft) que exigen línea de 250 lb y estaca.",
+  "comparisonTable": {
+    "caption": "Comparativa de cometas de orca, tiburón y delfín para playa",
+    "headers": [
+      "Especificación",
+      "Hengda 3D Orca Kite",
+      "HONBO Large Shark Kite",
+      "Premier Kites Shark 21ft"
+    ],
+    "rows": [
+      [
+        "Tipo constructivo",
+        "Parafoil blanda 3D sin varillas",
+        "Híbrido plano/relieve con varillas",
+        "Gigante 2D/perfilada exhibición"
+      ],
+      [
+        "Dimensiones",
+        "~198 × 120 cm (78\" × 47\")",
+        "190 × 115 cm (74,8\" × 45,3\")",
+        "640 × 396 cm (21 × 13 ft)"
+      ],
+      [
+        "Tejido",
+        "Poliéster / nylon ligero",
+        "Poliéster ripstop + fibra ligera",
+        "Poliéster ripstop de alta resistencia"
+      ],
+      [
+        "Viento óptimo",
+        "12 – 30 km/h",
+        "8 – 26 km/h",
+        "13 – 29 km/h (8 – 18 mph)"
+      ],
+      [
+        "Línea incluida",
+        "30 m o carrete largo según lote",
+        "60 m con empuñadura",
+        "No incluida (pide 250 lb)"
+      ],
+      [
+        "¿Necesita anclaje?",
+        "No en brisa normal",
+        "No",
+        "Sí, estaca/arena obligatoria"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hengda 3D Orca / Ballena Kite",
+      "badge": "Sin Varillas · Volumen 3D",
+      "bestFor": "Familias en playa que buscan una orca o delfín inflable sin montaje y resistente a golpes contra la arena",
+      "wingspanSpec": "~198 × 120 cm (78\" × 47\")",
+      "windRangeSpec": "12 – 30 km/h (3 – 5 Bft)",
+      "lineSpec": "Incluye línea básica (30 m o bobina 213 m según pack)",
+      "priceRange": "18 – 34 €/$",
+      "keySpecs": [
+        "Cuerpo tridimensional tipo parafoil fabricado sin varillas rígidas",
+        "Se saca de la bolsa y se infla con la brisa en menos de un minuto",
+        "Impresión de contraste alto negro/blanco o azul muy visible al cielo",
+        "Ideal para llevar en equipaje de vacaciones sin miedo a partir tubos"
+      ],
+      "pros": [
+        "Cero montaje y cero varillas rotas tras aterrizajes torpes",
+        "El volumen inflado le da un aspecto muy llamativo frente a cometas planas"
+      ],
+      "cons": [
+        "Pide algo más de viento limpio (>12 km/h) para mantenerse firme e inflada",
+        "En días de viento alegre conviene mejorar la cuerda a Dacron 60–90 lb"
+      ],
+      "analysis": "Hengda (originaria de Weifang, capital mundial de las cometas) acierta ofreciendo un cuerpo inflable de tamaño considerable a precio accesible. Funciona de maravilla en la orilla con brisa constante de tarde, siempre que no intentes volarla con calmas interiores donde una parafoil 3D tarda más en coger presión.",
+      "queryES": "Hengda cometa 3D orca ballena sin varillas",
+      "queryUS": "Hengda 3D Orca Whale Dolphin Parafoil Kite"
+    },
+    {
+      "name": "HONBO Large Shark Kite",
+      "badge": "Mejor Iniciación Familiar",
+      "bestFor": "Niños y adultos principiantes que desean una silueta de tiburón muy fácil de subir con brisa suave",
+      "wingspanSpec": "190 × 115 cm (74,8\" × 45,3\") · ~150 g",
+      "windRangeSpec": "8 – 26 km/h",
+      "lineSpec": "60 m incluida en empuñadura",
+      "priceRange": "15 – 25 €/$",
+      "keySpecs": [
+        "Estructura híbrida ligera con varillas de fibra de vidrio (~150 g)",
+        "Diseño vistoso de tiburón con aletas y cola larga estabilizadora",
+        "Plegado compacto de unos 44 cm apto para mochila playera",
+        "Kit completo con 60 metros de línea listo para estrenar"
+      ],
+      "pros": [
+        "Arranca con brisa más floja que una 3D inflable sin varillas",
+        "Tracción muy suave y segura para que la sostengan niños bajo supervisión"
+      ],
+      "cons": [
+        "Es visualmente menos voluminosa que una cometa 3D de cámaras infladas",
+        "Si recibe rachas duras >26 km/h conviene bajarla para proteger sus varillas"
+      ],
+      "analysis": "Muchos padres compran una cometa 3D barata y se frustran porque en un día de brisa ligera se desinfla y cae. La HONBO Large Shark evita ese problema apoyándose en varillas ligeras: conserva el encanto del tiburón sobre la playa pero despega en el primer paso incluso con 8 a 10 km/h.",
+      "queryES": "HONBO cometa tiburon grande facil volar",
+      "queryUS": "HONBO Large Shark Kite Kids Adults"
+    },
+    {
+      "name": "Premier Kites Shark 21ft",
+      "badge": "Gigante de Festival",
+      "bestFor": "Aficionados experimentados y exhibiciones costeras que quieren un tiburón monumental de 6,4 metros",
+      "wingspanSpec": "640 × 396 cm (21 × 13 ft)",
+      "windRangeSpec": "13 – 29 km/h (8 – 18 mph)",
+      "lineSpec": "No incluida · Exige línea de 250 lb aparte",
+      "priceRange": "175 – 195 €/$",
+      "keySpecs": [
+        "Vela en poliéster ripstop de calidad profesional de festival",
+        "Armazón ligero de fibra de vidrio que mantiene la silueta imponente",
+        "Montaje rápido en menos de cinco minutos pese a su envergadura",
+        "Se sirve con funda de tela propia (sin línea ni carrete)"
+      ],
+      "pros": [
+        "Impacto visual incomparable: visible a varios cientos de metros de la playa",
+        "Calidad de fabricación referencia dentro de las cometas gigantes marinas"
+      ],
+      "cons": [
+        "Tracción seria que requiere guantes, carrete grande y estaca de arena segura",
+        "Inversión total superior a 230–280 €/$ al sumar cuerda 250 lb y carrete"
+      ],
+      "analysis": "El tiburón negro de 21 pies de Premier Kites es un clásico absoluto de los festivales internacionales. No es un juguete infantil, sino una pieza de exhibición pensada para playas amplias con viento laminar donde se fija a una estaca y atrae todas las miradas de la orilla.",
+      "queryES": "Premier Kites Shark 21ft cometa tiburon gigante",
+      "queryUS": "Premier Kites 21 Foot Black Shark Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-sin-varillas-vs-hibrida-marina",
+      "heading": "Sin varillas 3D vs híbrida con varillas: qué cambia en la playa",
+      "paragraphs": [
+        "Las inflables 3D sin varillas como la Hengda Orca se sacan de la bolsa y cogen volumen solas al entrar brisa marina, sin miedo a partir tubos al aterrizar.",
+        "Su contrapartida es el viento mínimo: bajo 10–12 km/h se aplastan. Las híbridas ligeras con varillas (como la HONBO de 190 cm) sacrifican volumen pero despegan en el primer paso con aire flojo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometas pulpo gigantes sin varillas comparadas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        },
+        {
+          "label": "Aerodinámica de cometas: cómo vuelan y sustentación",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        }
+      ]
+    },
+    {
+      "id": "tamano-real-vs-fotos-y-calidad-del-carrete",
+      "heading": "Ojo con las medidas de las fotos y la cuerda incluida",
+      "paragraphs": [
+        "Muchas fichas promocionales usan perspectiva forzada que hace parecer un modelo de 190 cm igual a uno de 6 metros. Revisa siempre ancho × alto real antes de comprar.",
+        "En modelos de 2 m el cordel básico cumple en brisa media, pero sobre 18–25 km/h conviene añadir un carrete ABS con freno y Dacron de 60 a 90 lb."
+      ],
+      "callout": {
+        "label": "Seguridad con colosos de 4 a 6 metros",
+        "text": "Una pieza como la Premier Kites Shark 21ft tira fuerte en F4. Usa línea de 250 lb, guantes gruesos y estaca helicoidal bien enterrada."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar cometas gigantes con anclaje y estaca",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        },
+        {
+          "label": "Mejores carretes de cometa con rodamientos y freno",
+          "href": "/mejores-carretes-cometas-rodamientos-freno/"
+        }
+      ]
+    },
+    {
+      "id": "como-despegar-y-recoger-cometas-marinas-3d",
+      "heading": "Cómo lanzar una orca o tiburón 3D sin enredar las bridas",
+      "paragraphs": [
+        "Extiende el cuerpo boca arriba con la entrada orientada al viento, despeja las bridas antes de soltar y lanza con un ayudante cinco metros a sotavento.",
+        "Al acabar, sacude la arena por las bocas frontales y pliega primero las aletas para guardar las bridas ordenadas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    },
+    {
+      "id": "como-acertar-segun-tu-playa-y-grupo",
+      "heading": "Qué modelo marino elegir según el viento habitual de tu costa",
+      "paragraphs": [
+        "Para playas tranquilas de 8 a 16 km/h con niños, elige la ligereza de la HONBO Large Shark. Con brisa firme de 15 a 28 km/h, la Hengda 3D Orca luce espectacular.",
+        "Reserva las gigantes de 6 metros para aficionados equipados con anclajes, línea pesada y playa despejada."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas gigantes 3D para playa",
+          "href": "/mejores-cometas-gigantes-3d-playa/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida: orca 3D blanda, tiburón familiar o gigante de 21 pies",
+    "paragraphs": [
+      "Elige la Hengda 3D Orca si te atrae el efecto tridimensional inflado sin varillas para playas de brisa media (12–28 km/h) y quieres un precio de compra contenido. Confirma en la variante de Amazon si el pack trae carrete largo o solo empuñadura de 30 m.",
+      "Ve a la HONBO Large Shark si quieres el despegue más sencillo posible en brisas suaves con niños pequeños. Da el salto a la Premier Kites Shark 21ft solo si buscas una auténtica pieza de exhibición y presupuestas aparte línea de 250 lb, carrete robusto y estaca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las cometas 3D de orca o delfín sin varillas se pueden volar en parques interiores?",
+      "answer": "Cuesta bastante más que en la playa. Los remolinos entre árboles y la falta de brisa laminar suelen desinflar las cámaras antes de ganar altura. Para parques pequeños rinde mucho mejor una cometa híbrida ligera como la HONBO o una delta de 160 cm."
+    },
+    {
+      "question": "¿La Premier Kites Shark 21ft incluye cuerda y carrete?",
+      "answer": "No. Como casi todas las cometas gigantes de gama profesional, se entrega solo la cometa y su bolsa de tela. Deberás comprar aparte al menos línea de 250 lb (Dacron o Dyneema), un carrete de gran diámetro con freno, guantes y anclaje de suelo."
+    },
+    {
+      "question": "¿Pueden las cometas de tiburón llevar agua de mar si caen cerca de la orilla?",
+      "answer": "El poliéster y el nylon ripstop soportan salpicaduras puntuales sin estropearse, pero si se sumergen en agua salada conviene enjuagarlas en casa con agua dulce fría, vaciar la arena y secarlas completamente a la sombra para evitar rigidez y moho."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

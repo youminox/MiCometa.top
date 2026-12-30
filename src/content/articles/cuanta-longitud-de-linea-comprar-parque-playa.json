@@ -1,0 +1,221 @@
+{
+  "id": "info-110",
+  "slug": "cuanta-longitud-de-linea-comprar-parque-playa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "¿30 m, 60 m, 100 m o 300 m? Cuánto Hilo Comprar Según el Lugar",
+  "metaDescription": "¿30 m, 60 m, 100 m o 300 m? Cuánto Hilo Comprar Según el Lugar. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "cuantos metros hilo cometa",
+  "secondaryKeywords": [
+    "cuantos metros hilo cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "cuantos metros hilo cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre cuantos metros hilo cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Parque: 30–60 m · Playa: 60–150 m",
+    "windRange": "Viento flojo: más largo · Fuerte: más corto",
+    "lines": "Dacron (1 hilo) o Dyneema (2–4 hilos)",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min",
+  "wordCount": 1012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cometas de 1 hilo en parque urbano bastan 30 a 60 m por seguridad y cercanía de árboles; en playa abierta funcionan de maravilla 100 a 150 m; y los rollos de 300 m se reservan a llanuras despejadas o cometas piloto. En acrobáticas de 2 o 4 líneas el estándar óptimo es 20 a 30 m.",
+  "products": [
+    {
+      "name": "Emma Kites ABS 9.5 inch (24 cm)",
+      "badge": "Gran Capacidad",
+      "bestFor": "Almacenar y recoger cómodamente entre 150 y 300 m de línea trenzada sin enredos en playa",
+      "wingspanSpec": "24 cm (9.5\") de diámetro",
+      "windRangeSpec": "F3 – F5",
+      "lineSpec": "Compatible con Dacron 100 – 180 lb o Dyneema",
+      "priceRange": "28 – 42 €/$",
+      "keySpecs": [
+        "Cuerpo ABS robusto con freno antirretorno",
+        "Rodamiento suave para bobinado bajo tensión",
+        "Gran garganta para alojar metros extra"
+      ],
+      "pros": [
+        "Permite recoger 150 m de hilo en menos de dos minutos",
+        "Cómodo agarre ergonómico para manos adultas"
+      ],
+      "cons": [
+        "Más voluminoso en la mochila que un carrete de 7 u 8 pulgadas"
+      ],
+      "analysis": "Cuantos más metros sueltas, mayor peso y tiempo de recogida se acumulan. Un carrete ABS de 24 cm te evita acabar con las muñecas cansadas o con la cuerda liada en torno a un winder plano.",
+      "queryES": "Emma Kites carrete ABS 9.5 pulgadas cometa",
+      "queryUS": "Emma Kites 9.5 inch ABS lockable kite reel"
+    },
+    {
+      "name": "Emma Kites Dyneema 150lb",
+      "badge": "Menor Pandeo",
+      "bestFor": "Volar a larga distancia (100 m o más) reduciendo el peso y la comba del hilo",
+      "wingspanSpec": "Rollos de 100 – 300 m · diámetro ultrafino",
+      "windRangeSpec": "Viento ligero a fuerte (F2 – F6)",
+      "lineSpec": "UHMWPE trenzado · 45 – 300 lb (destaca 150 lb)",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Arrastre mínimo frente al Dacron del mismo aguante",
+        "Nula elasticidad incluso a más de 100 m",
+        "Resistencia excelente a agua salada y sol"
+      ],
+      "pros": [
+        "A igual resistencia pesa casi la mitad que un poliéster grueso",
+        "La cometa se mantiene mucho más alta sin formar curva excesiva"
+      ],
+      "cons": [
+        "Requiere guantes al manejar bajo carga fuerte porque puede cortar la piel"
+      ],
+      "analysis": "En tiradas largas de 100 a 200 metros el peso de la propia cuerda hunde a la cometa. Pasar de Dacron grueso a Dyneema fino mejora al instante el ángulo de vuelo.",
+      "queryES": "Emma Kites Dyneema 150lb linea cometa",
+      "queryUS": "Emma Kites Dyneema 150lb kite line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuantos-metros-segun-escenario",
+      "heading": "1. Tabla rápida: cuántos metros convienen en cada lugar y modalidad",
+      "paragraphs": [
+        "Comprar un rollo de 300 metros puede sonar tentador para ver la cometa diminuta entre las nubes, pero en la práctica la mayoría de los aficionados apenas suelta más de 60 a 120 metros. Además del sentido común y las normativas de altura aérea local, hay una limitación física evidente: cada metro extra suma peso y resistencia aerodinámica que tiran de la nariz hacia abajo.",
+        "La longitud ideal depende de dos variables concretas: la distancia libre de obstáculos a sotavento (árboles, farolas, cables y carreteras) y la cantidad de líneas que gobiernan el ala. En cometas de dos y cuatro hilos las longitudes largas arruinan la respuesta rápida y multiplican el espacio de seguridad necesario."
+      ],
+      "table": {
+        "headers": [
+          "Escenario / Modalidad",
+          "Longitud óptima",
+          "Límite práctico",
+          "Por qué funciona mejor"
+        ],
+        "rows": [
+          [
+            "Parque urbano pequeño (1 hilo)",
+            "30 – 50 m",
+            "60 m",
+            "Evita farolas, árboles y personas en paseos"
+          ],
+          [
+            "Parque grande / ladera (1 hilo)",
+            "60 – 100 m",
+            "120 m",
+            "Alcanza brisa más limpia sobre las copas"
+          ],
+          [
+            "Playa abierta / dunas (1 hilo)",
+            "100 – 150 m",
+            "200 m",
+            "Gran impacto visual sin exceso de pandeo"
+          ],
+          [
+            "Llanura despejada / lifter (1 hilo)",
+            "150 – 250 m",
+            "300 m",
+            "Exige espacio total, anclaje y aviso legal"
+          ],
+          [
+            "Acrobática o foil (2 y 4 hilos)",
+            "20 – 25 m",
+            "30 – 35 m",
+            "Giro directo y ventana manejable en playa"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Qué resistencia de línea usar según envergadura y viento",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Mejores líneas e hilos de vuelo para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "regla-viento-y-altura-de-cometa",
+      "heading": "2. Cuándo soltar 100 m y por qué en 300 m hay que consultar la normativa",
+      "paragraphs": [
+        "En parques rodeados de edificios o setos, los primeros 10 a 15 metros de altura suelen ser turbulentos. Soltar entre 40 y 60 metros permite superar esa capa agitada sin invadir calles vecinas. En la playa, donde el aire ya llega laminar desde el mar, una cometa se ve enorme y majestuosa entre los 60 y los 100 metros; a los 250 metros apenas distinguirás un punto lejano.",
+        "Tampoco olvides la regulación aérea. En numerosos países europeos y americanos existe un límite habitual de vuelo recreativo para cometas (frecuentemente entre 60 y 100 metros en espacio no restringido, y prohibición total en cercanías de aeropuertos y helipuertos). Ten siempre en cuenta que si la línea sale con un ángulo de 45 grados, 140 metros de hilo suelto colocan tu cometa aproximadamente a 100 metros de altitud vertical."
+      ],
+      "bullets": [
+        "A 45° de inclinación, la altura vertical equivale al 71 % de la cuerda soltada (100 m de hilo ≈ 71 m de altura).",
+        "Con líneas de 18 a 25 m en cometas de 2 hilos practicas reflejos rápidos; con 30 m dispones de más tiempo para corregir errores.",
+        "Nunca uses líneas de más de 100 m si hay paso de drones, avionetas ligeras o cables eléctricos cerca."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort aplicada al vuelo de cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "peso-del-hilo-y-carrete-necesario",
+      "heading": "3. Cómo influye el grosor en el pandeo (catenaria)",
+      "paragraphs": [
+        "El peso y la resistencia del hilo forman una curva de catenaria. Si montas 200 m de Dacron sobredimensionado en una delta de 160 cm, el cordel caerá hacia la arena al bajar la racha.",
+        "Hasta 60 m el Dacron trenzado basta; a partir de 100–150 m ajusta la resistencia o pasa a Dyneema para reducir diámetro, fricción y peso a la mitad."
+      ],
+      "callout": {
+        "label": "Mejor sobra que empalmes",
+        "text": "Si dudas entre 100 o 150 m del mismo grosor y caben en tu carrete, compra 150 m: volarás a 40 m en parque y a 100 m en playa sin empalmes débiles."
+      }
+    },
+    {
+      "id": "consejos-bobinado-y-cuidado",
+      "heading": "4. Cómo recoger rápido y evitar nudos",
+      "paragraphs": [
+        "Recoger 150 m con la mano desnuda en fuerza 4 puede quemar la piel; usa un carrete ABS con rodamiento y guía cerámica. Marca con cinta cada 30–50 m para controlar cuánto hilo hay en el aire.",
+        "Tras volar en costa, sacude la arena seca y nunca guardes la línea empapada en una bolsa hermética: la sal deteriora fibras y rodamientos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis de los carretes ABS Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        },
+        {
+          "label": "Qué significan lb, kp y daN en los hilos de vuelo",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        },
+        {
+          "label": "Mejores carretes con rodamientos y freno",
+          "href": "/mejores-carretes-cometas-rodamientos-freno/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las bobinas básicas suelen traer 60 o 100 metros?",
+      "answer": "Es el equilibrio ideal entre altura y seguridad: con 60–100 m superas la turbulencia de árboles sin dificultar la recogida."
+    },
+    {
+      "question": "¿Necesito 300 metros para volar mejor?",
+      "answer": "No. Pasados 100–120 m el peso del hilo perjudica salvo con lifters grandes y Dyneema fino, y suelen regir límites legales cercanos a 100 m."
+    },
+    {
+      "question": "¿Qué longitud llevan las acrobáticas de 2 líneas?",
+      "answer": "Suelen usar dos cabos iguales de 20 a 25 m (18 m en compactas). Más de 30–35 m reduce la precisión."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "info-111",
+  "slug": "como-medir-viento-sin-anemometro-senales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Cómo Estimar la Velocidad del Viento sin Anemómetro (Hojas, Banderas y Mar)",
+  "metaDescription": "Cómo Estimar la Velocidad del Viento sin Anemómetro (Hojas, Banderas y Mar). Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como saber fuerza viento sin anemometro",
+  "secondaryKeywords": [
+    "como saber fuerza viento sin anemometro guia",
+    "consejos carretes, líneas y accesorios",
+    "como saber fuerza viento sin anemometro paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como saber fuerza viento sin anemometro.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "F1 – F6 Beaufort (2 – 49 km/h)",
+    "lines": "Dacron / Dyneema ajustados al viento real",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min",
+  "wordCount": 1025,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para estimar el viento sin anemómetro observa tres señales de la escala Beaufort: el movimiento de hojas y ramas, la tensión de banderas y el aspecto del mar o la arena. Si las hojas susurran y las banderas ondean suaves hay 12–19 km/h; cuando se forman borreguillos blancos y vuela arena superas los 25–30 km/h.",
+  "products": [
+    {
+      "name": "Emma Kites ABS 8.7 inch (22 cm)",
+      "badge": "Control con viento variable",
+      "bestFor": "Deltas XL y parafoils grandes cuando el viento arrecia de F3 a F5 sin aviso",
+      "wingspanSpec": "22 cm (8.7\") · ~414 g",
+      "windRangeSpec": "12 – 45 km/h (F3 – F6)",
+      "lineSpec": "Aloja 155 m de Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Rodamiento sellado de giro suave",
+        "Freno de seguridad de 3 posiciones",
+        "Anillo cerámico antidesgaste para el hilo"
+      ],
+      "pros": [
+        "Bloqueo rápido si sube la brisa de golpe",
+        "Evita quemaduras de línea en las manos"
+      ],
+      "cons": [
+        "Pensado para cometas de 1 sola línea, no acrobáticas dobles"
+      ],
+      "analysis": "Estimar el viento evita sacar la vela equivocada, pero un buen carrete con freno añade margen de seguridad real cuando una racha sorprende en la playa por encima de lo previsto.",
+      "queryES": "Emma Kites carrete ABS 8.7 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    },
+    {
+      "name": "Emma Kites UHMWPE / Dyneema Braided Line",
+      "badge": "Mínimo arrastre en rachas",
+      "bestFor": "Ajustar la carga de línea exacta a la intensidad real de viento en tu zona",
+      "wingspanSpec": "220 – 1000 lb · 0,8 – 2,0 mm",
+      "windRangeSpec": "8 – 50 km/h",
+      "lineSpec": "UHMWPE trenzado < 1% elongación",
+      "priceRange": "13 – 32 €/$",
+      "keySpecs": [
+        "0,8 mm / 220 lb (99,8 kp)",
+        "1,0 mm / 350 lb (158,8 kp)",
+        "Alta resistencia a humedad salada"
+      ],
+      "pros": [
+        "Diámetro fino que reduce la comba de la cuerda con viento fuerte",
+        "No absorbe agua ni se pudre en ambiente costero"
+      ],
+      "cons": [
+        "Requiere funda protectora en los extremos para nudos seguros"
+      ],
+      "analysis": "Reconocer si soplan 12 o 30 km/h sirve precisamente para elegir el calibre adecuado de cuerda antes de despegar, evitando tanto sobrepeso en brisa suave como roturas en fuerza 5.",
+      "queryES": "Emma Kites linea Dyneema UHMWPE cometa",
+      "queryUS": "Emma Kites Dyneema Spectra Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-leer-el-entorno",
+      "heading": "1. Leer el entorno antes de sacar la cometa de la bolsa",
+      "paragraphs": [
+        "Un anemómetro digital es práctico, pero casi cualquier piloto con experiencia acierta el rango de viento en diez segundos mirando el paisaje antes de abrir la funda. Árboles, hierba alta, banderas de playa y espuma marina funcionan como indicadores mecánicos permanentes a escala real.",
+        "La ventaja adicional de observar el terreno frente a una medición puntual en la cara es la perspectiva: puedes ver llegar una racha oscura sobre el agua o agitarse las copas a cincuenta metros antes de que golpee tu cometa."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Cómo elegir grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-senales-visuales-beaufort",
+      "heading": "2. Tabla rápida de señales visuales en tierra y costa (F1 a F6)",
+      "paragraphs": [
+        "Utiliza esta referencia cruzada para traducir lo que ves en el parque o la playa en velocidad aproximada y decisión de vuelo."
+      ],
+      "table": {
+        "headers": [
+          "Fuerza / Velocidad",
+          "Árboles y hojas",
+          "Banderas / Ropa",
+          "Mar y arena",
+          "Tipo de cometa apta"
+        ],
+        "rows": [
+          [
+            "F1 (2 – 5 km/h)",
+            "Solo se desvía humo o pelusas",
+            "Bandera caída por completo",
+            "Superficie casi espejo",
+            "Solo ultraligeras o indoor"
+          ],
+          [
+            "F2 (6 – 11 km/h)",
+            "Hojas tiemblan suavemente",
+            "Banderas ondulan con pausas",
+            "Rizos finos sin espuma",
+            "Deltas grandes y viento suave"
+          ],
+          [
+            "F3 (12 – 19 km/h)",
+            "Hojas y ramillas en movimiento constante",
+            "Bandera extendida a ratos (45–60°)",
+            "Pequeñas olas; algún destello blanco",
+            "Rango ideal para casi todas"
+          ],
+          [
+            "F4 (20 – 28 km/h)",
+            "Ramas delgadas se mueven; levanta polvo",
+            "Bandera estirada y chasqueando",
+            "Borreguillos frecuentes; arena rueda",
+            "Acrobáticas y foils medianas"
+          ],
+          [
+            "F5 (29 – 38 km/h)",
+            "Arbustos pequeños oscilan enteros",
+            "Bandera totalmente horizontal y rígida",
+            "Olas moderadas con espuma continua",
+            "Solo velas pequeñas / expertos"
+          ],
+          [
+            "F6 (39 – 49 km/h)",
+            "Ramas grandes se agitan; silbido en cables",
+            "Dificultad para mantener paraguas",
+            "Spray de agua y arena molesta",
+            "Evitar vuelo recreativo"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Equivalencia entre libras, kp y daN",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "prueba-sensorial-con-el-cuerpo",
+      "heading": "3. Pruebas sensoriales fiables en menos de treinta segundos",
+      "paragraphs": [
+        "Si no hay banderas ni árboles cerca, usa tres comprobaciones físicas directas. Primero, gira la cabeza hasta oír el viento por igual en ambos oídos: habrás encontrado la dirección exacta del eje de vuelo.",
+        "Segundo, deja caer un puñado de hierba seca o arena fina desde la altura del hombro; si cae casi vertical estás por debajo de 6 km/h, y si avanza horizontal más de dos metros ya tienes brisa suficiente para una delta. Por último, vigila el viento en altura mirando la velocidad de las nubes bajas: a veinte metros del suelo el aire suele correr entre un 20 % y un 40 % más rápido."
+      ],
+      "bullets": [
+        "En la piel: sientes el aire en la cara desde 7 km/h y te agita el pelo de manera continua a partir de 15–18 km/h.",
+        "En el sonido: un silbido continuo en los oídos o en postes metálicos anuncia rachas cercanas a 30 km/h.",
+        "En el horizonte: un cambio brusco de dirección suele preceder en minutos a una tormenta o frente térmico."
+      ]
+    },
+    {
+      "id": "errores-de-estimacion-y-seguridad",
+      "heading": "4. Errores típicos al juzgar el viento en parques urbanos y playa",
+      "paragraphs": [
+        "El fallo más frecuente en parques interiores consiste en medir solo a ras de suelo detrás de un muro, árboles o edificios. Esa zona de sombra aerodinámica esconde turbulencia y engaña: en cuanto la cometa supera la altura de los tejados recibe un viento mucho más fuerte y racheado.",
+        "En la playa ocurre el efecto contrario cuando el viento sopla desde tierra (terral) o con mucha humedad: la densidad es distinta y las rachas pueden pasar de 12 a 30 km/h sin dar tregua. Si ves arena saltando sobre los tobillos, reduce talla de vela o cambia a una línea más resistente antes de lanzar."
+      ],
+      "callout": {
+        "label": "Regla práctica de seguridad",
+        "text": "Cuando dudes entre dos fuerzas Beaufort, elige la cometa y el calibre de línea correspondientes a la fuerza más alta. Quedarse corto de viento solo obliga a recoger; pasarse rompe varillas o arrastra al piloto."
+      },
+      "inlineLinks": [
+        {
+          "label": "Análisis del carrete ABS Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la señal más rápida para saber si hay viento suficiente para volar una delta?",
+      "answer": "Si las hojas se mueven sin pausa y sientes la brisa continua en las mejillas (unos 8 a 12 km/h), casi cualquier delta familiar de 130 a 160 cm despegará sin tener que correr."
+    },
+    {
+      "question": "¿Por qué la cometa tira más arriba que a la altura de mi cabeza?",
+      "answer": "Porque la fricción con la hierba, la arena, las dunas y los árboles frena los primeros metros del flujo aéreo. A partir de 15 o 20 metros de altura el viento circula más limpio y rápido."
+    },
+    {
+      "question": "¿Qué señal visual indica que debo recoger la cometa inmediatamente?",
+      "answer": "El aumento repentino de espuma blanca en el mar, arena levantada en rasantes, ramas gruesas sacudiéndose con silbido audible o cualquier giro brusco acompañado de nubes oscuras de tormenta."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

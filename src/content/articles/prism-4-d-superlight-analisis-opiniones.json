@@ -1,0 +1,253 @@
+{
+  "id": "tx-28",
+  "slug": "prism-4-d-superlight-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Prism 4-D Superlight: Análisis para Viento Casi Cero",
+  "metaDescription": "Revisamos la acrobática ultraligera de 45 gramos de Prism: vuelo indoor, brisas mínimas de 2 km/h y cuidado de sus varillas finas.",
+  "primaryKeyword": "prism 4-d superlight analisis",
+  "secondaryKeywords": [
+    "prism 4-d superlight analisis amazon",
+    "prism 4-d superlight",
+    "cometas acrobáticas",
+    "opiniones prism 4-d superlight analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de Prism 4-D Superlight en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "Prism 4-D Superlight",
+    "Prism Micron",
+    "Prism Neutrino"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "147 cm (58\")",
+    "windRange": "0 – 24 km/h (0–15 mph)",
+    "lines": "2 líneas · Dyneema 50 lb (15,2 m)",
+    "skillLevel": "Intermedio a Avanzado",
+    "frame": "Microcarbono sólido 2,5 mm (.098\")"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "7 min",
+  "wordCount": 1306,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Prism 4-D Superlight es una cometa acrobática de dos líneas concebida para volar cuando todas las demás se quedan tumbadas en el césped. Con 147 cm de envergadura, vela Icarex con laminado Mylar y varillas de microcarbono macizo de 2,5 mm, despega caminando hacia atrás en interiores o con apenas un soplo de aire (0 a 24 km/h). Pide tacto fino y presupuesto alto frente a acrobáticas de iniciación, pero resulta inigualable como segunda cometa de precisión.",
+  "comparisonTable": {
+    "caption": "Comparativa de acrobáticas compactas Prism: vuelo ultraligero frente a velocidad pura",
+    "headers": [
+      "Especificación",
+      "Prism 4-D Superlight",
+      "Prism Neutrino",
+      "Prism Micron"
+    ],
+    "rows": [
+      [
+        "Envergadura",
+        "147 cm (58\")",
+        "99 cm (39\")",
+        "99 cm (39\")"
+      ],
+      [
+        "Rango de viento",
+        "0 – 24 km/h (0–15 mph)",
+        "8 – 40 km/h (5–25 mph)",
+        "8 – 40 km/h (5–25 mph)"
+      ],
+      [
+        "Material de vela",
+        "Icarex poliéster + Mylar",
+        "Ripstop poliéster ligero",
+        "Ripstop nylon + Mylar"
+      ],
+      [
+        "Armazón principal",
+        "Microcarbono sólido 2,5 mm",
+        "Carbono pultruido 2,5 / 3 mm",
+        "Carbono pultruido fino"
+      ],
+      [
+        "Precio orientativo",
+        "130 – 155 €/$",
+        "65 – 80 €/$",
+        "Descatalogada (segunda mano)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism 4-D Superlight",
+      "badge": "Modelo Analizado",
+      "bestFor": "Pilotos con experiencia básica que quieren volar sin viento o practicar indoor",
+      "wingspanSpec": "147 cm (58\") · Estuche ~58–60 cm",
+      "windRangeSpec": "0 – 24 km/h (0 – 15 mph)",
+      "lineSpec": "Dyneema/Spectra 50 lb (22 daN) · 2 × 15,2 m",
+      "priceRange": "130 – 155 €/$",
+      "keySpecs": [
+        "Vela ultraligera en Icarex ripstop y laminado Mylar",
+        "Varillas macizas .098\" (~2,5 mm) de microcarbono flexibles",
+        "Brida con nudos límite para no perder el punto dulce",
+        "Incluye funda acolchada rígida de 58–60 cm y líneas Spectra"
+      ],
+      "pros": [
+        "Flota y planea caminando despacio en calma absoluta o brisa de 2 km/h",
+        "Más elástica y resistente de lo que sugiere su peso pluma",
+        "Se guarda con facilidad en cualquier maleta de cabina"
+      ],
+      "cons": [
+        "Precio elevado para principiantes que todavía clavan la nariz contra el suelo",
+        "Por encima de 20–24 km/h alcanza su límite y exige cambiar de vela"
+      ],
+      "analysis": "A menudo se cita el cuerpo ultraligero de la 4-D en torno a 45 gramos (y alrededor de 70 gramos en báscula completa con conectores según lote). En la práctica se siente como sostener una pluma con la punta de los dedos. Su mayor virtud no es solo el vuelo indoor en polideportivos, sino la flotabilidad en tardes interiores con térmicas débiles donde una Jazz o Quantum simplemente cae muerta.",
+      "queryES": "Prism 4-D Superlight cometa acrobatica",
+      "queryUS": "Prism 4-D Superlight Stunt Kite"
+    },
+    {
+      "name": "Prism Neutrino",
+      "badge": "Rival Rápida y Apilable",
+      "bestFor": "Diversión de velocidad pura en viento medio/fuerte y posibilidad de apilar (stack)",
+      "wingspanSpec": "99 × 48 cm (39\" × 19\", ~50 g)",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Dyneema 50–80 lb (revisar kit RTF)",
+      "priceRange": "65 – 80 €/$",
+      "keySpecs": [
+        "Diseño sucesor directo del mítico Prism Micron",
+        "Varillas pultruidas de 2,5 mm, 3 mm y standoffs de 2 mm",
+        "Compatible con kits stacker para volar 2 o 3 en tren"
+      ],
+      "pros": [
+        "Cuesta la mitad que la 4-D y aguanta hasta 40 km/h",
+        "Adrenalina instantánea por giros rápidos y zumbido deportivo"
+      ],
+      "cons": [
+        "Imposible de volar en calma total o brisas de 3 km/h",
+        "Demasiado nerviosa para quien busca trucos pausados de salón"
+      ],
+      "analysis": "Aunque pesa apenas 50 gramos, la Neutrino juega en la liga opuesta a la 4-D: fue concebida para correr con 20 a 35 km/h y dibujar líneas fulgurantes. Si sueles volar en playas con buen viento en vez de parques tranquilos, te dará más juego gastando bastante menos.",
+      "queryES": "Prism Neutrino cometa acrobatica",
+      "queryUS": "Prism Neutrino Stunt Kite"
+    },
+    {
+      "name": "Prism Micron",
+      "badge": "Clásica de Colección",
+      "bestFor": "Referencia histórica frente a la Neutrino para amantes de las micro-cometas rápidas",
+      "wingspanSpec": "99 cm (39\") · Alt. ~52 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Spectra 50 lb · 2 × 15 m",
+      "priceRange": "60 – 90 €/$ (usada)",
+      "keySpecs": [
+        "Vela en nylon ripstop con paneles Mylar",
+        "Armazón en carbono pultruido desmontable",
+        "Empaque largo (~71 cm) respecto a la 4-D"
+      ],
+      "pros": [
+        "Velocidad punta legendaria en viento fuerte",
+        "Estética clásica muy valorada entre coleccionistas de Prism"
+      ],
+      "cons": [
+        "Sustituida hace años por la Neutrino y difícil de conseguir nueva",
+        "Exige reflejos veloces incluso con 18 km/h"
+      ],
+      "analysis": "La Micron demostró que una cometa de menos de un metro podía resultar vibrante en manos expertas. Hoy en día la Neutrino la mejora en compatibilidad para apilado y disponibilidad de repuestos, mientras que la 4-D cubre el nicho de viento mínimo.",
+      "queryES": "Prism Micron cometa acrobatica",
+      "queryUS": "Prism Micron Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "viento-cero-y-tacto-indoor",
+      "heading": "Cómo vuela con 0 a 5 km/h y por qué perfecciona tu técnica",
+      "paragraphs": [
+        "La 4-D Superlight es una escuela de finura. Con una cometa acrobática corriente puedes cometer errores bruscos en los giros y corregir tirando fuerte del brazo; con 45–70 gramos suspendidos de 15 metros de Dyneema, cualquier manotazo excesivo corta la sustentación y frena el ala.",
+        "Cuando aprendes a acompañarla con las muñecas —caminando despacio hacia atrás si no hay ni una brizna de aire— descubres un vuelo silencioso y flotante. En parques de interior rodeados de edificios donde el viento va y viene a rachas débiles, se mantiene suspendida mientras planea con calma a la espera del siguiente soplo."
+      ],
+      "bullets": [
+        "Líneas de 15,2 m incluidas: reducen el arrastre y el peso muerto para que la vela no se hunda con brisa escasa.",
+        "Truco de vuelo indoor: añadir un segundo juego ultraligero más corto (5 a 8 m) permite volar dentro de un gimnasio o patio cubierto.",
+        "Estabilidad real: a pesar de su tamaño de 147 cm, se siente tan pausada y noble como un ala de más de dos metros."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "materiales-icarex-y-cuidado-varillas",
+      "heading": "Vela Icarex/Mylar y cuidado del microcarbono de 2,5 mm",
+      "paragraphs": [
+        "La magia de su peso no proviene de sacrificar durabilidad al azar. Prism fabrica el armazón en varillas macizas de microcarbono de alto módulo (.098\", aprox. 2,5 mm) en lugar de tubos huecos finos que se aplastan con facilidad. Incluso puedes doblarlas notablemente sin que se partan, lo que salva muchos sustos si tocas el césped antes de tiempo.",
+        "Aun así, la 4-D no perdona el maltrato propio de un aprendiz absoluto. Su lámina de Icarex poliéster y Mylar transmite un brillo cristalino precioso a contraluz, pero requiere evitar zarzas, piedras afiladas o sesiones de viento superior a 24 km/h donde el estrés en los conectores se dispara."
+      ],
+      "callout": {
+        "label": "Consejo para doblar y guardar la 4-D",
+        "text": "Enrolla siempre los paneles de Mylar sin hacer pliegues agudos y guarda las varillas alineadas en su estuche acolchado. Si vuela con humedad del césped, sécala abierta en casa para conservar la tensión de la tela Icarex."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        },
+        {
+          "label": "Mejores cometas de trucos freestyle",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        }
+      ]
+    },
+    {
+      "id": "comparativa-uso-neutrino-y-quantum",
+      "heading": "¿4-D Superlight, Neutrino o dar el salto a una Quantum 2.0?",
+      "paragraphs": [
+        "El dilema habitual en Amazon antes de pagar más de 130 euros es saber si la 4-D sirve como cometa única para todo el año. La respuesta honesta es no si vives en la costa o en una meseta ventosa: por encima de 20–24 km/h tendrás que recogerla para no forzar el armazón.",
+        "Su papel brillante es como pareja de una cometa de viento medio como la Jazz 2.0, la Quantum 2.0 o una ágil Neutrino para los días potentes. Si solo vas a comprar una acrobática todo uso y estás aprendiendo desde cero, ahorrarás dinero y preocupaciones empezando con un modelo resistente antes de invertir en la 4-D."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Prism Quantum 2.0: análisis y opiniones",
+          "href": "/prism-quantum-2-0-analisis-opiniones/"
+        },
+        {
+          "label": "Mejores cometas de cuatro líneas (quad)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: para quién está hecha la Prism 4-D Superlight",
+    "paragraphs": [
+      "Compra la Prism 4-D Superlight si ya dominas el control básico de dos líneas, vuelas con frecuencia en zonas de interior con poco viento o te fascina la elegancia del vuelo pausado e indoor en polideportivos. Su tacto flotante y acabado premium en estuche rígido la convierten en una pieza difícil de reemplazar.",
+      "En cambio, si buscas tu primera cometa acrobática, vuelas principalmente en playas con más de 15 km/h o prefieres velocidad y adrenalina sin preocuparte por el tacto de los materiales ultraligeros, la Prism Neutrino (o una Jazz 2.0 de mayor envergadura) se ajustará mucho mejor a tu uso real."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿De verdad vuela sin nada de viento?",
+      "answer": "Sí, en calma absoluta o en interiores se mantiene en el aire caminando despacio hacia atrás con movimientos suaves de brazos. Al soltar un paso en un polideportivo planea con gran suavidad gracias a sus líneas finas de Dyneema y su vela Icarex."
+    },
+    {
+      "question": "¿Cuánto pesa exactamente la Prism 4-D?",
+      "answer": "Según la ficha consultada y el criterio de pesaje (solo vela ligera vs conjunto completo montado con varillas y conectores), oscila entre unos 45 g de referencia ultraligera y alrededor de 70 g en báscula lista para volar."
+    },
+    {
+      "question": "¿Es demasiado frágil para un principiante?",
+      "answer": "Sus varillas macizas de microcarbono son más flexibles que los tubos huecos, pero la tela Icarex/Mylar y el rango bajo de viento sí exigen delicadeza. Para aprender los primeros giros y caídas frontales es más seguro practicar antes con una foil Synapse o una Jazz 2.0."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

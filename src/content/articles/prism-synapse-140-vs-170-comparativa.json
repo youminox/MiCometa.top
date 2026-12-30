@@ -1,0 +1,274 @@
+{
+  "id": "tx-107",
+  "slug": "prism-synapse-140-vs-170-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Prism Synapse 140 vs 170: Diferencias y Cuál Elegir",
+  "metaDescription": "Duelo directo entre las dos tallas más buscadas de Prism Synapse: velocidad, tracción en 25 km/h y cuál conviene a tu peso.",
+  "primaryKeyword": "prism synapse 140 vs 170",
+  "secondaryKeywords": [
+    "prism synapse 140 vs 170 amazon",
+    "prism synapse 140",
+    "cometas acrobáticas",
+    "diferencias prism synapse 140 vs 170"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Prism Synapse 140 y Prism Synapse 170.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Synapse 170"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "140 cm (53\") vs 170 cm (67\")",
+    "windRange": "10–40 km/h (140) vs 8–40 km/h (170)",
+    "lines": "80 lb × 18 m vs 150 lb × 23 m Dyneema",
+    "skillLevel": "Principiantes, adultos y adolescentes",
+    "frame": "Foil ram-air sin varillas en poliéster ripstop"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "7 min",
+  "wordCount": 1356,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Prism Synapse 140 es más rápida, portátil y ligera de tiro: perfecta para jóvenes, viajes en mochila y vientos alegres de 20 a 40 km/h. La Synapse 170 incluye líneas más largas y fuertes (23 m de 150 lb Dyneema), infla desde brisas de 8 km/h y ofrece un vuelo más pausado y con mayor tracción para adultos de más de 65 kg.",
+  "comparisonTable": {
+    "caption": "Duelo directo: Prism Synapse 140 vs Prism Synapse 170 y rival HQ",
+    "headers": [
+      "Especificación",
+      "Prism Synapse 140",
+      "Prism Synapse 170",
+      "HQ Symphony Beach III 1.8"
+    ],
+    "rows": [
+      [
+        "Envergadura",
+        "135 – 140 cm (53\")",
+        "170 cm (67\")",
+        "180 cm (71\")"
+      ],
+      [
+        "Rango de viento",
+        "10 – 40 km/h (6 – 25 mph)",
+        "8 – 40 km/h (5 – 25 mph)",
+        "10 – 45 km/h (2 – 6 Bft)"
+      ],
+      [
+        "Líneas incluidas",
+        "80 lb · 2 × 18 m",
+        "Dyneema 150 lb · 2 × 23 m",
+        "Poliéster 70–75 kp · 2 × 25 m"
+      ],
+      [
+        "Tamaño en bolsa",
+        "28 × 13 × 8 cm (~270 g)",
+        "28 × 15 × 8 cm",
+        "Compacta de playa"
+      ],
+      [
+        "Tracción en 25 km/h",
+        "Ligera y muy nerviosa",
+        "Media-firme (divertida adultos)",
+        "Media-firme progresiva"
+      ],
+      [
+        "Precio orientativo",
+        "55 – 68 €/$",
+        "78 – 100 €/$",
+        "42 – 58 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Más Ágil y Portátil",
+      "bestFor": "Viajeros, adolescentes desde ~12–14 años y adultos que prefieren velocidad nerviosa en vez de tirar fuerte de los brazos",
+      "wingspanSpec": "135–140 cm (53\") · ~0,56 m²",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Vela en poliéster ripstop sin varillas frágiles",
+        "Bolsa compacta de 28 × 13 × 8 cm (~270 g)",
+        "Líneas cortas de 18 metros pensadas para parques o playas",
+        "Colores de alto contraste Plasma, Cilantro y Crimson"
+      ],
+      "pros": [
+        "Excelente precio dentro del catálogo oficial de Prism",
+        "Aguanta rachas duras de playa sin agotar físicamente",
+        "Ideal para encadenar bucles rápidos con un toque de muñeca"
+      ],
+      "cons": [
+        "Exige reflejos algo más rápidos para principiantes absolutos",
+        "En brisas por debajo de 12 km/h cuesta más mantener presión"
+      ],
+      "analysis": "La Synapse 140 es una cometa de bolsillo brillante: no ocupa nada en el equipaje y convierte una tarde ventosa en un juego de reflejos puros sin riesgo de que un golpe arruine una varilla.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Foil Kite"
+    },
+    {
+      "name": "Prism Synapse 170",
+      "badge": "Mejor Para Adultos",
+      "bestFor": "Adultos de más de 65 kg que buscan mayor empuje, mejor respuesta en brisas ligeras y ventana más amplia de serie",
+      "wingspanSpec": "170 cm (67\")",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Dyneema 150 lb · 2 × 23 m",
+      "priceRange": "78 – 100 €/$",
+      "keySpecs": [
+        "Mayor superficie alar para despegar desde apenas 8 km/h",
+        "Incluye líneas Dyneema de 150 lb y 23 metros de largo",
+        "Correas acolchadas y bolsa compacta de 28 × 15 × 8 cm",
+        "Perfil foil de gran alargamiento con respuesta precisa"
+      ],
+      "pros": [
+        "Más tiempo de reacción gracias a sus líneas de 23 metros",
+        "Líneas Dyneema de 150 lb sin elasticidad parásita",
+        "Tracción muy satisfactoria en viento medio sin llegar a ser peligrosa"
+      ],
+      "cons": [
+        "Entre 22 y 32 €/$ más cara que la Synapse 140",
+        "Con 35–40 km/h ya obliga a plantar bien los pies a personas ligeras"
+      ],
+      "analysis": "Si dudas porque te preocupa quedarte corto con la 140, la Synapse 170 resuelve ese miedo de raíz: conserva casi la misma portabilidad pero mejora la longitud de línea, la calidad del Dyneema y la presencia en el cielo.",
+      "queryES": "Prism Synapse 170 cometa acrobatica",
+      "queryUS": "Prism Synapse 170 Dual Line Foil Kite"
+    },
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quienes buscan una talla cercana a la Synapse 170 con un presupuesto claramente más bajo",
+      "wingspanSpec": "180 cm · Alt. ~62 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Envergadura generosa de 180 cm sin varillas",
+        "Líneas de 25 metros con correas incluidas",
+        "Muy popular en Europa por disponibilidad y precio"
+      ],
+      "pros": [
+        "Ahorro notable frente a la Synapse 170",
+        "Fácil de volar y muy estable en viento costero"
+      ],
+      "cons": [
+        "Líneas de poliéster menos directas que el Dyneema de la 170",
+        "Embalaje y acabado algo más sencillos que Prism"
+      ],
+      "analysis": "Un rival honesto si te gusta la idea de la Synapse 170 pero prefieres mantener el gasto por debajo de 60 euros asumiendo líneas de poliéster.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa traccion",
+      "queryUS": "HQ Symphony Beach III 1.8 Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "velocidad-vs-presencia-y-traccion",
+      "heading": "Velocidad en la 140 frente a empuje real en la 170",
+      "paragraphs": [
+        "Treinta centímetros extra de envergadura parecen poca cosa sobre el papel, pero en un perfil ram-air la superficie aumenta de forma notable. Eso transforma el carácter del vuelo: la Synapse 140 cruza la ventana como una avispa en 25 km/h, exigiendo correcciones muy cortas y transmitiendo un tirón ligero en muñecas.",
+        "La Synapse 170 avanza con un ritmo más legible y elegante, ofreciendo más feedback físico en los brazos. Para un adulto de entre 65 y 90 kg, la 170 transmite exactamente ese punto de adrenalina en viento F4 en el que sientes la fuerza del aire sin perder el control en ningún momento."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis completo de la Prism Synapse 140",
+          "href": "/prism-synapse-140-analisis-opiniones/"
+        },
+        {
+          "label": "Prism Synapse 140 vs HQ Symphony Beach III 1.8",
+          "href": "/prism-synapse-140-vs-hq-symphony-beach-iii-1-8/"
+        }
+      ]
+    },
+    {
+      "id": "diferencia-real-de-lineas-18m-vs-23m",
+      "heading": "El salto silencioso está en las líneas: 18 m (80 lb) vs 23 m Dyneema (150 lb)",
+      "paragraphs": [
+        "Parte importante del sobrecoste de la Synapse 170 se encuentra fuera de la vela. Mientras la 140 trae 18 metros de línea de 80 lb, la 170 incluye 23 metros (75 ft) de línea Dyneema de 150 lb de resistencia.",
+        "Esos cinco metros adicionales agrandan muchísimo el arco disponible para trazar figuras y te dan un segundo extra vital para rectificar si metes demasiado ángulo hacia la arena. Además, el Dyneema de 150 lb aporta un tacto mucho más directo en rachas fuertes."
+      ],
+      "bullets": [
+        "En parques medianos o con viento irregular: los 18 m de la 140 caben mejor entre árboles y senderos.",
+        "En playas abiertas: los 23 m de la 170 regalan trazadas más limpias, largas y relajadas.",
+        "Ambas usan el mismo estilo de bobinas planas y correas listas para conectar en menos de dos minutos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Mejores cometas Prism Kite Technology",
+          "href": "/mejores-cometas-prism-kite-technology/"
+        }
+      ]
+    },
+    {
+      "id": "eleccion-segun-peso-y-viento",
+      "heading": "Cuál conviene según tu peso corporal y el viento habitual",
+      "paragraphs": [
+        "Para niños mayores de 11–12 años, adolescentes y adultos de complexión ligera que viajen a zonas de viento alegre (20–35 km/h), la Synapse 140 es más segura y cansa mucho menos tras media hora volando. No te arrastra si pierdes un instante la concentración.",
+        "Si pesas más de 65–70 kg y tu playa o parque suele moverse entre brisas suaves de 10 y 22 km/h, la Synapse 170 rinde claramente mejor: arranca antes gracias a su mayor superficie alar y resulta mucho más gratificante en el rango habitual de verano."
+      ],
+      "callout": {
+        "label": "Recuerda la alternativa rígida",
+        "text": "Tanto la Synapse 140 como la 170 son foils blandas indestructibles, pero no sirven para trucos de línea floja como Axel o Fade. Si buscas acrobacia técnica de precisión, revisa la Prism Jazz 2.0 o la Quantum 2.0."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Análisis de la Prism Jazz 2.0",
+          "href": "/prism-jazz-2-0-cometa-acrobatica-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "durabilidad-y-mantenimiento-prism",
+      "heading": "Durabilidad, arena y por qué no hay diferencia en portabilidad",
+      "paragraphs": [
+        "Aunque la 170 despliega 30 cm más en el aire, su bolsa apenas crece dos centímetros de ancho frente a la 140. Ambas caben cómodamente en una mochila de día o en una maleta de cabina junto a dos toallas de playa.",
+        "Al carecer de varillas y conectores, las caídas frontales en arena seca o césped no dañan la estructura. El único cuidado importante consiste en sacudir la arena interna de las celdas por los orificios laterales y no guardarlas húmedas tras una tarde junto al mar."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de viaje plegables",
+          "href": "/mejores-cometas-viaje-plegables/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido: Synapse 140 o Synapse 170",
+    "paragraphs": [
+      "Elige la Prism Synapse 140 si quieres gastar menos, priorizas velocidad y agilidad extrema o planeas compartir la cometa con adolescentes y personas ligeras en playas con viento constante de 18 a 40 km/h.",
+      "Elige la Prism Synapse 170 si eres adulto (> 65 kg), vuelas con brisas más suaves de 8 a 22 km/h y prefieres pagar un poco más por una ventana más cómoda, sensación real de empuje y sus líneas Dyneema de 23 m y 150 lb incluidas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede volar la Synapse 170 con 35–40 km/h sin riesgos?",
+      "answer": "Un adulto preparado puede controlarla en el borde de la ventana, aunque a 35–40 km/h la tracción cruzando el centro ya es intensa y puede obligarte a dar pasos hacia delante. En ese viento, una persona ligera se sentirá más cómoda con la 140."
+    },
+    {
+      "question": "¿Sirve alguna de las dos como trainer kite para aprender kitesurf?",
+      "answer": "Sirven para interiorizar la ventana de viento y girar sin mirar las manos, pero ambas tienen menor superficie y carecen de barra de 2 o 3 líneas. Para preparar un curso de kitesurf suele recomendarse una foil de 2,0 m² con barra."
+    },
+    {
+      "question": "¿Por qué no comprar directamente la Synapse 200 en vez de la 170?",
+      "answer": "La Synapse 200 sube en tracción, coste y exigencia física en viento fuerte. La 170 ocupa el punto medio más polivalente para ocio activo: más capaz y serena que la 140, pero sin el desgaste físico continuo de una foil de 2 metros en rachas costeras."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

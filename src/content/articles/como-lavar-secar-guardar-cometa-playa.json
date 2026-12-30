@@ -1,0 +1,214 @@
+{
+  "id": "info-133",
+  "slug": "como-lavar-secar-guardar-cometa-playa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Cómo Lavar, Desalar y Secar Tu Cometa Tras Un Día de Playa",
+  "metaDescription": "Cómo Lavar, Desalar y Secar Tu Cometa Tras Un Día de Playa. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como lavar limpiar cometa salitre",
+  "secondaryKeywords": [
+    "como lavar limpiar cometa salitre guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "como lavar limpiar cometa salitre paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como lavar limpiar cometa salitre.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Mantenimiento post-playa",
+    "lines": "Vela ripstop, bridas, varillas y carretes",
+    "skillLevel": "Todos los pilotos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "5 min",
+  "wordCount": 989,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tras volar en la playa, sacude primero la arena seca con la mano o un cepillo suave, aclara la vela y las varillas únicamente con agua dulce fría en la ducha o manguera, y deja secar por completo a la sombra en lugar ventilado. Jamás uses lavadora, detergentes fuertes, agua caliente ni sol directo para guardar.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Ripstop Tape",
+      "badge": "Reparación Tras el Lavado",
+      "bestFor": "Sellar microcortes, abrasiones de arena o esquinas abiertas detectadas durante el aclarado",
+      "wingspanSpec": "Cinta adhesiva ripstop · Varios anchos",
+      "windRangeSpec": "Apta para nylon y poliéster ripstop",
+      "lineSpec": "No aplica (kit de mantenimiento)",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Adhesivo resistente a humedad y viento costero",
+        "Acabado flexible que no despega al plegar la vela",
+        "Disponible en rollo transparente o de colores"
+      ],
+      "pros": [
+        "Permite reparar desgarros pequeños antes de que crezcan",
+        "Se aplica con rapidez una vez la tela está limpia y seca"
+      ],
+      "cons": [
+        "No adhiere bien sobre restos de salitre ni humedad",
+        "Conviene redondear las esquinas con tijera al pegarla"
+      ],
+      "analysis": "El momento perfecto para revisar tu cometa es justo cuando termina de secarse tras el aclarado: con la vela limpia y sin sal, cualquier parche de ripstop pega mucho mejor y aguanta varias temporadas.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Nylon Repair Tape"
+    },
+    {
+      "name": "9KM DWLIFE Carbon Tubes",
+      "badge": "Recambio de Armazón",
+      "bestFor": "Sustituir conectores fisurados o varillas atacadas por arena abrasiva en el interior de los casquillos",
+      "wingspanSpec": "Diámetros habituales 3 a 8 mm",
+      "windRangeSpec": "Fibra de carbono pultrudido/trenzado",
+      "lineSpec": "Apto para cometas delta y acrobáticas",
+      "priceRange": "14 – 28 €/$",
+      "keySpecs": [
+        "Tubos huecos de alta rigidez y bajo peso",
+        "Superficie lisa compatible con topes y conectores estándar",
+        "Fácil corte a medida con sierra fina"
+      ],
+      "pros": [
+        "Devuelve el vuelo original a cometas golpeadas",
+        "No se oxida con el salitre a diferencia de herrajes baratos"
+      ],
+      "cons": [
+        "Exige medir el diámetro exterior exacto con calibre",
+        "Requiere proteger los extremos con tapones al almacenar"
+      ],
+      "analysis": "La arena metida en las uniones de las varillas actúa como papel de lija y acaba rajando conectores o punteras. Tener tubos de repuesto alarga años la vida de tu cometa favorita.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometa",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Spar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-limpieza-por-material",
+      "heading": "1. Qué hacer (y qué evitar) con cada componente tras volar en costa",
+      "paragraphs": [
+        "La arena y el salitre acortan drásticamente la vida útil de cualquier cometa. Los cristales de sal retienen humedad ambiental, atraen polvo, corroen mosquetones o rodamientos y vuelven rígidos los trenzados; la sílice fina raya el revestimiento impermeable (PU o silicona) de la tela ripstop.",
+        "Cada pieza del equipo requiere un cuidado ligeramente distinto para limpiar sin degradar recubrimientos ni deformar las varillas."
+      ],
+      "table": {
+        "headers": [
+          "Componente",
+          "Limpieza segura",
+          "Secado correcto",
+          "Qué evitar siempre"
+        ],
+        "rows": [
+          [
+            "Vela ripstop (nylon/poliéster)",
+            "Agua dulce fría o tibia",
+            "Colgada a la sombra con aire",
+            "Lavadora, lejía, secadora o plancha"
+          ],
+          [
+            "Varillas y conectores",
+            "Aclarado y brocha seca",
+            "Paño seco + extremo boca abajo",
+            "Golpearlas contra el suelo o grasa"
+          ],
+          [
+            "Bridas y líneas Dyneema/Dacron",
+            "Remojo corto en cubo frío",
+            "Desenrolladas sin tensión",
+            "Jabón perfumado o calor directo"
+          ],
+          [
+            "Carrete con rodamientos",
+            "Paño húmedo exterior + brocha",
+            "Secado al aire abierto",
+            "Sumergir el tambor completo"
+          ],
+          [
+            "Cometas foil con celdas",
+            "Vaciar arena por aberturas",
+            "Colgadas con boca abierta",
+            "Guardarlas húmedas en la bolsa"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una rasgadura en vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Cómo reemplazar una varilla rota en tu cometa",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "rutina-desalado-paso-a-paso",
+      "heading": "2. Rutina de lavado y desalado en cinco pasos",
+      "paragraphs": [
+        "Antes de mojar nada, desmonta la cometa sobre una toalla o césped limpio y sacude la arena seca. En los parafoils y pulpos sin varillas, abre las válvulas o velcros de las puntas y agita suavemente hasta vaciar cualquier resto acumulado en las celdas.",
+        "Después aclara la vela con ducha tibia o manguera de poca presión. Si cayó crema solar, barro o restos de algas, usa únicamente una gota de jabón neutro muy diluido sobre esa mancha con esponja blanda y vuelve a enjuagar a conciencia."
+      ],
+      "bullets": [
+        "Separa mosquetones metálicos y aclara los muelles con agua dulce; una gota de lubricante seco solo si son de acero.",
+        "Si la línea absorbió sal, sumerge el winder o la madeja floja diez minutos en agua fría y cuélgala sin retorcerla.",
+        "Saca el agua sobrante sacudiendo suave: jamás escurras ni tuerzas una vela ripstop como si fuera una camiseta."
+      ]
+    },
+    {
+      "id": "secado-y-dano-solar",
+      "heading": "3. Secado a la sombra: el enemigo invisible de la radiación UV",
+      "paragraphs": [
+        "Secar la cometa al sol directo sobre la terraza parece práctico, pero la radiación ultravioleta degrada el recubrimiento resinado y debilita las fibras de nylon en pocas semanas, apagando los colores y haciendo la tela más porosa y frágil.",
+        "Cuelga la cometa abierta en un patio sombreado, un tendedero interior o un baño ventilado. Comprueba con el dedo las costuras dobles, los bolsillos de las punteras y las mangas de los extremos antes de doblar: el moho aparece rápido si queda humedad atrapada en una funda cerrada."
+      ],
+      "callout": {
+        "label": "Prueba rápida de guardado",
+        "text": "Espera unas 12 a 24 horas extra tras parecer seca al tacto en cometas de doble capa o celdas cerradas; las costuras interiores retienen agua mucho más tiempo."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores accesorios de reparación para cometas",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "almacenamiento-largo-plazo",
+      "heading": "4. Cómo plegar y guardar hasta la próxima temporada",
+      "paragraphs": [
+        "En cometas de varillas, enrolla la vela sin forzar pliegues bruscos siempre por la misma línea y guarda las varillas largas apoyadas dentro de su bolsa protectora para evitar curvaturas permanentes. Si usas tubos de carbono, revisa que no haya grietas microscópicas en los casquillos antes del guardado invernal.",
+        "Almacena las bolsas en un lugar seco, fresco y alejado del maletero del coche en verano: las altas temperaturas dentro de un vehículo cerrado reblandecen adhesivos, deforman fundas de PVC y resecan los elásticos tensores."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Varillas de fibra de carbono vs fibra de vidrio",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter una cometa de tela en la lavadora en programa delicado?",
+      "answer": "No. El centrifugado y la fricción con el tambor despegan el revestimiento impermeable, abren costuras, tuercen las varillas y enredan las bridas en nudos casi imposibles de deshacer. Lava siempre a mano con agua fría."
+    },
+    {
+      "question": "¿Hace falta lavar la cometa cada vez que voy a la playa?",
+      "answer": "Si voló en seco sin rozar la espuma ni caer en arena mojada, suele bastar con sacudirla y ventilarla. En cambio, si cayó al mar, tocó rocío salado o se llenó de arena húmeda, aclárala siempre el mismo día o al siguiente."
+    },
+    {
+      "question": "¿Cómo quitar manchas de moho o crema solar de una vela?",
+      "answer": "Para crema solar usa agua tibia con una gota de jabón neutro suave sin frotar con estropajo. El moho leve puede tratarse con agua y un toque muy diluido de vinagre blanco, aclarando enseguida y secando por completo a la sombra."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

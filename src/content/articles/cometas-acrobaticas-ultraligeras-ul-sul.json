@@ -1,0 +1,261 @@
+{
+  "id": "tx-81",
+  "slug": "cometas-acrobaticas-ultraligeras-ul-sul",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cometas Acrobáticas Ultraligeras (UL / SUL) para Poca Brisa",
+  "metaDescription": "Modelos ligeros para parques urbanos y tardes de 3 a 10 km/h: carbono fino, velas Icarex y respuesta sin esfuerzo.",
+  "primaryKeyword": "cometas acrobaticas ultraligeras viento suave",
+  "secondaryKeywords": [
+    "cometas acrobaticas ultraligeras viento suave amazon",
+    "prism 4-d superlight",
+    "cometas acrobáticas",
+    "opiniones cometas acrobaticas ultraligeras viento suave"
+  ],
+  "searchIntentSummary": "Comparativa comercial de la subcategoría cometas acrobaticas ultraligeras viento suave con modelos reales.",
+  "amazonBrandsModels": [
+    "Prism 4-D Superlight",
+    "HQ Jive III",
+    "Prism Quantum 2.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "147 – 221 cm (desde ~70 g en SUL)",
+    "windRange": "0 – 24 km/h (óptimo SUL: 3 – 12 km/h)",
+    "lines": "Dyneema fina 50 – 150 lb · 15 – 25 m",
+    "skillLevel": "Intermedio a avanzado",
+    "frame": "Microcarbono .098 / Carbono 5 – 6 mm · Icarex"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "7 min",
+  "wordCount": 1362,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cometas acrobáticas ultraligeras (UL y SUL) usan microcarbono y velas de poliéster Icarex con muy poca permeabilidad para volar en tardes de 3 a 10 km/h donde cualquier modelo estándar cae. La Prism 4-D Superlight (~70 g) es la opción SUL más portátil para parques y vuelo casi sin viento; la HQ Jive III y la Prism Quantum 2.0 amplían el rango hacia brisas medias con mayor durabilidad.",
+  "comparisonTable": {
+    "caption": "Comparativa de acrobáticas para viento muy suave y rango extendido",
+    "headers": [
+      "Modelo",
+      "Envergadura",
+      "Vela y armazón",
+      "Viento mínimo / máx.",
+      "Líneas incluidas",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Prism 4-D Superlight",
+        "147 cm (~70 g)",
+        "Icarex + Mylar · microcarbono .098",
+        "0 – 24 km/h (ópt. <16)",
+        "Dyneema 50 lb · 2 × 15,2 m",
+        "130 – 155 €/$"
+      ],
+      [
+        "HQ Jive III",
+        "188 – 196 × 80 cm",
+        "Ripstop poliéster · carbono 5/6 mm",
+        "6 – 38 km/h (2 – 5 Bft)",
+        "Dyneema 45 kp (100 lb) · 2 × 25 m",
+        "85 – 115 €/$"
+      ],
+      [
+        "Prism Quantum 2.0",
+        "221 × 103 cm (398 g)",
+        "Ripstop poliéster · carbono con amortiguador",
+        "5 – 40 km/h (3 – 25 mph)",
+        "Dyneema 150 lb · 2 × 25 m",
+        "159 – 185 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism 4-D Superlight",
+      "badge": "SUL de Referencia",
+      "bestFor": "Pilotos intermedios o expertos que quieren volar en calma casi total, parques urbanos o gimnasios cerrados",
+      "wingspanSpec": "147 cm (58\") · ~70 g · Estuche ~58 – 60 cm",
+      "windRangeSpec": "0 – 24 km/h (óptima <16 km/h)",
+      "lineSpec": "Dyneema/Spectra 50 lb · 2 × 15,2 m",
+      "priceRange": "130 – 155 €/$",
+      "keySpecs": [
+        "Vela en poliéster Icarex ultraligero con refuerzos de laminado Mylar",
+        "Armazón sólido de microcarbono de alto módulo (.098\")",
+        "Limitadores de brida integrados para mantener el ajuste fino",
+        "Estuche acolchado de viaje apto para añadir líneas indoor más cortas"
+      ],
+      "pros": [
+        "Se sostiene caminando despacio hacia atrás incluso a 0 – 4 km/h",
+        "Sensación quirúrgica y cero tracción molesta en parques pequeños",
+        "Plegado muy cómodo para llevar siempre en el maletero o mochila"
+      ],
+      "cons": [
+        "No recomendada para el primer día: un impacto fuerte de morro daña microcarbono",
+        "Rápida y exigente con las manos si la brisa supera los 18 km/h"
+      ],
+      "analysis": "La Prism 4-D Superlight resuelve el problema más frecuente del vuelo de interior: llegar al parque tras el trabajo y comprobar que apenas se mueve una hoja. Con sus 70 gramos, permite seguir volando cuando el resto de pilotos recoge la bolsa.",
+      "queryES": "Prism 4-D Superlight cometa acrobatica",
+      "queryUS": "Prism 4-D Superlight Stunt Kite"
+    },
+    {
+      "name": "HQ Jive III",
+      "badge": "Puente UL Calidad-Precio",
+      "bestFor": "Pilotos en progresión que desean despegar pronto (6 km/h) pero necesitan una cometa resistente para viento diario",
+      "wingspanSpec": "188 – 196 × 80 cm",
+      "windRangeSpec": "6 – 38 km/h (2 – 5 Bft)",
+      "lineSpec": "Dyneema 45 kp (100 lb) · 2 × 25 m + correas",
+      "priceRange": "85 – 115 €/$",
+      "keySpecs": [
+        "Armazón robusto de carbono de 5 y 6 mm",
+        "Vela de poliéster ripstop de buena durabilidad",
+        "Capacidad real para Axel, Fade, Comet y Yo-Yo básicos"
+      ],
+      "pros": [
+        "Despega ya con 6 km/h y aguanta hasta 38 km/h sin cambiar de cometa",
+        "Mucho más económica y tolerante a errores que una SUL pura"
+      ],
+      "cons": [
+        "En calmas absolutas de 0 a 4 km/h no flota como la Prism 4-D"
+      ],
+      "analysis": "Aunque no es una SUL estricta, la HQ Jive III ocupa un lugar clave para quien vuela en llanuras con brisa cambiante: ofrece buen aprovechamiento en aire flojo y te ahorra tener que guardar la vela cuando entra una racha de 25 km/h.",
+      "queryES": "HQ Jive III cometa acrobatica carbono",
+      "queryUS": "HQ Kites Jive III Aqua Stunt Kite"
+    },
+    {
+      "name": "Prism Quantum 2.0",
+      "badge": "Mayor Envergadura y Rango",
+      "bestFor": "Pilotos que buscan una vela grande (221 cm) con despegue temprano, gran estabilidad y soporte para trucos",
+      "wingspanSpec": "221 × 103 cm (87\") · 398 g",
+      "windRangeSpec": "5 – 40 km/h (3 – 25 mph)",
+      "lineSpec": "Dyneema 150 lb (68 kg) · 2 × 25 m",
+      "priceRange": "159 – 185 €/$",
+      "keySpecs": [
+        "Amortiguador elástico en la espina central para absorber golpes",
+        "Brida regulable para vuelo de precisión o maniobras radicales",
+        "Peso ligero equilibrado para su gran superficie de 221 cm"
+      ],
+      "pros": [
+        "Presencia imponente y vuelo pausado muy fácil de leer en el cielo",
+        "Rango impresionante de 5 a 40 km/h para sesiones de todo el día"
+      ],
+      "cons": [
+        "Las líneas de 150 lb incluidas pesan bastante con 5 – 8 km/h; mejor añadir 50 – 80 lb"
+      ],
+      "analysis": "Gracias a su enorme área alar, la Quantum 2.0 se levanta con apenas 5 km/h si sustituyes sus cuerdas de serie por un juego Dyneema fino de 50 a 80 lb. En brisa media entrega el empuje deportivo y la majestuosidad que una mini SUL no tiene.",
+      "queryES": "Prism Quantum 2.0 cometa acrobatica",
+      "queryUS": "Prism Quantum 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-ul-y-sul",
+      "heading": "Qué diferencia a una UL, una SUL y una acrobática estándar",
+      "paragraphs": [
+        "En vuelo acrobático existen abreviaturas claras para clasificar el rango inferior de viento: STD (estándar, optimizada desde 10 – 12 km/h), UL (Ultralight, construida para 5 – 14 km/h) y SUL (Super Ultralight, capaz de mantenerse en el aire entre 0 y 10 km/h con técnica de paso atrás).",
+        "Al bajar el peso desde 350 – 400 g hasta apenas 70 – 200 g, la física del vuelo cambia: el piloto ya no lucha contra el tirón sino contra la gravedad y la fricción de sus propias líneas. Usar cuerdas pesadas en una SUL las hunde en forma de comba y arruina toda la sensibilidad de mando."
+      ],
+      "bullets": [
+        "Velas Icarex PC31 / Mylar: menor elasticidad y menos absorción de humedad que el nylon común.",
+        "Varillas de microcarbono o carbono fino de 4 – 5 mm para recortar gramos en el borde de ataque.",
+        "Menor peso = menor inercia, por lo que los trucos exigen toques más suaves y precisos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de trucos freestyle (Axel, Fade y Backspin)",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        },
+        {
+          "label": "Varillas de fibra de carbono vs vidrio para cometas",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "tecnica-de-lineas-finas-en-calma",
+      "heading": "El secreto oculto del viento flojo: líneas Dyneema cortas y finas",
+      "paragraphs": [
+        "Incluso una buena cometa UL sufre si le atas líneas gruesas de 150 lb y 25 metros en una tarde de 6 km/h: el propio peso del cordel y el roce lateral contra el aire curvan las líneas en una catenaria que roba sustentación a la vela.",
+        "Para sacar partido real a la Prism 4-D Superlight o a cualquier UL en parques urbanos, lleva un juego ligero de Dyneema de 30 a 50 lb entre 15 y 20 metros. Al caminar dos pasos atrás en las pausas de aire, sentirás la cometa flotando al instante en la punta de los dedos."
+      ],
+      "callout": {
+        "label": "Regla para días de calma total",
+        "text": "Si tu Quantum 2.0 o Jive III no logra mantenerse en 6 km/h, cambia antes las líneas por un juego fino de 50 – 80 lb que gastar dinero en otra cometa; muchas veces la culpa es del peso del cordel."
+      },
+      "inlineLinks": [
+        {
+          "label": "Dyneema vs Dacron vs Kevlar en cometas",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        },
+        {
+          "label": "Mejores cometas Prism Kite Technology",
+          "href": "/mejores-cometas-prism-kite-technology/"
+        }
+      ]
+    },
+    {
+      "id": "fragilidad-y-cuidado-de-microcarbono",
+      "heading": "Fragilidad real y repuestos: por qué no son para el primer día",
+      "paragraphs": [
+        "Las varillas ultrafinas de alto módulo toleran sin problema los esfuerzos constantes del vuelo ligero, pero no perdonan un picado vertical a toda velocidad contra tierra seca o una pisada accidental en el césped. Por eso los fabricantes desaconsejan comprar una SUL como primera acrobática.",
+        "Aprende antes los giros, paradas suaves y aterrizajes en borde de ventana con una foil blanda o una delta robusta de fibra. Cuando domines el control sin estrellarla de morro, disfrutarás una SUL sin gastar tardes cambiando varillas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        },
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "elegir-entre-4d-jive-y-quantum",
+      "heading": "Prism 4-D Superlight, HQ Jive III o Quantum 2.0: cuál se adapta a ti",
+      "paragraphs": [
+        "La Prism 4-D Superlight es insuperable en el tramo de 0 a 10 km/h y en portabilidad pura de viaje. Sin embargo, se queda pequeña visualmente cuando te alejas de ella o cuando entra brisa costera de 20 km/h.",
+        "Si buscas una única cometa todo uso que vuele pronto (5 – 6 km/h) y siga siendo divertida en 25 – 35 km/h, la HQ Jive III gana en precio y la Prism Quantum 2.0 lidera en tamaño, nobleza y presencia."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Prism Quantum 2.0: análisis a fondo",
+          "href": "/prism-quantum-2-0-analisis-opiniones/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo dar el salto a una UL o SUL",
+    "paragraphs": [
+      "Elige la Prism 4-D Superlight si ya sabes aterrizar limpio, vuelas sobre todo en parques interiores donde el viento suele quedarse por debajo de 10 km/h y te atrae la idea de flotar incluso en días casi sin aire.",
+      "Si todavía estás progresando o solo puedes permitirte una cometa en la bolsa, elige la HQ Jive III o la Prism Quantum 2.0 y añade un segundo juego de líneas Dyneema de 50 a 80 lb para alargar su rango inferior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿De verdad vuela la Prism 4-D Superlight con 0 km/h de viento?",
+      "answer": "Sí, pero requiere técnica de vuelo activo: caminar lentamente hacia atrás en un espacio despejado o un gimnasio cerrado genera el viento aparente necesario para que sus 70 gramos planeen y giren."
+    },
+    {
+      "question": "¿Sirve una cometa UL o SUL en días de playa de 25 km/h?",
+      "answer": "No es recomendable para una SUL como la 4-D, ya que el microcarbono se sobre-flexiona y el vuelo se vuelve demasiado nervioso. Con 20 – 35 km/h es mejor cambiar a una cometa estándar o ventilada."
+    },
+    {
+      "question": "¿Por qué las velas Icarex cuestan tanto más que el poliéster común?",
+      "answer": "Icarex ofrece una relación peso-rigidez muy superior, no se estira en diagonal ni absorbe humedad con facilidad. Esa estabilidad mantiene el perfil aerodinámico limpio incluso con la mínima presión del aire."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

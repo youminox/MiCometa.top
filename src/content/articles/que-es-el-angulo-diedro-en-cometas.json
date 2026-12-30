@@ -1,0 +1,216 @@
+{
+  "id": "info-125",
+  "slug": "que-es-el-angulo-diedro-en-cometas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Qué Es el Ángulo Diedro en una Cometa y Cómo Darlo con Bambú",
+  "metaDescription": "Qué Es el Ángulo Diedro en una Cometa y Cómo Darlo con Bambú. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "angulo diedro cometa estabilidad",
+  "secondaryKeywords": [
+    "angulo diedro cometa estabilidad guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "angulo diedro cometa estabilidad paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre angulo diedro cometa estabilidad.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "60 – 200 cm (diseños clásicos con marco)",
+    "windRange": "6 – 30 km/h (según ángulo y cola)",
+    "lines": "1 línea (30 – 90 lb)",
+    "skillLevel": "Bricolaje / Principiante a Avanzado",
+    "frame": "Bambú, madera de pino o fibra de carbono"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min",
+  "wordCount": 1093,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ángulo diedro es la inclinación en forma de V abierta hacia atrás que forman las alas de una cometa respecto a su mástil central. Permite que la vela se enderece sola ante ráfagas laterales, aportando estabilidad sin depender de colas gigantes. En bambú se consigue tensando un cordel arqueador o rebajando con cuidado la vara.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Tubes (Pultruidos)",
+      "badge": "Repuesto rígido preciso",
+      "bestFor": "Sustituir bambú irregular por varillas simétricas o construir conectores diedros en V",
+      "wingspanSpec": "Tramos de 50 a 100 cm · Ø 3–8 mm",
+      "windRangeSpec": "Viento ligero a medio-fuerte",
+      "lineSpec": "Compatible con ferrules y conectores en V",
+      "priceRange": "12 – 26 €/$",
+      "keySpecs": [
+        "Fibra de carbono pultruida de peso muy reducido",
+        "Rigidez uniforme a lo largo de todo el tramo",
+        "Ideal para deltas, diamantes ligeros y reparaciones limpias"
+      ],
+      "pros": [
+        "Garantiza simetría exacta entre ala izquierda y derecha",
+        "Mucho más ligero que varas de pino o bambú grueso"
+      ],
+      "cons": [
+        "El carbono no se curva igual con calor; exige conector diedro en ángulo"
+      ],
+      "analysis": "Si vas a volar una cometa casera hecha con caña o bambú y buscas precisión repetible sin pasar horas lijando nudos, combinar un mástil de carbono pultruido con un conector central en V te da un ángulo diedro idéntico en cada montaje.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometa pultruido",
+      "queryUS": "9KM DWLIFE Pultruded Carbon Fiber Tubes Kite"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Repair Tape",
+      "badge": "Refuerzo indispensable",
+      "bestFor": "Reforzar bolsillos, esquinas de la vela y cruces donde apoya el cordel arqueador",
+      "wingspanSpec": "Rollo 5 cm × 10 m",
+      "windRangeSpec": "Impermeable y anti-UV",
+      "lineSpec": "Adhesivo para Ripstop, Dacron y Mylar",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Corte limpio con tijeras sin deshilachar",
+        "Buena adherencia sobre tejidos ligeros de cometa",
+        "Útil también para pequeñas reparaciones en el campo"
+      ],
+      "pros": [
+        "Protege la zona de tensión del larguero arqueado",
+        "Mínimo peso añadido sobre la vela"
+      ],
+      "cons": [
+        "Conviene redondear las esquinas del parche y limpiar bien antes de pegar"
+      ],
+      "analysis": "Dar diedro a una vela plana aumenta la presión en los puntos de anclaje del mástil y del travesaño. Reforzar esas uniones con cinta ripstop de 9KM evita rasgaduras tempranas cuando entra la primera racha fuerte.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Kite Sail Repair Tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-estabiliza-el-diedro",
+      "heading": "1. Cómo actúa físicamente el ángulo diedro ante una ráfaga",
+      "paragraphs": [
+        "Si construyes una cometa totalmente plana y la lanzas sin cola, cualquier ráfaga lateral la inclina y provoca giros incontrolados hasta precipitarla al suelo. El diedro —esa suave forma de V vista de frente, con las puntas de las alas retrasadas respecto al eje central— actúa igual que el ala inclinada hacia arriba de una avioneta de iniciación.",
+        "Cuando el viento ladea la cometa hacia la derecha, el ala derecha se presenta más plana y perpendicular frente al flujo de aire, generando momentáneamente más sustentación. Mientras tanto, el ala izquierda queda en ángulo más oblicuo y pierde presión. Esa asimetría automática crea un par restaurador que empuja de nuevo la vela hacia el equilibrio vertical sin intervención del piloto."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo paso a paso",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        },
+        {
+          "label": "Cómo hacer una cometa delta casera con planos",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        }
+      ]
+    },
+    {
+      "id": "angulos-diedros-por-tipo-tabla",
+      "heading": "2. Ángulos diedros recomendados según el tipo de cometa",
+      "paragraphs": [
+        "No todas las cometas necesitan la misma apertura en V. Demasiado diedro reduce el área efectiva frente al viento y obliga a volar con brisas más fuertes; demasiado poco vuelve nerviosa la vela y exige colas largas para frenarla."
+      ],
+      "table": {
+        "headers": [
+          "Diseño de cometa",
+          "Ángulo diedro típico",
+          "Cómo se genera",
+          "Efecto en vuelo"
+        ],
+        "rows": [
+          [
+            "Diamante / Eddy clásico",
+            "10° – 15° por lado",
+            "Cordel tensor trasero en el travesaño",
+            "Vuela sin cola en brisa suave y estable"
+          ],
+          [
+            "Rokkaku japonesa",
+            "12° – 18° (doble travesaño)",
+            "Cuerdas arqueadoras trasera en ambos largueros",
+            "Muy estable pero permite picados al destensar"
+          ],
+          [
+            "Hexagonal / Estrella de caña",
+            "8° – 12°",
+            "Tensión ligera de hilos perimetrales o arco",
+            "Pide cola equilibrada para viento fuerza 4"
+          ],
+          [
+            "Delta con quilla",
+            "10° – 16° (dinámico)",
+            "La vela cede y forma V al empujar el viento",
+            "Gran autorrecuperación y alto ángulo vertical"
+          ],
+          [
+            "Cometa caja (box kite)",
+            "No usa V clásica",
+            "Caras laterales verticales actúan de timón",
+            "Equilibrio intrínseco en vientos fuertes"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Varillas de fibra de carbono vs vidrio",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        },
+        {
+          "label": "Cómo reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "como-dar-diedro-con-bambu",
+      "heading": "3. Tres métodos fiables para dar el diedro trabajando con bambú",
+      "paragraphs": [
+        "El bambú es el material clásico de las cometas tradicionales porque combina gran ligereza con fibras longitudinales elásticas. A la hora de formar una V simétrica sin debilitar el larguero, existen tres técnicas probadas por constructores veteranos."
+      ],
+      "bullets": [
+        "Método del cordel arqueador (tipo arco de flecha): ata un cordón fino inextensible entre ambas puntas del travesaño por detrás de la vela (cara opuesta al viento) y usa un nudo corredizo para curvarlo poco a poco hasta retrasar las puntas un 10 % a 15 % de su envergadura.",
+        "Doblar con calor controlado: sujeta la sección central sobre una llama indirecta de vela o pistola de aire caliente —sin ennegrecer ni quemar la piel brillante—, flexiona suavemente el ángulo deseado y enfría la pieza sujetándola con un trapo húmedo.",
+        "Unión en V con casquillo o férula: corta el travesaño en dos mitades idénticas e introdúcelas en un tubo rígido doblado (aluminio fino o latón) o en un conector plástico en ángulo de 150°–160° interiores, evitando tensiones permanentes."
+      ],
+      "callout": {
+        "label": "Atención a los nudos del bambú",
+        "text": "Si usas una caña entera para el travesaño, busca que quede un nudo centrado justo donde cruza el mástil o rebaja con lija fina ambos lados por igual. Si una mitad es más flexible que la otra, la cometa siempre tirará y girará hacia el ala más blanda."
+      }
+    },
+    {
+      "id": "diagnostico-y-ajuste-en-el-campo",
+      "heading": "4. Cómo saber si tu cometa tiene demasiado o poco diedro",
+      "paragraphs": [
+        "Sujeta la cometa por el punto de unión de las varillas en equilibrio sobre un dedo y observa ambos extremos: deben quedar a la misma distancia del suelo. Si la vara de bambú se curva más de un lado, raspa ligeramente con cuchilla o lija el lado más rígido hasta igualar la flexión.",
+        "En vuelo, una cometa con poco diedro oscila rápido de lado a lado y tiende a caer en espiral cuando la ráfaga entra sesgada. Si le falta estabilidad, da dos vueltas más al cordel arqueador trasero para profundizar la V. Al revés, si se siente perezosa, queda muy plana contra el cielo y necesita viento fuerte para subir, afloja el tensor y recorta un par de centímetros de curvatura."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una rasgadura en vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la medida práctica rápida para comprobar un diedro en una Eddy o diamante?",
+      "answer": "Apoya el mástil central sobre una mesa plana con la vela boca arriba. Cada punta del travesaño debe levantarse entre el 10 % y el 12 % de la longitud total del propio travesaño (por ejemplo, 8 a 10 cm por lado en una vara de 80 cm)."
+    },
+    {
+      "question": "¿El diedro va hacia el viento o hacia atrás?",
+      "answer": "Siempre hacia atrás, es decir, las alas se inclinan alejándose del piloto y dejando el mástil central ligeramente adelantado hacia el viento (en forma de quilla o proa de barco)."
+    },
+    {
+      "question": "¿Puedo usar una cola larga en lugar de dar ángulo diedro?",
+      "answer": "La cola añade arrastre y frena oscilaciones, pero no corrige el balanceo lateral con la misma eficacia que un buen diedro. Combinar un diedro moderado con una cola proporcionada ofrece los vuelos más estables y ligeros."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

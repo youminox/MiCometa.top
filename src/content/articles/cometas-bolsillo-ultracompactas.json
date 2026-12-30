@@ -1,0 +1,298 @@
+{
+  "id": "tx-76",
+  "slug": "cometas-bolsillo-ultracompactas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Cometas de Bolsillo sin Varillas: Comparativa Ultracompacta",
+  "metaDescription": "Modelos de menos de 200 gramos que caben en un bolsillo del pantalón o guantera: Schildkröt Pocket, Prism Pocket Flyer y Bora 2.",
+  "primaryKeyword": "cometas de bolsillo ultracompactas",
+  "secondaryKeywords": [
+    "cometas de bolsillo ultracompactas amazon",
+    "schildkröt pocket kite",
+    "cometas gigantes y parafoil",
+    "opiniones cometas de bolsillo ultracompactas"
+  ],
+  "searchIntentSummary": "Comparativa comercial de la subcategoría cometas de bolsillo ultracompactas con modelos reales.",
+  "amazonBrandsModels": [
+    "Schildkröt Pocket Kite",
+    "Prism Pocket Flyer",
+    "Prism Bora 2"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "32 – 65 cm (M/L) · Hasta 81 cm (Bora 5)",
+    "windRange": "6 – 35 km/h (2 – 5 Bft)",
+    "lines": "20 – 61 m incluidos en bobina o aro",
+    "skillLevel": "Principiante / Niños y viaje sin bulto",
+    "frame": "100 % blandas sin varillas (ripstop)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min",
+  "wordCount": 1299,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cometas de bolsillo sin varillas pesan menos de 200 gramos y caben en una riñonera o guantera. Schildkröt Pocket Kite destaca por precio mínimo; Prism Pocket Flyer lidera en línea de 61 m y acabados; y la clásica Prism Bora 2 —reemplazada en stock por la Bora 5— aporta estabilidad extra.",
+  "comparisonTable": {
+    "caption": "Comparativa real de cometas de bolsillo sin varillas",
+    "headers": [
+      "Modelo",
+      "Vela",
+      "Viento",
+      "Línea",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Schildkröt M",
+        "45×32 cm",
+        "6–28 km/h",
+        "20 m / 5 kp",
+        "8–13 €/$"
+      ],
+      [
+        "Schildkröt L",
+        "65×45 cm",
+        "2–5 Bft",
+        "30 m / 5 kp",
+        "10–15 €/$"
+      ],
+      [
+        "Pocket Flyer",
+        "76×53 cm",
+        "6–35 km/h",
+        "61 m / 50 lb",
+        "22–28 €/$"
+      ],
+      [
+        "Prism Bora 2*",
+        "~0,19 m²",
+        "10–35 km/h",
+        "61 m / 50 lb",
+        "20–30 €/$"
+      ],
+      [
+        "Prism Bora 5",
+        "81×62 cm",
+        "2–5 Bft",
+        "60 m / 50 daN",
+        "28–38 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Schildkröt Pocket Kite (M y L)",
+      "badge": "Más Económica en Europa",
+      "bestFor": "Salidas con niños desde 4–5 años, senderismo ligero y presupuestos bajo 15 euros",
+      "wingspanSpec": "45×32 cm (M) · 65×45 cm (L)",
+      "windRangeSpec": "6–28 km/h (M) · 2–5 Bft (L)",
+      "lineSpec": "20 m (M) o 30 m (L) poliéster 5 kp",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Ripstop poliéster ligero sin varillas",
+        "Funda con mosquetón para cinturón o mochila",
+        "Cola integrada estabilizadora (200 cm en L)"
+      ],
+      "pros": [
+        "Precio mínimo y gran stock europeo",
+        "Cabe en bolsillo lateral o riñonera",
+        "Cero piezas rígidas rompibles"
+      ],
+      "cons": [
+        "Hilo corto (20–30 m) y fino (5 kp)",
+        "Más nerviosa en rachas turbulentas"
+      ],
+      "analysis": "Supera de largo a las minicometas sin marca que se descosen al primer tirón. La M resulta comodísima para niños pequeños; la L ofrece mejor visibilidad por pocos euros más.",
+      "queryES": "Schildkröt Pocket Kite cometa bolsillo",
+      "queryUS": "Schildkrot Pocket Kite frameless"
+    },
+    {
+      "name": "Prism Pocket Flyer",
+      "badge": "Mejor Calidad Ultracompacta",
+      "bestFor": "Viajeros y adultos que buscan bulto mínimo con cuerda seria de 61 metros",
+      "wingspanSpec": "76×53 cm + cola 2,2 m",
+      "windRangeSpec": "6 – 35 km/h (4–20 mph)",
+      "lineSpec": "61 m × 22,5 kg (50 lb) en aro",
+      "priceRange": "22 – 28 €/$",
+      "keySpecs": [
+        "Plegada ocupa 12,7×10×5 cm (~140 g)",
+        "Cola de tela integrada de 2,2 metros",
+        "Bobina de aro cómoda con mosquetón"
+      ],
+      "pros": [
+        "El doble o triple de cuerda útil (61 m)",
+        "Acabado y costuras superiores en gama pocket",
+        "Despega noble desde 6–8 km/h"
+      ],
+      "cons": [
+        "Cuesta cerca del doble que la Schildkröt",
+        "Estética sled sencilla y discreta"
+      ],
+      "analysis": "Cabe en la palma de la mano junto a su aro y ofrece vuelo real de 60 m de altura sin enredos. Es la cometa perfecta para dejar siempre en la guantera.",
+      "queryES": "Prism Pocket Flyer cometa bolsillo",
+      "queryUS": "Prism Designs Pocket Flyer Kite"
+    },
+    {
+      "name": "Prism Bora 2",
+      "badge": "Clásica / Stock Variable",
+      "bestFor": "Quienes encuentren unidades en stock de un mini parafoil estable con cola larga",
+      "wingspanSpec": "~0,19 m² · alt. ~46 cm + cola 2,4 m",
+      "windRangeSpec": "10 – 35 km/h",
+      "lineSpec": "61 m × 50 lb en hoop winder",
+      "priceRange": "20 – 30 €/$",
+      "keySpecs": [
+        "Parafoil monocuerpo de 2 pies cuadrados",
+        "Cola ancha de 2,4 m muy visible",
+        "Funda reforzada con mosquetón"
+      ],
+      "pros": [
+        "Gran estabilidad para su tamaño compacto",
+        "Misma calidad de tejido que Bora 5 y 7"
+      ],
+      "cons": [
+        "Stock muy limitado actualmente en tiendas",
+        "Sustituida por la Bora 5 más presente"
+      ],
+      "analysis": "Durante años fue favorita de viajeros por volar anclada con bulto diminuto. Si aparece a precio justo es gran compra; si no, salta a la Bora 5.",
+      "queryES": "Prism Bora 2 cometa parafoil",
+      "queryUS": "Prism Bora 2 Parafoil Kite"
+    },
+    {
+      "name": "Prism Bora 5",
+      "badge": "Alternativa Actual a Bora 2",
+      "bestFor": "Mochila diaria buscando mayor visibilidad y stock habitual en Amazon",
+      "wingspanSpec": "81×62 cm + cola 3 m",
+      "windRangeSpec": "2 – 5 Bft (~10–38 km/h)",
+      "lineSpec": "~60 m poliéster 50 daN en aro",
+      "priceRange": "28 – 38 €/$",
+      "keySpecs": [
+        "Ripstop nylon con cola de 3 metros",
+        "Cuerpo inflable con presencia en altura",
+        "Incluye bolsa y bobina en aro"
+      ],
+      "pros": [
+        "Más firme que las minicometas en brisa variable",
+        "Fácil de encontrar en Amazon ES/USA"
+      ],
+      "cons": [
+        "No entra en bolsillo estrecho de pantalón",
+        "En F4 conviene vigilar a menores de 6 años"
+      ],
+      "analysis": "Entra en cualquier bolso o mochila diaria, conserva la filosofía cero-montaje de la Bora 2 y añade un plus claro de estabilidad en playa.",
+      "queryES": "Prism Bora 5 cometa parafoil",
+      "queryUS": "Prism Bora 5 Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limites-fisicos-cometas-de-bolsillo",
+      "heading": "La física de las cometas ultracompactas: por qué bailan más",
+      "paragraphs": [
+        "Llevar una cometa en una bolsa de apenas 12 centímetros tiene una ventaja evidente: viaja contigo en cualquier excursión sin ocupar espacio ni arriesgar varillas rotas dentro de la maleta. Sin embargo, reducir la envergadura por debajo de 75 cm también reduce la inercia aerodinámica del ala y aumenta la proporción de peso entre la cuerda y la vela.",
+        "Por esa razón, las cometas de bolsillo requieren una brisa algo más limpia y constante (idealmente entre 12 y 25 km/h) que una delta de 1,6 metros, y suelen depender de colas largas de tela para no girar sobre sí mismas. En parques con remolinos de árboles pueden dar bandazos graciosos; en playa con viento laminar se plantan sorprendentemente quietas."
+      ],
+      "bullets": [
+        "Sin varillas significa cero recambios, plegado en 20 segundos y transporte en equipaje de mano.",
+        "Las colas de cinta ancha frenan la guiñada lateral mucho mejor que un hilo decorativo estrecho.",
+        "Evita instalar cuerda demasiado gruesa: su peso extra tira hacia abajo del ala en brisa ligera."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de viaje plegables",
+          "href": "/mejores-cometas-viaje-plegables/"
+        },
+        {
+          "label": "Aerodinámica básica de cometas",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        }
+      ]
+    },
+    {
+      "id": "schildkrot-vs-prism-pocket-flyer",
+      "heading": "Schildkröt Pocket Kite frente a Prism Pocket Flyer: dónde va el dinero",
+      "paragraphs": [
+        "La diferencia entre pagar unos diez euros por la Schildkröt Pocket Kite y 25 euros por la Prism Pocket Flyer va bastante más allá de la marca. La Schildkröt viene con 20 o 30 metros de hilo básico de 5 kp y una asa pequeña en D: cumple sobradamente para paseos cortos con niños pequeños donde tampoco conviene subir demasiado alto.",
+        "La Pocket Flyer duplica o triplica esa experiencia gracias a sus 61 metros de poliéster trenzado de 50 lb enrollados en un aro cómodo de sujetar, sumados a una funda de compresión que protege mejor las bridas y a una vela mayor (76 × 53 cm) que calma los bandazos cuando suben las ráfagas."
+      ],
+      "callout": {
+        "label": "Despegue rápido en mano sin correr",
+        "text": "Con cometas de bolsillo no hace falta correr por la arena: desenrolla 5 o 6 metros de hilo de espaldas al viento, sostén la cometa abierta en alto para que la brisa infle las celdas y ve soltando cuerda poco a poco."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas parafoil sin varillas",
+          "href": "/mejores-cometas-parafoil-sin-varillas/"
+        },
+        {
+          "label": "Edad recomendada y seguridad infantil",
+          "href": "/mejor-edad-cometa-ninos-seguridad/"
+        }
+      ]
+    },
+    {
+      "id": "que-paso-con-la-prism-bora-2",
+      "heading": "Disponibilidad de la Prism Bora 2 y qué alternativas reales existen",
+      "paragraphs": [
+        "Quien busca hoy la Prism Bora 2 en Amazon o tiendas especializadas suele encontrarla agotada o con precios inflados de stock antiguo. Prism consolidó su gama blanda alrededor de la Pocket Flyer (para quienes priorizan tamaño bolsillo puro) y de los modelos Bora 5 y Bora 7 (para quienes quieren más tela, visibilidad y empuje).",
+        "No merece la pena pagar sobreprecio por una Bora 2 antigua: elige la Pocket Flyer si quieres meterla en el bolsillo del pantalón o da el salto directo a la Bora 5 si vas a guardarla en una mochila diaria de viaje."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cometas pulpo gigantes sin varillas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        },
+        {
+          "label": "Cómo volar cometas grandes con anclaje",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "cuando-conviene-una-delta-ligera",
+      "heading": "Cuándo te conviene más una delta plegable de viento suave",
+      "paragraphs": [
+        "El gran punto débil de toda cometa de bolsillo es la brisa interior muy tímida (de 5 a 8 km/h). Cuando apenas se mueven las hojas de los árboles, una parafoil de 45 cm puede negarse a llenar sus celdas mientras una delta con varillas de 1,6 metros sube casi sin esfuerzo.",
+        "Si la mayoría de tus vuelos ocurren en parques urbanos de interior poco ventosos, valora sacrificar un poco de compacidad a cambio de una delta clásica plegable en su funda alargada."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál llevar en el bolsillo o la guantera",
+    "paragraphs": [
+      "Compra la Schildkröt Pocket Kite M o L si buscas el mínimo gasto posible en un detalle divertido para niños o quieres llevarla colgada por fuera de la mochila gracias a su mosquetón integrado en la funda.",
+      "Elige la Prism Pocket Flyer si valoras la mejor relación entre tamaño real de bolsillo, acabados duraderos y cuerda larga de 61 metros lista para volar alto. Y si no encuentras la clásica Bora 2 en stock a precio normal, la Bora 5 conserva su diseño limpio y estable con un plus extra de presencia en el cielo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Realmente caben en el bolsillo del pantalón?",
+      "answer": "La Schildkröt Pocket Kite M y la Prism Pocket Flyer (12,7 × 10 × 5 cm) entran sin problema en el bolsillo amplio de un abrigo, pantalón cargo o riñonera pequeña. La Bora 5 está orientada a mochila diaria o guantera."
+    },
+    {
+      "question": "¿Son seguras para niños de 4 o 5 años?",
+      "answer": "Sí, en especial la Schildkröt M con 20 metros de línea y brisa moderada. Al carecer de varillas rígidas y ofrecer una tracción mínima, resultan muy seguras en manos pequeñas siempre bajo supervisión adulta."
+    },
+    {
+      "question": "¿Por qué mi cometa de bolsillo da vueltas en lugar de subir recta?",
+      "answer": "Casi siempre se debe a viento por debajo de 10 km/h, una cola enrollada alrededor de la brida o remolinos cerca de árboles y edificios. Desenreda bien la cola y aléjate a una explanada abierta."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

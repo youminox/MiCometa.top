@@ -1,0 +1,228 @@
+{
+  "id": "info-40",
+  "slug": "como-empezar-cometa-cuatro-lineas-quad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Volar una Cometa de 4 Líneas (Quad-Line): Primeros Pasos",
+  "metaDescription": "Cómo Volar una Cometa de 4 Líneas (Quad-Line): Primeros Pasos. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como volar cometa 4 lineas quad",
+  "secondaryKeywords": [
+    "como volar cometa 4 lineas quad guia",
+    "consejos cometas acrobáticas",
+    "como volar cometa 4 lineas quad paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como volar cometa 4 lineas quad.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "6 – 28 km/h (ideal 10 – 18 km/h para aprender)",
+    "lines": "4 × 20–25 m Dyneema igualadas + manetas quad",
+    "skillLevel": "Principiante en 4 líneas / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "6 min",
+  "wordCount": 1036,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para volar una cometa de cuatro líneas (quad-line) sujeta las manetas con los pulgares arriba y usa una regla sencilla: inclinar los pulgares hacia ti tira de los frenos superiores para despegar y avanzar; empujar los pulgares adelante mete freno inferior para detenerla en seco, flotar (hover) o volar marcha atrás con precisión.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Entrenamiento Ventana de Viento",
+      "bestFor": "Ganar memoria muscular de dirección e impactos sin riesgo de varillas antes de pasar a una quad rígida",
+      "wingspanSpec": "135 – 140 cm (53\") · Sin varillas",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Foil de 2 líneas ultracompacta ideal para practicar la ventana de viento",
+        "Sin varillas rígidas que puedan romperse al fallar maniobras",
+        "Lista para despegar en menos de un minuto desde su bolsa"
+      ],
+      "pros": [
+        "Indestructible ante picados contra arena o césped",
+        "Enseña rápido la zona de potencia y el borde de la ventana"
+      ],
+      "cons": [
+        "Es de 2 líneas: no permite vuelo estacionario ni marcha atrás",
+        "Apenas requiere juego de muñeca frente a unas manetas quad"
+      ],
+      "analysis": "Aunque es una foil de dos hilos, dominar los giros limpios y los aterrizajes en borde de ventana con la Synapse 140 acelera enormemente la curva de aprendizaje antes de invertir en una cometa de cuatro líneas como una Revolution o HQ4 Mojo.",
+      "queryES": "Prism Synapse 140 cometa acrobatica foil",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Puente hacia Vuelo con Varillas",
+      "bestFor": "Pilotos noveles que quieren acostumbrarse al tacto nervioso y preciso del chasis rígido antes de saltar a 4 hilos",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Delta acrobática rígida de 2 líneas con varillas de 5 mm",
+        "Respuesta rápida en giros y paradas cerca del borde",
+        "Excelente relación coste-aprendizaje antes de dar el salto a quad"
+      ],
+      "pros": [
+        "Transmite con claridad cómo reacciona una vela rígida en ráfagas",
+        "Cuesta menos de la mitad que una quad de carbono"
+      ],
+      "cons": [
+        "Solo incorpora dos líneas (sin freno trasero independiente)",
+        "Si cae fuerte de morro puede requerir repuesto de varilla"
+      ],
+      "analysis": "Si nunca has volado una cometa dirigible, pasar primero una temporada con la Jazz 2.0 te ayuda a no sobre-corregir con los brazos y respetar los límites del aire laminar. Cuando el vuelo de dos líneas te resulte automático, las manetas quad cobrarán todo el sentido.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-manetas-y-lineas-quad",
+      "heading": "1. Cómo funcionan las 4 líneas y las manetas quad",
+      "paragraphs": [
+        "A diferencia de una cometa de dos líneas —que únicamente puede avanzar siempre hacia delante y girar izquierda o derecha—, una cometa de cuatro hilos como una Revolution o una HQ4 Mojo incorpora dos líneas superiores conectadas al borde de ataque (propulsión) y dos líneas inferiores conectadas al borde de fuga (freno y marcha atrás).",
+        "Las manetas curvas tienen una empuñadura vertical donde el dedo pulgar apunta hacia la parte superior (líneas motrices) y los dedos anular/meñique controlan la base (líneas de freno). El secreto para volar sin pelear con la cometa está en mover las muñecas suavemente como si manejaras dos frenos de bicicleta, manteniendo los codos cerca del cuerpo."
+      ],
+      "table": {
+        "headers": [
+          "Movimiento de muñecas / manos",
+          "Líneas que se tensan",
+          "Reacción en una quad rígida",
+          "Aplicación práctica"
+        ],
+        "rows": [
+          [
+            "Pulgares hacia atrás (atrás igualado)",
+            "Superiores (borde ataque)",
+            "Despegue y vuelo hacia arriba",
+            "Lanzar y subir al cenit"
+          ],
+          [
+            "Pulgares hacia delante (freno igualado)",
+            "Inferiores (borde fuga)",
+            "Frenado, hover o descenso atrás",
+            "Parada en seco y marcha atrás"
+          ],
+          [
+            "Inclinar una mano atrás y la otra delante",
+            "Combinación opuesta",
+            "Giro cerrado sobre eje (spin)",
+            "Cambios de dirección instantáneos"
+          ],
+          [
+            "Desplazar una mano entera adelante",
+            "Freno unilateral",
+            "Pivotar sobre una puntera",
+            "Apoyar una punta en el césped"
+          ],
+          [
+            "Manetas neutras (ángulo vertical)",
+            "Tensión equilibrada",
+            "Vuelo estable o reposo controlado",
+            "Descansar en vuelo estacionario"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de 4 líneas (quad-line)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        },
+        {
+          "label": "Ventana de viento explicada",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "primeros-cuatro-ejercicios-en-orden",
+      "heading": "2. Los cuatro ejercicios exactos para tu primera sesión",
+      "paragraphs": [
+        "El fallo típico al venir de dos líneas es tirar con los brazos en vez de girar las muñecas. En tus primeras tardes practica cuatro ejercicios con viento limpio de 10–16 km/h:",
+        "Despega un metro y posa en vertical; practica hover quieto arriba; sube y baja usando solo pulgares atrás y adelante; y desplázala lateralmente (side-slide) horizontal."
+      ],
+      "bullets": [
+        "Iguala las cuatro líneas al milímetro con una estaca antes de despegar.",
+        "Acorta 2 cm el nudo superior si falta empuje.",
+        "Camina hacia la cometa para restar fuerza en rachas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "trimado-de-frenos-y-errores-comunes",
+      "heading": "3. Cómo trimar los nudos de las manetas",
+      "paragraphs": [
+        "Si el primer día solo cae de espalda o sube sin frenar, revisa los nudos de las manetas. Frenos cortos la ahogan; frenos largos impiden parar y retroceder.",
+        "Ajústala para que, con las manos verticales y neutras en brisa media, flote quieta o avance suave sin tirones."
+      ],
+      "callout": {
+        "label": "Si se enreda en el suelo",
+        "text": "Nunca des tirones: camina hacia la vela, colócala vertical con el borde de ataque arriba y revisa el viento."
+      },
+      "inlineLinks": [
+        {
+          "label": "Análisis de la Prism Synapse 140",
+          "href": "/prism-synapse-140-analisis-opiniones/"
+        },
+        {
+          "label": "Análisis de la Prism Jazz 2.0",
+          "href": "/prism-jazz-2-0-cometa-acrobatica-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "donde-empezar-y-salto-de-equipo",
+      "heading": "4. Qué viento y equipo elegir para progresar sin frustraciones",
+      "paragraphs": [
+        "Aprender con 4 líneas en rachas de más de 25 km/h agota los antebrazos y acelera demasiado cada error. Espera a una tarde tranquila de playa o parque despejado entre 10 y 18 km/h, donde la vela flota despacio y te concede un segundo extra para pensar qué muñeca inclinar.",
+        "Cuando des el paso definitivo desde tu cometa de dos hilos hacia una quad rígida, apuesta por juegos de líneas Dyneema de 90 lb iguales y evita intentar aprender con una power kite de 4 líneas de tracción en tierra, ya que esa familia responde a la física de empuje y frenado de potencia más que a la precisión estética."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de 2 líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es más difícil aprender 4 líneas si ya sé volar cometas de 2 líneas?",
+      "answer": "Al principio genera un pequeño conflicto de hábito porque en 2 líneas se gira tirando con todo el brazo, mientras que en 4 líneas se pilota con giros sutiles de muñeca. Tras dos o tres sesiones cortas, entender la ventana de viento que ya traes de 2 líneas acelera mucho el progreso."
+    },
+    {
+      "question": "¿Sirve el mismo estilo de pilotaje para una quad de tracción (foil) y una Revolution?",
+      "answer": "La lógica de líneas motrices arriba y frenos abajo es idéntica, pero el tacto difiere bastante. Una foil de tracción de 4 hilos genera mucha fuerza en las manos y usa frenos principalmente para girar cerrado, despegar del revés o aterrizar con seguridad; una rígida de precisión usa los frenos continuamente para dibujar figuras."
+    },
+    {
+      "question": "¿Qué viento es el mejor para la primera tarde con una 4 líneas?",
+      "answer": "Una brisa limpia y constante de 10 a 16 km/h (2 a 3 Beaufort). Evita zonas rodeadas de edificios o árboles donde los remolinos desinchan el ala justo cuando practicas el hover."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

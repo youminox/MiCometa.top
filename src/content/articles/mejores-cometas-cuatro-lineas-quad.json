@@ -1,0 +1,218 @@
+{
+  "id": "tx-10",
+  "slug": "mejores-cometas-cuatro-lineas-quad",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Mejores Cometas de 4 Líneas (Quad-Line): Control Total",
+  "metaDescription": "Las mejores cometas de cuatro hilos para vuelo estático, marcha atrás y precisión: Revolution EXP, Reflex, HQ4 Mojo y Alpha.",
+  "primaryKeyword": "mejores cometas cuatro lineas quad",
+  "secondaryKeywords": [
+    "mejores cometas cuatro lineas quad amazon",
+    "revolution exp",
+    "cometas acrobáticas",
+    "opiniones mejores cometas cuatro lineas quad"
+  ],
+  "searchIntentSummary": "Ranking pilar comercial de mejores cometas cuatro lineas quad en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Revolution EXP",
+    "Revolution Reflex",
+    "HQ4 Mojo",
+    "HQ4 Alpha 2.5",
+    "Peter Lynn Hornet 3.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "222 a 300 cm",
+    "windRange": "5 – 45 km/h",
+    "lines": "4 líneas (Manetas Quad)",
+    "skillLevel": "Intermedio a Avanzado",
+    "frame": "Carbono rígido / Foil"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min",
+  "wordCount": 1339,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-cometas-cuatro-lineas-quad.webp",
+  "imageAlt": "Cometa acrobática de cuatro líneas suspendida en vuelo estacionario perfecto muy cerca de la arena húmeda de la playa",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Revolution EXP es la mejor cometa de cuatro líneas para aprender precisión, paradas en seco y vuelo marcha atrás. Si buscas recuperación automática avanzada, la Revolution Reflex marca el tope; y para empezar gastando menos con todo listo en Europa, la HQ4 Mojo brilla. Para tracción en tierra, las foils HQ4 Alpha 2.5 y Peter Lynn Hornet 3.0 son la referencia aparte.",
+  "comparisonTable": {
+    "caption": "Tabla comparativa: mejores cometas de 4 líneas (precisión y tracción)",
+    "headers": ["Modelo real", "Tipo quad", "Tamaño", "Viento", "Pack / líneas", "Precio"],
+    "rows": [
+      ["Revolution EXP", "Rígida precisión", "233 – 236 cm", "5 – 25 km/h", "Manetas (líneas aparte)", "210 – 260 €/$"],
+      ["Revolution Reflex", "Rígida avanzada", "236 – 249 cm", "4 – 32 km/h", "Manetas carbono + Reflex", "310 – 420 €/$"],
+      ["HQ4 Mojo", "Rígida RTF", "222 × 75 cm", "8 – 30 km/h", "Completa con 4 líneas", "150 – 195 €/$"],
+      ["HQ4 Alpha 2.5", "Foil tracción", "300 × 100 cm", "6 – 29 km/h", "Dyneema 4 × 20 m", "180 – 240 €/$"],
+      ["Peter Lynn Hornet 3.0", "Foil tracción", "3.0 m²", "12 – 45 km/h", "Dyneema 4 × 20 m", "210 – 290 €/$"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Revolution EXP",
+      "badge": "Estándar de Iniciación",
+      "bestFor": "Dominar paradas, vuelo estático y marcha atrás",
+      "wingspanSpec": "233 – 236 cm (93\")",
+      "windRangeSpec": "5 – 25 km/h (6 – 18 mph)",
+      "lineSpec": "Spectra/Dyneema 90 lb · 4 × 20 – 24 m",
+      "priceRange": "210 – 260 €/$",
+      "keySpecs": ["Carbono grafito 8 mm (3 wraps)", "Vela nylon ripstop", "Manetas quad de 13\"", "Compatible kit viaje 10 piezas"],
+      "pros": ["Muy noble para clavar el primer hover estático", "Vuela marcha atrás y se posa de punta", "Amplia oferta de recambios y tutoriales"],
+      "cons": ["A menudo se vende sin líneas incluidas", "Sobre 25 km/h pide versión ventilada"],
+      "analysis": "La EXP fue pensada para entrar en el universo Revolution sin pelear con velas nerviosas. Al llevar los pulgares hacia atrás, las líneas inferiores frenan el borde de fuga para detener la cometa a centímetros de la arena o retroceder limpiamente.",
+      "queryES": "Revolution EXP cometa 4 lineas",
+      "queryUS": "Revolution EXP 4-Line Quad Stunt Kite"
+    },
+    {
+      "name": "Revolution Reflex",
+      "badge": "Precisión Avanzada",
+      "bestFor": "Vuelo estacionario fino y control en ráfagas",
+      "wingspanSpec": "236 – 249 cm (RX / XX)",
+      "windRangeSpec": "4 – 32 km/h (más en vented)",
+      "lineSpec": "Spectra/Dyneema 90 lb · 4 × 24 m",
+      "priceRange": "310 – 420 €/$",
+      "keySpecs": ["Sistema patentado Reflex", "Carbono rígido 5/16\"", "Manetas acolchadas", "Versiones estándar y ventilada"],
+      "pros": ["Recupera presión sola tras perder tensión", "Precisión sobresaliente en figuras lentas", "Tacto vivo en brisa ligera"],
+      "cons": ["Precio alto para pilotos decididos", "Requiere cuidar las varillas en caídas"],
+      "analysis": "La gama Reflex (RX y XX) añade un resorte aerodinámico trasero que restablece la forma del ala cuando el viento flaquea. Quienes practican vuelo en equipo o rutinas lentas agradecen esa tolerancia adicional.",
+      "queryES": "Revolution Reflex cometa 4 lineas",
+      "queryUS": "Revolution Reflex Quad Line Stunt Kite"
+    },
+    {
+      "name": "HQ4 Mojo",
+      "badge": "Mejor Precio RTF",
+      "bestFor": "Empezar en 4 líneas en Europa con pack completo",
+      "wingspanSpec": "222 × 75 cm",
+      "windRangeSpec": "8 – 30 km/h",
+      "lineSpec": "Pack RTF con manetas y 4 líneas",
+      "priceRange": "150 – 195 €/$",
+      "keySpecs": ["Poliéster ripstop contraste", "Líneas iguales listas", "Recambios baratos Europa", "Envergadura compacta"],
+      "pros": ["Más asequible que una Revolution equipada", "Llega completa para abrir y volar", "Varillas de repuesto fáciles de conseguir"],
+      "cons": ["Menos sutil en calma que la Reflex", "Algo más nerviosa en rachas medias"],
+      "analysis": "La HQ4 Mojo elimina la barrera de comprar cometa, manetas y cuatro líneas por separado. Permite aprender paradas, aterrizajes de punta y giros de hélice gastando bastante menos que una gama alta.",
+      "queryES": "HQ4 Mojo cometa 4 lineas",
+      "queryUS": "HQ4 Mojo Quad Line Kite"
+    },
+    {
+      "name": "HQ4 Alpha 2.5",
+      "badge": "Mejor Foil Iniciación",
+      "bestFor": "Tracción controlada sobre arena con freno seguro",
+      "wingspanSpec": "300 × 100 cm (2.5 m²)",
+      "windRangeSpec": "6 – 29 km/h (1 – 4 Beaufort)",
+      "lineSpec": "Dyneema 200/120 daN · 4 × 20 m",
+      "priceRange": "180 – 240 €/$",
+      "keySpecs": ["Celdas abiertas robustas", "Relación aspecto AR 3.60", "Peso vela aprox. 500 g", "Líneas Dyneema de colores"],
+      "pros": ["Sin varillas que partir al caer", "Frenos traseros matan potencia al instante", "Muy predecible para mayores de 16 años"],
+      "cons": ["No hace precisión artística tipo Rev", "Exige playa amplia y calzado firme"],
+      "analysis": "A diferencia de las quad rígidas, la HQ4 Alpha 2.5 es una foil de tracción sin varillas. Los hilos inferiores regulan el empuje, frenan la cometa en seco y permiten relanzarla marcha atrás sin ayuda.",
+      "queryES": "HQ4 Alpha 2.5 cometa traccion 4 lineas",
+      "queryUS": "HQ4 Alpha 2.5 Quad Line Power Kite"
+    },
+    {
+      "name": "Peter Lynn Hornet 3.0",
+      "badge": "All-Round Power",
+      "bestFor": "Buggy, landboard o sesiones potentes en playa",
+      "wingspanSpec": "3.0 m² foil de 4 hilos",
+      "windRangeSpec": "12 – 45 km/h (según nivel)",
+      "lineSpec": "Dyneema · 4 × 20 m con manetas",
+      "priceRange": "210 – 290 €/$",
+      "keySpecs": ["Brida fija optimizada", "Costuras de larga duración", "Gran rango efectivo", "Control con manetas quad"],
+      "pros": ["Potencia progresiva fácil de dosificar", "Rinde bien en estático o sobre ruedas", "Muy estable en borde de ventana"],
+      "cons": ["Fuerte sobre 28 km/h para novatos", "Enfocada a tiro, no a trucos lentos"],
+      "analysis": "La Peter Lynn Hornet 3.0 absorbe ráfagas mejor que otras foils básicas y entrega tracción constante. Para adultos de más de 70 kg que busquen un ala duradera para arena y ruedas, la talla 3.0 m² es el clásico.",
+      "queryES": "Peter Lynn Hornet 3.0 cometa 4 lineas",
+      "queryUS": "Peter Lynn Hornet 3.0 Quad Line Power Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rigida-precision-vs-foil-traccion",
+      "heading": "No todas las cometas de 4 líneas hacen lo mismo",
+      "paragraphs": [
+        "Conviene separar dos disciplinas distintas. Las quad rígidas de precisión (EXP, Reflex, Mojo) usan carbono y poca vela para frenar en pleno vuelo, flotar de lado y retroceder.",
+        "Las foils de tracción (Alpha 2.5, Hornet 3.0) no llevan varillas y usan los frenos traseros para controlar la potencia, anular el tiro en emergencia o relanzar boca abajo."
+      ],
+      "table": {
+        "headers": ["Aspecto", "Quad rígida", "Quad foil"],
+        "rows": [
+          ["Uso", "Precisión y marcha atrás", "Tracción y deslizamiento"],
+          ["Armazón", "Carbono desmontable", "Celdas inflables"],
+          ["Empuje", "Ligero", "Medio a muy fuerte"],
+          ["Clave", "Control fino muñeca", "Gestión de potencia"]
+        ]
+      },
+      "inlineLinks": [
+        { "label": "Cometa acrobática rígida vs foil", "href": "/cometa-acrobatica-rigida-vs-foil/" },
+        { "label": "Cómo volar una cometa acrobática de 2 líneas", "href": "/como-volar-cometa-acrobatica-dos-lineas/" }
+      ]
+    },
+    {
+      "id": "como-funcionan-los-cuatro-hilos",
+      "heading": "Control de freno y marcha atrás en manetas",
+      "paragraphs": [
+        "Los dos hilos superiores (potencia) se atan arriba de cada maneta y los inferiores (frenos) abajo. Llevar las puntas hacia delante acelera el ala; llevar los pulgares atrás frena el borde de fuga.",
+        "Si ambos frenos entran por igual al subir, la cometa se detiene quieta en el aire; un poco más de ángulo la hace volar marcha atrás."
+      ],
+      "bullets": [
+        "Igualdad exacta en los cuatro hilos para evitar desviaciones.",
+        "Nudos de ajuste en maneta si la cometa se cala al despegar.",
+        "El giro nace en las muñecas, no de mover los brazos enteros."
+      ],
+      "inlineLinks": [
+        { "label": "Ventana de viento explicada", "href": "/ventana-de-viento-cometas-acrobaticas/" },
+        { "label": "Qué significan lb, kp y daN en las líneas", "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/" }
+      ]
+    },
+    {
+      "id": "mantenimiento-y-seguridad-quad",
+      "heading": "Cuidados y seguridad básica",
+      "paragraphs": [
+        "En las quad rígidas revisa siempre que el borde de ataque de carbono entre a fondo en sus manguitos antes de tensar las gomas; un tubo a medio encajar se astilla en el primer impacto frontal. En las foils de tracción utiliza kite killers o suelta los frenos cuando el aire supere los 20 km/h.",
+        "Estrena siempre tu cometa de cuatro hilos en playa despejada, con viento marino limpio y sin espectadores en la línea de caída ni detrás de ti al retroceder."
+      ],
+      "callout": {
+        "label": "Revisa las líneas incluidas",
+        "text": "Muchas Revolution traen manetas y funda, pero se venden sin el juego de cuatro líneas Spectra de 20 a 24 metros."
+      }
+    },
+    {
+      "id": "primeros-ejercicios-y-configuracion-lineas",
+      "heading": "Cómo igualar tus líneas y qué ejercicios practicar el primer día",
+      "paragraphs": [
+        "Antes de despegar, clava una estaca firme en el suelo, engancha los cuatro extremos de las líneas y camina atrás hasta tensarlas por completo. Comprueba que las cuatro cuerdas tengan exactamente la misma longitud: apenas tres centímetros de diferencia hacen que la cometa tire sin parar hacia un lado o pierda capacidad de freno. Si una se estiró más tras varias sesiones, corrige el desfase ajustando el nudo de la maneta.",
+        "En tu primera tarde evita obsesionarte con figuras complicadas. Empieza despegando recto hacia el borde superior de la ventana, gira los pulgares atrás para detenerla tres segundos en el aire (hover) y aterriza posando suavemente los extremos inferiores en la arena. Cuando controles esa parada limpia y el despegue marcha atrás desde el suelo, podrás enlazar vuelos laterales, hélices y giros de reloj."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: tu primera quad-line",
+    "paragraphs": [
+      "Si tu prioridad es el vuelo de precisión sin fatiga física, la HQ4 Mojo lista para volar ahorra dinero y tiempo al traer las cuatro líneas incluidas; si prefieres invertir directamente en el estándar universal con mayor tacto y recambios, elige la Revolution EXP o da el salto a la autoestabilización de la Revolution Reflex.",
+      "Para quienes buscan potencia controlada en arena, cero varillas que puedan romperse y posibilidad de avanzar hacia buggy o landboard, decide entre la progresiva HQ4 Alpha 2.5 para vientos variados o la contrastada Peter Lynn Hornet 3.0."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta dominar 2 líneas antes de pasar a 4?",
+      "answer": "Ayuda bastante a leer la ventana de viento y anticipar ráfagas, pero no es imprescindible. Muchos pilotos recomiendan empezar pronto con la Revolution EXP o la HQ4 Mojo para no viciar el movimiento amplio de brazos propio de dos hilos."
+    },
+    {
+      "question": "¿Qué longitud de hilo conviene en quad de precisión?",
+      "answer": "Lo más habitual para aprender y volar con comodidad son cuatro líneas iguales de 20 a 24 metros (65 a 80 pies) en Dyneema o Spectra de 90 lb. Juegos más cortos de 15 m dan un tacto muy rápido en playas estrechas."
+    },
+    {
+      "question": "¿La Peter Lynn Hornet 3.0 sirve para principiantes?",
+      "answer": "Solo con viento suave a moderado (12 a 22 km/h) y entendiendo bien la zona de potencia y el borde de la ventana. Por encima de 28 km/h puede arrastrar fácilmente a un adulto sin experiencia previa."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-prism-kite-technology"
+  ]
+}

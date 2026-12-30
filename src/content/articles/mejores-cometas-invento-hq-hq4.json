@@ -1,0 +1,328 @@
+{
+  "id": "tx-96",
+  "slug": "mejores-cometas-invento-hq-hq4",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Mejores Cometas Invento HQ y HQ4: Comparativa de Modelos",
+  "metaDescription": "La marca alemana líder en Europa: diferencias entre Symphony Beach III, Symphony Pro, Rush Pro, Hydra, Alpha, Mojo, Bebop y Maestro.",
+  "primaryKeyword": "mejores cometas invento hq hq4",
+  "secondaryKeywords": [
+    "mejores cometas invento hq hq4 amazon",
+    "hq symphony beach iii 1.8",
+    "cometas de tracción",
+    "opiniones mejores cometas invento hq hq4"
+  ],
+  "searchIntentSummary": "Guía comercial de modelos de la marca protagonista en Amazon.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "HQ Symphony Pro 2.5",
+    "HQ4 Rush Pro 300",
+    "HQ4 Mojo",
+    "HQ Maestro III"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "145 – 355 cm",
+    "windRange": "6 – 49 km/h (1–6 Bft)",
+    "lines": "2, 3 y 4 líneas",
+    "skillLevel": "Iniciación a Avanzado",
+    "frame": "Foil ram-air y carbono"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "9 min",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Invento HQ (y su división deportiva HQ4) lidera en Europa por precio en Amazon España y recambios inmediatos. Para ocio en playa elige la Symphony Beach III 1.8; si buscas Dyneema y más tiro, la Symphony Pro 2.5; como trainer con barra y freno central, la Rush Pro 300; en cuatro hilos rígidos RTF, la Mojo; y para freestyle, la Maestro III.",
+  "comparisonTable": {
+    "caption": "Gama principal de Invento HQ y HQ4 en Amazon: tamaños, viento, líneas y precio",
+    "headers": [
+      "Modelo HQ / HQ4",
+      "Disciplina",
+      "Envergadura / área",
+      "Viento óptimo",
+      "Líneas de serie",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "HQ Symphony Beach III 1.8",
+        "Foil · 2 líneas",
+        "180 cm",
+        "10 – 45 km/h",
+        "Poliéster 70–75 kp · 25 m",
+        "42 – 58 €/$"
+      ],
+      [
+        "HQ Symphony Pro 2.5",
+        "Tracción · 2 líneas",
+        "250 × 73 cm",
+        "6 – 49 km/h",
+        "Dyneema 140 kp · 25 m",
+        "80 – 110 €/$"
+      ],
+      [
+        "HQ4 Rush Pro 300",
+        "Trainer · 3 líneas barra",
+        "300 cm (3,0 m²)",
+        "11 – 35 km/h",
+        "Dyneema 160/120 daN · 20 m",
+        "240 – 320 €/$"
+      ],
+      [
+        "HQ4 Mojo",
+        "Quad rígida · 4 líneas",
+        "222 × 75 cm",
+        "8 – 30 km/h",
+        "Pack RTF 4 líneas",
+        "150 – 195 €/$"
+      ],
+      [
+        "HQ Maestro III",
+        "Freestyle · 2 líneas",
+        "220 × 95 cm",
+        "6 – 38 km/h",
+        "Dyneema 60 kp · 25 m",
+        "135 – 165 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Más Popular ES",
+      "bestFor": "Adultos que buscan una foil noble y económica para playa",
+      "wingspanSpec": "180 cm · Alt. ~62 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Foil ram-air en poliéster ripstop",
+        "Cero varillas rígidas",
+        "Ventana amplia con 25 m de línea",
+        "Winders y correas incluidos"
+      ],
+      "pros": [
+        "Empuje divertido entre 15 y 30 km/h",
+        "Gran relación superficie-precio en Amazon España",
+        "Fácil de relanzar y guardar"
+      ],
+      "cons": [
+        "El poliéster estira en rachas fuertes",
+        "Excesiva sobre 28 km/h para menores de 10 años"
+      ],
+      "analysis": "La Beach III 1.8 es el superventas europeo de Invento HQ. Frente a la talla 1.3 infantil, ya tira con alegría en los brazos sin exigir técnica previa.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa",
+      "queryUS": "HQ Symphony Beach III 1.8 kite"
+    },
+    {
+      "name": "HQ Symphony Pro 2.5",
+      "badge": "Salto a Dyneema",
+      "bestFor": "Adultos que quieren velocidad y tiro directo con correas",
+      "wingspanSpec": "250 × 73 cm",
+      "windRangeSpec": "6 – 49 km/h (2 – 6 Bft)",
+      "lineSpec": "Dyneema 140 kp · 2 × 25 m",
+      "priceRange": "80 – 110 €/$",
+      "keySpecs": [
+        "Nailon ripstop ligero de perfil afinado",
+        "Brida Dyneema de bajo arrastre",
+        "Correas acolchadas incluidas",
+        "Tiro firme desde fuerza 4 Beaufort"
+      ],
+      "pros": [
+        "Líneas Dyneema de 140 kp de serie",
+        "Despega con brisas más flojas que la Beach III",
+        "Estable en los bordes de ventana"
+      ],
+      "cons": [
+        "Sin tercer hilo de freno de seguridad",
+        "Exige plantar talones sobre 30 km/h"
+      ],
+      "analysis": "El nailon liviano arranca desde 6 a 8 km/h y las líneas Dyneema borran el retraso elástico, sirviendo de puente hacia el power kiting serio.",
+      "queryES": "HQ Symphony Pro 2.5 cometa traccion",
+      "queryUS": "HQ Symphony Pro 2.5 Power Kite"
+    },
+    {
+      "name": "HQ4 Rush Pro 300",
+      "badge": "Mejor Trainer 3 Hilos",
+      "bestFor": "Prepararse para kitesurf con barra y freno central",
+      "wingspanSpec": "300 × 111 cm (3,0 m²)",
+      "windRangeSpec": "11 – 35 km/h",
+      "lineSpec": "Dyneema 160/120 daN · 3 × 20 m",
+      "priceRange": "240 – 320 €/$",
+      "keySpecs": [
+        "Barra de 50 cm con tercera línea central",
+        "Relanzamiento inverso en solitario",
+        "Ripstop reforzado de escuela",
+        "Peso contenido de ~550 g"
+      ],
+      "pros": [
+        "Soltar la barra activa el leash y apaga el tiro",
+        "Tacto direccional idéntico al inicio en kitesurf",
+        "Empuje sólido para 70 a 95 kg"
+      ],
+      "cons": [
+        "Potencia alta para pilotos bajo 60 kg",
+        "Tarifa bastante mayor que una 2 hilos"
+      ],
+      "analysis": "La Rush Pro 300 (o la 250 para menor peso) justifica su precio en seguridad: permite aparcar sin ayudante y relanzar boca abajo tirando del cabo central.",
+      "queryES": "HQ4 Rush Pro 300 cometa traccion",
+      "queryUS": "HQ4 Rush Pro 300 Trainer Power Kite"
+    },
+    {
+      "name": "HQ4 Mojo",
+      "badge": "Quad Rígida RTF",
+      "bestFor": "Estrenarse en 4 líneas con un único pack completo",
+      "wingspanSpec": "222 × 75 cm",
+      "windRangeSpec": "8 – 30 km/h",
+      "lineSpec": "Pack RTF con manetas y 4 líneas",
+      "priceRange": "150 – 195 €/$",
+      "keySpecs": [
+        "Armazón rígido desmontable en ripstop",
+        "Manetas quad y 4 líneas emparejadas",
+        "Frenos independientes para marcha atrás",
+        "Recambios económicos en Europa"
+      ],
+      "pros": [
+        "No obliga a comprar líneas aparte como la Rev EXP",
+        "Apta para hover, aterrizaje de punta y giros",
+        "Menor barrera económica en cuatro hilos"
+      ],
+      "cons": [
+        "Menos sutil en calma que la Revolution Reflex",
+        "Algo nerviosa en rachas turbulentas"
+      ],
+      "analysis": "La Mojo elimina el desembolso inicial de comprar cometa, manetas y cuatro líneas por separado, abriendo el control estacionario y marcha atrás desde el primer día.",
+      "queryES": "HQ4 Mojo cometa 4 lineas",
+      "queryUS": "HQ4 Mojo Quad Line Kite"
+    },
+    {
+      "name": "HQ Maestro III",
+      "badge": "Freestyle 2 Líneas",
+      "bestFor": "Pilotos avanzados centrados en Axel, Fade y Backspin",
+      "wingspanSpec": "220 × 95 cm (87\")",
+      "windRangeSpec": "6 – 38 km/h (2 – 5 Bft)",
+      "lineSpec": "Dyneema 60 kp · 2 × 25 m",
+      "priceRange": "135 – 165 €/$",
+      "keySpecs": [
+        "Carbono 6 mm con barras Dynamic T15",
+        "Geometría pensada para slackline",
+        "Líneas Dyneema de 60 kp incluidas",
+        "Refuerzos en zonas de roce"
+      ],
+      "pros": [
+        "Rendimiento freestyle serio sin gastar 300 €",
+        "Más barata que la Prism Quantum 2.0",
+        "Equilibrio entre trazada y volteo rápido"
+      ],
+      "cons": [
+        "Menos tolerante a errores que la fibra de vidrio",
+        "Exige aprender control con línea floja"
+      ],
+      "analysis": "La Maestro III apunta al freestyle europeo. Sus barras Dynamic T15 dan la rigidez justa para rotaciones limpias sin disparar el presupuesto.",
+      "queryES": "HQ Maestro III cometa acrobatica",
+      "queryUS": "HQ Maestro III Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-hq-y-hq4",
+      "heading": "Por qué verás Invento HQ y HQ4 en el mismo catálogo",
+      "paragraphs": [
+        "Invento GmbH (Rastede, Alemania) fabrica la histórica gama HQ. En los últimos años agrupó sus líneas deportivas y de tracción bajo la marca HQ4, reservando HQ para ocio familiar, Symphony y un hilo.",
+        "Comparten ingeniería, controles de calidad y red europea de recambios, ventaja clave si compras en España."
+      ]
+    },
+    {
+      "id": "symphony-beach-vs-pro-y-bebop",
+      "heading": "Iniciación en 2 líneas: Bebop, Symphony Beach III y Symphony Pro",
+      "paragraphs": [
+        "Para iniciarse en varillas desde 8 años, la HQ Bebop (145 × 69 cm, fibra de vidrio 4 y 5 mm, poliéster 20 kp de 20 m, 14–38 km/h) es un clásico resistente de 34 a 46 €/$ que absorbe golpes sin romperse.",
+        "En foils sin varillas, Symphony Beach III (1.3, 1.8 y 2.2) emplea poliéster económico para playa ocasional. La talla 1.3 se mueve muy rápido con poco tiro y resulta idónea desde 8 años o con vendaval fuerte; la 1.8 equilibra empuje y velocidad para la mayoría de adultos; y la 2.2 añade tracción física más seria desde 14 km/h.",
+        "Symphony Pro (2.2 y 2.5) da el salto a nailon ripstop ligero, brida más fina y líneas Dyneema de fábrica para despegar desde brisas flojas y transmitir cada movimiento de muñeca sin elasticidad."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis en playa de la HQ Symphony Beach III 1.8",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        },
+        {
+          "label": "Prism Synapse 140 vs HQ Symphony Beach III 1.8",
+          "href": "/prism-synapse-140-vs-hq-symphony-beach-iii-1-8/"
+        }
+      ]
+    },
+    {
+      "id": "traccion-avanzada-hydra-y-alpha",
+      "heading": "Tracción especializada: Rush Pro, Hydra II y Alpha",
+      "paragraphs": [
+        "Además de la Rush Pro 250 y 300 de celdas abiertas, HQ4 produce dos series clave. La Hydra II 300 (307 × 120 cm, 2,6 m², 3 líneas con barra y Dyneema 220 kp) es de celdas cerradas: retiene aire y relanza desde el agua sin hundirse.",
+        "Para buggy, landboard o dosificar potencia con manetas, la gama HQ4 Alpha (2.5 y 3.5 m², 4 líneas Dyneema 200/120 daN con kitekillers) aporta dos frenos traseros independientes para parar en seco y despegar invertida."
+      ],
+      "callout": {
+        "label": "Regla de seguridad en HQ4",
+        "text": "Si pesas menos de 65 kg o sueles volar con rachas de 25 a 35 km/h, prioriza la Rush Pro 250 o la Alpha 2.5 antes que las versiones de 3,0 y 3,5 m²."
+      },
+      "inlineLinks": [
+        {
+          "label": "Foil de celdas abiertas vs cerradas vs LEI",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        },
+        {
+          "label": "Cómo calcular los m² de una power kite según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        }
+      ]
+    },
+    {
+      "id": "cuatro-lineas-y-freestyle",
+      "heading": "Precisión y trucos: elegir entre Mojo y Maestro III",
+      "paragraphs": [
+        "La división técnica de HQ/HQ4 separa dos enfoques: la Mojo ofrece acceso completo a cuatro líneas rígidas para vuelos estacionarios; la Maestro III conserva dos hilos pero lleva el carbono al freestyle moderno.",
+        "Ambas piden viento más limpio que una foil recreativa y zonas despejadas de obstáculos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de tracción (power kites)",
+          "href": "/mejores-cometas-traccion-power-kites/"
+        },
+        {
+          "label": "Mejores cometas de 4 líneas (quad-line)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu HQ o HQ4 sin equivocarte",
+    "paragraphs": [
+      "Para vacaciones en playa compra la Symphony Beach III 1.8 (o 1.3 para menores). Si buscas Dyneema y más velocidad, sube a la Symphony Pro 2.5. Antes de un curso de kitesurf prioriza la Rush Pro 300 (o la Hydra II 300 cerca del agua); y para técnica elige Bebop, Maestro III o Mojo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia práctica entre Symphony Beach III y Symphony Pro?",
+      "answer": "Beach III usa poliéster más económico para vuelo ocasional. Pro añade nailon ripstop más ligero, brida afinada y Dyneema de serie, logrando arranque con menos viento y tacto directo."
+    },
+    {
+      "question": "¿La HQ4 Hydra II sirve para hacer kitesurf con tabla?",
+      "answer": "No como cometa principal de depower, pero sí para prácticas de body drag y relanzamiento acuático gracias a sus celdas cerradas estancas."
+    },
+    {
+      "question": "¿Qué talla de Symphony Beach III conviene para un adulto de 75 kg?",
+      "answer": "La 1.8 equilibra velocidad y empuje noble en la mayoría de playas. La 1.3 resulta muy nerviosa y la 2.2 exige vigilar rachas sobre 28 km/h."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

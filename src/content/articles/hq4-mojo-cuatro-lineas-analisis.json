@@ -1,0 +1,272 @@
+{
+  "id": "tx-48",
+  "slug": "hq4-mojo-cuatro-lineas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "HQ4 Mojo: Análisis de la Acrobática Quad-Line Económica",
+  "metaDescription": "Evaluamos la HQ4 Mojo de 4 hilos: perfecta para dar el salto a vuelo estacionario y marcha atrás sin pagar el precio de Revolution.",
+  "primaryKeyword": "hq4 mojo 4 lineas analisis",
+  "secondaryKeywords": [
+    "hq4 mojo 4 lineas analisis amazon",
+    "hq4 mojo",
+    "cometas acrobáticas",
+    "opiniones hq4 mojo 4 lineas analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de HQ4 Mojo en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "HQ4 Mojo",
+    "Revolution EXP",
+    "Revolution Reflex"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "222 × 75 cm",
+    "windRange": "7 – 28 km/h (2–4 Bft)",
+    "lines": "Dyneema 4 × 40 kp · 20 m",
+    "skillLevel": "Intermedio (salto a 4 líneas)",
+    "frame": "Carbono 6 mm (híbrido)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "7 min",
+  "wordCount": 1383,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La HQ4 Mojo es la forma más rentable de aprender vuelo de cuatro líneas por debajo de 200 €/$. A diferencia de las Revolution, llega lista para volar (RTF) con manetas quad, cuatro líneas Dyneema de 20 m y vela de freno desmontable para rachas fuertes. Permite hover, marcha atrás y giros de hélice con recambios económicos.",
+  "comparisonTable": {
+    "caption": "HQ4 Mojo frente a Revolution EXP y Revolution Reflex",
+    "headers": [
+      "Modelo real",
+      "Envergadura",
+      "Viento",
+      "Armazón",
+      "Pack / líneas",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "HQ4 Mojo",
+        "222 × 75 cm",
+        "7 – 28 km/h",
+        "Carbono 6 mm",
+        "RTF 4 × 20 m (40 kp)",
+        "150 – 195 €/$"
+      ],
+      [
+        "Revolution EXP",
+        "233 – 236 cm",
+        "5 – 25 km/h",
+        "Grafito 8 mm (3 wraps)",
+        "Manetas (líneas aparte)",
+        "210 – 260 €/$"
+      ],
+      [
+        "Revolution Reflex",
+        "236 – 249 cm",
+        "4 – 32 km/h",
+        "Carbono + resorte Reflex",
+        "Manetas (sin líneas)",
+        "310 – 420 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HQ4 Mojo",
+      "badge": "Mejor Entrada RTF",
+      "bestFor": "Salto de 2 a 4 hilos con paquete completo al menor coste",
+      "wingspanSpec": "222 × 75 cm (87\" × 30\")",
+      "windRangeSpec": "7 – 28 km/h (2 – 4 Bft)",
+      "lineSpec": "Dyneema 4 × 40 kp · 20 m incluidas",
+      "priceRange": "150 – 195 €/$",
+      "keySpecs": [
+        "Armazón desmontable de carbono de 6 mm",
+        "Vela ripstop poliéster con freno desmontable",
+        "Manetas quad, líneas iguales y funda incluidas"
+      ],
+      "pros": [
+        "Lista para despegar sin gastos extra",
+        "Recambios baratos y accesibles en Europa",
+        "Vela de freno útil en ráfagas de playa"
+      ],
+      "cons": [
+        "Más nerviosa que la EXP en viento turbulento",
+        "Líneas de 20 m algo cortas para figuras de equipo"
+      ],
+      "analysis": "La Mojo elimina la barrera económica típica de las quad rígidas. Su borde de ataque compacto de 222 cm y las varillas de 6 mm aguantan aterrizajes torpes mientras asimilas el juego de muñecas. El freno desmontable suaviza el giro cuando la brisa supera los 20 km/h.",
+      "queryES": "HQ4 Mojo cometa 4 lineas",
+      "queryUS": "HQ4 Mojo Quad Line Stunt Kite"
+    },
+    {
+      "name": "Revolution EXP",
+      "badge": "Estándar de Precisión",
+      "bestFor": "Máxima nobleza en hover y ecosistema de recambios Rev",
+      "wingspanSpec": "233 – 236 cm (93\")",
+      "windRangeSpec": "5 – 25 km/h (3 – 16 mph)",
+      "lineSpec": "Spectra/Dyneema 90 lb · 4 × 24 m (aparte)",
+      "priceRange": "210 – 260 €/$",
+      "keySpecs": [
+        "Borde de ataque de grafito bobinado (8 mm)",
+        "Vela ripstop nylon ligera",
+        "Manetas curvas Revolution de 13\""
+      ],
+      "pros": [
+        "Mejor retención de forma en brisa débil",
+        "Paradas en seco más suaves y predecibles",
+        "Buen valor de reventa"
+      ],
+      "cons": [
+        "Suele obligar a añadir 40–65 €/$ en líneas",
+        "Sobre 25 km/h pide vela ventilada"
+      ],
+      "analysis": "Frente a la Mojo, la EXP se siente más asentada al flotar cerca del suelo. Su mayor envergadura y el grafito enrollado reducen el temblor de las puntas. Si volarás quad cada semana, sigue siendo el molde clásico.",
+      "queryES": "Revolution EXP cometa 4 lineas",
+      "queryUS": "Revolution EXP 4-Line Quad Stunt Kite"
+    },
+    {
+      "name": "Revolution Reflex",
+      "badge": "Tope Tecnológico",
+      "bestFor": "Recuperación automática en ráfagas y vuelo avanzado",
+      "wingspanSpec": "236 – 249 cm (RX / XX)",
+      "windRangeSpec": "4 – 32 km/h (más en vented)",
+      "lineSpec": "Dyneema/Spectra 90 lb · 4 × 24 m (aparte)",
+      "priceRange": "310 – 420 €/$",
+      "keySpecs": [
+        "Sistema patentado Reflex con resorte trasero",
+        "Tubos de carbono rígidos de precisión",
+        "Versiones estándar, mid-vent y full-vent"
+      ],
+      "pros": [
+        "Restaura presión de vela tras perder tensión",
+        "Sobresaliente en vuelo invertido y figuras lentas"
+      ],
+      "cons": [
+        "Cuesta más del doble que la Mojo completa",
+        "Exige cuidado extra al montar los resortes"
+      ],
+      "analysis": "La serie Reflex añade una varilla elástica auxiliar que abre el perfil cuando el aire flaquea en plena maniobra. Conviene cuando ya dominas la base y quieres pulir coreografías sin colapsos constantes.",
+      "queryES": "Revolution Reflex cometa 4 lineas",
+      "queryUS": "Revolution Reflex Quad Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-vela-freno-hq4-mojo",
+      "heading": "Construcción, armazón de 6 mm y vela de freno desmontable",
+      "paragraphs": [
+        "Una acrobática de cuatro hilos prescinde de quilla y diagonales largas: toda la estructura recae en un borde de ataque horizontal de varias secciones y dos montantes verticales en ángulo. La HQ4 Mojo monta tubos de carbono de 6 mm —más económicos y fáciles de reponer en Europa que el grafito enrollado de gama alta— combinados con una vela de poliéster ripstop pensada para soportar rozaduras en arena seca y césped.",
+        "Su panel desmontable de freno de viento (wind brake) se acopla directamente en la parte superior del borde de ataque. Al colocarlo en días de fuerza 4 Beaufort, parte del flujo atraviesa la zona central, reduciendo la presión en los brazos y calmando la velocidad de giro. De ese modo amplía su margen útil sin obligarte a comprar una segunda cometa semi-ventilada."
+      ],
+      "bullets": [
+        "Vela sin freno (7 – 18 km/h): máxima flotabilidad y sensibilidad en brisas ligeras de costa o parque.",
+        "Vela con freno instalado (18 – 28 km/h): menor nerviosismo en ráfagas y paradas limpias sin sobrecargar muñecas.",
+        "Montaje previo: verifica siempre que los casquillos del borde de ataque entren hasta el fondo antes de tensar las gomas elásticas de las puntas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de cuatro líneas (quad)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        },
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "sensaciones-vuelo-hover-marcha-atras",
+      "heading": "Comportamiento real en vuelo: hover, marcha atrás y rotaciones",
+      "paragraphs": [
+        "Quien llega desde una acrobática de dos líneas tarda una o dos sesiones en abandonar el reflejo de tirar con los brazos enteros hacia atrás. En la HQ4 Mojo, las cuatro líneas Dyneema de 40 kp y 20 metros transmiten cada milímetro de inclinación en las muñecas: si adelantas ambos índices la cometa acelera como un cohete; si retrasas los pulgares por igual se clava quieta en mitad de la ventana de viento.",
+        "Sus 222 cm de envergadura giran notablemente más rápido que una Revolution EXP durante rotaciones en hélice (propeller spins) y giros sobre una sola punta. A cambio, en viento interior racheado exige correcciones algo más frecuentes para sostener un vuelo estacionario plano a un metro del suelo. En playa abierta con brisa marina constante de 12 a 20 km/h, la respuesta resulta predecible, noble y muy didáctica."
+      ],
+      "bullets": [
+        "Paradas en seco: lleva ambos pulgares atrás al unísono sin flexionar los codos hacia el pecho.",
+        "Marcha atrás controlada: aumenta un poco más el freno y camina despacio si la brisa es justa.",
+        "Aterrizaje inverso: baja la cometa posándola sobre el borde de fuga antes de relanzar girando una sola muñeca."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Ventana de viento en cometas acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "ajuste-manetas-lineas-y-mantenimiento",
+      "heading": "Cómo ajustar las manetas y cuidar los cuatro hilos de 20 m",
+      "paragraphs": [
+        "El error habitual al estrenar una HQ4 Mojo consiste en despegar sin confirmar que las cuatro líneas miden exactamente lo mismo. Antes de la primera salida, clava una estaca firme en el suelo, desenrolla los cuatro hilos juntos bajo tensión suave y compara los extremos: apenas dos centímetros de diferencia obligan a llevar una muñeca torcida durante toda la sesión.",
+        "Los cordones líder de las manetas incorporan varios nudos de trimado en los extremos superior e inferior. Si en brisa suave la Mojo se desploma hacia atrás y le cuesta avanzar hacia arriba, alarga un nudo en el freno inferior para abrir el ángulo. Si por el contrario tira demasiado hacia delante y te cuesta detenerla en el aire, acorta un nudo en esos mismos frenos."
+      ],
+      "callout": {
+        "label": "Protección del carbono en el primer mes",
+        "text": "Durante las prácticas de aterrizaje de punta (tip stand), evita clavar la varilla lateral en suelo duro o piedra: practica primero sobre arena blanda o césped húmedo y suelta ambos pulgares un instante antes del impacto si pierdes el control del ángulo."
+      },
+      "inlineLinks": [
+        {
+          "label": "Qué significan lb, kp y daN en las líneas",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "hq4-mojo-vs-revolution-cuando-compensan",
+      "heading": "HQ4 Mojo frente a Revolution EXP y Reflex: cuándo compensa pagar más",
+      "paragraphs": [
+        "La Revolution vuela más asentada en brisa débil de 6 a 12 km/h y en figuras muy lentas, pero obliga a sumar entre 100 y 250 €/$ adicionales entre cometa y líneas Spectra vendidas aparte. En España y el resto de Europa, la disponibilidad de varillas HQ y el formato RTF convierten a la Mojo en una primera inversión mucho menos arriesgada.",
+        "Si más adelante decides dar el salto a una Revolution EXP o a una Reflex para volar en equipo o perfeccionar rutinas de competición, la Mojo y su juego de líneas Dyneema de 20 metros seguirán cumpliendo un papel excelente como cometa de reserva para días de viento vivo o para dejar probar el vuelo quad a familiares y amigos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas Invento HQ y HQ4",
+          "href": "/mejores-cometas-invento-hq-hq4/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿HQ4 Mojo o ahorrar para una Revolution?",
+    "paragraphs": [
+      "Elige la HQ4 Mojo si quieres iniciarte en cuatro hilos por debajo de 200 €/$ con todo incluido dentro de la bolsa, panel de freno desmontable y varillas de repuesto económicas para absorber los inevitables impactos de aprendizaje.",
+      "Apuesta directamente por la Revolution EXP si ya has probado una cometa quad, priorizas la máxima flotabilidad entre 6 y 14 km/h y no te importa comprar un juego de líneas Spectra de 24 metros aparte. Reserva la Revolution Reflex para cuando domines el vuelo estacionario y busques recuperación automática en ráfagas cambiantes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La HQ4 Mojo incluye líneas y manetas?",
+      "answer": "Sí, suele venderse RTF con manetas quad, cuatro líneas Dyneema de 40 kp y 20 m, funda y panel de freno desmontable. Verifica la ficha por si alguna tienda ofrece solo la vela."
+    },
+    {
+      "question": "¿Puedo empezar con la Mojo sin volar antes dos líneas?",
+      "answer": "Sí, aunque cuesta más. Dedicar antes un par de tardes a dos líneas facilita entender la ventana de viento sin sumar a la vez el freno por muñeca."
+    },
+    {
+      "question": "¿Qué viento mínimo necesita realmente la HQ4 Mojo?",
+      "answer": "La ficha marca desde 7 km/h, aunque el punto cómodo para principiantes empieza en 10–12 km/h constantes. Por debajo exige caminar atrás y aflojar ligeramente el freno."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

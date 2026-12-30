@@ -1,0 +1,259 @@
+{
+  "id": "tx-35",
+  "slug": "prism-bora-5-parafoil-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Prism Bora 5: Análisis y Opiniones para Familia y Viaje",
+  "metaDescription": "Revisión del parafoil intermedio Prism Bora 5: tamaño compacto, tracción moderada ideal para niños mayores y cero roturas.",
+  "primaryKeyword": "prism bora 5 analisis",
+  "secondaryKeywords": [
+    "prism bora 5 analisis amazon",
+    "prism bora 5",
+    "cometas gigantes y parafoil",
+    "opiniones prism bora 5 analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de Prism Bora 5 en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "Prism Bora 5",
+    "Prism Bora 7",
+    "Schildkröt Pocket Kite"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "81 × 62 cm (32\" × 24,5\")",
+    "windRange": "9,5 – 40 km/h (6–25 mph)",
+    "lines": "1 línea · Poliéster 50 lb (61 m)",
+    "skillLevel": "Principiante y familias",
+    "frame": "Sin varillas (parafoil blando)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "7 min",
+  "wordCount": 1296,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Prism Bora 5 es la opción más equilibrada de la gama de parafoils monohilo de Prism para familias y viajeros que quieren olvidarse de las varillas rotas. Mide 81 × 62 cm más una cola de 3 metros, vuela entre 9,5 y 40 km/h e incluye 61 metros de poliéster de 50 lb en un carrete circular. Frente a la Bora 7 genera bastante menos tracción —perfecta para niños desde 7 años y viento fuerte— mientras supera con claridad en estabilidad y acabados a las cometas de bolsillo ultrabaratas como la Schildkröt Pocket Kite.",
+  "comparisonTable": {
+    "caption": "Prism Bora 5 frente a su hermana mayor Bora 7 y la alternativa económica de bolsillo",
+    "headers": [
+      "Especificación",
+      "Prism Bora 5",
+      "Prism Bora 7",
+      "Schildkröt Pocket Kite"
+    ],
+    "rows": [
+      [
+        "Dimensiones",
+        "81 × 62 cm (32\" × 24,5\") + cola 3 m",
+        "81 × 125 cm (32\" × 49\") + cola larga",
+        "Formato bolsillo con colas"
+      ],
+      [
+        "Rango de viento",
+        "9,5 – 40 km/h (6–25 mph)",
+        "10 – 40 km/h (6–25 mph)",
+        "8 – 28 km/h (2–4 Bft)"
+      ],
+      [
+        "Línea incluida",
+        "Poliéster 50 lb · 61 m (200 ft)",
+        "Poliéster 80 lb · 91 m (300 ft)",
+        "Poliéster aprox. 5 kp con asa"
+      ],
+      [
+        "Plegado y peso",
+        "~20 × 14 cm · ~170 g (pack)",
+        "Funda compacta de mochila",
+        "Bolsillo de chaqueta"
+      ],
+      [
+        "Tracción",
+        "Moderada-suave (niños desde 7 años)",
+        "Firme (adultos o viento medio)",
+        "Muy ligera (juego infantil)"
+      ],
+      [
+        "Precio orientativo",
+        "24 – 34 €/$",
+        "32 – 45 €/$",
+        "8 – 14 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Bora 5",
+      "badge": "Modelo Analizado",
+      "bestFor": "Familias con niños mayores de 7 años, escapadas de mochila y días de playa ventosos",
+      "wingspanSpec": "81 × 62 cm (32\" × 24,5\") + cola 3 m",
+      "windRangeSpec": "9,5 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 50 lb · 61 m en hoop winder",
+      "priceRange": "24 – 34 €/$",
+      "keySpecs": [
+        "Parafoil monohilo blando en ripstop sin ninguna varilla rígida",
+        "Incluye funda compacta integrada de unos 20 × 14 cm con clip",
+        "Disponible en combinaciones de alta visibilidad Blaze, Frost y Jade",
+        "Carrete circular cómodo para recoger 61 metros sin enredos"
+      ],
+      "pros": [
+        "Estabilidad altísima incluso en rachas costeras de hasta 35 km/h",
+        "No puede romperse al caer ni ocupa espacio en el equipaje de cabina",
+        "Tracción noble y controlable para niños mayores y adultos"
+      ],
+      "cons": [
+        "Menos espectacular en el cielo que la Bora 7 a 60 metros de altura",
+        "Necesita cerca de 10 km/h continuos para mantenerse erguida sin cabeceos"
+      ],
+      "analysis": "La Prism Bora 5 brilla en un nicho muy concreto: ofrecer calidad real de marca de cometas en un paquete de apenas 170 gramos. La sacas de la funda, sujetas la brida al carrete con el mosquetón rápido, la sueltas al viento y en diez segundos está dibujando un arco firme con su cola de tres metros ondeando. Es la cometa que acabas dejando siempre en la guantera o en la mochila de viaje porque nunca da pereza montarla.",
+      "queryES": "Prism Bora 5 cometa parafoil",
+      "queryUS": "Prism Bora 5 single line parafoil kite"
+    },
+    {
+      "name": "Prism Bora 7",
+      "badge": "Más Presencia y Altura",
+      "bestFor": "Adultos y familias que buscan una vela más llamativa y línea de 91 metros",
+      "wingspanSpec": "81 × 125 cm (32\" × 49\") + cola larga",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 80 lb · 91 m en hoop winder",
+      "priceRange": "32 – 45 €/$",
+      "keySpecs": [
+        "Superficie velica notablemente mayor que la Bora 5",
+        "Línea de 80 lb y 91 metros para volar mucho más alto",
+        "Ideal como cometa piloto ligera para elevar colas o adornos"
+      ],
+      "pros": [
+        "Se distingue mejor en lo alto del cielo y aguanta línea más larga",
+        "Apenas cuesta 8–10 € más que la Bora 5 en promociones"
+      ],
+      "cons": [
+        "Tira con fuerza en vientos de más de 25–30 km/h para niños pequeños",
+        "Más incómoda de sujetar en mano durante una hora seguida"
+      ],
+      "analysis": "Si casi siempre la van a sujetar adultos o quieres anclarla a una estaca en la arena con un molinillo de viento en la línea, la Bora 7 aprovecha mejor el dinero extra. Pero si el protagonista va a ser un niño de entre 7 y 11 años, el tirón más suave de la Bora 5 se agradece muchísimo.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 single line parafoil kite"
+    },
+    {
+      "name": "Schildkröt Pocket Kite",
+      "badge": "Opción Ultrabarata",
+      "bestFor": "Capricho ocasional de vacaciones o presupuesto mínimo por debajo de 15 €",
+      "wingspanSpec": "Formato bolsillo con colas",
+      "windRangeSpec": "8 – 28 km/h (2 – 4 Beaufort)",
+      "lineSpec": "Poliéster aprox. 5 kp con asa",
+      "priceRange": "8 – 14 €/$",
+      "keySpecs": [
+        "Cabe literalmente en el bolsillo de un abrigo o riñonera",
+        "Despliegue rápido sin armazón",
+        "Orientada a brisa moderada de parque o playa tranquila"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Prism Bora 5",
+        "Peso pluma apto para niños muy pequeños"
+      ],
+      "cons": [
+        "Pierde estabilidad antes cuando el viento supera los 25–28 km/h",
+        "Costuras, línea de 5 kp y carrete mucho más básicos"
+      ],
+      "analysis": "La Schildkröt Pocket Kite cumple si solo buscas una cometa simpática para una tarde suelta y no quieres gastar más de doce euros. Ahora bien, basta probarlas juntas en un día de brisa racheada para notar la diferencia de corte, tensión de bridas y tacto del carrete que justifica pagar la Bora 5.",
+      "queryES": "Schildkröt Pocket Kite cometa bolsillo",
+      "queryUS": "Schildkrot Pocket Kite parafoil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-sin-varillas-y-bolsa",
+      "heading": "Construcción blanda, cola estabilizadora y portabilidad real",
+      "paragraphs": [
+        "Una cometa parafoil sustituye los tubos de fibra de vidrio o carbono por cámaras de tela que se inflan con la presión del propio aire entrante. En la Prism Bora 5, las bocas frontales mantienen la forma incluso cuando el aire entra de costado, mientras su cola textil de 3 metros (120 pulgadas) ejerce un leve arrastre trasero que mantiene el morro apuntando siempre contra el viento.",
+        "Al no llevar ninguna varilla rígida, la cometa se guarda arrugada dentro de su bolsa de aproximadamente 20 × 14 cm (8\" × 5,5\") en menos de un minuto. Lleva incluso un clip lateral para colgarla de la mochila cuando caminas hacia la playa o haces ruta por la montaña, pesando alrededor de 170 gramos todo el conjunto con el carrete incluido."
+      ],
+      "bullets": [
+        "Cero piezas que perder: brida y línea ya vienen preparadas para enganchar en segundos.",
+        "Tejido y costuras superiores a las imitaciones genéricas que pierden simetría tras dos veranos.",
+        "Acabados de colores Blaze (naranja/rojo), Frost (azul hielo) y Jade (verde/turquesa) muy visibles sobre nubes grises."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas parafoil sin varillas",
+          "href": "/mejores-cometas-parafoil-sin-varillas/"
+        },
+        {
+          "label": "Mejores cometas de viaje plegables",
+          "href": "/mejores-cometas-viaje-plegables/"
+        }
+      ]
+    },
+    {
+      "id": "comportamiento-en-viento-y-traccion",
+      "heading": "Comportamiento por rangos de viento: brisa baja vs rachas costeras",
+      "paragraphs": [
+        "Con brisas de 6–8 km/h una parafoil pequeña como la Bora 5 se queda baja porque las cámaras necesitan presión para hincharse; ahí rinde mejor una delta ligera con varillas. Desde 10–12 km/h despega sin correr.",
+        "Entre 14 y 30 km/h permanece firme en ángulo alto con sus 61 m de línea de 50 lb. Entre 30 y 40 km/h resiste sin romperse —cuando muchas deltas infantiles sufren—, aunque requiere vigilancia con niños pequeños."
+      ],
+      "callout": {
+        "label": "Consejo para lanzarla solo",
+        "text": "Desenrolla 8–10 m de espaldas al viento, abre las bocas con la mano y da un tirón breve hacia arriba para inflarla al instante."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        },
+        {
+          "label": "Cómo volar una cometa por primera vez paso a paso",
+          "href": "/como-volar-cometa-primera-vez-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "bora-5-vs-bora-7-eleccion-familiar",
+      "heading": "Bora 5 frente a Bora 7: cuál acertar según quién la vaya a volar",
+      "paragraphs": [
+        "La Bora 5 mantiene 81 cm de ancho con 62 cm de largo, mientras la Bora 7 duplica la longitud hasta 125 cm e incluye 91 m de cuerda de 80 lb.",
+        "Para niños de 7 a 12 años que quieren sujetar el carrete solos, la Bora 5 es más dócil y segura; para adultos o anclajes en arena, la Bora 7 luce más alto."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar cometas grandes con anclaje y estaca",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        },
+        {
+          "label": "Aerodinámica básica: cómo vuelan las cometas",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo comprar la Prism Bora 5",
+    "paragraphs": [
+      "Compra la Bora 5 si buscas una monohilo de viaje sin varillas para niños desde 7 años que aguante lo mismo 15 km/h en el parque que 32 km/h en la costa.",
+      "Sube a la Bora 7 si prefieres más presencia a gran altura entre adultos; elige la Schildkröt Pocket Kite solo si buscas gastar menos de 15 € para uso puntual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Prism Bora 5 incluye la cuerda y el carrete?",
+      "answer": "Sí, viene lista para volar (RTF) con un carrete circular (hoop winder) cargado con 61 metros (200 pies) de poliéster trenzado de 50 lb, mosquetón de conexión rápida, cola integrada de 3 metros y bolsa de transporte."
+    },
+    {
+      "question": "¿Tira demasiado fuerte para un niño de 8 años?",
+      "answer": "En vientos suaves a moderados (12 a 22 km/h) resulta muy noble y un niño de 8 años la controla con comodidad. Si sopla más de 28–30 km/h conviene que la sujete un adulto o atar la línea a un punto fijo seguro."
+    },
+    {
+      "question": "¿Se puede usar la Bora 5 como cometa piloto para colgar accesorios?",
+      "answer": "Admite adornos ultraligeros como pequeñas cintas o un spinner diminuto en viento firme, pero para elevar cometas hinchables o turbinas pesadas de lavandería de playa conviene subir a una Bora 7 o una cometa lifter dedicada."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

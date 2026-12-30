@@ -1,0 +1,208 @@
+{
+  "id": "info-28",
+  "slug": "truco-stall-parada-cometa-acrobatica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Hacer un Stall (Parada en el Aire) con Cometa de 2 Hilos",
+  "metaDescription": "Cómo Hacer un Stall (Parada en el Aire) con Cometa de 2 Hilos. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como hacer stall cometa acrobatica",
+  "secondaryKeywords": [
+    "como hacer stall cometa acrobatica guia",
+    "consejos cometas acrobáticas",
+    "como hacer stall cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como hacer stall cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "140 – 220 cm (2 líneas)",
+    "windRange": "8 – 22 km/h (ideal aprendizaje)",
+    "lines": "2 líneas Dyneema / Poliéster bajo estiramiento",
+    "skillLevel": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min",
+  "wordCount": 1064,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un stall con una cometa acrobática de dos hilos, vuela en picado hacia el borde o centro suave de la ventana, gira rápido a una posición horizontal con el morro arriba y avanza uno o dos pasos hacia delante para quitar presión a las líneas. Sostén la vela inmóvil equilibrando con pequeños toques antes de reanudar.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Fácil con varillas",
+      "bestFor": "Aprender tus primeros giros secos y paradas controladas en 2 hilos",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m (85 ft)",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Armazón rígido híbrido carbono/fibra",
+        "Buena precisión en giros bruscos",
+        "Compacta para llevar de viaje"
+      ],
+      "pros": [
+        "Su estructura rígida sí permite ejecutar un stall limpio",
+        "Muy tolerante a impactos mientras practicas cerca del suelo"
+      ],
+      "cons": [
+        "Sus líneas de poliéster estiran algo más que Dyneema",
+        "Más nerviosa que una delta freestyle de 220 cm"
+      ],
+      "analysis": "Para dominar el stall hace falta una cometa con varillas capaces de mantener la vela en ángulo plano cuando cortas la presión. La Prism Jazz 2.0 permite ensayar snap stalls con viento suave de 10 a 16 km/h sin miedo a una rotura costosa.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Referencia sin varillas",
+      "bestFor": "Comparar la respuesta blanda antes de pasar a cometa rígida de trucos",
+      "wingspanSpec": "135–140 cm (53\")",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Dyneema 80 lb · 2 × 18 m",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Sin varillas (ram-air)",
+        "Líneas Dyneema sin elongación",
+        "Bolsa ultraligera"
+      ],
+      "pros": [
+        "Indestructible ante caídas al aprender control de ventana",
+        "Líneas de Dyneema que transmiten al instante cada toque"
+      ],
+      "cons": [
+        "Una foil blanda no sostiene un stall vertical como una rígida",
+        "Se desinfla si avanzas demasiado hacia ella"
+      ],
+      "analysis": "Conviene distinguir ambos mundos: la Synapse 140 es ideal para dominar el borde de ventana y practicar la sensación de pérdida parcial de presión, pero si tu objetivo son paradas en el aire y trucos de cuerda floja necesitarás una rígida tipo Jazz 2.0 o Quantum.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-stall-y-por-que-importa",
+      "heading": "1. Qué es un stall y por qué abre la puerta a casi todos los trucos",
+      "paragraphs": [
+        "Un stall o parada en el aire ocurre cuando la cometa pierde momentáneamente la sustentación hacia delante y queda flotando verticalmente, con el morro apuntando al cielo, casi quieta frente a ti. En lugar de ser un fallo, es una maniobra de control activo que demuestra que manejas la tensión de las líneas.",
+        "Practicar el stall te enseña a leer el viento en las correas, aterrizar suave sobre las puntas (tip landing) y preparar figuras más avanzadas como el Axel, el Half-Axel o el Fade, que parten todas de reducir de golpe la velocidad del ala."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Ventana de viento: zona de potencia, borde y cenit",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "secuencia-snap-stall-paso-a-paso",
+      "heading": "2. Paso a paso del Snap Stall en una cometa de 2 líneas",
+      "paragraphs": [
+        "El error más común al intentar una parada consiste en tirar de las dos muñecas hacia atrás, lo que acelera la cometa en lugar de frenarla. El secreto es justo el contrario: provocar un giro seco que rompa la trayectoria y dar un paso rápido hacia delante para ceder hilo (slack).",
+        "Empieza en el borde lateral de la ventana, donde la tracción es baja y la vela viaja despacio. En cuanto domines el gesto ahí, podrás trasladarlo poco a poco hacia el centro con vientos suaves de 8 a 16 km/h."
+      ],
+      "bullets": [
+        "Paso 1: Vuela horizontal o ligeramente en diagonal descendente a unos 2–3 metros del suelo.",
+        "Paso 2: Ejecuta un giro cerrado de 90° hasta colocar el morro hacia arriba (empuja ligeramente la mano contraria).",
+        "Paso 3: Justo al completar el giro, da uno o dos pasos rápidos hacia la cometa adelantando ambos brazos.",
+        "Paso 4: Equilibra la inclinación con micro-correcciones de muñeca mientras la vela desciende despacio o flota inmóvil.",
+        "Paso 5: Para salir del stall, recula un paso y recoge tensión simétrica en ambos hilos."
+      ]
+    },
+    {
+      "id": "tabla-tipos-de-stall-y-viento",
+      "heading": "3. Variantes de stall y ajuste según la fuerza del viento",
+      "paragraphs": [
+        "La dificultad del stall cambia de forma drástica según los km/h reales y el estiramiento de tus líneas. Con Dyneema o Spectra notas al instante el momento exacto en que la vela deja de tirar."
+      ],
+      "table": {
+        "headers": [
+          "Variante / Situación",
+          "Viento ideal",
+          "Zona de ventana",
+          "Acción clave del piloto"
+        ],
+        "rows": [
+          [
+            "Edge Stall (en el borde)",
+            "8 – 18 km/h",
+            "Extremo izq. o dcho.",
+            "Frenar lateralmente y ceder 1 paso"
+          ],
+          [
+            "Snap Stall (parada seca)",
+            "8 – 16 km/h",
+            "Centro bajo / medio",
+            "Giro brusco 90° + avance simultáneo"
+          ],
+          [
+            "Viento racheado (> 20 km/h)",
+            "20 – 28 km/h",
+            "Solo borde exterior",
+            "Correr 2–3 pasos hacia la cometa"
+          ],
+          [
+            "Aterrizaje suave (Tip Landing)",
+            "6 – 16 km/h",
+            "Borde inferior",
+            "Mantener stall hasta tocar suelo"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Mejores cometas de trucos freestyle (Axel, Fade)",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        }
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-puesta-a-punto",
+      "heading": "4. Errores típicos y por qué una foil blanda se comporta distinto",
+      "paragraphs": [
+        "Si al intentar parar la cometa rebota hacia arriba o sale disparada en diagonal, adelantaste los brazos demasiado tarde o mantuviste más tensión en una mano que en la otra. Si cae de golpe de morro, cediste demasiado hilo y perdiste el contacto táctil: recorta el paso a solo medio metro y mantén las manos a la altura de la cintura.",
+        "Ten presente también las diferencias de equipo: una cometa parafoil de dos hilos como la Prism Synapse 140 carece de armazón, así que al quitarle tensión se pliega en lugar de quedarse rígida de pie. En una rígida con varillas de carbono y brida equilibrada, un ajuste de brida unos milímetros más largo hacia el borde superior (menos ángulo de ataque) facilita paradas más limpias con vientos de 10 a 14 km/h."
+      ],
+      "callout": {
+        "label": "El consejo que más acelera el aprendizaje",
+        "text": "Sustituye las líneas de poliéster básicas por un juego de Dyneema/Spectra preestirado de 20 a 25 m. Al eliminar el efecto muelle, cada paso hacia delante quita presión en la cometa en décimas de segundo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer un stall con una cometa parafoil sin varillas?",
+      "answer": "No un stall estático limpio como el de una cometa acrobática de varillas. Puedes llevarla despacio al borde de la ventana y quitar tensión brevemente para frenarla, pero si cedes demasiado hilo las celdas pierden presión interna y la vela se desinfla."
+    },
+    {
+      "question": "¿Qué velocidad de viento es mejor para aprender el snap stall?",
+      "answer": "Entre 8 y 16 km/h (brisa constante de fuerza 2 a 3 Beaufort). Con menos de 6 km/h la cometa caerá enseguida y con más de 22 km/h tendrás que correr varios metros hacia ella para poder matar la tracción."
+    },
+    {
+      "question": "¿Cómo evito romper la varilla central si la cometa cae de golpe al practicar?",
+      "answer": "Empieza practicando el stall en el borde de la ventana sobre césped alto o arena blanda, y nunca lo intentes en picado rápido directo al suelo. En cuanto veas que se inclina de morro, da un paso atrás para recuperar sustentación antes de que golpee."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "info-100",
+  "slug": "como-igualar-dos-lineas-estiradas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Cómo Medir e Igualar Dos Líneas de Cometa Estiradas Paso a Paso",
+  "metaDescription": "Cómo Medir e Igualar Dos Líneas de Cometa Estiradas Paso a Paso. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "igualar longitud dos lineas cometa",
+  "secondaryKeywords": [
+    "igualar longitud dos lineas cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "igualar longitud dos lineas cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre igualar longitud dos lineas cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Cualquier rango (ajuste en tierra)",
+    "lines": "2 líneas (Dyneema / Dacron)",
+    "skillLevel": "Iniciación a Avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min",
+  "wordCount": 1017,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para igualar dos líneas de cometa estiradas, ancla ambos extremos de las asas en una estaca firme, desenrolla todo el par en paralelo con tensión moderada y compara los nudos finales junto al conector. Si una cuerda supera a la otra en más de medio centímetro, acórtala deslizando la funda y rehaciendo un bucle protegido con nudo figura ocho.",
+  "products": [
+    {
+      "name": "Emma Kites UHMWPE / Dyneema Braided Line",
+      "badge": "Mínimo estiramiento",
+      "bestFor": "Reemplazar juegos de poliéster que se descuadran tras cada sesión ventosa",
+      "wingspanSpec": "100 – 500 lb · 0,5 – 1,3 mm",
+      "windRangeSpec": "8 – 50 km/h",
+      "lineSpec": "UHMWPE trenzado < 1% elongación",
+      "priceRange": "13 – 32 €/$",
+      "keySpecs": [
+        "Elongación < 1% bajo carga",
+        "Resistencia estable a sal y UV",
+        "Compatible con fundas protectoras"
+      ],
+      "pros": [
+        "Conserva simetría mucho más que el poliéster",
+        "Órdenes de giro más limpias"
+      ],
+      "cons": [
+        "Requiere funda en los extremos",
+        "Se vende en bobina única"
+      ],
+      "analysis": "Si tus cuerdas de fábrica ya difieren varios centímetros, sustituir el juego por UHMWPE preestirado de Emma Kites elimina la deriva lateral y el desajuste tras cada ráfaga.",
+      "queryES": "Emma Kites linea Dyneema UHMWPE cometa",
+      "queryUS": "Emma Kites Dyneema Spectra Kite Line"
+    },
+    {
+      "name": "Emma Kites ABS 8.7 inch (22 cm)",
+      "badge": "Orden de bobinas",
+      "bestFor": "Guardar cabos auxiliares y líneas de reserva sin torsiones",
+      "wingspanSpec": "22 cm (8.7\") · ~414 g",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Hasta 155 m de Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Bloqueo antirretorno 3 modos",
+        "Rodamientos sellados suaves",
+        "Guía cerámica protectora"
+      ],
+      "pros": [
+        "Ordena repuestos y bridas sin enredos",
+        "Evita enrollados excesivos a mano"
+      ],
+      "cons": [
+        "No sustituye al winder doble plano",
+        "Algo grande para bolsas estrechas"
+      ],
+      "analysis": "Aunque las acrobáticas usan enrollador plano doble, un carrete con freno resulta útil para organizar cabos de recambio o sesiones con cometas piloto sin deformar el trenzado.",
+      "queryES": "Emma Kites carrete ABS 8.7 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sintomas-lineas-desiguales-en-vuelo",
+      "heading": "1. Cómo detectar líneas desiguales antes de tocar la brida",
+      "paragraphs": [
+        "Si una acrobática de dos líneas o foil de tracción gira sola hacia un lado o sube inclinada, el fallo casi siempre nace en la diferencia de longitud entre cuerdas. Un descuadre de 2 a 4 cm en 25 metros equivale a tirar constantemente de una correa.",
+        "Antes de mover nudos en la brida, alinea ambas muñecas frente al pecho en vuelo. Si la vela deriva siempre al mismo lado, bájala y verifica el par en tierra; la mano dominante suele estirar más su cuerda con el tiempo."
+      ],
+      "bullets": [
+        "Desvío constante con ambas asas paralelas.",
+        "Una línea tensa y la opuesta con comba en brisa media.",
+        "Giros mucho más cerrados hacia un mismo sentido.",
+        "Frenos asimétricos en cometas de cuatro líneas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Diferencias entre Dyneema, Dacron y Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "metodo-estaca-medir-e-igualar",
+      "heading": "2. Procedimiento en tierra para medir y preestirar",
+      "paragraphs": [
+        "No hace falta cinta métrica de treinta metros: utiliza una estaca metálica firme, un poste o un árbol despejado en césped plano. Ancla ambos bucles de agarre (o los dos extremos del mismo lado si las cuerdas van sueltas) exactamente en el mismo punto mediante un nudo cabeza de alondra o un mosquetón pequeño de acero.",
+        "Camina hacia atrás sujetando las dos puntas y desenrolla toda la longitud en paralelo, sacudiendo ambas líneas para eliminar rizos, nudos accidentales y torsión acumulada en el winder. Una vez extendidas sin rozar piedras ni zarzas, aplica tres o cuatro tirones firmes y progresivos manteniendo los brazos juntos para asentar los nudos viejos y sacar la holgura del trenzado; un juego de poliéster o Dacron económico suele ceder entre 5 y 15 cm en las primeras sesiones ventosas."
+      ],
+      "bullets": [
+        "Ancla ambos bucles juntos en un punto fijo sin cruzar los cabos.",
+        "Extiende las líneas en paralelo y comprueba que ninguna dé una vuelta sobre la otra.",
+        "Aplica carga progresiva de 5 a 10 kg en líneas de 50–100 lb y relaja antes de leer.",
+        "Alinea los dos extremos sobre una regla o los dedos y anota el desfase en milímetros."
+      ],
+      "callout": {
+        "label": "Precaución al tensar",
+        "text": "Enrolla el extremo sobre un palo de madera o usa guantes de trabajo al tirar para asentar el par. Nunca des vueltas de Dyneema ni Dacron fino alrededor de los dedos desnudos."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "tolerancias-material-y-solucion",
+      "heading": "3. Tolerancias recomendadas por material",
+      "paragraphs": [
+        "No todas las cuerdas admiten el mismo margen de error. Una foil de playa tolera hasta 1 cm sin perder estabilidad ni tendencia recta, mientras que una acrobática rápida de competición o una quad-line de precisión acusa incluso 3 mm en los frenos traseros. Revisa la tabla orientativa según tu trenzado y la frecuencia de vuelo en costa."
+      ],
+      "table": {
+        "caption": "Estiramiento típico y tolerancia en juegos de 20 a 30 metros",
+        "headers": [
+          "Material",
+          "Estiramiento bajo carga",
+          "Tolerancia máx. (2 líneas)",
+          "Frecuencia de revisión"
+        ],
+        "rows": [
+          [
+            "Poliéster económico / nailon",
+            "3% – 8%",
+            "10 – 15 mm",
+            "Cada 2–3 salidas ventosas"
+          ],
+          [
+            "Dacron calidad media",
+            "1,5% – 3%",
+            "8 – 12 mm",
+            "Cada 4–5 salidas"
+          ],
+          [
+            "Dyneema / UHMWPE",
+            "0,5% – 1%",
+            "3 – 6 mm",
+            "Inicio de temporada"
+          ],
+          [
+            "Kevlar trenzado",
+            "< 0,5%",
+            "3 – 5 mm",
+            "Revisión visual y térmica"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Qué significan lb, kp y daN en los hilos",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "como-corregir-diferencia-sin-cortar",
+      "heading": "4. Tres formas de corregir sin dañar la cuerda",
+      "paragraphs": [
+        "Para desfases menores de 5 cm, desliza la funda protectora de la línea larga hacia el interior, deshaz el nudo figura ocho y vuelve a cerrarlo en el punto exacto donde coincida con la punta gemela. Así evitas desperdiciar metros y conservas la resistencia original del lazo.",
+        "Si prefieres una corrección rápida y reversible en la playa sin deshacer fundas cosidas, añade un pequeño alargador (pigtail) con nudos escalonados cada 1 cm en la línea más corta. Cuando el desfase supere los 20 cm en un juego de poliéster antiguo, recorta la sobra, coloca funda nueva o tubo termorretráctil y guarda siempre ambas líneas enrolladas juntas en forma de ocho sobre el mismo winder para que envejezcan al unísono."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores líneas e hilos para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se estira más una línea que la otra si ambas son de la misma marca?",
+      "answer": "Suele deberse a pequeños desfases de tensión al fabricar el trenzado, a que tu mano dominante tira más fuerte en las ráfagas o a que una de las cuerdas quedó anudada más cerca de la estaca o sufrió un tirón tras un enredo."
+    },
+    {
+      "question": "¿Conviene estirar las líneas húmedas o secas antes de igualarlas?",
+      "answer": "Mejor secas y limpias de salitre. El poliéster húmedo cede temporalmente y se encoge al secarse; en cambio, el Dyneema casi no cambia de longitud con el agua, pero revisar ambos hilos secos garantiza la lectura real de vuelo."
+    },
+    {
+      "question": "¿Puedo corregir una diferencia de 4 cm añadiendo un nudo extra en la cuerda larga?",
+      "answer": "No es recomendable hacer nudos intermedios porque cada nudo simple resta entre un 25% y un 40% de resistencia en ese punto. Es más seguro rehacer el lazo del extremo o colocar un pequeño alargador (pigtail) en la línea más corta."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

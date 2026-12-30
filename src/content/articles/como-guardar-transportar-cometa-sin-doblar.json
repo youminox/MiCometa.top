@@ -1,0 +1,223 @@
+{
+  "id": "info-21",
+  "slug": "como-guardar-transportar-cometa-sin-doblar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-infantiles-recreativas",
+  "title": "Cómo Doblar, Enrollar y Guardar una Cometa para Que Dure Años",
+  "metaDescription": "Cómo Doblar, Enrollar y Guardar una Cometa para Que Dure Años. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como guardar cometa varillas",
+  "secondaryKeywords": [
+    "como guardar cometa varillas guia",
+    "consejos cometas infantiles y familiares",
+    "como guardar cometa varillas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como guardar cometa varillas.",
+  "amazonBrandsModels": [
+    "Mint's Colorful Life Delta",
+    "HONBO Large Delta"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Mantenimiento para cualquier rango",
+    "lines": "Enrollado limpio en carrete o winder en ocho",
+    "skillLevel": "Todos los niveles / Familia y aficionados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min",
+  "wordCount": 1100,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para guardar una cometa sin doblar las varillas ni arruinar la vela, desmonta primero las vergas transversales, saca la arena seca con un cepillo suave y enrolla el tejido ripstop alrededor de los largueros paralelos. Nunca la guardes húmeda, enrollada a presión ni dentro del maletero al sol, porque el calor deforma las resinas.",
+  "products": [
+    {
+      "name": "Mint's Colorful Life Delta Rainbow",
+      "badge": "Fácil de Desmontar y Guardar",
+      "bestFor": "Familias que buscan una delta ligera de 160 cm con funda amplia y varillaje rápido de recoger en parque o playa",
+      "wingspanSpec": "160 × 76 cm (63\")",
+      "windRangeSpec": "6 – 24 km/h",
+      "lineSpec": "Poliéster trenzado · 90 m (~50 lb)",
+      "priceRange": "15 – 22 €/$",
+      "keySpecs": [
+        "Vela en poliéster ripstop resistente a pliegues repetidos",
+        "Varillas de fibra de vidrio desmontables que entran holgadas en su funda",
+        "Colas intercambiables sencillas de enrollar sin nudos"
+      ],
+      "pros": [
+        "Se recoge en menos de dos minutos sin forzar los conectores",
+        "La bolsa reutilizable permite guardarla vertical en un armario"
+      ],
+      "cons": [
+        "Conviene sacudir bien las fundas laterales si se vuela sobre arena seca",
+        "No debe comprimirse debajo de maletas rígidas en el coche"
+      ],
+      "analysis": "A diferencia de los juguetes de plástico fino que pierden rigidez en una sola tarde, esta delta de Mint's soporta varias temporadas si se seca a la sombra antes de meterla en su funda y se enrolla sin doblar la varilla central.",
+      "queryES": "Mint's Colorful Life cometa delta arcoiris",
+      "queryUS": "Mint's Colorful Life Delta Rainbow Kite"
+    },
+    {
+      "name": "HONBO Large Delta",
+      "badge": "Compacta para Viajes",
+      "bestFor": "Escapadas de vacaciones donde la cometa comparte maletero con sombrillas, sillas plegables y mochilas de playa",
+      "wingspanSpec": "136 × 77 cm (54\")",
+      "windRangeSpec": "6 – 28 km/h",
+      "lineSpec": "Poliéster · 90 m con empuñadura",
+      "priceRange": "16 – 24 €/$",
+      "keySpecs": [
+        "Formato algo más corto que facilita el transporte en coches pequeños",
+        "Fibra de vidrio flexible que aguanta mejor los traslados frecuentes",
+        "Empuñadura compacta fácil de limpiar con agua dulce"
+      ],
+      "pros": [
+        "Plegado rápido ideal para guardar en la funda original",
+        "Tejido duradero si evitas guardarla salada o húmeda"
+      ],
+      "cons": [
+        "Añadir un tubo rígido protector mejora mucho la seguridad en viajes largos",
+        "Las cintas de color tienden a enredarse si se meten revueltas"
+      ],
+      "analysis": "Por su envergadura contenida de 136 cm, la HONBO resulta especialmente práctica de transportar sin doblar varillas; basta añadir un tubo postal o de PVC fino para olvidarte de roturas en el maletero.",
+      "queryES": "HONBO cometa delta grande ninos",
+      "queryUS": "HONBO Large Delta Kite for Kids Adults"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-correcto-segun-tipo-de-cometa",
+      "heading": "1. Cómo plegar y guardar cada tipo de cometa sin forzar la estructura",
+      "paragraphs": [
+        "La mayoría de las varillas rotas y velas deformadas no ocurren volando, sino durante el viaje de vuelta en el coche o al amontonar cosas en el trastero. Cada arquitectura tiene una forma óptima de recogida que elimina tensiones permanentes en la resina de la fibra de vidrio o el carbono.",
+        "La siguiente tabla resume el procedimiento recomendado según el diseño de tu cometa, el riesgo principal si la guardas mal y el accesorio que mejor protege su forma durante meses."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de cometa",
+          "Cómo recoger la vela",
+          "Qué hacer con las varillas",
+          "Mayor riesgo si se guarda mal",
+          "Almacenaje ideal"
+        ],
+        "rows": [
+          [
+            "Delta / Diamante",
+            "Enrollar limpia sobre el eje central",
+            "Retirar verga transversal y atar gomas",
+            "Fisura invisible en el borde de ataque",
+            "Funda vertical en zona fresca"
+          ],
+          [
+            "Acrobática 2 hilos",
+            "Plegar puntas al centro sin marcar dobleces",
+            "Desmontar vergas y stand-offs primero",
+            "Abolladuras en el mylar o conectores rotos",
+            "Funda acolchada o tubo rígido"
+          ],
+          [
+            "Caja / Celular (3D)",
+            "Aplanar las caras paralelas al eje",
+            "Quitar crucetas interiores y dejar largueros",
+            "Deformación de los ángulos del bastidor",
+            "Funda larga con cinta de velcro"
+          ],
+          [
+            "Parafoil / Pulpo",
+            "Doblar a lo largo sacando el aire",
+            "Sin varillas (ordenar brida en velcro)",
+            "Moho por humedad o arena dentro de celdas",
+            "Bolsa transpirable ligeramente suelta"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cometa delta vs diamante: diferencias reales",
+          "href": "/cometa-delta-vs-diamante-diferencias/"
+        },
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "secuencia-paso-a-paso-recogida-en-playa",
+      "heading": "2. Secuencia de cuatro pasos al recoger en playa o parque",
+      "paragraphs": [
+        "Antes de desmontar nada, desconecta la línea de vuelo con el nudo limpio y enróllala sin apretar en exceso; guardar la cuerda enrollada a tensión deforma los carretes de plástico con el calor.",
+        "Después, sacude la tela al aire todavía estirada, retira cualquier grano de arena de las fundas y conectores de goma, desmonta las crucetas y enrolla la vela con las puntas protegidas hacia dentro para evitar enganches al deslizarla dentro de la funda."
+      ],
+      "bullets": [
+        "No arrastres la cometa sobre asfalto ni grava al enrollarla: una sola piedra hace un microcorte en el ripstop.",
+        "Enrolla las colas largas en forma de ocho alrededor de la palma y asegúralas con una cinta de velcro.",
+        "Si el tejido está manchado de salitre, enjuágalo solo con agua dulce fría y déjalo secar extendido a la sombra."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una rasgadura en vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        }
+      ]
+    },
+    {
+      "id": "transporte-seguro-en-coche-y-avion",
+      "heading": "3. Cómo transportarla en maletero o avión sin aplastar varillas",
+      "paragraphs": [
+        "El enemigo silencioso durante los viajes veraniegos es el peso combinado con la temperatura: un maletero cerrado al sol supera fácilmente los 55 °C, lo suficiente para curvar varillas dobladas bajo una sombrilla o despegar refuerzos adhesivos de una vela nueva.",
+        "Para trayectos largos o equipaje facturado, introduce las fundas dentro de un tubo de envío postal de cartón duro o de PVC de 75–90 mm con tapón de rosca. Si viajas en mochila de cabina, deja en casa las cometas rígidas y lleva una parafoil blanda."
+      ],
+      "callout": {
+        "label": "Prohibido el sol directo tras guardar",
+        "text": "Deja siempre la bolsa en el suelo a la sombra o detrás de los asientos del coche. La exposición prolongada a los rayos UV vuelve quebradizo el poliéster y decolora las tintas en dos veranos."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de viaje plegables sin varillas",
+          "href": "/mejores-cometas-viaje-plegables/"
+        },
+        {
+          "label": "Varillas de fibra de carbono vs vidrio para cometas",
+          "href": "/varillas-fibra-carbono-vidrio-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "cuidados-de-larga-duracion-y-almacenaje",
+      "heading": "4. Dónde guardarla durante el invierno para estrenarla impecable",
+      "paragraphs": [
+        "En casa, el lugar perfecto es un armario seco, ventilado y con temperatura estable, dejando la funda apoyada en vertical o plana en una balda alta sin objetos encima. Nunca la dejes colgada del cordón de la brida durante meses, porque la humedad del ambiente y la tracción estática acaban marcando la costura.",
+        "Revisa el equipo una semana antes de primavera: estira las velas, comprueba que las tapas de goma de las varillas no están agrietadas y verifica que las líneas no tengan nudos ciegos. Un repaso de cinco minutos ahorra sustos el primer día ventoso."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores accesorios y kits de reparación para cometas",
+          "href": "/mejores-accesorios-reparacion-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo lavar una cometa llena de arena y sal en la lavadora?",
+      "answer": "No. El centrifugado y los detergentes agresivos dañan el recubrimiento impermeable del ripstop y debilitan las costuras. Mánguera o ducha con agua dulce fría, frote suave con esponja si hay barro y secado natural a la sombra son la forma correcta."
+    },
+    {
+      "question": "¿Es malo dejar las varillas transversales montadas toda la semana?",
+      "answer": "Si la cometa es una delta sencilla sin tensión extrema no ocurre nada por dejarla montada un par de días en una habitación fresca, pero desmontar las vergas para guardarla en funda evita que la fibra de vidrio o los conectores queden fatigados durante meses."
+    },
+    {
+      "question": "¿Cómo quito las arrugas marcadas de una vela que estuvo mal doblada?",
+      "answer": "En la mayoría de cometas de nylon y poliéster basta volarlas una tarde con brisa uniforme para que el viento estire la tela. Si persiste un pliegue fuerte, extiéndela plana bajo un peso ligero durante una noche; evita siempre aplicar plancha caliente directamente sobre el ripstop."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-delta-vs-diamante-diferencias",
+    "como-volar-cometa-primera-vez-paso-a-paso",
+    "mejor-edad-cometa-ninos-seguridad",
+    "mejores-cometas-adultos-principiantes"
+  ]
+}

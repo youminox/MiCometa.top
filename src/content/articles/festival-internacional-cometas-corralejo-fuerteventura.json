@@ -1,0 +1,213 @@
+{
+  "id": "info-138",
+  "slug": "festival-internacional-cometas-corralejo-fuerteventura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Festival Internacional de Cometas de Corralejo (Fuerteventura): Guía",
+  "metaDescription": "Festival Internacional de Cometas de Corralejo (Fuerteventura): Guía. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "festival cometas corralejo fuerteventura",
+  "secondaryKeywords": [
+    "festival cometas corralejo fuerteventura guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "festival cometas corralejo fuerteventura paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre festival cometas corralejo fuerteventura.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Desde infantiles hasta colosos de 20 – 30 m",
+    "windRange": "15 – 40 km/h (alisios de F3 a F6)",
+    "lines": "Dacron 200 – 500 lb (lifters) / 50 – 100 lb (viaje)",
+    "skillLevel": "Evento gratuito abierto a todos los públicos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "5 min",
+  "wordCount": 1091,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Festival Internacional de Cometas de Corralejo se celebra cada noviembre desde 1987 en las Grandes Playas del Parque Natural de las Dunas, en Fuerteventura. Con vientos alisios constantes y acceso gratuito, reúne a pilotos de todo el mundo en exhibiciones de cometas gigantes, talleres familiares, vuelo acrobático y una jornada costera en la playa de La Concha, El Cotillo.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Fiber Tubes",
+      "badge": "Repuesto de Viaje",
+      "bestFor": "Pilotar con tranquilidad en festivales costeros llevando varillas ligeras de recambio para vientos alisios fuertes",
+      "wingspanSpec": "2 – 8 mm OD · 500 – 1000 mm",
+      "windRangeSpec": "Apto hasta rachas F6 en arena",
+      "lineSpec": "Tubo hueco pultruido de alta rigidez",
+      "priceRange": "12 – 28 €/$",
+      "keySpecs": [
+        "Cabe fácilmente dentro de la funda rígida de viaje",
+        "Permite sustituir un borde de ataque o separador partido",
+        "Resiste la corrosión del salitre atlántico"
+      ],
+      "pros": [
+        "Evita quedarse sin volar a mitad de una semana en la isla",
+        "Compatible con múltiples cometas delta y acrobáticas"
+      ],
+      "cons": [
+        "Requiere sierra pequeña si necesitas igualar la longitud exacta",
+        "No incluye conectores de goma ni topes finales"
+      ],
+      "analysis": "En Fuerteventura los alisios superan con facilidad los 25–30 km/h durante varios días seguidos. Llevar dos tubos de carbono de repuesto en la maleta marca la diferencia ante un aterrizaje brusco sobre la arena dura.",
+      "queryES": "9KM DWLIFE tubos fibra carbono repuesto cometa",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Spar"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Repair Tape",
+      "badge": "Kit de Dunas",
+      "bestFor": "Sellar micro-cortes provocados por viento fuerte, arenilla abrasiva o contacto accidental con conchas",
+      "wingspanSpec": "Ancho 5 cm × 10 m",
+      "windRangeSpec": "Adhesión firme bajo sol intenso y humedad marina",
+      "lineSpec": "Translúcida impermeable de alta resistencia",
+      "priceRange": "9 – 18 €/$",
+      "keySpecs": [
+        "Se corta con tijeras pequeñas en segundos",
+        "No añade peso perceptible en velas ligeras",
+        "Apta para ripstop nylon y poliéster"
+      ],
+      "pros": [
+        "Solución instantánea entre mangas de exhibición",
+        "Frena el deshilachado del tejido bajo ráfagas F5"
+      ],
+      "cons": [
+        "Necesita limpiar bien arena y sal antes de pegar",
+        "No reemplaza costuras estructurales bajo cargas de tracción"
+      ],
+      "analysis": "El viento sostenido del Atlántico convierte una grieta de un centímetro en una rotura larga en minutos. Un rollo pequeño en la mochila resuelve la mayoría de incidencias sin abandonar la playa.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Repair Tape Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "historia-y-entorno-de-las-dunas",
+      "heading": "1. Casi cuatro décadas de historia frente a Lobos",
+      "paragraphs": [
+        "Nacido en 1987 por iniciativa de un pequeño grupo de aficionados al vuelo de cometas, el festival de Corralejo se convirtió con el paso de los años en la cita cometística más veterana y reconocida de España. Desde 2003 el Ayuntamiento de La Oliva respalda oficialmente su organización dentro del calendario turístico insular, manteniendo el acceso libre y gratuito para todos los asistentes.",
+        "La magia del enclave explica su éxito continuo: el Parque Natural de las Dunas de Corralejo ofrece kilómetros de arena dorada sin obstáculos, brisa atlántica limpia con vistas al Islote de Lobos y temperaturas suaves en noviembre (entre 20 y 24 °C). En ediciones recientes, como la 39.ª celebrada del 9 al 15 de noviembre de 2026, el programa incluye además una jornada dedicada en la playa de La Concha, en El Cotillo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "programa-habitual-y-disciplinas",
+      "heading": "2. Qué ver cada día: gigantes, talleres y acrobáticas",
+      "paragraphs": [
+        "El festival suele durar una semana completa en la primera quincena de noviembre y combina exhibiciones estáticas de enormes cometas hinchables —pulpos, mantarrayas, ballenas, personajes y turbinas de line laundry— con vuelos sincronizados de cometas acrobáticas de dos y cuatro hilos.",
+        "Los fines de semana concentran la mayor afluencia familiar gracias a los talleres infantiles de construcción y pintura de cometas, zonas de viento para debutantes, competiciones creativas y sesiones fotográficas al amanecer o atardecer, cuando la luz lateral resalta las velas translúcidas sobre el océano."
+      ],
+      "table": {
+        "headers": [
+          "Dato práctico",
+          "Detalle habitual del evento",
+          "Recomendación para visitantes"
+        ],
+        "rows": [
+          [
+            "Fechas habituales",
+            "Primera quincena de noviembre (7 días)",
+            "Reserva alojamiento con 2–4 meses de antelación"
+          ],
+          [
+            "Sede principal",
+            "Grandes Playas (Parque Natural de Corralejo)",
+            "Acude temprano para aparcar con calma"
+          ],
+          [
+            "Sede secundaria",
+            "Playa de La Concha (El Cotillo, jueves)",
+            "Ideal para fotos con marea baja y agua turquesa"
+          ],
+          [
+            "Entrada y talleres",
+            "Acceso público gratuito",
+            "Inscribe pronto a los niños en los talleres de fin de semana"
+          ],
+          [
+            "Viento característico",
+            "Alisios N-NE de 15 – 35 km/h (F3 – F5)",
+            "Lleva cometas preparadas para viento medio-fuerte"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar cometas gigantes con anclaje y estaca",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "que-equipo-llevar-si-viajas-a-volar",
+      "heading": "3. Qué cometa y repuestos meter en la maleta",
+      "paragraphs": [
+        "Si viajas desde la península o Latinoamérica en avión, olvida los armazones de una pieza de 1,6 metros. Lo más práctico es llevar cometas plegables de viaje (parafoils sin varillas de 1,4 a 2,0 m² o deltas desmontables en funda corta), líneas en buen estado y gafas de sol polarizadas para evitar el deslumbramiento sobre la arena clara.",
+        "Ten en cuenta que los vientos alisios de Corralejo suelen ser más potentes y constantes que los de parques interiores. Una cometa ultraligera de viento suave puede doblar sus varillas si no regulas la brida o si suben las rachas a media tarde; añade también crema solar, cortavientos ligero y tu propio kit básico de cinta ripstop y tubos de carbono."
+      ],
+      "bullets": [
+        "Respeta las áreas delimitadas: los pilotos invitados anclan líneas de 300 a 500 lb bajo fuerte tensión.",
+        "No cruces por delante ni por detrás de las estacas de los colosos inflables ni de los campos de vuelo acrobático.",
+        "Sacude la arena fina de las velas y cremalleras al volver al hotel y enjuaga con agua dulce las partes metálicas al finalizar el viaje."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de viaje plegables",
+          "href": "/mejores-cometas-viaje-plegables/"
+        },
+        {
+          "label": "Cómo reparar una rasgadura en vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Cómo reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "sostenibilidad-en-espacio-protegido",
+      "heading": "4. Vuelo responsable en un espacio natural protegido",
+      "paragraphs": [
+        "Al celebrarse dentro de un Parque Natural de dunas móviles y aves esteparias, la convivencia con el entorno resulta clave para garantizar que el festival siga cumpliendo décadas. Utiliza únicamente los accesos peatonales y pasarelas señalizadas, recoge todos los restos de cinta, cordel o bridas cortadas y evita pisar la vegetación dunar.",
+        "El festival apuesta en los últimos años por talleres medioambientales y campañas de residuos cero: si vuelas en la zona libre asignada al público, asegura bien tus bolsas ligeras para que el alisio no las arrastre hacia el mar ni hacia las dunas."
+      ],
+      "callout": {
+        "label": "Consejo para fotógrafos y familias",
+        "text": "Entre las 9:30 y las 11:30 h el viento suele ser algo más amable para volar con niños y la arena aún no está demasiado concurrida; por la tarde brillan las cometas gigantes bajo la luz rasante sobre Lobos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta entrada o reserva para asistir al Festival de Corralejo?",
+      "answer": "No. Todas las exhibiciones aéreas en las Grandes Playas y en El Cotillo son de acceso libre y gratuito. Solo algunos talleres infantiles puntuales asignan plazas por orden de llegada en la carpa de la organización."
+    },
+    {
+      "question": "¿Puedo volar mi propia cometa durante el festival?",
+      "answer": "Sí, pero únicamente en las áreas libres alejadas del perímetro reservado a los pilotos acreditados y a las cometas gigantes. Pregunta a los coordinadores de playa para evitar cruces con líneas gruesas en tensión."
+    },
+    {
+      "question": "¿Qué temperatura y viento esperar en noviembre en Fuerteventura?",
+      "answer": "Suelen registrarse máximas agradables de 21 a 24 °C con bastante sol y vientos alisios constantes de fuerza 3 a 5 Beaufort (15 a 35 km/h). Conviene llevar protección solar alta, gorra ajustada y un cortavientos para el atardecer."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

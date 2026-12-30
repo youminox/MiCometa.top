@@ -1,0 +1,205 @@
+{
+  "id": "info-98",
+  "slug": "nudo-ocho-lazada-lineas-cometas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Nudo en Ocho, As de Guía y Nudo de Prusik Aplicados a Cometas",
+  "metaDescription": "Nudo en Ocho, As de Guía y Nudo de Prusik Aplicados a Cometas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "nudo en ocho lazada cometa",
+  "secondaryKeywords": [
+    "nudo en ocho lazada cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "nudo en ocho lazada cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre nudo en ocho lazada cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Todos los rangos",
+    "lines": "1 / 2 / 4 líneas",
+    "skillLevel": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min",
+  "wordCount": 996,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El nudo en ocho por seno crea una lazada fija y resistente en el extremo de tu línea de cometa; el as de guía permite fijar cabos bajo fuerte carga sin azocarse y el nudo de Prusik sujeta adornos o cámaras a mitad de cuerda sin cortar el hilo. Combinados cubren casi cualquier montaje de vuelo.",
+  "products": [
+    {
+      "name": "Emma Kites Dyneema Spectra",
+      "badge": "Alta tenacidad",
+      "bestFor": "Juegos deportivos de 2 y 4 líneas con manguitos en los extremos",
+      "wingspanSpec": "50 – 300 m · 0,6–1,5 mm",
+      "windRangeSpec": "Ligero a fuerte (6–45 km/h)",
+      "lineSpec": "UHMWPE trenzado 45 – 300 lb",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Muy bajo estiramiento (<2 %)",
+        "Superficie lisa de baja fricción",
+        "Necesita manguito protector al anudar"
+      ],
+      "pros": [
+        "Respuesta inmediata de dirección en acrobáticas",
+        "Gran relación resistencia-grosor para reducir arrastre"
+      ],
+      "cons": [
+        "Sin sleeving un nudo simple pierde fuerza y puede resbalar"
+      ],
+      "analysis": "En líneas lisas de polietileno UHMWPE los nudos convencionales se aprietan mucho más que en el poliéster trenzado. Remata siempre cada cabo con funda tubular (sleeve) antes de formar el nudo en ocho por seno para mejorar el radio de curvatura y evitar deslizamientos.",
+      "queryES": "Emma Kites linea Dyneema UHMWPE cometa",
+      "queryUS": "Emma Kites Dyneema Spectra Kite Line"
+    },
+    {
+      "name": "Emma Kites ABS 8 inch (incluye versión 8.7\" / 22 cm)",
+      "badge": "Fácil de anudar con Dacron",
+      "bestFor": "Cometas de una línea, colas y adornos montados con Prusik",
+      "wingspanSpec": "20 – 22 cm (~414 g en 8.7\")",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Vacío o con 155 m (500 ft) Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Cuerda Dacron trenzada con buen agarre",
+        "Freno de bloqueo y clip giratorio",
+        "Rodamientos suaves para recogida bajo tensión"
+      ],
+      "pros": [
+        "El Dacron sujeta muy bien el nudo de Prusik y el as de guía",
+        "Permite fijar cargas y spinners en segundos"
+      ],
+      "cons": [
+        "El clip metálico conviene revisarlo antes de viento F4+"
+      ],
+      "analysis": "La textura trenzada del Dacron de 120 lb da la fricción exacta para que un Prusik se quede clavado donde lo pones y se deslice con la mano en cuanto aflojas la carga. Es el compañero ideal para practicar estos tres nudos clásicos.",
+      "queryES": "Emma Kites carrete ABS 8 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-tres-nudos-esenciales",
+      "heading": "1. Qué función cumple cada nudo y cuánta resistencia conserva",
+      "paragraphs": [
+        "Cualquier doblez pronunciado en una cuerda reduce su carga máxima de rotura porque las fibras interiores reciben compresión mientras las exteriores se estiran. Por eso no conviene improvisar nudos de zapato ni lazos dobles aleatorios en líneas sometidas a tirones."
+      ],
+      "table": {
+        "headers": [
+          "Nudo",
+          "Uso principal en cometas",
+          "Retención aprox. (Dacron)",
+          "Facilidad para desatar"
+        ],
+        "rows": [
+          [
+            "Ocho por seno (Figure-8 loop)",
+            "Lazada terminal de línea o tope de brida",
+            "70 – 80 %",
+            "Media (bueno en uso fijo)"
+          ],
+          [
+            "As de guía (Bowline)",
+            "Anclajes, estacas y lazos de gran carga",
+            "65 – 75 %",
+            "Muy alta tras tirón fuerte"
+          ],
+          [
+            "Nudo de Prusik",
+            "Enganchar adornos, colas o cámaras KAP",
+            "Bloqueo por fricción",
+            "Instantánea sin tensión"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "como-hacer-nudo-ocho-lazada",
+      "heading": "2. Nudo en ocho por seno: la lazada perfecta para el extremo",
+      "paragraphs": [
+        "El nudo en ocho por seno es el preferido para crear el bucle permanente donde después conectarás la cabeza de alondra. También funciona de maravilla como nudo tope en el extremo de una brida porque presenta un perfil abultado que impide que la presilla resbale."
+      ],
+      "bullets": [
+        "Dobla los últimos 15 centímetros de la línea sobre sí mismos para trabajar en doble (formando un seno).",
+        "Crea un bucle y pasa la punta doblada por detrás del tramo principal y luego por delante dando un giro completo de 360 grados.",
+        "Introduce el seno por el interior del ojo superior para dibujar la forma simétrica de un número ocho.",
+        "Peina las vueltas para que no queden cruzadas y tira con firmeza; deja un chicote libre de al menos 3 centímetros."
+      ],
+      "callout": {
+        "label": "Atención en líneas Dyneema o Spectra",
+        "text": "Si usas UHMWPE sin funda, un nudo en ocho sencillo puede resbalar bajo carga brusca. Añade primero un manguito tubular (sleeve) o realiza un doble paso final antes de peinar la lazada."
+      },
+      "inlineLinks": [
+        {
+          "label": "Qué significan lb, kp y daN en hilos de cometa",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "as-de-guia-para-anclajes",
+      "heading": "3. As de guía (bowline): anclar sin arrepentirse al recoger",
+      "paragraphs": [
+        "Cuando vuelas una cometa grande de una línea o aseguras un carrete a una estaca o poste, un nudo en ocho sometido a 30 kilos de tirón continuo puede quedar soldado durante horas. El as de guía brilla justo en ese escenario: crea un ojo fijo que no estrangula el objeto y se desmonta en dos segundos rompiendo su puente trasero.",
+        "Para atarlo, haz una pequeña vuelta cerrada en el tramo firme, sube el extremo libre desde abajo por el ojo, rodéalo por detrás de la línea tensa y vuelve a bajarlo por el mismo ojo. Ajústalo tirando de los dos cabos paralelos del extremo libre junto al borde de la lazada."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    },
+    {
+      "id": "nudo-prusik-para-adornos",
+      "heading": "4. Nudo de Prusik: colgar mangas, turbinas y cámaras a mitad de cuerda",
+      "paragraphs": [
+        "Si alguna vez te has preguntado cómo fijan los pilotos de festivales diez adornos a lo largo de una misma línea principal sin cortarla, la respuesta es el nudo de Prusik. Requiere un aro cerrado de cordino algo más fino que la cuerda principal (entre un 60 y un 80 % de su grosor para lograr el máximo agarre).",
+        "Apoya el aro sobre la línea tensa y pasa el otro extremo por dentro dando dos o tres vueltas completas en el mismo sentido, asegurándote de que todas las espiras queden ordenadas lado a lado. Al tirar del anillo hacia abajo las vueltas muerden la cuerda principal y no se mueven ni un milímetro; al empujarlo con los dedos sin carga se desliza libremente para recolocarlo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Carretes ABS con freno y rodamientos",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no usar un nudo simple o un nudo llano para unir líneas?",
+      "answer": "Un nudo simple reduce la resistencia de la cuerda hasta casi la mitad y se aprieta hasta volverse imposible de desatar. El ocho por seno y el as de guía mantienen curvas mucho más amplias y se mantienen fiables con ráfagas."
+    },
+    {
+      "question": "¿Qué grosor de cordino necesito para hacer un Prusik que no resbale?",
+      "answer": "Como referencia práctica, el cordino auxiliar del Prusik debe medir en torno al 65 o 75 % del diámetro de la línea principal. Si usas el mismo grosor sobre una cuerda lisa, puede deslizarse; añadir una tercera vuelta aumenta bastante el agarre."
+    },
+    {
+      "question": "¿Se puede usar un as de guía con líneas de Dyneema muy lisas?",
+      "answer": "No es la mejor opción sobre fibra desnuda porque tiende a escurrirse cuando se relaja la tensión. Reserva el as de guía para Dacron trenzado o cordinos de anclaje con buena fricción, y en Dyneema usa ocho con manguito o costura empalmada."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

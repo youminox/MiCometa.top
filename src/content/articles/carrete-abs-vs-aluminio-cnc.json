@@ -1,0 +1,264 @@
+{
+  "id": "tx-120",
+  "slug": "carrete-abs-vs-aluminio-cnc",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Carrete ABS con Freno vs Aluminio CNC: ¿Cuál Necesitas?",
+  "metaDescription": "Peso, durabilidad con salitre marino, suavidad de rodamientos y precio comparados para cometas de 1 hilo pequeñas y gigantes.",
+  "primaryKeyword": "carrete abs vs aluminio cnc cometas",
+  "secondaryKeywords": [
+    "carrete abs vs aluminio cnc cometas amazon",
+    "emma kites abs reel",
+    "carretes, líneas y accesorios",
+    "diferencias carrete abs vs aluminio cnc cometas"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Emma Kites ABS Reel y Emma Kites Aluminum CNC Reel.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Aluminum CNC Reel"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Diámetro 22 – 28 cm (8,7\" a 11\")",
+    "windRange": "F2 – F6 según resistencia de línea",
+    "lines": "Dacron / Kevlar 80 – 300 lb",
+    "skillLevel": "Familias (ABS) / Gigantes y festivales (CNC)",
+    "frame": "Plástico ABS vs Aluminio anodizado CNC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min",
+  "wordCount": 1346,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El carrete ABS con rodamientos es la opción ganadora para casi todas las cometas de 1 hilo familiares y medianas por su ligereza (~414–600 g), resistencia natural al salitre y precio contenido (18–75 €). El aluminio CNC está reservado para cometas gigantes y lifters con líneas de 150 a 300 lb, donde su rigidez cero flexión y freno progresivo evitan deformaciones bajo carga elevada.",
+  "comparisonTable": {
+    "caption": "Cara a cara: Emma Kites ABS Reel frente a Aluminio CNC y opción híbrida",
+    "headers": [
+      "Factor clave",
+      "Emma Kites ABS 10.6\"",
+      "Emma Kites Aluminum CNC 10.6\"",
+      "9KM DWLIFE ABS + Metal 10.6\""
+    ],
+    "rows": [
+      [
+        "Material principal",
+        "Plástico ABS + herrajes",
+        "Aluminio anodizado CNC",
+        "Tambor ABS + ejes metálicos"
+      ],
+      [
+        "Peso aproximado",
+        "~600 g (414 g en 8.7\")",
+        "~1,2 – 1,5 kg",
+        "~450 – 650 g"
+      ],
+      [
+        "Capacidad de carga",
+        "Hasta ~150–200 lb moderadas",
+        "150 – 300+ lb sostenidas",
+        "80 – 200 lb"
+      ],
+      [
+        "Corrosión / Salitre",
+        "El tambor nunca se oxida",
+        "Muy buena (revisar anodizado)",
+        "Excelente en tambor, cuidar ejes"
+      ],
+      [
+        "Tipo de freno",
+        "Trinquete + freno manual/pulgar",
+        "Freno progresivo + carraca",
+        "Trinquete + guía 360°"
+      ],
+      [
+        "Precio orientativo",
+        "45 – 75 €/$ (8.7\": 18–28 €)",
+        "75 – 115 €/$",
+        "32 – 48 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Emma Kites ABS Reel (8.7\" – 10.6\")",
+      "badge": "Mejor Compra General",
+      "bestFor": "Familias, deltas medianas y cometas blandas de ocio que buscan suavidad de rodamiento sin cargar con más de un kilo",
+      "wingspanSpec": "22 cm (8.7\") a 26,9 cm (10.6\")",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Dacron 80 – 200 lb (según versión)",
+      "priceRange": "18 – 75 €/$ (según diámetro)",
+      "keySpecs": [
+        "Tambor moldeado en plástico ABS de alto impacto",
+        "Rodamiento de bolas sellado en acero inoxidable",
+        "Guía omnidireccional de hilo y trinquete antirretorno",
+        "Versiones 8.7\" ligeras (~414 g) y 10.6\" de gran capacidad (~600 g)"
+      ],
+      "pros": [
+        "Peso ideal para sesiones largas a pulso sin fatigar la muñeca",
+        "El cuerpo ABS no sufre oxidación ni golpes de abolladura",
+        "Excelente relación prestaciones-precio"
+      ],
+      "cons": [
+        "Bajo tensión muy alta sostenida puede flexionar ligeramente el borde",
+        "No diseñado para grandes lifters de 7–10 m² en viento F5"
+      ],
+      "analysis": "Para el 90 % de quienes vuelan deltas de 1,6 m, cobras de 15 m o pulpos de 4 m, un carrete ABS de buena marca ofrece el equilibrio perfecto entre comodidad, suavidad y presupuesto.",
+      "queryES": "Emma Kites carrete ABS freno rodamientos cometa",
+      "queryUS": "Emma Kites 10.6 inch ABS Kite Reel Winder"
+    },
+    {
+      "name": "Emma Kites Aluminum CNC 10.6\"",
+      "badge": "Carga Pesada / Gigantes",
+      "bestFor": "Pilotos de cometas gigantes, trilobites y adornos pesados que trabajan con líneas de 150 a 300 lb y anclaje de suelo",
+      "wingspanSpec": "27 cm (10,6\") · Perfil ancho",
+      "windRangeSpec": "12 – 45 km/h (3 – 6 Bft)",
+      "lineSpec": "200 – 500 m Dacron o Kevlar 150 – 300 lb",
+      "priceRange": "75 – 115 €/$",
+      "keySpecs": [
+        "Chasis fresado CNC en aluminio anodizado sin holguras",
+        "Rodamientos sellados inoxidables de alta suavidad",
+        "Freno manual progresivo con carraca apto para guantes gruesos",
+        "Guía giratoria 360° pulida sin rebabas"
+      ],
+      "pros": [
+        "Rigidez estructural total: jamás abre las paredes bajo compresión de línea",
+        "Sensación mecánica impecable en recogidas exigentes",
+        "Construido para durar décadas con un mínimo aclarado"
+      ],
+      "cons": [
+        "Cerca del doble de peso que un ABS equivalente",
+        "Inversión elevada e innecesaria para deltas infantiles"
+      ],
+      "analysis": "Cuando enrollas 300 metros de Dacron grueso bajo la fuerza de un gigante en F4, el plástico sufre compresión radial y llega a rozar. El fresado CNC en aluminio resuelve ese límite de raíz.",
+      "queryES": "Emma Kites carrete aluminio CNC cometa gigante",
+      "queryUS": "Emma Kites Aluminum CNC Kite Reel 10.6"
+    },
+    {
+      "name": "9KM DWLIFE ABS + Metal 10.6\" (Híbrido)",
+      "badge": "Puente Intermedio",
+      "bestFor": "Quienes desean dar el paso a cometas medianas-grandes con herrajes firmes gastando menos de 50 €",
+      "wingspanSpec": "27 cm (10,6\") · ~450 – 650 g",
+      "windRangeSpec": "8 – 35 km/h (2 – 5 Bft)",
+      "lineSpec": "Apto para Dacron 80 – 200 lb",
+      "priceRange": "32 – 48 €/$",
+      "keySpecs": [
+        "Tambor ligero ABS combinado con ejes y guía metálica",
+        "Rodamientos inoxidables y guía giratoria 360°",
+        "Precio intermedio para cometas de 1 hilo medianas y grandes"
+      ],
+      "pros": [
+        "Contiene el peso sin renunciar a puntos críticos reforzados en metal",
+        "Precio muy competitivo para estrenar diámetro de 10,6\""
+      ],
+      "cons": [
+        "Tacto de freno menos fino que el aluminio CNC mecanizado",
+        "Menor aguante máximo que un tambor metálico macizo"
+      ],
+      "analysis": "La opción puente si ya te queda corto el carrete escolar pero todavía no necesitas las cargas extremas que justifican un CNC de 100 euros.",
+      "queryES": "9KM DWLIFE carrete cometa 27cm freno rodamientos",
+      "queryUS": "9KM DWLIFE 27cm Kite Reel Winder Brake"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-y-fatiga-en-mano",
+      "heading": "Peso y ergonomía: la diferencia tras una hora en la playa",
+      "paragraphs": [
+        "La primera variable que se nota en cuanto sostienes ambos carretes es el peso en vacío, antes siquiera de cargar 300 metros de cuerda. Un Emma Kites ABS de 8,7\" pesa apenas 414 gramos y el de 10,6\" ronda los 600 gramos; un cuerpo mecanizado en aluminio CNC de diámetro equivalente suele superar el kilo largo.",
+        "Si vuelas cometas familiares que se mantienen en mano toda la tarde, ahorrar medio kilo en el antebrazo se agradece muchísimo, especialmente si compartes el mando con niños o adolescentes. El CNC cobra todo su sentido cuando el carrete trabaja sujeto al arnés, correa de hombro o junto a la estaca durante maniobras con gigantes."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis del carrete Emma Kites ABS con rodamientos",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        },
+        {
+          "label": "Mejores carretes de cometas con rodamientos y freno",
+          "href": "/mejores-carretes-cometas-rodamientos-freno/"
+        }
+      ]
+    },
+    {
+      "id": "compresion-de-linea-y-resistencia-mecanica",
+      "heading": "El verdadero límite del plástico: la compresión radial",
+      "paragraphs": [
+        "Mucha gente piensa que un carrete ABS solo se rompe al caerse al suelo, pero el fallo más silencioso ocurre por compresión radial. Cada vuelta de línea Dacron o Kevlar enrollada bajo fuerte tensión ejerce unos kilos hacia adentro; tras 100 o 200 vueltas con un gigante de 7 m² en viento F4, esa fuerza sumada abre las paredes laterales de un tambor de plástico hasta trabar el giro o agrietar el eje.",
+        "El aluminio anodizado fresado por CNC elimina ese riesgo gracias a sus tolerancias exactas y a su módulo de rigidez muy superior. Además, permite montar sistemas de freno manual o de disco más progresivos para dosificar la salida de cuerda usando guantes gruesos."
+      ],
+      "bullets": [
+        "Hasta 80 – 120 lb en ocio: ABS de 8,7\" sobra y resulta mucho más cómodo.",
+        "120 – 200 lb en cometas medianas/cobras 15 m: ABS 10,6\" o híbrido 9KM.",
+        "200 – 350+ lb en trilobites, pulpos gigantes o lifters: aluminio CNC obligatorio."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir el grosor de línea según la envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Diferencia entre libras, kp y daN en líneas",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "salitre-arena-y-mantenimiento",
+      "heading": "Salitre marino y arena fina: cómo envejecen los rodamientos",
+      "paragraphs": [
+        "Tanto el plástico ABS como el aluminio anodizado toleran bien el ambiente marino, pero el punto vulnerable en ambos es idéntico: el rodamiento de bolas y el pasador del trinquete. Un solo día apoyando el carrete abierto sobre arena húmeda basta para introducir granos de sílice en la pista interna.",
+        "En un carrete ABS no habrá corrosión en el chasis nunca, mientras que en el CNC conviene comprobar que no queden raspones profundos en el anodizado. En cualquiera de los dos casos, basta con enjuagar suavemente la zona del eje con agua dulce (sin chorro a presión), secar bien y añadir cada temporada una gota mínima de lubricante seco."
+      ],
+      "callout": {
+        "label": "Truco contra el aprisionamiento del tambor",
+        "text": "Si vuelas con viento fuerte usando un carrete ABS, nunca recojas toda la línea en tensión máxima: camina hacia la cometa (walk-down) o libera carga antes de enrollar las últimas 40 vueltas para evitar reventar las tapas laterales."
+      }
+    },
+    {
+      "id": "cual-comprar-segun-tu-cometa",
+      "heading": "Cuándo amortizas el precio de un CNC (y cuándo estás pagando de más)",
+      "paragraphs": [
+        "Pagar entre 75 y 115 € por un carrete CNC para volar una delta de 20 € en brisa suave es desproporcionado y hará la sesión menos ágil. Guarda ese presupuesto para una segunda cometa o mejor línea Dacron.",
+        "Por el contrario, si ya tienes una cometa piloto, un trilobite de 7 m² o planeas volar en playas de viento constante F4–F5 varias veces al mes, el aluminio CNC se paga solo en seguridad, suavidad de freno y años de vida sin deformaciones."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido: ABS, Híbrido o Aluminio CNC",
+    "paragraphs": [
+      "Elige el Emma Kites ABS Reel (8,7\" o 10,6\") si vuelas deltas familiares, pulpos recreativos o cobras hasta 15 metros con viento F2 a F4: ligero, inoxidable y al mejor precio por prestación.",
+      "Elige el Emma Kites Aluminum CNC 10.6\" si manejas cometas gigantes, líneas de 150 a 300 lb o sesiones costeras frecuentes con estaca donde la compresión de cuerda y la suavidad del freno son prioritarias. El 9KM DWLIFE híbrido funciona muy bien como escalón económico intermedio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El aluminio CNC es completamente inmune al agua de mar?",
+      "answer": "El aluminio anodizado resiste muy bien el salitre, pero no es inmune si se golpea contra piedras y pierde la capa protectora. Lo más sensible siguen siendo los rodamientos y muelles de acero, por lo que conviene aclarar el carrete con agua dulce tras la playa."
+    },
+    {
+      "question": "¿Puedo usar un carrete de 1 hilo ABS para volar cometas acrobáticas de 2 líneas?",
+      "answer": "No es recomendable. Las cometas acrobáticas y de tracción necesitan bobinas planas (winders) para igualar la longitud de ambas líneas y correas o manillas en las manos durante el vuelo."
+    },
+    {
+      "question": "¿Qué diámetro conviene elegir entre 8,7\" y 10,6\"?",
+      "answer": "Para manos pequeñas, niños y hasta 150 metros de línea de 50–100 lb, 8,7\" (22 cm) es más cómodo. Para adultos y 200–400 metros de línea más gruesa (120–300 lb), 10,6\" (27 cm) recoge más rápido por vuelta."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

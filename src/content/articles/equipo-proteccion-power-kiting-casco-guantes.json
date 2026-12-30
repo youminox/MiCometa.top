@@ -1,0 +1,238 @@
+{
+  "id": "info-61",
+  "slug": "equipo-proteccion-power-kiting-casco-guantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Equipo de Protección para Power Kiting: Casco, Guantes, Arnés y Gafas",
+  "metaDescription": "Equipo de Protección para Power Kiting: Casco, Guantes, Arnés y Gafas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "equipo proteccion power kiting",
+  "secondaryKeywords": [
+    "equipo proteccion power kiting guia",
+    "consejos cometas de tracción",
+    "equipo proteccion power kiting paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre equipo proteccion power kiting.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Vuelo fuerte: 15 – 45 km/h (3 – 6 Bft)",
+    "lines": "Dyneema 75 – 250 daN · seguridad kite killers",
+    "skillLevel": "Todos los niveles de tracción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min",
+  "wordCount": 1108,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El equipo de protección para power kiting evita quemaduras por línea, traumatismos craneales y lesiones articulares cuando una racha te arrastra. En vuelo estático bastan guantes completos, gafas UV y kite killers; en kitebuggy, landboard o snowkite pasan a ser obligatorios el casco homologado, rodilleras, calzado firme y un arnés con sistema de suelta rápida.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Estático De Iniciación",
+      "bestFor": "Empezar en power kiting en playa practicando postura y uso de guantes antes de subir a superficies mayores",
+      "wingspanSpec": "180 cm · Alt. ~62 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Foil de 2 hilos noble y resistente a impactos contra arena",
+        "Correas de muñeca incluidas y montaje sin varillas",
+        "Exige guantes si el viento supera 28–30 km/h"
+      ],
+      "pros": [
+        "Muy estable para interiorizar el control de ventana",
+        "Ocupa muy poco espacio y no se rompe en caídas"
+      ],
+      "cons": [
+        "No incluye frenos traseros ni kite killers de serie",
+        "Su velocidad en F5 puede sorprender a quien no flexiona rodillas"
+      ],
+      "analysis": "Antes de invertir en arnés o buggy, dominar una 1,8 m² con calzado firme y guantes te enseña a leer la fuerza de la zona de potencia sin asumir riesgos excesivos.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa traccion",
+      "queryUS": "HQ Symphony Beach III 1.8 Parafoil Kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer",
+      "badge": "Barra Con Seguridad",
+      "bestFor": "Practicar el control con barra y leash de seguridad antes de usar arnés en kitesurf o landboard",
+      "wingspanSpec": "150 – 250 cm según versión (1.5 / 2.0 / 2.5)",
+      "windRangeSpec": "10 – 40 km/h (2 – 5 Bft)",
+      "lineSpec": "Dyneema 2 – 3 líneas con leash de muñeca",
+      "priceRange": "110 – 175 €/$",
+      "keySpecs": [
+        "Sistema de 3ª línea (en versión Quad/Play) para anular tiro rápido",
+        "Barra acolchada con agarre seguro incluso con guantes",
+        "Tejido robusto para aprendizaje escolar intensivo"
+      ],
+      "pros": [
+        "Permite familiarizarse con la lógica del quick release desde el inicio",
+        "Construcción muy duradera frente a golpes repetidos"
+      ],
+      "cons": [
+        "Precio notablemente más alto que un foil básico de 2 líneas",
+        "No sustituye un arnés ni un equipo acuático completo"
+      ],
+      "analysis": "Entrenar el reflejo de soltar la barra y activar la línea de seguridad con una trainer como la Uniq reduce muchos errores cuando más adelante te enganchas a un arnés.",
+      "queryES": "Peter Lynn Uniq Trainer cometa barra",
+      "queryUS": "Peter Lynn Uniq Trainer Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matriz-de-proteccion-por-disciplina",
+      "heading": "1. Qué protección necesitas según la modalidad de power kiting",
+      "paragraphs": [
+        "No es lo mismo volar una cometa de 1,8 m² estático en brisa suave que rodar a 40 km/h en un kitebuggy o saltar con landboard sobre césped. Adaptar la protección al riesgo real te permite disfrutar con libertad sin sentirte incómodo ni quedar expuesto a lesiones evitables.",
+        "La estadística en clubes de tracción es clara: la mayoría de incidentes leves son quemaduras de Dyneema en las manos y esguinces de tobillo por calzado inadecuado, mientras los golpes más serios ocurren cuando se rueda sin casco o se queda bloqueado en un arnés sin suelta rápida."
+      ],
+      "table": {
+        "headers": [
+          "Elemento",
+          "Estático (2–3 m²)",
+          "Kitebuggy",
+          "Landboard / ATB",
+          "Snowkite"
+        ],
+        "rows": [
+          [
+            "Casco homologado",
+            "Recomendado en F4+",
+            "Obligatorio (EN 1078/1385)",
+            "Obligatorio",
+            "Obligatorio (EN 1077)"
+          ],
+          [
+            "Guantes completos",
+            "Muy recomendado",
+            "Obligatorio",
+            "Obligatorio",
+            "Obligatorio (térmicos)"
+          ],
+          [
+            "Gafas UV con cinta",
+            "Obligatorio (sol/arena)",
+            "Obligatorio (cerradas/envolventes)",
+            "Obligatorio",
+            "Obligatorio (máscara)"
+          ],
+          [
+            "Arnés + quick release",
+            "No necesario al inicio",
+            "Asiento (con suelta)",
+            "Cintura o asiento",
+            "Cintura o asiento"
+          ],
+          [
+            "Rodilleras / espaldera",
+            "Opcional",
+            "Recomendado",
+            "Obligatorio (con muñequeras)",
+            "Recomendado"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Guía de iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        },
+        {
+          "label": "Cómo elegir el tamaño de cometa según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        }
+      ]
+    },
+    {
+      "id": "casco-guantes-y-gafas-detalles-clave",
+      "heading": "2. Cómo elegir casco, guantes y gafas que realmente funcionen en playa",
+      "paragraphs": [
+        "En cascos, prioriza un modelo abierto de deportes de acción (skate, BMX o nieve) certificado según norma EN 1078 o equivalente, que cubra bien la nuca sin restarte visión periférica hacia arriba ni impedir escuchar avisos de otros pilotos. Evita cascos de ciclismo de carretera muy estrechos en la parte trasera si sueles mirar al cenit durante horas.",
+        "Respecto a los guantes, descarta los de lana o algodón: una línea Dyneema bajo carga los corta y se incrusta en la palma. Busca guantes de dedos completos con refuerzo de cuero sintético o amara, buen agarre en muñeca y tacto suficiente para notar frenos. Completa con gafas polarizadas envolventes sujetas con cinta elástica para protegerte del viento, la sal y los granos de arena que levanta la propia cometa."
+      ],
+      "bullets": [
+        "Comprueba que la visera del casco no tape la zona superior de la ventana de viento.",
+        "Elige guantes ajustados para evitar que la tela sobrante se enganche en mosquetones.",
+        "En verano usa protección solar labial y facial: el reflejo de la arena multiplica la quemadura."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis detallado de la HQ Symphony Beach III 1.8",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        },
+        {
+          "label": "Análisis de la Peter Lynn Uniq Trainer",
+          "href": "/peter-lynn-uniq-trainer-analisis-opiniones/"
+        }
+      ]
+    },
+    {
+      "id": "arnes-suelta-rapida-y-kite-killers",
+      "heading": "3. Arnés, kite killers y la regla de oro de la suelta rápida",
+      "paragraphs": [
+        "Un error clásico del principiante consiste en comprarse un arnés demasiado pronto o atarse un gancho fijo a las manijas quad. Engancharte al cuerpo te ahorra fatiga en brazos, pero elimina tu instinto natural de soltar cuando algo sale mal. No pases a arnés hasta dominar los frenos de cuatro líneas, los aterrizajes controlados y el vuelo sin mirar la vela.",
+        "Cuando llegue ese momento, usa exclusivamente un gancho con sistema de suelta rápida (quick release) o polea certificada capaz de abrirse con una sola mano incluso bajo carga máxima. Ensaya la liberación a ciegas tres veces antes de cada sesión. Además, mantén los kite killers en las muñecas si vuelas con manijas quad sin arnés para que la cometa quede sin fuerza en caso de caída."
+      ],
+      "callout": {
+        "label": "Peligro real",
+        "text": "Nunca enrolles las líneas de tracción ni de freno alrededor de los dedos, las muñecas o la cintura, y jamás uses un mosquetón industrial cerrado en lugar de una suelta rápida de kite."
+      },
+      "inlineLinks": [
+        {
+          "label": "Diferencia entre foil de celdas abiertas y cerradas",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        },
+        {
+          "label": "Mejores cometas de tracción power kites",
+          "href": "/mejores-cometas-traccion-power-kites/"
+        }
+      ]
+    },
+    {
+      "id": "calzado-cuchillo-de-lineas-y-entorno",
+      "heading": "4. Calzado con sujeción y accesorios olvidados que evitan sustos",
+      "paragraphs": [
+        "Volar descalzo en playa resulta tentador hasta que tu pie tropieza con una concha rota mientras te arrastra una 3 m² o te tuerces el tobillo en un hoyo de arena. Unas zapatillas deportivas ligeras o escarpines firmes con suela de goma te dan anclaje al frenar con talones y protegen los dedos.",
+        "Por último, quienes practican buggy o landboard con arnés suelen llevar un pequeño cortacabos (hook knife) accesible en la correa del arnés para cortar líneas propias en caso extremo de enredo. Añade agua y un silbato si vuelas en zonas aisladas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cuánto sirve una trainer para iniciarse en kitesurf",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        },
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito casco para volar una cometa foil pequeña de 1,5 a 2 m² en la playa?",
+      "answer": "En vuelo estático con viento suave (10–20 km/h) no suele ser imprescindible si controlas bien la ventana, aunque sí convienen gafas de sol y guantes. Si el viento supera los 30 km/h, la arena está dura o empiezas a probar arrastres y saltos, llevar casco es muy recomendable."
+    },
+    {
+      "question": "¿Qué diferencia hay entre arnés de cintura y arnés de asiento?",
+      "answer": "El arnés de asiento lleva cinchas en las piernas que impiden que suba hacia las costillas, ofreciendo mayor comodidad y centro de gravedad bajo en buggy o aprendizaje. El arnés de cintura da más libertad de giro de cadera para landboard avanzado, saltos o kitesurf."
+    },
+    {
+      "question": "¿Sirven unos guantes de ciclismo sin dedos para power kiting?",
+      "answer": "Sirven para proteger las palmas frente a las manijas acolchadas, pero dejan las yemas expuestas a quemaduras si rozas accidentalmente una línea Dyneema tensa. En sesiones intensas o con cuatro hilos resultan mucho más seguros los guantes de dedos completos con palma reforzada."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

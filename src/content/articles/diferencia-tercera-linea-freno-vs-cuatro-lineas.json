@@ -1,0 +1,227 @@
+{
+  "id": "info-68",
+  "slug": "diferencia-tercera-linea-freno-vs-cuatro-lineas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Trainer de 3 Líneas vs Power Kite de 4 Líneas: Qué Control Aporta Cada Una",
+  "metaDescription": "Trainer de 3 Líneas vs Power Kite de 4 Líneas: Qué Control Aporta Cada Una. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "tercera linea trainer vs 4 lineas",
+  "secondaryKeywords": [
+    "tercera linea trainer vs 4 lineas guia",
+    "consejos cometas de tracción",
+    "tercera linea trainer vs 4 lineas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre tercera linea trainer vs 4 lineas.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "9 – 50 km/h (ideal 12 – 25 km/h para entrenar)",
+    "lines": "3 líneas (barra + freno central) vs 4 líneas (manetas quad)",
+    "skillLevel": "Iniciación a kitesurf / Intermedio tracción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una trainer de tres líneas usa barra y un cabo central unido al borde de fuga que mata la potencia al soltarla y permite relanzar de espaldas, sin complicarte las manos. Una power kite de cuatro líneas separa el freno izquierdo y derecho en dos manetas, añadiendo giros cerrados, aterrizaje milimétrico y mayor eficiencia para buggy o landboard.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Escenario Base 2 Líneas",
+      "bestFor": "Comparar la simplicidad de una foil recreativa económica antes de pagar el salto a 3 o 4 líneas",
+      "wingspanSpec": "180 cm · Alt. ~60–64 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Foil ram-air robusta sin varillas con bridas cosidas",
+        "Correas cómodas listas para volar desde el minuto uno",
+        "Punto de partida ideal para sentir el empuje en playa"
+      ],
+      "pros": [
+        "Precio muy contenido y repuestos sencillos",
+        "Estable y noble incluso en ráfagas medianas"
+      ],
+      "cons": [
+        "Sin línea de freno ni parada instantánea al soltar",
+        "Relanzar boca abajo requiere caminata o ayuda"
+      ],
+      "analysis": "Volándola entiendes en media hora qué es lo que resuelve una tercera línea de seguridad: si la vela cae con el borde de ataque clavado en la arena o sube demasiado el viento, dos hilos obligan a desplazarte al borde de la ventana o caminar hacia la cometa.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa",
+      "queryUS": "HQ Symphony Beach III 1.8 Dual Line Foil"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer",
+      "badge": "Referencia Monocapa con Barra",
+      "bestFor": "Aprender el reflejo de barra de kitesurf y relanzamiento sencillo antes de invertir en un equipo de agua",
+      "wingspanSpec": "237 cm (1.5 m²) · Gama 1.0 a 2.5 m²",
+      "windRangeSpec": "11 – 50 km/h (6 – 27 nudos)",
+      "lineSpec": "Dyneema 18 m + barra fija (opciones 2 o 3 líneas)",
+      "priceRange": "95 – 145 €/$",
+      "keySpecs": [
+        "Diseño single-skin resistente a impactos frontales",
+        "Estabilidad excelente en el borde de la ventana",
+        "Gama disponible en 2 y 3 líneas según kit de tienda"
+      ],
+      "pros": [
+        "Curva de aprendizaje rapidísima hacia el kitesurf",
+        "Reacciona bien tanto con poca brisa como en costa ventosa"
+      ],
+      "cons": [
+        "El control con barra no permite frenar cada lado independientemente",
+        "Conviene verificar en el anuncio si el kit incluye tercera línea y leash"
+      ],
+      "analysis": "Cuando eliges la versión de 3 líneas de una trainer con barra, la línea central conectada a tu muñeca elimina el estrés del aprendizaje en solitario: sueltas la barra si una ráfaga te sorprende y la cometa pierde fuerza y baja plana hacia la arena.",
+      "queryES": "Peter Lynn Uniq Trainer barra kitesurf",
+      "queryUS": "Peter Lynn Uniq Trainer Kite with bar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-tres-lineas-vs-cuatro-lineas",
+      "heading": "1. Qué hace exactamente la tercera línea frente a los dos frenos independientes",
+      "paragraphs": [
+        "En una cometa de dos líneas solo tiras de las puntas del ala izquierda o derecha para dirigirla. Al añadir una tercera línea centrada en el borde de fuga —el formato clásico de las trainer de kitesurf con barra—, obtienes dos mejoras esenciales: un sistema de seguridad (leash) que pliega y apaga la cometa al soltar la barra, y un freno simétrico que te permite tirarla hacia atrás y relanzarla en solitario cuando cae boca abajo.",
+        "Una power kite de cuatro líneas lleva esa idea un paso más allá al dividir el freno trasero en dos cabos independientes (uno izquierdo y otro derecho) conectados a la parte inferior de unas manetas curvas. Eso habilita el frenado diferencial: puedes girar el ala casi sobre su propio eje, mantenerla parada a ras de suelo o exprimir más empuje en las curvas cerradas."
+      ],
+      "table": {
+        "headers": [
+          "Configuración",
+          "Mando habitual",
+          "Parada de seguridad",
+          "Relanzamiento solo",
+          "Mejor destino"
+        ],
+        "rows": [
+          [
+            "2 líneas",
+            "Correas o barra simple",
+            "Ir al borde o soltar todo",
+            "Difícil si cae boca abajo",
+            "Ocio familiar y playa ligera"
+          ],
+          [
+            "3 líneas trainer",
+            "Barra + leash muñeca",
+            "Sueltas barra → cae sin tiro",
+            "Muy fácil (tirón central)",
+            "Preparación real para kitesurf"
+          ],
+          [
+            "4 líneas (quad)",
+            "Manetas + kite killers",
+            "Sueltas manetas → frena sola",
+            "Total (giro e inversión)",
+            "Buggy, landboard y tracción seria"
+          ],
+          [
+            "4 líneas con barra",
+            "Barra con freno/depower*",
+            "Quick-release o leash",
+            "Fácil según modelo",
+            "Transición avanzada a tracción"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas trainer para kitesurf",
+          "href": "/mejores-cometas-trainer-kitesurf/"
+        },
+        {
+          "label": "Cuánto sirve practicar con trainer antes del curso",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        }
+      ]
+    },
+    {
+      "id": "diferencia-en-giros-y-potencia-real",
+      "heading": "2. Cómo se nota en las manos: giros, ventana y eficiencia",
+      "paragraphs": [
+        "La gran ventaja práctica de la barra de 3 líneas es la intuición: con dos manos imitas la posición exacta que luego utilizarás en el agua durante tus clases de kitesurf (brazos relajados, dirección de bicicleta, vista al frente y no solo en los dedos). No necesitas coordinar muñecas independientemente para mantener la cometa estable.",
+        "En una de 4 líneas con manetas ganas autoridad total sobre la vela. Al meter un poco de freno inferior mientras giras, el borde de fuga se curva ligeramente, aumentando la sustentación y cerrando el radio de giro sin perder presión. Por eso en buggy o landboard —donde mandan la tracción sostenida y los frenazos controlados— las 4 líneas mandan claramente."
+      ],
+      "bullets": [
+        "3 líneas: más intuitiva en tus primeras cinco horas de práctica.",
+        "4 líneas: exige ajustar correctamente el largo de los frenos antes de despegar.",
+        "Ninguna de las dos lleva depower real como una cometa hinchable de kitesurf con barra en V y arnés."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Iniciación al power kiting",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        },
+        {
+          "label": "Ventana de viento explicada",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "seguridad-en-tierra-leash-y-kite-killers",
+      "heading": "3. Seguridad real: por qué una tercera línea no sustituye el sentido común",
+      "paragraphs": [
+        "Soltar la barra en una trainer de 3 líneas funciona de maravilla porque la línea central anula la sustentación y deja la cometa flotando como una bandera. Ese mismo principio se replica en las manetas quad mediante las correas llamadas kite killers, atadas a los extremos de los frenos.",
+        "Eso sí, ningún sistema te protege si eliges un tamaño desmesurado para la ráfaga del día. Revisa siempre tu peso corporal y los nudos o km/h con calma antes de sacar el equipo."
+      ],
+      "callout": {
+        "label": "Regla para volar en solitario",
+        "text": "Tanto la tercera línea como los frenos de cuatro líneas te permiten aterrizar en la playa sin ayuda. Practica el aterrizaje de freno con brisa floja (12–16 km/h) hasta automatizarlo antes de salir en días fuertes."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo calcular el tamaño de una power kite",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Escala Beaufort para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "que-elegir-segun-tu-meta-deportiva",
+      "heading": "4. Decisión rápida: barra de 3 líneas o manetas de 4 líneas",
+      "paragraphs": [
+        "Si tu prioridad en los próximos meses es apuntarte a un curso de kitesurf y pasar al agua, una trainer de 3 líneas con barra (1.5 a 2.5 m²) acierta de lleno: reduce el tiempo de aprendizaje en las primeras clases y te familiariza con el gesto de soltar la barra ante un susto.",
+        "Si tu objetivo es quedarte en tierra haciendo tracción deportiva, rodar con buggy o landboard o experimentar con velas grandes de 3 a 5 m², salta directamente a una power kite de 4 líneas con manetas y kite killers."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de tracción (power kites)",
+          "href": "/mejores-cometas-traccion-power-kites/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo convertir una cometa de 2 líneas en una de 3 líneas fácilmente?",
+      "answer": "No se recomienda improvisarlo con una línea extra porque una cometa de 2 líneas carece de bridas cosidas en el borde de fuga para repartir el tiro de freno. Forzar el tejido trasero con un solo punto puede desgarrar la vela."
+    },
+    {
+      "question": "¿Por qué las trainer de 3 líneas siguen siendo más seguras que una 2 líneas para aprender?",
+      "answer": "Porque incluyen una línea conectada a la muñeca (leash) que pliega la vela al instante cuando sueltas la barra en una ráfaga o pérdida de equilibrio, evitando que salga disparada contra otras personas."
+    },
+    {
+      "question": "¿Sirve una cometa de 4 líneas con manetas para preparar un curso de kitesurf?",
+      "answer": "Ayuda mucho a entender la ventana de viento y el control fino del ala, aunque las manos trabajan distinto que en una barra. Si aún no compras nada y solo buscas kitesurf, la barra de 3 líneas reproduce mejor la postura final."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

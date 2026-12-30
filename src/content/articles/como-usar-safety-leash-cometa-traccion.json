@@ -1,0 +1,211 @@
+{
+  "id": "info-52",
+  "slug": "como-usar-safety-leash-cometa-traccion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Cómo Funciona el Safety Leash (Suelta Rápida) en Cometas de Tracción",
+  "metaDescription": "Cómo Funciona el Safety Leash (Suelta Rápida) en Cometas de Tracción. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "safety leash cometa traccion",
+  "secondaryKeywords": [
+    "safety leash cometa traccion guia",
+    "consejos cometas de tracción",
+    "safety leash cometa traccion paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre safety leash cometa traccion.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "9 – 45 km/h",
+    "lines": "2, 3 o 4 líneas con leash",
+    "skillLevel": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min",
+  "wordCount": 1069,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El safety leash o correa de seguridad en una cometa de tracción permite soltar la barra o las asas ante una ráfaga sin que la vela salga volando contra otras personas. Al soltar el mando, el leash transfiere toda la carga a una sola línea o al freno trasero, haciendo que el perfil pierda viento y caiga sin potencia.",
+  "products": [
+    {
+      "name": "Peter Lynn Uniq Trainer 1.5 (PLKB Uniq TR)",
+      "badge": "Trainer monocapa noble",
+      "bestFor": "Aprender reflejos de barra y suelta de emergencia antes de un curso",
+      "wingspanSpec": "237 cm (1.5 m²)",
+      "windRangeSpec": "11 – 50 km/h (6 – 27 nudos)",
+      "lineSpec": "Dyneema 18 m + barra fija de 2 líneas",
+      "priceRange": "95 – 130 €/$",
+      "keySpecs": [
+        "Diseño monocapa single-skin resistente a impactos",
+        "Barra de 2 líneas intuitiva lista para volar",
+        "Bridas cosidas en Dyneema de bajo estiramiento"
+      ],
+      "pros": [
+        "Desventado rápido al soltar la barra con leash de muñeca",
+        "Aguanta golpes fuertes contra la arena sin romper celdas"
+      ],
+      "cons": [
+        "Carece de tercera línea central dedicada para relanzamiento inverso"
+      ],
+      "analysis": "Su estructura monocapa ofrece una tracción constante y muy predecible desde brisas suaves. Permite ensayar el gesto muscular de soltar la barra y dejar que el leash mate la potencia en un entorno seguro, aunque siempre conviene comprobar el nudo y la longitud de la correa antes de lanzar.",
+      "queryES": "Peter Lynn Uniq Trainer 1.5 cometa",
+      "queryUS": "Peter Lynn Uniq TR 1.5 single skin trainer kite"
+    },
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Recreativa sin barra",
+      "bestFor": "Quienes prefieren correas de muñeca simples en vientos moderados",
+      "wingspanSpec": "180 cm (aprox. 71\")",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Foil ram-air sin varillas en poliéster ripstop",
+        "Correas de muñeca sencillas con bobinas de 25 m",
+        "Sin barra ni sistema de tercera línea"
+      ],
+      "pros": [
+        "Fácil de controlar y económico para uso en playa",
+        "Empuje moderado y predecible entre 15 y 25 km/h"
+      ],
+      "cons": [
+        "No incluye leash independiente de seguridad ni suelta rápida"
+      ],
+      "analysis": "A diferencia de las trainer con barra, la Beach III 1.8 se gobierna con correas de muñeca que no se atan con lazos fijos. En vientos fuertes, no cierres jamás una vuelta completa alrededor del antebrazo: sujétala de forma que puedas abrir los dedos al instante si aparece una racha inesperada.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa",
+      "queryUS": "HQ Symphony Beach III 1.8 kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-desventado-safety-leash",
+      "heading": "1. Cómo actúa físicamente el leash cuando sueltas la barra",
+      "paragraphs": [
+        "Una cometa de tracción de dos o tres líneas genera potencia mientras ambos extremos de la vela mantienen tensión simétrica frente al viento. Si simplemente abres las manos en una emergencia sin llevar leash, corres un riesgo doble: la cometa puede volar decenas de metros con líneas cortantes sobre la playa o enredarse en obstáculos.",
+        "El safety leash conecta una de tus muñecas —o el arnés en equipos grandes— a un punto de pérdida de sustentación. Cuando sueltas la barra, la tracción se traslada de golpe a una sola punta de ala o a la tercera línea de freno trasera. La cometa abandona su ángulo de ataque, se dobla como una bandera ondeando sin presión y desciende suavemente al suelo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        }
+      ]
+    },
+    {
+      "id": "comparativa-sistemas-seguridad",
+      "heading": "2. Tipos de safety leash según el número de líneas",
+      "paragraphs": [
+        "No todas las cometas de tracción usan el mismo mecanismo de suelta. Elegir bien el equipo exige distinguir entre un leash de una sola línea frontal, una tercera línea de freno o un kite killer doble para asas de cuatro hilos."
+      ],
+      "table": {
+        "headers": [
+          "Sistema de cometa",
+          "Dónde conecta el leash",
+          "Efecto al soltar",
+          "Facilidad de relanzamiento"
+        ],
+        "rows": [
+          [
+            "Barra de 2 líneas",
+            "Una sola línea lateral",
+            "Gira como bandera y pierde ~85 % de fuerza",
+            "Media (puede enredar bridas)"
+          ],
+          [
+            "Trainer de 3 líneas",
+            "Tercera línea central de freno",
+            "Se pliega por el borde de fuga y cae muerta",
+            "Alta (relanzamiento marcha atrás)"
+          ],
+          [
+            "Asas de 4 líneas (kite killers)",
+            "Ambos frenos traseros a las muñecas",
+            "Frena y aterriza plana casi al instante",
+            "Muy alta al retomar las asas"
+          ],
+          [
+            "Correas simples de muñeca",
+            "Sin leash independiente",
+            "No suelta si el lazo está apretado",
+            "Requiere soltar con seguridad"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Foil de celdas abiertas vs cerradas",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        }
+      ]
+    },
+    {
+      "id": "uso-correcto-y-ensayo-en-seco",
+      "heading": "3. Cómo colocarlo y practicar la suelta rápida antes de volar",
+      "paragraphs": [
+        "Los sistemas de seguridad solo salvan situaciones reales cuando el piloto los activa por reflejo, sin pensar ni mirar la muñeca. Antes de lanzar cualquier cometa con más de 20 km/h, repite el procedimiento en la arena con viento suave o en la parte alta del cenit."
+      ],
+      "bullets": [
+        "Coloca la pulsera de neopreno del leash ajustada pero cómoda por encima del hueso de la muñeca, nunca suelta sobre los dedos.",
+        "Comprueba que el cordino elástico no esté enrollado alrededor de la barra: si da vueltas sobre sí mismo, impedirá que la barra corra hacia arriba al soltarla.",
+        "Haz al menos tres pruebas deliberadas soltando la barra con ambas manos para comprobar que la vela se desinfla por completo sin arrastrarte.",
+        "En equipos con liberación rápida por pasador o velcro (quick release), revisa que no haya arena compactada bloqueando el cierre."
+      ],
+      "callout": {
+        "label": "El error más peligroso con los kite killers",
+        "text": "Si una cometa te arrastra por una racha fortísima, la fuerza residual del viento puede seguir tirando de la muñeca incluso después de soltar la barra. Usa siempre un leash con hebilla de liberación secundaria accesible para desconectarte del todo si fuera necesario."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo calcular los metros cuadrados según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento-y-cuando-reemplazar",
+      "heading": "4. Mantenimiento del leash y revisión de desgaste por arena y salitre",
+      "paragraphs": [
+        "El agua salada y la arena fina aceleran el envejecimiento de las piezas de seguridad. Los elásticos pierden elasticidad, las costuras de los velcros acumulan sal cristalizada y los anillos de acero inoxidable se arañan si se arrastran por la playa. Dedicar un minuto a revisar la correa al plegar la mochila evita fallos en el peor momento.",
+        "Aclara el conjunto con agua dulce templada tras las sesiones costeras y sécalo a la sombra. Sustituye de inmediato cualquier leash cuyo velcro no cierre con firmeza, cuya goma interior se vea agrietada o cuyas líneas correderas muestren deshilachado por rozamiento."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cuánto ayuda practicar con una trainer antes del kitesurf",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        },
+        {
+          "label": "HQ Symphony Beach III 1.8: análisis en playa",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En qué muñeca debo colocar el safety leash de una barra de 2 líneas?",
+      "answer": "Colócalo en la muñeca del mismo lado al que conecta la línea corredera de seguridad de tu barra (muchas marcas permiten elegir derecha o izquierda). Comprueba siempre que al soltarla la barra pueda deslizarse varios metros lejos de ti sin atascarse."
+    },
+    {
+      "question": "¿Es imprescindible usar leash en una cometa recreativa de 1,3 o 1,8 metros?",
+      "answer": "Si vuela con barra en playas frecuentadas, sí resulta muy recomendable. En modelos sencillos con asas blandas de muñeca y menos de 25 km/h suele bastar con mantener despejada la zona de sotavento y sujetar las correas permitiendo soltarlas si hace falta."
+    },
+    {
+      "question": "¿Por qué a veces la cometa da vueltas violentas cuando suelto la barra?",
+      "answer": "Ocurre en barras de dos líneas cuando el leash se engancha o la vela es demasiado veloz en el centro de la ventana. Suele cesar si llevas la cometa hacia el borde de viento antes de activar la suelta o si eliges una trainer de tres líneas con freno central."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

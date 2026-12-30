@@ -1,0 +1,209 @@
+{
+  "id": "info-24",
+  "slug": "ventana-de-viento-cometas-acrobaticas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Ventana de Viento Explicada: Zona de Potencia, Borde y Cenit",
+  "metaDescription": "Ventana de Viento Explicada: Zona de Potencia, Borde y Cenit. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "ventana de viento cometa acrobatica",
+  "secondaryKeywords": [
+    "ventana de viento cometa acrobatica guia",
+    "consejos cometas acrobáticas",
+    "ventana de viento cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre ventana de viento cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 40 km/h",
+    "lines": "2 y 4 líneas (control activo)",
+    "skillLevel": "Principiante a Intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min",
+  "wordCount": 1180,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La ventana de viento es el cuarto de esfera imaginario delante de ti donde puede volar una cometa sujeta por líneas, con tu espalda orientada al viento. Su centro inferior es la zona de máxima potencia y empuje, mientras que los bordes laterales y el cenit superior ofrecen vuelo estable y tracción mínima para descansar o aterrizar.",
+  "products": [
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Ideal para sentir la ventana",
+      "bestFor": "Aprender a distinguir potencia, borde y cenit sin miedo a romper varillas",
+      "wingspanSpec": "135–140 cm (53\") · Bolsa 28 × 13 × 8 cm",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "80 lb · 2 × 18 m con correas",
+      "priceRange": "55 – 68 €/$",
+      "keySpecs": [
+        "Parafoil de 2 líneas sin varillas",
+        "Tracción viva en la zona central",
+        "Incluye bolsa y bobina con correas"
+      ],
+      "pros": [
+        "Transmite enseguida el aumento de presión al bajar al centro",
+        "Sobrevive a caídas continuas contra la arena o hierba"
+      ],
+      "cons": [
+        "Menos precisa para trazar esquinas cuadradas en el borde"
+      ],
+      "analysis": "Al carecer de esqueleto rígido y depender por completo de la presión interna del aire, una foil de 140 cm actúa como un profesor táctil de la ventana de viento: notas al instante cuando te acercas al borde porque las puntas flaquean y cuando cruzas la zona de potencia por el tirón directo.",
+      "queryES": "Prism Synapse 140 cometa acrobatica",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Precisión en los bordes",
+      "bestFor": "Pilotos que desean trazar figuras limpias y giros exactos por toda la ventana",
+      "wingspanSpec": "157,5 cm (62\") · Plegada 66 cm",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 55 lb · 2 × 25,9 m",
+      "priceRange": "58 – 74 €/$",
+      "keySpecs": [
+        "Estructura híbrida fibra y carbono",
+        "Respuesta ágil a toques cortos de muñeca",
+        "Mayor alcance de línea para ampliar el arco"
+      ],
+      "pros": [
+        "Vuela con 2 km/h menos de viento que una foil pequeña",
+        "Mantiene forma y velocidad hasta muy cerca del borde lateral"
+      ],
+      "cons": [
+        "Requiere montaje breve de varillas antes de cada sesión"
+      ],
+      "analysis": "Una cometa acrobática rígida ofrece bordes de ataque más limpios y menor arrastre lateral, permitiendo explorar las franjas más exteriores de la ventana donde una parafoil blanda pierde tensión con rapidez. Es la opción lógica para pasar de giros amplios a líneas rectas y aterrizajes en punta.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-cuarto-de-esfera",
+      "heading": "1. Cómo imaginar la ventana de viento en tres dimensiones",
+      "paragraphs": [
+        "Colócate de espaldas al viento y extiende ambos brazos hacia los lados mientras miras al frente. Todo el espacio que tienes delante —desde el suelo hasta justo encima de tu cabeza y de un brazo al otro— dibuja aproximadamente un cuarto de esfera cuyo radio coincide con la longitud de tus líneas (por ejemplo, 18 o 25 metros). La cometa solo puede moverse por la superficie curva de esa cúpula.",
+        "La presión del aire no se reparte igual en toda la cúpula porque cambia el ángulo entre el viento real y la superficie de la vela. Cuando la cometa se sitúa directamente a sotavento frente a ti y a baja altura, el viento la golpea de lleno en perpendicular y genera el máximo empuje. A medida que te desplazas hacia los laterales o hacia arriba, el aire roza la vela más de perfil y la tracción cae hasta casi desaparecer."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica básica: sustentación y arrastre",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "zonas-principales-y-traccion",
+      "heading": "2. Mapa práctico de zonas: potencia, transición, borde y cenit",
+      "paragraphs": [
+        "Para orientarse sin cálculos complejos, los pilotos de acrobacia y de tracción suelen dividir la ventana como la esfera de un reloj vista de frente: las 9 en el borde izquierdo, las 12 en el cenit encima de tu cabeza y las 3 en el borde derecho. Cada sector tiene una función concreta durante la sesión."
+      ],
+      "table": {
+        "headers": [
+          "Sector de la ventana",
+          "Posición aproximada",
+          "Potencia relativa",
+          "Uso ideal en vuelo"
+        ],
+        "rows": [
+          [
+            "Zona de potencia (Power Zone)",
+            "Centro, de 10° a 35° sobre el suelo",
+            "85 – 100 % (máxima)",
+            "Aceleraciones fuertes, giros rápidos, despegues con brisa suave"
+          ],
+          [
+            "Zona intermedia / transición",
+            "Arco de 35° a 65° en altura y laterales",
+            "45 – 75 %",
+            "Ochos horizontales, vuelo de crucero y aprendizaje inicial"
+          ],
+          [
+            "Borde lateral (Edge of Window)",
+            "A las 9 y las 3 en punto (0° a 20° del suelo)",
+            "10 – 25 %",
+            "Despegues seguros con viento fuerte y aterrizajes en punta"
+          ],
+          [
+            "Cenit (Neutro superior)",
+            "Directamente arriba (12 en punto, 75° – 88°)",
+            "15 – 30 %",
+            "Descansar brazos, revisar líneas y esperar a que pase una racha"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-cambia-tamano-ventana",
+      "heading": "3. Factores que ensanchan o encogen tu ventana real",
+      "paragraphs": [
+        "La ventana nunca mide exactamente lo mismo de una cometa a otra ni de un día a otro. Con vientos de 8 km/h el ángulo útil se reduce: una cometa pesada quizá no pase de las 10 a las 2 en punto antes de perder sustentación. Por el contrario, una cometa acrobática deportiva rápida y rígida aprovecha mejor el viento aparente y llega casi a los 180 grados reales cuando soplan de 15 a 25 km/h.",
+        "También influye la longitud de las líneas. Con hilos de 18 metros la cúpula es pequeña, las reacciones resultan rapidísimas y el borde llega enseguida; al montar líneas de 25 a 30 metros dispones de mucho más tiempo para leer cada giro y cruzar la zona de potencia sin precipitación."
+      ],
+      "callout": {
+        "label": "Regla de seguridad con rachas fuertes",
+        "text": "Si el viento supera el rango cómodo o sientes demasiado tirón en los brazos, nunca cruces la cometa por el centro bajo hacia el lado contrario. Llévala por el arco alto hacia el cenit y bájala despacio pegada al borde lateral derecho o izquierdo (las 3 o las 9 en punto), donde la tracción es mínima."
+      },
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort aplicada a cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        }
+      ]
+    },
+    {
+      "id": "ejercicios-dominar-la-ventana",
+      "heading": "4. Tres ejercicios sencillos para memorizar los límites sin mirar abajo",
+      "paragraphs": [
+        "Los principiantes suelen mantener la cometa clavada en el centro hasta que el tirón o la velocidad los sorprende. Dedicar veinte minutos a mapear conscientemente los bordes transforma tu control desde la segunda sesión."
+      ],
+      "bullets": [
+        "El arco limpio: despega por el centro, sube al cenit (12), desliza la cometa despacio hasta las 3 a media altura y regresa al centro pasando por el borde opuesto sin dejar que la vela pierda tensión.",
+        "La parada controlada en el borde: vuela hasta un metro del suelo en las 3 en punto y avanza dos pasos hacia la cometa; aprenderás exactamente en qué grado desaparece el viento y cómo recuperarla con un toque atrás.",
+        "Ochos simétricos en zona media: traza figuras en ocho horizontales manteniéndote primero por encima de 45 grados, y ve bajando de nivel solo cuando anticipes cada giro con calma.",
+        "Lectura auditiva: presta atención al zumbido de la vela o de las líneas; el aumento de tono indica que estás entrando en el corazón de la zona de potencia."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de 2 líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la cometa se cae de repente al pasar justo por encima de mi cabeza?",
+      "answer": "Porque cruzó el límite trasero del cenit (sobrevuelo o overfly). Si das un paso atrás o tiras suavemente de ambas líneas mantendrás la tensión en la vela. Conviene mantenerla ligeramente por delante de la vertical, alrededor de 75 a 80 grados."
+    },
+    {
+      "question": "¿En qué parte de la ventana debe despegar una cometa de tracción o muy grande?",
+      "answer": "Siempre en el borde lateral (las 9 o las 3 en punto) y nunca de lleno en la zona de potencia central. Así evitas tirones bruscos que puedan desequilibrarte durante los primeros segundos."
+    },
+    {
+      "question": "¿La ventana de viento se mueve si el viento cambia de dirección?",
+      "answer": "Sí. Toda la cúpula gira solidaria con la dirección del viento real. Si notas que la cometa rinde mejor a un lado que al otro y uno de los bordes se desploma enseguida, ajusta tu posición unos pasos para volver a dar exactamente la espalda al aire."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

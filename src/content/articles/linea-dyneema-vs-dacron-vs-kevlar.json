@@ -1,0 +1,269 @@
+{
+  "id": "tx-119",
+  "slug": "linea-dyneema-vs-dacron-vs-kevlar",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Dyneema vs Dacron vs Kevlar en Cometas: Comparativa Técnica",
+  "metaDescription": "Tabla de estiramiento, resistencia a la abrasión, temperatura de fricción y diámetro para saber qué hilo comprar en cada modalidad.",
+  "primaryKeyword": "dyneema vs dacron vs kevlar cometas",
+  "secondaryKeywords": [
+    "dyneema vs dacron vs kevlar cometas amazon",
+    "emma kites dyneema",
+    "carretes, líneas y accesorios",
+    "diferencias dyneema vs dacron vs kevlar cometas"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Emma Kites Dyneema y Emma Kites Dacron y Emma Kites Kevlar.",
+  "amazonBrandsModels": [
+    "Emma Kites Dyneema",
+    "Emma Kites Dacron",
+    "Emma Kites Kevlar"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "50 – 305 m por bobina",
+    "windRange": "6 – 50 km/h",
+    "lines": "30 – 500 lb (14 – 227 kg)",
+    "skillLevel": "Todos los niveles",
+    "frame": "UHMWPE / Poliéster / Aramida"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "9 min",
+  "wordCount": 1315,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Compra Dacron (poliéster trenzado) para cometas estáticas, familiares y gigantes porque su elasticidad amortigua rachas y no daña las manos. Compra Dyneema/Spectra (UHMWPE) para cometas acrobáticas de 2 o 4 líneas y tracción gracias a su estiramiento casi nulo y mínima fricción al cruzarse. Reserva el Kevlar (aramida) exclusivamente para vuelos estáticos solitarios lejos de otras cometas y personas, ya que resiste calor extremo pero sierra cualquier otra línea.",
+  "comparisonTable": {
+    "caption": "Tabla técnica real: Dyneema vs Dacron vs Kevlar en líneas de vuelo para cometas",
+    "headers": [
+      "Propiedad técnica",
+      "Dyneema / Spectra (UHMWPE)",
+      "Dacron (Poliéster)",
+      "Kevlar (Aramida)"
+    ],
+    "rows": [
+      [
+        "Elongación en rotura",
+        "2,5 – 3,5 % (mínima)",
+        "10 – 15 % (media)",
+        "2,0 – 3,0 % (ultra baja)"
+      ],
+      [
+        "Temperatura límite / fusión",
+        "~145 – 150 °C (funde)",
+        "~255 – 260 °C (funde)",
+        ">425 °C (no funde; carboniza)"
+      ],
+      [
+        "Diámetro aprox. (100 lb)",
+        "~0,6 – 0,7 mm",
+        "~1,0 – 1,2 mm",
+        "~0,55 – 0,65 mm"
+      ],
+      [
+        "Abrasión al cruzarse",
+        "Muy baja fricción interna",
+        "Se frena con vueltas",
+        "Muy abrasivo (corta otros hilos)"
+      ],
+      [
+        "Resistencia UV prolongada",
+        "Muy alta",
+        "Excelente",
+        "Baja – media (se degrada)"
+      ],
+      [
+        "¿Flota en agua?",
+        "Sí (0,97 g/cm³)",
+        "No (se hunde)",
+        "No (se hunde)"
+      ],
+      [
+        "Modalidad recomendada",
+        "Acrobacia y tracción",
+        "Estáticas, niños y pulpos",
+        "Estáticas aisladas / altitud"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Emma Kites Dyneema Spectra",
+      "badge": "Ganadora Acrobacia",
+      "bestFor": "Cometas de 2 y 4 líneas, tracción y reemplazo de bridas deportivas",
+      "wingspanSpec": "50 – 300 m · 0,6 – 1,5 mm",
+      "windRangeSpec": "6 – 45 km/h",
+      "lineSpec": "UHMWPE trenzado · 45 – 300 lb",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Fibra UHMWPE de ultra alto peso molecular",
+        "Estiramiento casi nulo bajo carga de vuelo",
+        "Acabado liso que permite varios giros cruzados sin trabarse",
+        "Alta tenacidad incluso sumergida en agua salada"
+      ],
+      "pros": [
+        "Cada giro de muñeca llega al instante a la vela sin efecto muelle",
+        "Perfil fino que reduce la comba en brisas de 6 a 10 km/h",
+        "Excelente durabilidad frente al sol y al salitre marino"
+      ],
+      "cons": [
+        "Más cara por metro que el Dacron",
+        "Los nudos resbalan si no se añaden fundas (sleeving) protectoras"
+      ],
+      "analysis": "La bobina Dyneema/Spectra de Emma Kites es la actualización que mayor salto de precisión ofrece en cualquier cometa acrobática económica. Al cambiar unas líneas de poliéster elásticas por UHMWPE desaparece el retraso en los mandos y el borde de la ventana se vuelve nítido.",
+      "queryES": "Emma Kites linea Dyneema UHMWPE cometa",
+      "queryUS": "Emma Kites Dyneema Spectra Kite Line"
+    },
+    {
+      "name": "Emma Kites Braided Dacron",
+      "badge": "Ganadora Estáticas",
+      "bestFor": "Deltas familiares, cometas de un hilo, pulpos gigantes y uso con niños",
+      "wingspanSpec": "150 – 305 m (500 – 1000 ft)",
+      "windRangeSpec": "6 – 45 km/h",
+      "lineSpec": "Poliéster trenzado · 30 – 500 lb",
+      "priceRange": "12 – 28 €/$",
+      "keySpecs": [
+        "Poliéster trenzado hueco de tacto suave",
+        "Elasticidad media que actúa como amortiguador en ráfagas",
+        "Colores de alta visibilidad (rojo, neón, blanco)",
+        "Excelente retención de nudos sin necesidad de fundas"
+      ],
+      "pros": [
+        "La más segura para sujetar con manos desnudas o niños supervisados",
+        "Protege varillas de carbono y vidrio ante tirones repentinos",
+        "Relación resistencia-precio imbatible en rollos largos"
+      ],
+      "cons": [
+        "Mayor grosor y resistencia aerodinámica en vuelos muy ligeros",
+        "Su efecto elástico resta precisión en figuras de dos líneas"
+      ],
+      "analysis": "Lejos de ser un material inferior, el Dacron trenzado sigue siendo la elección correcta para el 90 % de las cometas de un solo hilo. Funciona como un muelle suave en los golpes de viento y se maneja con comodidad en carretes ABS con freno.",
+      "queryES": "Emma Kites linea dacron trenzada cometa",
+      "queryUS": "Emma Kites Braided Dacron Kite Line"
+    },
+    {
+      "name": "Emma Kites Kevlar Line",
+      "badge": "Uso Técnico Aislado",
+      "bestFor": "Pilotos expertos con cometas estáticas en campos despejados sin público",
+      "wingspanSpec": "150 – 305 m · Perfil ultrafino",
+      "windRangeSpec": "12 – 50 km/h",
+      "lineSpec": "Aramida trenzada · 50 – 500 lb",
+      "priceRange": "15 – 32 €/$",
+      "keySpecs": [
+        "Resistencia térmica superior a 425 °C sin fundirse",
+        "Mínima elongación bajo tensiones sostenidas",
+        "Gran fuerza de rotura en diámetros muy finos",
+        "No apta para competiciones de equipo ni zonas concurridas"
+      ],
+      "pros": [
+        "Mínima comba con gran altura de línea y viento fuerte",
+        "Inmune a quemarse por roce con ramas secas o fricción rápida"
+      ],
+      "cons": [
+        "Corta literalmente líneas de Dacron, Dyneema y piel humana al rozar",
+        "Pierde resistencia con radiación UV prolongada y nudos cerrados"
+      ],
+      "analysis": "La línea Kevlar de Emma Kites fascina por su relación fuerza-grosor en ficha técnica, pero no es un reemplazo directo del Dyneema para la mayoría. Solo tiene sentido en cometas estáticas de un hilo en espacios amplios y solitarios, siempre utilizando guantes de cuero.",
+      "queryES": "Emma Kites linea kevlar cometa",
+      "queryUS": "Emma Kites Kevlar Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "elongacion-y-tacto",
+      "heading": "Elongación y respuesta: por qué una línea estira y otra no",
+      "paragraphs": [
+        "Cuando vuelas una delta de un hilo bajo rachas irregulares de 15 a 30 km/h, la elasticidad del Dacron (entre un 10 y un 15 % antes de rotura) juega a tu favor. Absorbe la sacudida, reduce la fatiga sobre la quilla y evita que las varillas se astillen en un tirón seco.",
+        "En una cometa acrobática o de tracción ocurre justo lo contrario: si las líneas ceden como una goma, tus órdenes llegan tarde y el ala oscila sin nitidez. Por eso Dyneema y Spectra dominan el vuelo de 2 y 4 líneas con una deformación inferior al 1 % en carga habitual."
+      ]
+    },
+    {
+      "id": "temperatura-friccion-cortes",
+      "heading": "Temperatura de fricción y el mito del hilo que lo corta todo",
+      "paragraphs": [
+        "El punto débil físico del Dyneema es su punto de fusión relativamente bajo (~145 a 150 °C). Si una línea estática de poliéster o Kevlar se cruza bajo fuerte tensión sobre un juego de Dyneema y desliza con rapidez, el calor local por fricción funde las fibras UHMWPE en segundos.",
+        "El Kevlar no se funde: aguanta más de 425 °C antes de carbonizarse. Esa propiedad lo convierte en una cuchilla involuntaria frente a cualquier otra cuerda y frente a la piel. Por seguridad, la mayoría de festivales, clubes y playas concurridas prohíben expresamente el uso de Kevlar cerca de otras cometas."
+      ],
+      "callout": {
+        "label": "Advertencia de seguridad",
+        "text": "Nunca vueles con línea de Kevlar si hay niños, bañistas u otras cometas en la misma playa. Si vas a emplearlo en solitario para un lifter o una cometa estática alta, usa guantes de cuero gruesos para recoger."
+      }
+    },
+    {
+      "id": "diametro-uv-y-nudos",
+      "heading": "Diámetro, resistencia UV y comportamiento de los nudos",
+      "paragraphs": [
+        "A igualdad de carga nominal (por ejemplo 100 lb o 45 kg), el Dacron ronda entre 1,0 y 1,2 mm de diámetro, el Dyneema baja a 0,6–0,7 mm y el Kevlar suele situarse entre 0,55 y 0,65 mm. Un hilo más fino genera menos resistencia al viento lateral y menos comba, algo decisivo en brisas flojas de 6 a 10 km/h.",
+        "En longevidad exterior, Dyneema y Dacron toleran muy bien los rayos ultravioleta y la humedad salina; el Kevlar, en cambio, se debilita con exposición solar acumulada y con dobleces o nudos muy cerrados. Conviene además proteger siempre los extremos de Dyneema con fundas (sleeving) antes de hacer el nudo cabeza de alondra."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir el grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Diferencia entre lb, kp y daN en hilos",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        },
+        {
+          "label": "Nudo cabeza de alondra paso a paso",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "que-comprar-segun-modalidad",
+      "heading": "Resumen de compra: qué material montar en tu cometa",
+      "paragraphs": [
+        "La elección correcta evita accidentes y ahorra dinero. No gastes en Dyneema para una delta infantil que gana confort con Dacron, ni intentes ahorrar con Dacron en una acrobática rápida donde perderás toda la sensibilidad.",
+        "Si montas líneas de un hilo en bobina larga, combina Dacron de Emma Kites con un carrete ABS de buena ergonomía; para cometas deportivas revisa nuestro ranking general de líneas de vuelo."
+      ],
+      "bullets": [
+        "Dacron (poliéster): cometas de 1 hilo, niños, deltas familiares y pulpos gigantes.",
+        "Dyneema / Spectra (UHMWPE): acrobáticas de 2 y 4 líneas, foils de tracción y bridas.",
+        "Kevlar (aramida): solo vuelos estáticos técnicos y aislados con guantes."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores líneas e hilos para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        },
+        {
+          "label": "Carretes ABS Emma Kites con freno y rodamientos",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Errores frecuentes al elegir resistencia de bobina",
+    "paragraphs": [
+      "Un error habitual es sobredimensionar en exceso el hilo: poner 200 lb de Dacron en una cometa delta ligera crea tanto peso y arrastre que impide despegar con 10 km/h. Ajusta siempre el calibre a la envergadura real de la vela (30 a 50 lb para infantiles, 80 a 150 lb para acrobáticas medias y 150 a 300 lb para tracción o cometas gigantes)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es realmente peligroso el hilo de Kevlar para volar en la playa?",
+      "answer": "Sí en zonas concurridas. Su altísima resistencia térmica (no se funde por fricción) y elevada abrasión pueden cortar otras líneas en segundos y producir quemaduras o cortes serios en la piel si se cruza o se recoge sin guantes."
+    },
+    {
+      "question": "¿Puedo poner líneas Dyneema de 100 lb en una cometa delta familiar de 1 hilo?",
+      "answer": "Funciona, aunque suele ser innecesario y menos cómodo: el Dyneema es más caro, requiere fundas para que el nudo no resbale y transmite cada golpe seco de viento directamente a las varillas de fibra."
+    },
+    {
+      "question": "¿Qué diferencia real existe entre Dyneema y Spectra?",
+      "answer": "Ambos son nombres comerciales para la misma familia química de fibra UHMWPE (polietileno de ultra alto peso molecular). Dyneema es la marca europea original y Spectra su equivalente estadounidense, con rendimiento prácticamente idéntico."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

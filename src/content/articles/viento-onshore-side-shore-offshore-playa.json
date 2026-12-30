@@ -1,0 +1,230 @@
+{
+  "id": "info-66",
+  "slug": "viento-onshore-side-shore-offshore-playa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Viento Onshore, Side-Shore y Offshore: Cuál Es Seguro en la Playa",
+  "metaDescription": "Viento Onshore, Side-Shore y Offshore: Cuál Es Seguro en la Playa. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "viento onshore sideshore offshore",
+  "secondaryKeywords": [
+    "viento onshore sideshore offshore guia",
+    "consejos cometas de tracción",
+    "viento onshore sideshore offshore paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre viento onshore sideshore offshore.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "10 – 35 km/h según dirección y talla",
+    "lines": "Dyneema / Poliéster 2 o 3 hilos (18 – 25 m)",
+    "skillLevel": "Seguridad esencial para principiantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min",
+  "wordCount": 1106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la playa, el viento side-shore (paralelo a la orilla) y el side-onshore (diagonal desde el mar) son los más seguros porque ofrecen aire limpio sin arrastrarte ni hacia las dunas ni mar adentro. El viento onshore puro dificulta salir de obstáculos traseros, mientras que el offshore es peligroso por turbulencias y riesgo de deriva.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Segura para Aprender Lectura",
+      "bestFor": "Adultos y jóvenes que practican en la arena con viento side-onshore limpio antes de pasar a tracción seria",
+      "wingspanSpec": "180 cm (71\")",
+      "windRangeSpec": "10 – 49 km/h (2 – 6 Bft)",
+      "lineSpec": "2 × 25 m poliéster 75 kp (165 lb) + correas",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Foil blanda de doble capa sin varillas muy estable en viento marino",
+        "Tracción progresiva fácil de notar sin sustos en F3",
+        "Incluye correas de muñeca cómodas y bolsa de transporte"
+      ],
+      "pros": [
+        "Excelente herramienta para sentir la diferencia entre aire limpio y racheado",
+        "No rompe varillas si cae al borde de la ventana"
+      ],
+      "cons": [
+        "Con viento onshore fuerte y playa estrecha requiere mucho margen trasero",
+        "Si hay menos de 12 km/h pierde velocidad en los extremos"
+      ],
+      "analysis": "La Symphony Beach III 1.8 es el baremo clásico de playa para practicar desplazamientos laterales en viento side-onshore. Responde con nobleza cuando el flujo llega limpio desde el océano y te enseña rápido a respetar la zona de potencia.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa",
+      "queryUS": "HQ Symphony Beach III 1.8 Dual Line Foil"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer",
+      "badge": "Trainer Monocapa Resistente",
+      "bestFor": "Futuros alumnos de kitesurf que quieren entrenar la ventana de viento en arena con barra fija y seguridad en tierra",
+      "wingspanSpec": "237 cm (1,5 m² monocapa)",
+      "windRangeSpec": "11 – 45 km/h (precaución >35 km/h)",
+      "lineSpec": "Dyneema 18 m + barra fija",
+      "priceRange": "95 – 130 €/$",
+      "keySpecs": [
+        "Tejido single-skin sin cámaras internas que resiste impactos repetidos",
+        "Arranca con menos viento en días suaves de side-shore costero",
+        "Barra intuitiva orientada al control con una sola mano"
+      ],
+      "pros": [
+        "Muestra con mucha claridad los cambios de presión en viento irregular",
+        "Ideal para entender la dirección antes de pisar el agua con un instructor"
+      ],
+      "cons": [
+        "Nunca debe volarse con viento offshore ni cerca de obstáculos duros",
+        "Un tamaño de 1,5 o 2,0 m² genera tiro notable si superas los 28 km/h"
+      ],
+      "analysis": "En un curso de kitesurf una de las primeras lecciones es descartar spots con viento offshore. Practicar antes en la arena con la Uniq Trainer te ayuda a leer hacia dónde te empujará la cometa en cada ángulo respecto a la orilla.",
+      "queryES": "Peter Lynn Uniq Trainer cometa barra",
+      "queryUS": "Peter Lynn Uniq Trainer single skin kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-direcciones-de-viento-en-playa",
+      "heading": "1. Las cinco direcciones de viento respecto a la línea de costa",
+      "paragraphs": [
+        "La misma velocidad de 20 km/h resulta completamente distinta según de dónde sople en relación con el mar. Mientras la dirección determina hacia dónde te empuja la cometa en un descuido, también decide si el aire llega suave desde el agua o destrozado tras pasar por edificios, pinos y acantilados.",
+        "Consulta esta tabla antes de desplegar cualquier cometa de tracción o trainer en una playa desconocida."
+      ],
+      "table": {
+        "headers": [
+          "Dirección",
+          "Ángulo respecto a la costa",
+          "Calidad del aire",
+          "Seguridad en tierra / agua",
+          "Veredicto"
+        ],
+        "rows": [
+          [
+            "Side-shore",
+            "Paralelo a la orilla (0°)",
+            "Muy limpio y constante",
+            "Excelente (te lleva paralelo)",
+            "Óptimo"
+          ],
+          [
+            "Side-onshore",
+            "Diagonal desde el mar (30–60°)",
+            "Limpio y predecible",
+            "Muy segura si playa es ancha",
+            "Ideal para aprender"
+          ],
+          [
+            "Onshore puro",
+            "Perpendicular del mar (90°)",
+            "Limpio",
+            "Media (empuja hacia dunas/paseo)",
+            "Solo playas anchas"
+          ],
+          [
+            "Side-offshore",
+            "Diagonal desde tierra (30–60°)",
+            "Racheado y variable",
+            "Baja (riesgo deriva al mar)",
+            "Evitar en aprendizaje"
+          ],
+          [
+            "Offshore puro",
+            "Perpendicular de tierra (90°)",
+            "Muy turbulento y roto",
+            "Muy peligrosa (saca mar adentro)",
+            "Prohibido principiantes"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Guía de iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        },
+        {
+          "label": "Cuánto sirve una trainer kite antes del kitesurf",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        }
+      ]
+    },
+    {
+      "id": "por-que-el-viento-offshore-es-tan-traicionero",
+      "heading": "2. Por qué el viento offshore falla incluso volando solo en la arena",
+      "paragraphs": [
+        "Muchos aficionados piensan que el riesgo del viento offshore solo afecta a quien entra en el agua con tabla. No es así: incluso caminando por la arena, cuando el aire viene desde tierra atraviesa hoteles, coches, dunas y arboledas antes de llegar a tu vela, creando remolinos bruscos que alternan calmas totales con rachas secas.",
+        "En la práctica, la cometa se desploma en mitad de la ventana y de repente se recarga con un latigazo en dirección al mar. Si sueltas el equipo o una línea se rompe, acaba flotando lejos de la costa o generando un peligro para bañistas en la orilla."
+      ],
+      "bullets": [
+        "La regla práctica de distancia: si hay un edificio de 15 m tras la playa, la turbulencia se nota más de 100 m a sotavento.",
+        "Para comprobar la dirección real antes de montar, lanza un puñado de arena seca y observa hacia dónde corre la nube.",
+        "Los días de offshore suelen parecer tranquilos junto a la orilla, pero engañan: veinte metros más arriba sopla racheado."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "onshore-y-side-onshore-margen-de-seguridad",
+      "heading": "3. Cómo situarte en la arena con onshore y side-onshore",
+      "paragraphs": [
+        "El viento side-onshore —entrando en diagonal desde el mar— combina lo mejor de dos mundos: aire marino laminar sin obstáculos y una dirección de tiro que siempre te permite aparcar la cometa hacia el borde lateral despejado mirando hacia el agua.",
+        "Si el viento sopla onshore puro perpendicular a la playa, exige un extra de margen a tu espalda. Despega alejado de chiringuitos, paseos marítimos, dunas protegidas y carreteras, porque cualquier arrastre involuntario te desplazará en línea recta hacia atrás."
+      ],
+      "callout": {
+        "label": "Regla de la distancia libre de seguridad",
+        "text": "Deja como mínimo tres veces la longitud de tus líneas completamente libre de personas, sombrillas y postes en la dirección hacia la que sopla el viento."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo calcular los metros cuadrados según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Mejores cometas de tracción y power kites",
+          "href": "/mejores-cometas-traccion-power-kites/"
+        }
+      ]
+    },
+    {
+      "id": "lectura-de-la-ventana-respecto-al-mar",
+      "heading": "4. Cómo cambia el aterrizaje y la zona neutra según el ángulo costero",
+      "paragraphs": [
+        "Antes de lanzar una cometa de tracción, ponte de espaldas al viento y abre los brazos en cruz: esa línea imaginaria marca los dos bordes seguros de la ventana donde el empuje cae al mínimo. Con side-shore puro, un borde apunta hacia el mar y el otro hacia la arena seca, de modo que caminar unos pasos lateralmente basta para posarla en zona tranquila.",
+        "Si viajas a una bahía con cabos o espigones, ten presente que la dirección del viento puede girar veinte grados entre la mañana y la tarde por efecto térmico. Revisa siempre tu posición cada media hora y reubícate si el público o el cambio de viento invaden tu zona de caída."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis de la HQ Symphony Beach III 1.8",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el viento más seguro para estrenar una trainer kite en la playa?",
+      "answer": "El side-onshore (diagonal desde el mar hacia la arena) seguido del side-shore paralelo a la orilla. Ambos ofrecen aire marino laminar y evitan tanto las turbulencias de los edificios traseros como el riesgo de ser arrastrado mar adentro."
+    },
+    {
+      "question": "¿Es seguro volar una cometa pequeña infantil con viento offshore?",
+      "answer": "Con una cometa infantil de un hilo no hay riesgo de arrastre grave, pero te costará muchísimo mantenerla arriba por las turbulencias tras los edificios o árboles de la costa. Además, si se rompe el hilo se perderá hacia el mar."
+    },
+    {
+      "question": "¿Cómo se distingue rápidamente un viento side-onshore de uno offshore?",
+      "answer": "Si te pones mirando hacia el agua y sientes el viento en la cara o en diagonal desde el mar (nunca en la nuca), es onshore o side-onshore. Si el aire te golpea la espalda empujando la arena hacia las olas, es offshore."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

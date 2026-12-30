@@ -1,0 +1,171 @@
+{
+  "id": "info-58",
+  "slug": "diferencia-foil-celdas-abiertas-vs-cerradas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Foil de Celdas Abiertas vs Celdas Cerradas vs Hinchables (LEI)",
+  "metaDescription": "Foil de Celdas Abiertas vs Celdas Cerradas vs Hinchables (LEI). Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "foil celdas abiertas vs cerradas",
+  "secondaryKeywords": [
+    "foil celdas abiertas vs cerradas guia",
+    "consejos cometas de tracción",
+    "foil celdas abiertas vs cerradas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre foil celdas abiertas vs cerradas.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 48 km/h",
+    "lines": "2, 3 o 4 líneas / Depower",
+    "skillLevel": "Intermedio y comparativo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min",
+  "wordCount": 1096,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las foil de celdas abiertas se inflan al instante pero se hunden en el agua, siendo ideales para tierra y nieve. Las de celdas cerradas añaden válvulas antirretorno que retienen aire para flotar y relanzarse en agua. Las hinchables (LEI) emplean tubos presurizados con bomba, aportando máxima estabilidad y facilidad de escuela en el mar.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "Referencia de celdas abiertas",
+      "bestFor": "Vuelo recreativo y tracción terrestre sin necesidad de bomba ni válvulas",
+      "wingspanSpec": "180 cm · Alt. ~60–64 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Celdas frontales abiertas tipo ram-air",
+        "Auto-inflado en menos de dos segundos",
+        "Diseño robusto para arena y césped"
+      ],
+      "pros": [
+        "Cero tiempos de hinchado y muy fácil de reparar si hace falta",
+        "Desinflado rápido en tierra al soltar tensión en las líneas"
+      ],
+      "cons": [
+        "No apta para agua porque las celdas se llenan de líquido al caer"
+      ],
+      "analysis": "La Symphony Beach III ejemplifica por qué el diseño de celdas abiertas domina las cometas de tracción de iniciación en tierra: la tela ripstop cosida en tabiques internos coge forma al primer tirón y no hay vejigas de aire que puedan pincharse contra una concha o una espina.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa",
+      "queryUS": "HQ Symphony Beach III 1.8 kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 1.5 (PLKB Uniq TR)",
+      "badge": "Alternativa monocapa moderna",
+      "bestFor": "Entrenamiento en tierra y nieve buscando máxima resistencia al impacto",
+      "wingspanSpec": "237 cm (1.5 m²)",
+      "windRangeSpec": "11 – 50 km/h (6 – 27 nudos)",
+      "lineSpec": "Dyneema 18 m + barra fija de 2 líneas",
+      "priceRange": "95 – 130 €/$",
+      "keySpecs": [
+        "Perfil single-skin sin celdas cerradas",
+        "Peso mínimo de tejido en el aire",
+        "Barra lista para volar en tierra"
+      ],
+      "pros": [
+        "No sufre sobrepresión interna ni rotura de tabiques en choques frontales",
+        "Vuela con brisas muy bajas gracias a su ligereza estructural"
+      ],
+      "cons": [
+        "En agua tampoco ofrece flotabilidad ni relanzamiento como una cerrada o LEI"
+      ],
+      "analysis": "Frente a la disyuntiva clásica entre celdas abiertas y cerradas, la arquitectura single-skin supone una tercera familia interesante para tierra y nieve: elimina la tela inferior para reducir el volumen de la mochila y resistir golpes secos sin perder el perfil en vuelo.",
+      "queryES": "Peter Lynn Uniq Trainer 1.5 cometa",
+      "queryUS": "Peter Lynn Uniq TR 1.5 single skin trainer kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-mantiene-su-forma-cada-cometa",
+      "heading": "1. Tres principios distintos para dar rigidez al perfil aerodinámico",
+      "paragraphs": [
+        "Toda cometa capaz de generar tracción necesita mantener una forma curva similar al ala de un avión para transformar el aire en sustentación. La gran diferencia entre los tres grandes sistemas del mercado reside en cómo consiguen esa rigidez interna: aprovechando la presión dinámica del viento en vuelo o inyectando aire a presión antes de despegar.",
+        "En el ámbito recreativo de playa casi siempre verás diseños ram-air de celdas abiertas o monocapa. En cuanto te acercas a disciplinas como kitesurf, hydrofoil, snowkite o buggy de competición, entran en juego las foil de celdas cerradas y las cometas hinchables de borde de ataque (LEI, Leading Edge Inflatable)."
+      ],
+      "inlineLinks": [
+        { "label": "Cometa acrobática rígida vs foil blanda", "href": "/cometa-acrobatica-rigida-vs-foil/" },
+        { "label": "Aerodinámica básica de cometas", "href": "/aerodinamica-cometas-como-vuelan-sustentacion/" }
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-tres-arquitecturas",
+      "heading": "2. Comparativa técnica directa: abiertas, cerradas e hinchables",
+      "paragraphs": [
+        "Ninguna arquitectura supera a las demás en todos los escenarios. Esta tabla condensa las diferencias prácticas reales en agua, tierra y montaña para ayudarte a identificar qué tecnología encaja en tu disciplina."
+      ],
+      "table": {
+        "headers": ["Característica", "Foil celdas abiertas", "Foil celdas cerradas", "Hinchable (LEI)"],
+        "rows": [
+          ["Sistema de inflado", "Auto-inflado rápido con viento", "Pre-inflado parcial + válvulas", "Bomba manual (tubos TPU)"],
+          ["Uso y relanzamiento en agua", "No apta (se llena de agua)", "Sí, flota varios minutos", "Excelente (flota indefinidamente)"],
+          ["Estabilidad en aire racheado", "Media (puede doblar puntas)", "Alta si mantiene presión", "Muy alta por esqueleto rígido"],
+          ["Eficiencia con viento ligero", "Alta", "Muy alta (ideal hydrofoil)", "Media (más peso estructural)"],
+          ["Resistencia a golpes en tierra", "Muy alta sin sobrepresión", "Media (riesgo en tabiques)", "Baja (riesgo de pinchar bladder)"],
+          ["Tiempo de montaje", "1 – 3 min", "2 – 4 min", "5 – 8 min con bomba"],
+          ["Precio habitual de entrada", "40 – 250 €/$", "300 – 1.400 €/$", "500 – 1.500 €/$"]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-practicas-y-limitaciones",
+      "heading": "3. Cómo funciona cada sistema por dentro al volar y al caer",
+      "paragraphs": [
+        "Las diferencias constructivas explican enseguida por qué cada tipo se comporta tan distinto cuando toca el suelo o pierde tensión en una racha."
+      ],
+      "bullets": [
+        "Celdas abiertas: el borde de ataque permanece completamente destapado salvo por una rejilla en algunos modelos para frenar el paso de arena. Al tocar tierra y aflojar líneas, el aire escapa rápido, lo que facilita detener la cometa pero impide usarla en mar abierto.",
+        "Celdas cerradas: incorporan entradas más estrechas equipadas con mangas internas de tela (sock valves) que actúan como válvulas antirretorno. El aire entra al volar pero queda atrapado si la vela cae al agua; en las puntas llevan cremalleras o velcros de drenaje y vaciado rápido para plegarla al acabar.",
+        "Hinchables (LEI): constan de una sola capa de tela ripstop sujeta a un esqueleto neumático compuesto por un tubo frontal grueso y varias costillas perpendiculares. Mantienen su arco intacto incluso con cero tensión de línea, por eso son la base universal para aprender kitesurf en escuelas."
+      ],
+      "inlineLinks": [
+        { "label": "Análisis de HQ Symphony Beach III 1.8", "href": "/hq-symphony-beach-iii-1-8-analisis/" }
+      ]
+    },
+    {
+      "id": "como-elegir-segun-tu-terreno",
+      "heading": "4. Qué arquitectura conviene según tu terreno habitual",
+      "paragraphs": [
+        "Si tu objetivo es disfrutar de vuelo estático en la arena, entrenar en parques amplios o empezar con un buggy de tierra, una foil de celdas abiertas o una monocapa ofrece la mejor relación entre precio, durabilidad y rapidez de despliegue. No tendrás que cargar bomba ni reparar fugas lentas de aire en una vejiga interna.",
+        "Para el snowkite en montaña también predominan las celdas abiertas y las single-skin por su sencillez al aterrizar con guantes gruesos y su resistencia frente a hielo cortante. En cambio, en cuanto el agua entra en la ecuación, solo deberías valorar una cometa de celdas cerradas (si buscas máximo rendimiento en brisa floja con hydrofoil o larga distancia) o una hinchable LEI (si priorizas robustez de aprendizaje, saltos y facilidad de relanzamiento entre olas)."
+      ],
+      "callout": {
+        "label": "Cuidado con el agua y las celdas abiertas",
+        "text": "Si una foil de celdas abiertas cae en un charco o en la orilla, nunca tires con fuerza de las líneas para sacarla: el peso del agua atrapada revienta las costuras de las costillas internas. Camina hacia ella, recógela a mano y escúrrela abierta."
+      },
+      "inlineLinks": [
+        { "label": "Guía de iniciación al power kiting", "href": "/guia-iniciacion-power-kiting-traccion/" },
+        { "label": "Dyneema vs Dacron vs Kevlar en líneas", "href": "/linea-dyneema-vs-dacron-vs-kevlar/" }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una cometa foil de celdas cerradas tanto en mar como en nieve?",
+      "answer": "Sí, es una de sus grandes virtudes: funciona con eficacia en kitesurf, hydrofoil, buggy y snowkite. Solo debes vigilar las rocas o el hielo muy afilado para no rasgar la tela fina, y nunca despegar con las cremalleras de vaciado abiertas."
+    },
+    {
+      "question": "¿Por qué las escuelas de kitesurf enseñan casi siempre con cometas LEI hinchables?",
+      "answer": "Porque mantienen su forma flotando incluso cuando un alumno pierde el control repetidamente, toleran mejor el oleaje rompiendo sobre la tela y resultan más intuitivas de relanzar que una foil compleja con decenas de bridas susceptibles de enredarse."
+    },
+    {
+      "question": "¿Qué ventaja aporta una cometa monocapa o single-skin frente a una de celdas abiertas?",
+      "answer": "Pesa aproximadamente la mitad, ocupa poquísimo espacio en la mochila y aguanta impactos frontales en seco sin estallar tabiques internos. A cambio, genera algo más de flameo en el borde de fuga cuando se acerca al límite superior de viento."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis",
+    "kitesurf-para-principiantes-cuanto-sirve-trainer"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "info-86",
+  "slug": "como-leer-nubes-rachas-antes-de-volar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Cómo Leer Previsiones de Viento y Ráfagas (Windy y Windguru) para Cometas",
+  "metaDescription": "Cómo Leer Previsiones de Viento y Ráfagas (Windy y Windguru) para Cometas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "prevision viento rachas cometas",
+  "secondaryKeywords": [
+    "prevision viento rachas cometas guia",
+    "consejos cometas gigantes y parafoil",
+    "prevision viento rachas cometas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre prevision viento rachas cometas.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Evaluación previa: viento medio vs racha",
+    "lines": "Dacron / UHMWPE según pico de ráfaga",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min",
+  "wordCount": 943,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al consultar Windy o Windguru para volar cometas compara siempre tres datos: viento sostenido, ráfagas (gusts) y dirección respecto a la costa o los árboles. Si la diferencia entre viento medio y racha supera 12–15 km/h espera turbulencia fuerte; dimensiona tu cometa y tu línea pensando en el pico de ráfaga, nunca solo en el promedio.",
+  "products": [
+    {
+      "name": "Prism Bora 7",
+      "badge": "Muy noble en rachas",
+      "bestFor": "Sesiones en costa cuando el parte marca entre 10 y 35 km/h con ráfagas moderadas",
+      "wingspanSpec": "81 × 125 cm (32\" × 49\") + cola larga",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster trenzado 80 lb · 91 m",
+      "priceRange": "32 – 45 €/$",
+      "keySpecs": [
+        "Poliéster ripstop denso sin varillas",
+        "Cola larga que amortigua cambios de presión",
+        "Línea de 80 lb en bobina circular robusta"
+      ],
+      "pros": [
+        "Soporta muy bien picos de viento costero sin partir nada",
+        "Ideal para llevar de viaje cuando la previsión es incierta"
+      ],
+      "cons": [
+        "En días muy flojos bajo 8 km/h le cuesta mantener la cola"
+      ],
+      "analysis": "Cuando el parte meteorológico marca saltos de 14 a 28 km/h, una parafoil blanda con cola como la Bora 7 perdona muchísimo más que una cometa rígida de varillas ligeras.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    },
+    {
+      "name": "Hengda Soft Octopus 4 m",
+      "badge": "Espectáculo económico en playa",
+      "bestFor": "Días con viento constante marino previsto de 14 a 32 km/h en Windy",
+      "wingspanSpec": "Cabeza 80 cm · 4 m de longitud",
+      "windRangeSpec": "12 – 35 km/h",
+      "lineSpec": "Recomendado Dacron 60 – 90 lb aparte",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Construcción blanda 100 % sin varillas",
+        "Tentáculos estabilizadores largos",
+        "Plegado ultracompacto"
+      ],
+      "pros": [
+        "Se luce especialmente cuando el viento viene limpio del mar",
+        "Aguanta bien pequeñas bajadas de intensidad sin romperse"
+      ],
+      "cons": [
+        "Poco apta para ráfagas cortadas entre edificios o árboles"
+      ],
+      "analysis": "Mirar la dirección en Windguru resulta decisivo con este pulpo: si el viento llega onshore limpio sobre la playa se mantendrá inflado toda la tarde; si es terral racheado se desinflará entre baches.",
+      "queryES": "Hengda Soft Octopus cometa pulpo 4m",
+      "queryUS": "Hengda Soft Octopus Parafoil Kite 4m"
+    }
+  ],
+  "sections": [
+    {
+      "id": "viento-medio-vs-rafagas-gusts",
+      "heading": "1. La trampa clásica: mirar solo el viento sostenido y olvidar las rachas",
+      "paragraphs": [
+        "Casi todas las aplicaciones meteorológicas generales destacan un único número grande en pantalla —por ejemplo 16 km/h—, pero esconden el dato que decide si tu tarde será plácida o un problema: la ráfaga máxima (gusts). Un parte de 16 km/h sostenidos con rachas de 20 km/h es un sueño laminar para cualquier cometa.",
+        "En cambio, un parte de 16 km/h con rachas de 36 km/h indica un día inestable y racheado: la cometa cae sin tensión durante unos segundos y acto seguido recibe un golpe seco que duplica o triplica la carga sobre el hilo y las costuras. Windy y Windguru separan ambas filas para que decidas antes de salir de casa."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        },
+        {
+          "label": "Aerodinámica de cometas: cómo vuelan",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-interpretacion-windy-windguru",
+      "heading": "2. Cómo interpretar los parámetros clave de Windy y Windguru",
+      "paragraphs": [
+        "Esta tabla traduce las columnas habituales de ambos portales en decisiones concretas de campo para cometas familiares, acrobáticas y gigantes."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro en pantalla",
+          "Qué mide realmente",
+          "Lectura ideal para volar",
+          "Señal de alerta o cambio"
+        ],
+        "rows": [
+          [
+            "Wind / Viento medio",
+            "Velocidad promedio a 10 m de altura",
+            "10 – 22 km/h (6 – 12 nudos)",
+            "< 6 km/h (solo ultraligeras) o > 30 km/h"
+          ],
+          [
+            "Gusts / Rachas",
+            "Picos breves cada pocos segundos",
+            "Máximo +30 % sobre el medio",
+            "Salto > 15 km/h indica turbulencia"
+          ],
+          [
+            "Dirección (flecha)",
+            "De dónde sopla el viento",
+            "Desde el mar o llano despejado",
+            "Desde edificios, montes o acantilados"
+          ],
+          [
+            "Nubosidad baja / CAPE",
+            "Desarrollo vertical o tormentas",
+            "Cielo limpio o nubes planas altas",
+            "Cúmulos oscuros o lluvia eléctrica cerca"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar cometas gigantes con anclaje y estaca",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "nubes-y-termicas-antes-de-lanzar",
+      "heading": "3. Leer las nubes en el propio campo de vuelo",
+      "paragraphs": [
+        "Ningún modelo digital acierta al cien por cien con la brisa térmica local de una playa o un valle soleado. Una vez en la zona, mira arriba: los estratos planos o cielo despejado suelen acompañar a vientos estables y predecibles.",
+        "Por el contrario, cúmulos algodonosos creciendo rápido hacia arriba en forma de torre (cúmulonimbos) actúan como aspiradoras de aire: provocan calmas engañosas seguidas de giros violentos de dirección, rachas muy frías y riesgo real de rayos. Si oyes truenos lejanos o ves oscurecer el horizonte, recoge la cometa inmediatamente."
+      ],
+      "bullets": [
+        "En Windy cambia entre los modelos ECMWF (más fiable en medio plazo) y AROME/ICON (más finos en brisas de costa).",
+        "Convierte siempre nudos a km/h multiplicando aproximadamente por 1,85 para no confundir unidades.",
+        "Revisa si la marea baja deja más arena despejada a sotavento en el horario elegido."
+      ]
+    },
+    {
+      "id": "plan-de-vuelo-segun-el-parte",
+      "heading": "4. Cómo ajustar el equipo en función del spread de viento",
+      "paragraphs": [
+        "Una vez leídas las filas de viento y racha, prepara tu mochila con dos opciones. En días de brecha corta (por ejemplo 12–16 km/h) brillan las deltas amplias de viento suave y las cometas gigantes de nylon ligero.",
+        "Si el parte anuncia 15–30 km/h, deja en el coche las varillas finas y apuesta por parafoils blandas sin esqueleto o velas con línea sobredimensionada. Ahorrarás frustraciones, nudos y reparaciones evitables. Además, dedica dos minutos a confirmar que la dirección prevista coincida con lo que ves en la arena o en la copa de los árboles antes de desenrollar."
+      ],
+      "callout": {
+        "label": "Cuidado con el viento terral en playa",
+        "text": "Cuando la flecha sale desde tierra hacia el mar, las dunas y paseos marítimos rompen el flujo y generan rachas muy sucias. Además, si se rompe la línea o pierdes agarre, la cometa se alejará hacia el agua."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En qué unidad conviene leer Windy y Windguru para cometas?",
+      "answer": "Lo más claro es configurar la velocidad en km/h porque la mayoría de fabricantes indican el rango de sus cometas en km/h o en escala Beaufort. Si ves nudos (kt), multiplica por 1,85."
+    },
+    {
+      "question": "¿Por qué a veces Windy marca 10 km/h pero en la playa hay bastante más?",
+      "answer": "Las brisas térmicas costeras que nacen al calentarse la arena durante la tarde suelen escapar a modelos globales de baja resolución. Usar modelos de malla fina como AROME o ICON ayuda a afinar mucho más."
+    },
+    {
+      "question": "¿Cuándo es demasiado racheado para volar una cometa gigante?",
+      "answer": "Cuando la diferencia entre viento sostenido y ráfaga supera los 14–15 km/h, o cuando los picos superan el límite del tejido y el anclaje. En esos días conviene recoger o cambiar a una cometa pequeña."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

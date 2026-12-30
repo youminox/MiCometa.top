@@ -1,0 +1,204 @@
+{
+  "id": "info-82",
+  "slug": "tren-de-cometas-como-unir-varias-en-linea",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Cómo Montar un Tren de Cometas (Kite Stack) en Una Sola Línea",
+  "metaDescription": "Cómo Montar un Tren de Cometas (Kite Stack) en Una Sola Línea. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "tren de cometas en linea",
+  "secondaryKeywords": [
+    "tren de cometas en linea guia",
+    "consejos cometas gigantes y parafoil",
+    "tren de cometas en linea paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre tren de cometas en linea.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "12 – 32 km/h (flujo laminar)",
+    "lines": "Línea madre reforzada (100 – 300 lb)",
+    "skillLevel": "Intermedio (cometas de una línea)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min",
+  "wordCount": 1109,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un tren de cometas (kite stack) une varias cometas idénticas o de sustentación compatible sobre una sola línea madre para multiplicar el impacto visual y la estabilidad. Respeta una separación de entre 2 y 3 envergaduras entre unidades, coloca la más estable en cabeza y dimensiona la cuerda principal sumando la tracción acumulada de todo el conjunto.",
+  "products": [
+    {
+      "name": "Prism Bora 7",
+      "badge": "Parafoil Estable para Tren",
+      "bestFor": "Encadenar un ala ligera y sin varillas de tiro predecible o actuar como cometa principal para adornos",
+      "wingspanSpec": "152 × 94 cm (área ~7 ft²)",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Compatible con Dacron 80–150 lb en montaje individual o stack",
+      "priceRange": "75 – 95 €/$",
+      "keySpecs": [
+        "Parafoil blanda de 7 pies cuadrados sin varillas frágiles",
+        "Gran ángulo de vuelo que admite carga de cola o línea inferior",
+        "Cola triple estabilizadora integrada"
+      ],
+      "pros": [
+        "Vuelo sereno que rara vez oscila en brisa costera",
+        "Fácil plegado en bolsa de bolsillo incluso llevando varias"
+      ],
+      "cons": [
+        "Un tren de tres o más Bora 7 ya pide carrete grande y estaca de anclaje"
+      ],
+      "analysis": "La Prism Bora 7 destaca por su ángulo alto y comportamiento limpio, lo que la convierte en una excelente base para explorar el vuelo en línea múltiple o añadir adornos ligeros (line laundry) sin desestabilizar el tren.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    },
+    {
+      "name": "Hengda Soft Octopus",
+      "badge": "Elemento de Cola / Espectáculo",
+      "bestFor": "Añadir volumen visual espectacular tras una cometa piloto (lifter) o en la parte baja de una línea madre",
+      "wingspanSpec": "4 – 7 m (según versión de tentáculos)",
+      "windRangeSpec": "12 – 34 km/h (3 – 5 Bft)",
+      "lineSpec": "Línea madre recomendada 150 – 250 lb según tamaño",
+      "priceRange": "32 – 68 €/$",
+      "keySpecs": [
+        "Estructura blanda sin varillas que se infla con el viento",
+        "Tentáculos largos que actúan como estabilizadores naturales",
+        "Gran presencia fotográfica en festivales de playa"
+      ],
+      "pros": [
+        "Montaje inmediato sin barras ni conectores complejos",
+        "Se combina muy bien debajo de una lifter para crear espectáculo"
+      ],
+      "cons": [
+        "No conviene apilar varios pulpos grandes juntos sin anclaje profesional"
+      ],
+      "analysis": "Más que apilar tres pulpos pesados en serie, la receta segura con el Hengda Soft Octopus es usarlo como pieza principal o suspendido en una línea madre robusta guiada por una piloto estable en el extremo superior.",
+      "queryES": "Hengda Soft Octopus cometa pulpo gigante",
+      "queryUS": "Hengda Soft Octopus Giant Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principios-de-un-tren-de-cometas",
+      "heading": "1. Cómo funciona un kite stack y la diferencia entre tren y line laundry",
+      "paragraphs": [
+        "Un tren de cometas clásico (kite stack o kite train) enlaza varias cometas con sustentación propia a lo largo de un mismo cable: cada unidad aporta fuerza hacia arriba y también multiplica la tracción horizontal hacia el anclaje en tierra. Por eso las imágenes de festivales con 20 rombos o deltas en fila utilizan cuerdas principales muy gruesas y estacas reforzadas.",
+        "No conviene confundir un tren de sustentación con el llamado line laundry (adornos huecos tipo turbinas, mangas o peluches inflables sin perfil de sustentación real). En el line laundry una sola cometa piloto (lifter) tira de todo el peso; en un tren verdadero todas las velas tiran juntas y se influencian por la estela turbulenta de la cometa situada inmediatamente delante."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué es una cometa piloto (lifter) y cómo funciona",
+          "href": "/que-es-una-cometa-piloto-lifter/"
+        },
+        {
+          "label": "Cómo anclar cometas gigantes con estaca y sacos",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "metodos-de-union-y-separacion-recomendada",
+      "heading": "2. Cómo unirlas en línea y qué separación dejar entre cometas",
+      "paragraphs": [
+        "Existen dos esquemas probados: el montaje en serie directa (la brida delantera de cada cometa se fija al lomo o a la línea de paso de la siguiente) y el montaje en ramales o derivaciones (droppers) sujetos a la línea madre mediante mosquetones giratorios y nudos prusik. El segundo es mucho más fácil de desplegar y desmontar si cambia la fuerza del viento.",
+        "Usa esta tabla como punto de partida conservador para evitar que el tren cabecee o se enrede en plena subida."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de cometa en tren",
+          "Separación mínima",
+          "Sistema de unión",
+          "Resistencia línea madre (3–5 uds.)"
+        ],
+        "rows": [
+          [
+            "Rombos / Eddy pequeñas (60–90 cm)",
+            "1,8 – 2,5 m",
+            "Derivación (dropper) de 1 m + giratorio",
+            "Dacron 80 – 120 lb"
+          ],
+          [
+            "Deltas medianas (120–160 cm)",
+            "3,0 – 4,5 m",
+            "Nudo prusik en madre + mosquetón",
+            "Dacron 120 – 200 lb"
+          ],
+          [
+            "Parafoils compactas (tipo Bora 7)",
+            "3,5 – 5,0 m",
+            "Línea madre continua con giratorios",
+            "Dacron 150 – 250 lb"
+          ],
+          [
+            "Piloto + 1–2 adornos / pulpos",
+            "6,0 – 10,0 m",
+            "Lazo en ocho en madre + mosquetón",
+            "Dacron 200 – 350 lb + estaca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "secuencia-segura-de-lanzamiento-y-recogida",
+      "heading": "3. Secuencia de despegue, ajuste del ángulo y recogida segura",
+      "paragraphs": [
+        "Lanza primero la cometa guía (la más ligera, estable y de ángulo más alto) y suelta entre 15 y 25 metros de línea madre hasta que se asiente firme en viento limpio lejos de la turbulencia del suelo. Solo entonces ancla temporalmente o pide a un ayudante que sostenga el carrete, coloca la segunda cometa mediante su ramal con nudo prusik (que se aprieta bajo carga pero desliza cuando descargas tensión) y deja salir otros 3 a 5 metros.",
+        "Nunca mezcles en el mismo tren una cometa rápida que busque mucho ángulo con otra pesada que vuele muy baja salvo que sepas exactamente cómo compensar las colas: la que tira hacia abajo estrangulará el aire de la superior hasta desplomar todo el tren en cascada. Al recoger, trabaja siempre en sentido inverso retirando una por una antes de que toque el suelo y usando guantes gruesos."
+      ],
+      "callout": {
+        "label": "Multiplica siempre la carga estimada",
+        "text": "Tres cometas iguales no tiran el doble ni un poco más: en línea recta suman prácticamente el triple de tracción en una ráfaga de fuerza 4 Beaufort. Pasa la línea madre a un anclaje de estaca o saco de arena antes de añadir la tercera unidad."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-montar-un-stack",
+      "heading": "4. Fallos comunes que enredan un tren en segundos",
+      "paragraphs": [
+        "Un tren bien ajustado vuela recto como una flecha; un tren mal espaciado baila en látigo y se enrolla sobre sí mismo en menos de un minuto. Revisa estos cuatro detalles antes de despegar:"
+      ],
+      "bullets": [
+        "Dejar menos de 2 envergaduras entre velas: la estela sucia de la primera desestabiliza a la segunda.",
+        "Omitir mosquetones giratorios (swivels) en los ramales: una sola cometa dando vueltas retuerce toda la línea madre.",
+        "Usar el carrete de plástico infantil original de una sola cometa para sostener la carga de tres o cuatro velas.",
+        "Volar cerca de otros pilotos o por encima del límite legal local de altura con tanta cuerda desplegada."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica básica: sustentación, arrastre y ángulo",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Cómo elegir el grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre poner la cometa más grande arriba o abajo?",
+      "answer": "En la mayoría de trenes progresivos (de distinto tamaño), la más pequeña y ligera va arriba para estabilizar el extremo en viento limpio y las de mayor tracción van más abajo cerca del anclaje. Si son todas idénticas, la líder es simplemente la mejor equilibrada."
+    },
+    {
+      "question": "¿Necesito un ayudante para lanzar un tren de cometas?",
+      "answer": "Hasta dos o tres unidades pequeñas puedes hacerlo solo si usas un anclaje temporal firme mientras conectas cada mosquetón. A partir de tres cometas medianas o cualquier montaje con pulpo gigante, un ayudante reduce muchísimo el riesgo de quemaduras y enredos."
+    },
+    {
+      "question": "¿Se puede montar un tren usando líneas de Kevlar o es mejor Dacron?",
+      "answer": "Para trenes de una línea el Dacron trenzado resulta mucho más seguro y fácil de manejar con nudos prusik: absorbe las rachas con algo de elasticidad y no corta tan fácilmente si otra línea de un espectador o un compañero la roza."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

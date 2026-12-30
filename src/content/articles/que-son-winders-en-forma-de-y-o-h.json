@@ -1,0 +1,210 @@
+{
+  "id": "info-112",
+  "slug": "que-son-winders-en-forma-de-y-o-h",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Bobina de Mano, Carrete de Pesca o Winder en H: Cuál Conviene",
+  "metaDescription": "Bobina de Mano, Carrete de Pesca o Winder en H: Cuál Conviene. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "tipos devanador winder cometa",
+  "secondaryKeywords": [
+    "tipos devanador winder cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "tipos devanador winder cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre tipos devanador winder cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Cualquier condición (gestión de línea)",
+    "lines": "1, 2 o 4 líneas (Poliéster / Dacron / Dyneema)",
+    "skillLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min",
+  "wordCount": 1004,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El winder en H o Y sirve para guardar líneas acrobáticas de 2 y 4 hilos en figura de ocho sin torsión; la bobina circular de mano es económica para cometas infantiles de una línea; y el carrete ABS con rodamientos es la opción más cómoda y segura para cometas grandes de una línea con viento firme.",
+  "products": [
+    {
+      "name": "Emma Kites ABS 8.7 inch (22 cm)",
+      "badge": "Estándar para 1 línea",
+      "bestFor": "Deltas XL, cometas águila y parafoils grandes donde un winder de mano resulta lento y cansado",
+      "wingspanSpec": "22 cm (8.7\") · ~414 g",
+      "windRangeSpec": "F2 – F5",
+      "lineSpec": "Aloja 155 m de Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Rodamiento de bolas sellado",
+        "Freno de bloqueo de 3 posiciones",
+        "Guía cerámica antidesgaste para la cuerda"
+      ],
+      "pros": [
+        "Gira sobre su propio eje eliminando la torsión por completo",
+        "Evita quemaduras de hilo al frenar rachas fuertes"
+      ],
+      "cons": [
+        "No sirve para recoger pares o cuartetos de líneas acrobáticas"
+      ],
+      "analysis": "Dar el salto de una bobina de mano barata a un carrete ABS de 22 cm con freno transforma radicalmente el vuelo de cualquier cometa recreativa grande en la playa.",
+      "queryES": "Emma Kites carrete ABS 8.7 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    },
+    {
+      "name": "Emma Kites UHMWPE / Dyneema Braided Line",
+      "badge": "Ideal para winder en H",
+      "bestFor": "Armar sets dobles o quad de alta precisión que siempre deben recogerse en figura de ocho",
+      "wingspanSpec": "220 – 1000 lb · 0,8 – 2,0 mm",
+      "windRangeSpec": "8 – 50 km/h",
+      "lineSpec": "UHMWPE trenzado < 1% elongación",
+      "priceRange": "13 – 32 €/$",
+      "keySpecs": [
+        "0,8 mm / 220 lb (99,8 kp)",
+        "1,0 mm / 350 lb (158,8 kp)",
+        "Fibras no absorbentes resistentes al salitre"
+      ],
+      "pros": [
+        "Ocupa poquísimo espacio en un winder en H o Y",
+        "Cero memoria elástica si se guarda siempre cruzando en ocho"
+      ],
+      "cons": [
+        "Exige funda en los extremos para anudar correctamente"
+      ],
+      "analysis": "Con trenzados UHMWPE/Dyneema de diámetro fino, el tipo de devanador importa tanto como la cuerda: un winder en H plano evita los tirabuzones que arruinan las sesiones.",
+      "queryES": "Emma Kites linea Dyneema UHMWPE cometa",
+      "queryUS": "Emma Kites Dyneema Spectra Kite Line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-cada-devanador",
+      "heading": "1. Qué es cada devanador y por qué no todos sirven para lo mismo",
+      "paragraphs": [
+        "El mercado mezcla bajo el nombre de «bobina» o «winder» herramientas muy distintas. La bobina de mano en D (o anillo simple / yo-yo) se sujeta con una mano mientras la otra enrolla el hilo alrededor de un tambor fijo; es barata pero propensa a enredos si se sacan vueltas por el lateral.",
+        "El winder en H o en Y tiene cuernos simétricos en ambos extremos pensados para almacenar la cuerda en figura de ocho, cancelando la torsión. Por último, el carrete giratorio ABS con rodamientos (y en versión superior de aluminio CNC) enrolla como una rueda sobre su eje y añade freno de trinquete."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis del carrete ABS Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        },
+        {
+          "label": "Mejores carretes de cometas con rodamientos y freno",
+          "href": "/mejores-carretes-cometas-rodamientos-freno/"
+        }
+      ]
+    },
+    {
+      "id": "tabla-comparativa-winders-carretes",
+      "heading": "2. Comparativa técnica: winder en H/Y, bobina, carrete ABS y caña de pesca",
+      "paragraphs": [
+        "Revisa qué formato se adapta mejor al número de líneas, el tamaño de tu cometa y la fuerza habitual del viento."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de devanador",
+          "Torsión generada",
+          "Líneas compatibles",
+          "Ergonomía en viento F4+",
+          "Mejor uso"
+        ],
+        "rows": [
+          [
+            "Winder en H / X / Y",
+            "Nula (enrollando en ocho)",
+            "2 líneas, 4 líneas o 1 línea corta",
+            "Media (no se recoge en vuelo)",
+            "Almacenar sets acrobáticos"
+          ],
+          [
+            "Bobina de mano / hoop winder",
+            "Media-alta si sale lateral",
+            "1 línea (30 – 80 lb)",
+            "Baja (cansa rápido)",
+            "Cometas infantiles y viaje"
+          ],
+          [
+            "Carrete ABS con rodamientos",
+            "Nula (gira sobre eje)",
+            "1 línea (40 – 200 lb)",
+            "Alta (freno integrado)",
+            "Deltas XL, águilas y pulpos"
+          ],
+          [
+            "Carrete de pesca / spinning",
+            "Alta (arruina trenzados finos)",
+            "Solo hilo monofilamento corto",
+            "Baja (se calienta y traba)",
+            "Desaconsejado en cometas"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        }
+      ]
+    },
+    {
+      "id": "por-que-no-usar-carrete-de-pesca",
+      "heading": "3. Por qué un carrete de pesca convencional suele ser mala idea",
+      "paragraphs": [
+        "Es una duda muy común entre quienes buscan comodidad en una sola mano. Los carretes de pesca tipo spinning expulsan la línea por delante de una bobina fija, introduciendo una vuelta de torsión por cada giro. En apenas 50 metros de cuerda de cometa se forman nudos imposibles y se multiplica el desgaste.",
+        "Además, el engranaje interno y la guía de hilo de un carrete de pesca económico no están diseñados para aguantar los 10 a 25 kilos de tiro continuo de una cometa grande en racha: se bloquean, parten la manivela y cortan las manos si no llevan protección de bloqueo."
+      ],
+      "bullets": [
+        "Para niños menores de 8 años: una bobina de mano con agarre cerrado o hoop winder ligero resulta más fácil de sostener.",
+        "Para acrobáticas dobles y quad: usa siempre winder en H o Y ancho y nunca intentes meter dos hilos en un carrete redondo.",
+        "Para cometas de exhibición mayores de 2 m: invierte directamente en un carrete ABS de 22–26 cm o aluminio CNC."
+      ]
+    },
+    {
+      "id": "elegir-tamano-y-cuidar-el-carrete",
+      "heading": "4. Cómo dimensionar el diámetro y evitar que la arena lo atasque",
+      "paragraphs": [
+        "Un carrete demasiado pequeño (12–16 cm) recoge muy lento cada metro de cuerda y se llena enseguida si instalas Dacron de 90 o 120 lb. A partir de 20 cm (8 pulgadas) el perímetro de giro permite recuperar 60 metros de una delta grande en menos de dos minutos sin agotar la muñeca.",
+        "Tras volar en la playa evita apoyar el carrete tumbado sobre arena húmeda: un par de granos en el rodamiento bastan para generar ruido y holgura. Enjuaga el hilo superficialmente y deja secar siempre antes de guardar en la bolsa."
+      ],
+      "callout": {
+        "label": "Nota de seguridad con carretes de freno",
+        "text": "Nunca sueltes el mango de un carrete libre esperando detener el hilo con la palma desnuda durante una racha: la fricción del Dacron o Dyneema quema la piel en menos de un segundo. Acciona siempre el trinquete o usa guantes."
+      },
+      "inlineLinks": [
+        {
+          "label": "Línea Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia práctica entre un winder en H y uno en Y?",
+      "answer": "Cumplen la misma función de enrollar en figura de ocho sin torsión. El formato en H ofrece cuatro cuernos bien marcados (muy cómodo para paquetes gruesos de 2 o 4 líneas), mientras que el en Y es más ligero y compacto para líneas finas o viajes."
+    },
+    {
+      "question": "¿Sirve un carrete ABS grande para cometas acrobáticas de dos líneas?",
+      "answer": "No. Las dos líneas acrobáticas deben mantenerse exactamente iguales de longitud y guardarse juntas sobre un winder plano; meterlas en dos carretes distintos es lento y provoca torsión asimétrica."
+    },
+    {
+      "question": "¿Cuánto hilo cabe aproximadamente en un carrete ABS de 22 cm (8,7 pulgadas)?",
+      "answer": "Depende del grosor del trenzado, pero en modelos como el Emma Kites de 22 cm caben alrededor de 155 metros de Dacron de 120 lb, o bastante más si utilizas cuerda de 50 a 80 lb."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

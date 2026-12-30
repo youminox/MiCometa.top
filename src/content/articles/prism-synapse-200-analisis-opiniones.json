@@ -1,0 +1,253 @@
+{
+  "id": "tx-24",
+  "slug": "prism-synapse-200-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Prism Synapse 200: Análisis de Potencia, Viento y Líneas",
+  "metaDescription": "Revisión técnica de la mayor de la gama Synapse: fuerza en rachas de 25 km/h, correas de vuelo y cuándo dar el salto a una Tantrum.",
+  "primaryKeyword": "prism synapse 200 analisis",
+  "secondaryKeywords": [
+    "prism synapse 200 analisis amazon",
+    "prism synapse 200",
+    "cometas de tracción",
+    "opiniones prism synapse 200 analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de Prism Synapse 200 en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "Prism Synapse 200",
+    "Prism Tantrum 220",
+    "HQ Symphony Beach III 2.2"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "199 cm (78,5\")",
+    "windRange": "6,5 – 40 km/h (4–25 mph)",
+    "lines": "2 líneas · Dyneema 150 lb (23 m)",
+    "skillLevel": "Intermedio (tracción recreativa)",
+    "frame": "Sin varillas (foil ram-air)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "7 min",
+  "wordCount": 1268,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Prism Synapse 200 es la hermana mayor de la serie y el puente hacia el power kiting recreativo. Con 199 cm de envergadura, despega desde 6,5 km/h y tira fuerte entre 20 y 30 km/h con sus Dyneema de 23 m (150 lb). Es más fina que la HQ Symphony Beach III 2.2, aunque carece de barra y leash frente a la Tantrum 220.",
+  "comparisonTable": {
+    "caption": "Prism Synapse 200 frente a Prism Tantrum 220 y HQ Symphony Beach III 2.2",
+    "headers": [
+      "Especificación",
+      "Prism Synapse 200",
+      "Prism Tantrum 220",
+      "HQ Symphony Beach III 2.2"
+    ],
+    "rows": [
+      [
+        "Envergadura",
+        "199 cm (78,5\")",
+        "220 cm (86,5\")",
+        "220 cm (87\")"
+      ],
+      [
+        "Control",
+        "2 correas",
+        "Barra + leash",
+        "2 correas"
+      ],
+      [
+        "Rango de viento",
+        "6,5 – 40 km/h",
+        "8 – 40 km/h",
+        "6 – 49 km/h"
+      ],
+      [
+        "Líneas incluidas",
+        "Dyneema 150 lb · 23 m",
+        "Dyneema 150 lb · 26 m",
+        "Dyneema 220 lb · 25 m"
+      ],
+      [
+        "Precio orientativo",
+        "125 – 145 €/$",
+        "160 – 205 €/$",
+        "85 – 110 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Synapse 200",
+      "badge": "Modelo Analizado",
+      "bestFor": "Adultos que desean empuje deportivo noble en brisa floja o media sin barra",
+      "wingspanSpec": "199 cm (78,5\") · Bolsa 28 × 13 × 8 cm",
+      "windRangeSpec": "6,5 – 40 km/h (4 – 25 mph)",
+      "lineSpec": "Dyneema 150 lb (68 kg) · 2 × 23 m",
+      "priceRange": "125 – 145 €/$",
+      "keySpecs": [
+        "Foil ram-air sin varillas en poliéster ripstop",
+        "Líneas Dyneema de 23 m y correas acolchadas",
+        "Bolsa compacta apta para mochila de viaje",
+        "Despegue temprano en vientos suaves"
+      ],
+      "pros": [
+        "Fuerza deportiva contundente desde 18 km/h",
+        "Acabado y bridaje muy pulidos",
+        "Estable desde 6,5 a 10 km/h"
+      ],
+      "cons": [
+        "150 lb van justas para pilotos pesados sobre 35 km/h",
+        "Sin barra ni leash de seguridad integrado"
+      ],
+      "analysis": "Al cruzar el centro de la ventana por encima de 20 km/h obliga a clavar los talones y equilibrar tu peso. Aun así conserva el plegado mínimo Synapse y la precisión directa que entregan las líneas Dyneema de fábrica.",
+      "queryES": "Prism Synapse 200 cometa traccion",
+      "queryUS": "Prism Synapse 200 Dual Line Foil Kite"
+    },
+    {
+      "name": "Prism Tantrum 220",
+      "badge": "Rival con Barra Trainer",
+      "bestFor": "Preparar un curso de kitesurf o volar con barra y leash",
+      "wingspanSpec": "220 cm (86,5\") · Foil de tracción",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Dyneema 150 lb · 2 × 26 m (85 ft)",
+      "priceRange": "160 – 205 €/$",
+      "keySpecs": [
+        "Barra de control acolchada de 2 líneas",
+        "Leash de muñeca para colapsar el ala al soltar",
+        "Drenaje central para arena o agua"
+      ],
+      "pros": [
+        "Reflejos idénticos a una barra de kitesurf",
+        "Seguridad inmediata ante una ráfaga fuerte"
+      ],
+      "cons": [
+        "Más cara y aparatosa por la barra rígida",
+        "Menor independencia fina que con correas"
+      ],
+      "analysis": "Sube 21 cm de envergadura y añade barra con leash de muñeca, ideal para crear memoria muscular previa al kiteboarding o volar con margen de seguridad en días cambiantes.",
+      "queryES": "Prism Tantrum 220 cometa trainer",
+      "queryUS": "Prism Tantrum 220 Trainer Kite"
+    },
+    {
+      "name": "HQ Symphony Beach III 2.2",
+      "badge": "Rival Calidad-Precio",
+      "bestFor": "Más envergadura y líneas más gruesas por menos dinero en Europa",
+      "wingspanSpec": "220 × 73 cm (87\")",
+      "windRangeSpec": "6 – 49 km/h (4 – 31 mph)",
+      "lineSpec": "Dyneema 220 lb (100 kp) · 2 × 25 m",
+      "priceRange": "85 – 110 €/$",
+      "keySpecs": [
+        "Poliéster ripstop robusto de 220 cm",
+        "Dyneema de 220 lb y 25 m incluido",
+        "Diseños Rainbow, Aqua y Hurricane"
+      ],
+      "pros": [
+        "Mayor tamaño y líneas más resistentes por menos precio",
+        "Amplia disponibilidad en Amazon España"
+      ],
+      "cons": [
+        "Tacto algo más tosco con viento muy flojo",
+        "Orientada a mayores de 14 años"
+      ],
+      "analysis": "Es el rival más incómodo para la Synapse 200 en España: cuesta menos y añade líneas de 220 lb. La Prism responde con ligereza superior y más agilidad en brisas débiles.",
+      "queryES": "HQ Symphony Beach III 2.2 cometa",
+      "queryUS": "HQ Symphony Beach III 2.2 Foil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "potencia-y-comportamiento-en-rachas",
+      "heading": "Fuerza real en 20 a 30 km/h y gestión de las líneas de 150 lb",
+      "paragraphs": [
+        "En brisas suaves de 8 a 14 km/h la Prism Synapse 200 se comporta de manera sorprendentemente dócil: dibuja giros amplios con soltura y permite disfrutar del tacto seco de sus líneas Dyneema de 23 m sin fatigar los hombros. Sin embargo, al pasar el umbral de 20 a 25 km/h (fuerza 4 Beaufort) despierta por completo su carácter de foil de iniciación al power kiting recreativo.",
+        "Cada pasada baja por el centro de la ventana genera un empuje continuo que puede arrastrar los pies sobre arena seca si te quedas demasiado erguido. Aquí conviene vigilar un detalle técnico esencial: sus líneas de 150 lb (68 kg) responden con mucha precisión y cortan mejor el aire en viento flojo, pero rozan el límite práctico si pesas más de 85 kg y vuelas habitualmente en rachas sostenidas de 30 a 35 km/h; en ese escenario conviene añadir un segundo juego de Dyneema de 200–220 lb."
+      ],
+      "bullets": [
+        "Empuje máximo en el cuadrante central bajo: mantén siempre rodillas flexionadas y peso atrás.",
+        "Nunca des vueltas cerradas adicionales a las correas que impidan soltar la cometa en una emergencia.",
+        "En las 9 o las 3 en punto (borde neutro) la tracción cae bruscamente y descansan los brazos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir el tamaño de una power kite según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Diferencia entre libras (lb), kp y daN en líneas",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "synapse-200-vs-prism-tantrum-220",
+      "heading": "Prism Synapse 200 frente a Prism Tantrum 220: ¿cuándo dar el salto a la barra?",
+      "paragraphs": [
+        "La Synapse 200 conserva el control mediante dos correas independientes: aporta precisión en cada punta, mejor tacto para maniobras rápidas y un volumen mínimo de transporte al prescindir de barra rígida. Es la compañera perfecta si quieres meterla en la mochila diaria o en una furgoneta camper junto a tus cosas de playa.",
+        "La Tantrum 220, en cambio, nace explícitamente como trainer kite para preparar un curso de kitesurf o practicar tracción con barra. Su gran ventaja es la seguridad activa: incluye un leash de muñeca conectado a la brida que colapsa el ala y mata la potencia en cuanto sueltas la barra ante una racha violenta. Si tu meta a corto plazo es entrar al agua o subirte a un buggy, justifica sobradamente su sobreprecio."
+      ],
+      "callout": {
+        "label": "Atención en rachas de interior",
+        "text": "Cuando el viento se duplica en una racha, la fuerza sobre la vela se cuadruplica. Con rachas irregulares superiores a 30 km/h, aterriza la Synapse 200 por el borde lateral o cambia a una foil más pequeña."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cuánto sirve una trainer kite antes del kitesurf",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        },
+        {
+          "label": "Guía de iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        }
+      ]
+    },
+    {
+      "id": "synapse-200-vs-hq-symphony-beach-2-2",
+      "heading": "Synapse 200 frente a HQ Symphony Beach III 2.2: tacto fino contra músculo bruto",
+      "paragraphs": [
+        "En España y Europa resulta imposible analizar la Synapse 200 sin enfrentarla a la HQ Symphony Beach III 2.2: sobre el papel ofrece 220 cm de envergadura, líneas Dyneema de 220 lb (25 metros de longitud) y suele venderse entre 25 y 40 euros más barata.",
+        "En la práctica la HQ se siente como una foil muy robusta y algo más pesada, genial para playas con brisas constantes superiores a 16 km/h donde se valora la fuerza bruta por euro invertido. La Synapse 200 apuesta por una silueta algo más estilizada y ágil, remontando con más soltura entre 7 y 10 km/h y mostrando unos acabados textiles ligeramente más pulidos."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Análisis de la HQ Symphony Beach III 1.8",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        },
+        {
+          "label": "Foil de celdas abiertas vs celdas cerradas",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo elegir la Prism Synapse 200",
+    "paragraphs": [
+      "Compra la Prism Synapse 200 si buscas una foil sin barra con gran rendimiento en brisa floja, empuje físico emocionante a partir de 20 km/h y un plegado mínimo de viaje. Encaja especialmente bien con adultos que ya dominan el manejo básico de dos líneas y desean subir la exigencia deportiva sin complicaciones de arnés.",
+      "Valora la Prism Tantrum 220 si preparas un curso de kitesurf y necesitas la tranquilidad del leash de seguridad al soltar la barra. Y si priorizas presupuesto ajustado, líneas de 220 lb y viento costero fuerte en Amazon España, la HQ Symphony Beach III 2.2 ofrece un valor muy difícil de batir."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puede levantar del suelo a un adulto la Prism Synapse 200?",
+      "answer": "En vientos recreativos de hasta 25 km/h no levanta a un adulto medio, aunque sí genera tracción lateral suficiente para hacerle deslizar los pies por la arena. En rachas extremas superiores a 35 km/h nunca debe volarse sin experiencia ni espacio despejado."
+    },
+    {
+      "question": "¿Conviene cambiar las líneas Dyneema de 150 lb de serie?",
+      "answer": "Para pilotos de peso ligero o medio en vientos de 8 a 25 km/h las de 150 lb son ideales por su finura y respuesta directa. Si pesas más de 85 kg o vuelas habitualmente por encima de 28 km/h, añadir un juego de Dyneema de 200 a 220 lb aumenta el margen de seguridad."
+    },
+    {
+      "question": "¿Se puede usar la Synapse 200 con barra en lugar de correas?",
+      "answer": "Técnicamente admite acoplar una barra sencilla de dos líneas, aunque pierde agilidad en los giros y no incluye el sistema de seguridad leash calibrado de fábrica. Si prefieres barra, resulta más limpio elegir directamente la Prism Tantrum 220 o la Peter Lynn Uniq Trainer."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

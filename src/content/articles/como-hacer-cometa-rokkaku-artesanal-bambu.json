@@ -1,0 +1,206 @@
+{
+  "id": "info-121",
+  "slug": "como-hacer-cometa-rokkaku-artesanal-bambu",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Cómo Construir una Cometa Rokkaku Artesanal de Bambú o Carbono",
+  "metaDescription": "Cómo Construir una Cometa Rokkaku Artesanal de Bambú o Carbono. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como hacer cometa rokkaku bambu",
+  "secondaryKeywords": [
+    "como hacer cometa rokkaku bambu guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "como hacer cometa rokkaku bambu paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como hacer cometa rokkaku bambu.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "120 × 150 cm (proporción 4:5)",
+    "windRange": "6 – 28 km/h (F2 – F4)",
+    "lines": "1 línea Dacron / Dyneema 80 – 150 lb",
+    "skillLevel": "Intermedio / DIY"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para construir una cometa Rokkaku japonesa artesanal usa una proporción clásica de 5 de alto por 4 de ancho (por ejemplo, 150 × 120 cm), vela de ripstop o papel washi, mástil recto central y dos travesaños curvos tensados con hilo arco. Ajusta mayor curvatura en el travesaño inferior para volar estable sin cola.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Tubes (Pultruidos)",
+      "badge": "Armazón ligero",
+      "bestFor": "Sustituir bambú en una Rokkaku moderna con gran rendimiento en brisa suave",
+      "wingspanSpec": "Tramos de 50 a 100 cm · Ø 5 – 6 mm",
+      "windRangeSpec": "Ligero a medio (6 – 28 km/h)",
+      "lineSpec": "Compatible con ferrules y conectores APA",
+      "priceRange": "12 – 26 €/$",
+      "keySpecs": [
+        "Fibra de carbono pultruida uniforme",
+        "Menor peso que bambú sin tratar",
+        "Simetría exacta de flexión izquierda-derecha"
+      ],
+      "pros": [
+        "No requiere lijar nudos ni equilibrar flexiones naturales",
+        "Permite volar la Rokkaku desde apenas 6–8 km/h"
+      ],
+      "cons": [
+        "Para tamaños > 150 cm necesitarás casquillos de unión",
+        "Menos estética tradicional que el bambú partido"
+      ],
+      "analysis": "En una Rokkaku de 120 a 150 cm, tubos pultruidos de 5 o 6 mm permiten curvar ambos travesaños de manera idéntica con un simple cordón tensor trasero, logrando un vuelo vertical limpísimo desde brisas de fuerza 2.",
+      "queryES": "9KM DWLIFE varillas tubos carbono cometa",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Rods"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Repair Tape",
+      "badge": "Refuerzos rápidos",
+      "bestFor": "Reforzar las seis esquinas, paso de mástil y anclajes de brida",
+      "wingspanSpec": "Rollo 5 cm × 10 m",
+      "windRangeSpec": "Impermeable y anti-UV",
+      "lineSpec": "Adhiere sobre ripstop nylon y poliéster",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Ancho ideal para esquinas triangulares",
+        "Sella pinchazos antes de coser",
+        "Fácil corte en frío"
+      ],
+      "pros": [
+        "Evita que los bolsillos de los travesaños desgarren la vela",
+        "Permite fijar refuerzos sin añadir peso excesivo"
+      ],
+      "cons": [
+        "En velas de papel washi conviene cola y papel de arroz en vez de cinta acrílica",
+        "Limpiar polvo antes de presionar"
+      ],
+      "analysis": "Las esquinas de una Rokkaku concentran toda la tensión del arco trasero. Doblar una tira de cinta ripstop sobre el perímetro de las punteras alarga años la vida de cualquier proyecto casero.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Kite Repair Tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-y-medidas-rokkaku",
+      "heading": "1. Medidas clásicas de la cometa hexagonal Rokkaku (5:4)",
+      "paragraphs": [
+        "Originaria de la prefectura de Niigata en Japón, la Rokkaku (cometa de seis lados) es célebre por su enorme sustentación en brisa débil y por volar recta sin cola ni adornos traseros. Su geometría resulta ideal para principiantes en bricolaje porque no exige curvas complejas ni costuras curvas.",
+        "La proporción tradicional mantiene una altura igual a 1,25 veces la anchura (5:4). Los dos travesaños horizontales se colocan aproximadamente a un quinto (20 %) de la altura desde la punta superior y desde la cola inferior, generando un hexágono alargado y simétrico."
+      ],
+      "table": {
+        "headers": [
+          "Talla proyecto",
+          "Alto × Ancho vela",
+          "Altura travesaños (desde extremos)",
+          "Varillas (Carbono / Bambú)"
+        ],
+        "rows": [
+          [
+            "Compacta (parque)",
+            "100 × 80 cm",
+            "20 cm arriba y abajo",
+            "Carbono 4–5 mm / bambú 6 mm"
+          ],
+          [
+            "Estándar (ideal)",
+            "150 × 120 cm",
+            "30 cm arriba y abajo",
+            "Carbono 6 mm / bambú 8–9 mm"
+          ],
+          [
+            "Festival (clásica)",
+            "200 × 160 cm",
+            "40 cm arriba y abajo",
+            "Carbono 8 mm / bambú 10–12 mm"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Planos para hacer una cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        },
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "bambu-vs-carbono-eleccion",
+      "heading": "2. Bambú tradicional partido o tubos de carbono: diferencias reales",
+      "paragraphs": [
+        "El bambú partido y cepillado aporta una estética artesanal preciosa y una flexión muy orgánica en ráfagas vivas, pero obliga a equilibrar ambas mitades raspando con cuchilla hasta que cada lado del travesaño curve igual. Además, añade peso y exige guardarlo en lugar seco.",
+        "El carbono pultruido de 5 a 6 mm permite clavar la simetría al milímetro desde el primer minuto, reduce cerca de un 40 % el peso del armazón y se desmonta en dos mitades mediante casquillos metálicos (ferrules) para meter la cometa en una bolsa de metro y medio o menos."
+      ],
+      "bullets": [
+        "Vela tradicional: papel washi reforzado con hilos en diagonal para exposiciones o brisa suave seca.",
+        "Vela todoterreno: ripstop poliéster o nylon de 35 a 45 g/m² (resiste humedad, rocío y transporte)."
+      ]
+    },
+    {
+      "id": "montaje-vela-y-arqueado-trasero",
+      "heading": "3. Paso a paso del montaje, los bolsillos y la tensión en arco",
+      "paragraphs": [
+        "Una vez trazado y recortado el hexágono dejando 1,5 cm de margen para dobladillo perimetral, cose o pega con cinta de doble cara un pequeño bolsillo en cada una de las seis puntas. El mástil vertical va por detrás de la vela en contacto directo con sus bolsillos superior e inferior; los dos travesaños cruzan por encima del mástil en T.",
+        "El secreto de estabilidad de la Rokkaku está en los hilos tensores (bow strings) atados de punta a punta por la espalda de cada travesaño: arquea la verga superior hasta dejar unos 12–15 cm de flecha (en una cometa de 120 cm de ancho) y dale un poco más de curva a la verga inferior (unos 15–18 cm). Ese diedro desigual hace que las ráfagas laterales se escapen limpiamente por la parte baja."
+      ],
+      "bullets": [
+        "Paso 1: Inserta el mástil vertical recto en los topes de nariz y cola.",
+        "Paso 2: Coloca los travesaños superior e inferior sujetándolos al mástil con funda elástica o lazada en ocho.",
+        "Paso 3: Tensa los hilos traseros (arco) respetando la simetría desde el centro hasta ambas puntas.",
+        "Paso 4: Monta la brida frontal de 4 puntos atravesando la vela justo junto a las dos uniones en cruz."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        },
+        {
+          "label": "Cómo reparar una rasgadura ripstop sin coser",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        }
+      ]
+    },
+    {
+      "id": "ajuste-brida-y-pruebas-de-vuelo",
+      "heading": "4. Cómo ajustar la brida de 4 puntos para el primer vuelo",
+      "paragraphs": [
+        "La brida clásica utiliza dos lazos en V independientes: un par delantero (lados del travesaño superior) y un par trasero (lados del travesaño inferior), unidos a un único nudo móvil o anilla central donde atarás la línea de vuelo. Como punto de partida en una Rokkaku de 150 × 120 cm, cada cuerda superior mide cerca de 110 cm y cada cuerda inferior unos 115–120 cm (dejando el morro ligeramente elevado).",
+        "En la prueba de campo con brisa de 8 a 15 km/h, si la cometa oscila rápido de lado o hace picados, afloja un poco el arco superior o aumenta ligeramente la curva inferior. Si sube muy vertical pero se cae hacia atrás en rachas suaves, desliza el punto de tiro 1 o 2 cm hacia arriba."
+      ],
+      "callout": {
+        "label": "Atención a la tracción",
+        "text": "Una Rokkaku de 150 × 120 cm ofrece 1,35 m² reales de vela y tira con mucha más fuerza que una delta de la misma altura. Usa línea Dacron o Dyneema de 80 a 150 lb y guantes si el viento supera los 20 km/h."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Rokkaku se ladea siempre hacia el mismo costado?",
+      "answer": "Lo más habitual es que una mitad del travesaño tenga más flexibilidad o tensión que la opuesta, o que un lado de la brida mida 1 cm menos. Mide ambas diagonales con metro y comprueba desde atrás que los arcos superior e inferior queden perfectamente centrados."
+    },
+    {
+      "question": "¿Necesita cola para volar en días de ráfagas?",
+      "answer": "Con los arcos traseros bien tensados y la parte inferior ligeramente más curvada, una Rokkaku vuela completamente recta sin cola. Aun así, en viento muy racheado superior a 25 km/h puedes atar una cinta fina provisional en la punta inferior."
+    },
+    {
+      "question": "¿Qué madera o bambú funciona mejor si no quiero usar carbono?",
+      "answer": "El bambú maduro partido en tiras con la corteza exterior intacta mirando hacia la cara convexa (exterior del arco) ofrece la mejor relación peso-rigidez. Evita listones gruesos de pino porque resultan demasiado pesados y se quiebran en los nudos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

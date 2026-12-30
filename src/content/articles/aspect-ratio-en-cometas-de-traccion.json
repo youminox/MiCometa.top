@@ -1,0 +1,217 @@
+{
+  "id": "info-59",
+  "slug": "aspect-ratio-en-cometas-de-traccion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-traccion-power-kites",
+  "title": "Aspect Ratio (Alargamiento) en Power Kites: Potencia vs Estabilidad",
+  "metaDescription": "Aspect Ratio (Alargamiento) en Power Kites: Potencia vs Estabilidad. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "aspect ratio cometa traccion",
+  "secondaryKeywords": [
+    "aspect ratio cometa traccion guia",
+    "consejos cometas de tracción",
+    "aspect ratio cometa traccion paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre aspect ratio cometa traccion.",
+  "amazonBrandsModels": [
+    "HQ Symphony Beach III 1.8",
+    "Peter Lynn Uniq Trainer"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "8 – 45 km/h según perfil",
+    "lines": "2 a 4 líneas · Dyneema 150–250 daN",
+    "skillLevel": "Todos los niveles (clave al elegir)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "5 min",
+  "wordCount": 1002,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El aspect ratio o alargamiento de una power kite mide la relación entre su envergadura y su superficie (AR = envergadura² ÷ área). Los diseños de AR bajo (2,5 a 3,5) perdonan errores, absorben rachas y resultan estables para empezar; los perfiles altos (5,0 o más) generan mucha más velocidad, ceñida y tiro explosivo en manos expertas.",
+  "products": [
+    {
+      "name": "HQ Symphony Beach III 1.8",
+      "badge": "AR Moderado para Aprender",
+      "bestFor": "Iniciación segura en playa entendiendo cómo tira una foil noble sin sustos bruscos",
+      "wingspanSpec": "180 cm · Alt. ~62 cm",
+      "windRangeSpec": "10 – 45 km/h (2 – 6 Bft)",
+      "lineSpec": "Poliéster 70–75 kp · 2 × 25 m",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Aspect ratio cercano a 3,2–3,4 muy predecible",
+        "Diseño sin varillas resistente a impactos frontales",
+        "Brida equilibrada para viento F2 a F5"
+      ],
+      "pros": [
+        "Muy estable incluso en ráfagas irregulares",
+        "Gira progresivo sin colapsar las puntas"
+      ],
+      "cons": [
+        "Menor capacidad de ceñida que un foil de competición",
+        "Líneas de poliéster con algo de elasticidad"
+      ],
+      "analysis": "Ejemplo claro de alargamiento moderado bien resuelto: te perdona volar cerca del borde de la ventana y transmite tracción constante antes de pensar en perfiles más finos y rápidos.",
+      "queryES": "HQ Symphony Beach III 1.8 cometa traccion",
+      "queryUS": "HQ Symphony Beach III 1.8 Parafoil Kite"
+    },
+    {
+      "name": "Peter Lynn Uniq Trainer 2.0 (PLKB Uniq TR)",
+      "badge": "Single Skin Estable",
+      "bestFor": "Entrenamiento de kitesurf con máximo perdón y relanzamiento sencillo en brisa variable",
+      "wingspanSpec": "292 cm (2.0 m²)",
+      "windRangeSpec": "9 – 43 km/h (5 – 23 nudos)",
+      "lineSpec": "Dyneema 200 daN · 18 m + barra",
+      "priceRange": "135 – 160 €/$",
+      "keySpecs": [
+        "Vela single skin sin celdas que puedan reventar",
+        "AR contenido con alta sustentación a baja velocidad",
+        "Incluye barra de control de 2 líneas"
+      ],
+      "pros": [
+        "Tolera golpes secos sin daños estructurales",
+        "Muy buena tracción a viento suave desde 5 nudos"
+      ],
+      "cons": [
+        "Menor velocidad punta que un foil cerrado de AR alto",
+        "Más pensada para aprendizaje que para saltos"
+      ],
+      "analysis": "Con su construcción de una sola capa y alargamiento conservador, la Uniq TR 2.0 demuestra que un AR contenido puede ofrecer gran empuje útil desde brisa ligera sin exigir reflejos de piloto avanzado.",
+      "queryES": "Peter Lynn Uniq Trainer 2.0 cometa kitesurf",
+      "queryUS": "Peter Lynn UNIQ TR 2.0 Trainer Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-y-que-mide-el-aspect-ratio",
+      "heading": "1. Fórmula del aspect ratio (AR) en cometas de tracción",
+      "paragraphs": [
+        "El aspect ratio (AR) expresa lo alargada o compacta que es una cometa vista en plano. Se calcula dividiendo la envergadura al cuadrado entre la superficie proyectada en plano (AR = b² / S). Una vela cuadrada tendría AR 1; una cometa de tracción de 3 metros de ancho y 1 metro de cuerda media presenta un AR de 3,0.",
+        "Los fabricantes suelen diferenciar entre AR plano (medido sobre la mesa, sin curvatura) y AR proyectado (la silueta real que ve el viento en vuelo). Al comparar dos marcas, asegúrate siempre de contrastar el mismo tipo de medida para no sacar conclusiones engañosas."
+      ],
+      "table": {
+        "headers": [
+          "Rango de AR",
+          "Categoría habitual",
+          "Estabilidad y rachas",
+          "Velocidad y tiro",
+          "Perfil de piloto"
+        ],
+        "rows": [
+          [
+            "2,5 – 3,3",
+            "Iniciación / Trainer",
+            "Muy alta (perdona bordes)",
+            "Tracción suave y lineal",
+            "Principiantes y escuelas"
+          ],
+          [
+            "3,4 – 4,3",
+            "All-round / Freeride",
+            "Equilibrada y noble",
+            "Buen empuje y giro ágil",
+            "Intermedio en playa o buggy"
+          ],
+          [
+            "4,4 – 5,2",
+            "Intermedio-Avanzado",
+            "Exige tensión constante",
+            "Alta aceleración y ceñida",
+            "Pilotaje con experiencia"
+          ],
+          [
+            "5,3 – 6,5+",
+            "Race / Competición",
+            "Baja en turbulencias",
+            "Tiro explosivo y gran vuelo",
+            "Expertos en viento laminar"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir el tamaño de cometa de tracción según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Análisis detallado de la HQ Symphony Beach III 1.8",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "por-que-el-ar-cambia-la-potencia",
+      "heading": "2. Por qué dos cometas de 3 m² tiran tan distinto",
+      "paragraphs": [
+        "El alargamiento controla cuánta resistencia inducida se pierde en forma de torbellinos en los extremos del ala. Un diseño ancho y fino (AR alto) reduce esas pérdidas laterales, vuela más rápido a través de la ventana y avanza más hacia el borde para ceñir contra el viento en buggy, landboard o kitesurf.",
+        "La contrapartida física llega en forma de menor cuerda media y mayor sensibilidad al ángulo de ataque. Si entra una racha sucia o sueltas un instante la tensión en la barra, un perfil muy estirado tiende a plegar una punta o adelantar al piloto (luffing) antes de caer."
+      ],
+      "bullets": [
+        "AR bajo: despegue fácil, giro cerrado y reacción predecible incluso en parques con turbulencias.",
+        "AR alto: mayor viento aparente generado por la velocidad y tirones mucho más secos en la zona de potencia.",
+        "Superficie real igual ≠ potencia idéntica: un AR 5,2 de 3 m² empuja bastante más en movimiento que un AR 3,0 del mismo área."
+      ]
+    },
+    {
+      "id": "ar-en-celdas-abiertas-vs-cerradas",
+      "heading": "3. Cómo interactúa el AR con celdas abiertas, cerradas y single skin",
+      "paragraphs": [
+        "Los foils de celdas abiertas orientados a ocio suelen rondar AR 3,0 a 3,8 para priorizar comodidad y precio. Las alas de celdas cerradas pensadas para agua o nieve admiten alargamientos ligeramente mayores porque mantienen presión interna constante y resisten mejor la deformación en los extremos.",
+        "Si miras un foil de carrera moderno para nieve o foilkite de viento ligero, es normal ver cifras superiores a 5,5 junto con bridas mucho más finas y complejas. Nunca te guíes solo por los metros cuadrados impresos en la bolsa."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Diferencia entre foil de celdas abiertas y cerradas",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        },
+        {
+          "label": "Guía de iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        }
+      ]
+    },
+    {
+      "id": "que-ar-elegir-segun-tu-uso",
+      "heading": "4. Qué alargamiento elegir para tu spot y nivel",
+      "paragraphs": [
+        "Si vuelas con frecuencia en praderas rodeadas de árboles, calas estrechas o playas con viento racheado, quédate entre AR 2,8 y 3,8: disfrutarás el doble y pasarás menos tiempo desliando bridas tras un colapso en el borde.",
+        "Reserva el salto a AR 4,5 o superior para espacios amplios, viento costero laminar y el momento en que ya controles sin mirar los frenos traseros y la posición en la ventana."
+      ],
+      "callout": {
+        "label": "Consejo rápido de seguridad",
+        "text": "Al subir de aspect ratio, baja al menos medio metro cuadrado la primera vez que pruebes viento medio (F4); la velocidad extra multiplica la fuerza aparente."
+      },
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas trainer para iniciarse en kitesurf",
+          "href": "/mejores-cometas-trainer-kitesurf/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una cometa de AR alto siempre vuela mejor con viento suave?",
+      "answer": "Aprovecha mejor la velocidad para generar viento aparente y ceñir, siempre que la brisa sea limpia. Sin embargo, si el viento es muy flojo e inestable, el mayor peso de bridas y la menor tolerancia a errores pueden hacer que un foil ligero de AR moderado sea más fácil de mantener arriba."
+    },
+    {
+      "question": "¿Cómo saber si la ficha técnica habla de AR plano o proyectado?",
+      "answer": "El AR plano siempre es más alto que el proyectado porque incluye la tela curvada en los extremos (por ejemplo, 3,6 plano frente a ~2,8 proyectado). La mayoría de tiendas de tracción indican el AR plano; busca las siglas Flat AR o Projected AR."
+    },
+    {
+      "question": "¿Qué AR tienen la mayoría de cometas trainer de kitesurf?",
+      "answer": "Las trainer comerciales suelen situarse entre 3,0 y 3,7 de AR plano. Ese punto intermedio ofrece un deslizamiento limpio por la ventana sin colapsar fácilmente cuando el alumno comete un error de dirección."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

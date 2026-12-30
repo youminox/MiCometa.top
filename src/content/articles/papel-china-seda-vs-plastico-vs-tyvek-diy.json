@@ -1,0 +1,216 @@
+{
+  "id": "info-127",
+  "slug": "papel-china-seda-vs-plastico-vs-tyvek-diy",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Papel de Seda/China vs Plástico vs Tyvek para Fabricar Cometas",
+  "metaDescription": "Papel de Seda/China vs Plástico vs Tyvek para Fabricar Cometas. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "mejor papel hacer cometas caseras",
+  "secondaryKeywords": [
+    "mejor papel hacer cometas caseras guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "mejor papel hacer cometas caseras paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre mejor papel hacer cometas caseras.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Proyectos DIY (50 – 180 cm)",
+    "windRange": "5 – 32 km/h según material",
+    "lines": "Pegamento, cinta reforzada o costura",
+    "skillLevel": "Escolar / Constructor DIY"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El papel de seda o china es el más ligero para cometas de viento suave, pero se rompe con humedad y roces. El plástico fino resiste lluvia y sale gratis con bolsas recicladas, aunque se estira con el calor. El Tyvek destaca como el material casero más duradero, impermeable y fácil de pintar.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Cinta Ripstop Adhesiva",
+      "badge": "Uniones limpias",
+      "bestFor": "Reforzar esquinas, bordes de ataque y puntos de brida en Tyvek, plástico o tela",
+      "wingspanSpec": "Rollo 5 cm × 5–10 m",
+      "windRangeSpec": "Resistente al agua y UV",
+      "lineSpec": "Adhesivo acrílico de alta adherencia",
+      "priceRange": "8 – 14 €/$",
+      "keySpecs": [
+        "Repara y refuerza sin necesidad de coser",
+        "Evita el avance de desgarros en vientos medios",
+        "Compatible con múltiples sustratos de vela"
+      ],
+      "pros": [
+        "Solución definitiva para los bordes que sufren rozamiento",
+        "Útil tanto en velas DIY de Tyvek como en reparaciones ripstop"
+      ],
+      "cons": [
+        "En papel de seda muy fino puede arrugar si tiras al pegarla",
+        "Conviene redondear las esquinas del parche con tijera"
+      ],
+      "analysis": "Más allá del material principal elegido, el fallo típico en cometas hechas en casa ocurre en el perímetro y el punto donde se ata la brida. Una tira fina de cinta ripstop evita que un golpe leve destruya toda la vela.",
+      "queryES": "9KM DWLIFE cinta reparacion ripstop cometa",
+      "queryUS": "9KM DWLIFE Ripstop Sail Repair Tape"
+    },
+    {
+      "name": "9KM DWLIFE Tubos de Fibra de Carbono DIY",
+      "badge": "Estructura ultraligera",
+      "bestFor": "Combinar con velas de papel de seda o Tyvek para lograr vuelo en brisa débil",
+      "wingspanSpec": "Longitudes 50 – 100 cm · Ø 3 a 8 mm",
+      "windRangeSpec": "Apto para 5 – 40 km/h",
+      "lineSpec": "Varillas rectas y rígidas de bajo peso",
+      "priceRange": "14 – 28 €/$",
+      "keySpecs": [
+        "Mucho más ligeros y uniformes que caña o madera irregular",
+        "Fácil sustitución en proyectos escolares y avanzados",
+        "Permite volar con velas ligeras desde 6 km/h"
+      ],
+      "pros": [
+        "Equilibrio perfecto izquierda-derecha para vuelo recto",
+        "Reutilizables en distintos prototipos de cometas"
+      ],
+      "cons": [
+        "Inversión mayor que varillas de bambú de jardinería",
+        "Requieren tapones en puntas para no perforar papel o plástico"
+      ],
+      "analysis": "El secreto de una cometa casera que vuela bien no solo está en la vela: unos tubos de carbono rectos quitan la asimetría habitual del bambú y permiten que incluso un diseño sencillo en Tyvek se eleve sin correr.",
+      "queryES": "9KM DWLIFE tubos fibra carbono cometa DIY",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes Kite Frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-exige-una-buena-vela-diy",
+      "heading": "1. Qué propiedades deciden si un material sirve para volar",
+      "paragraphs": [
+        "Al fabricar una cometa en casa casi todos se fijan únicamente en si el papel parece ligero. Sin embargo, cuatro propiedades determinan el éxito real: peso por metro cuadrado (gramaje), resistencia al desgarro desde un corte pequeño, tolerancia a la humedad ambiental y capacidad de mantener su forma sin estirarse bajo presión.",
+        "La cartulina de papelería o los folios de 80 g/m² resultan demasiado pesados y absorben humedad al instante. En el extremo opuesto, las películas ultrafinas sin refuerzo se rompen en la primera rama seca o se deforman en las puntas del borde de salida."
+      ],
+      "bullets": [
+        "Gramaje ideal DIY: entre 18 y 55 g/m² para modelos de 50 a 130 cm.",
+        "Baja porosidad: evita que el aire atraviese la vela y pierda sustentación.",
+        "Unión sencilla: valora si tienes cinta adhesiva, pegamento en barra o acceso a costura."
+      ]
+    },
+    {
+      "id": "tabla-materiales-velas-caseras",
+      "heading": "2. Comparativa técnica: papel de seda vs plástico vs Tyvek vs ripstop",
+      "paragraphs": [
+        "Esta tabla resume el comportamiento real de los cuatro materiales más habituales en talleres escolares y proyectos de cometas artesanales."
+      ],
+      "table": {
+        "headers": [
+          "Material",
+          "Peso aprox.",
+          "Resistencia desgarro",
+          "Humedad / Lluvia",
+          "Cómo pegar / pintar",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "Papel de seda / china",
+            "17 – 22 g/m²",
+            "Muy baja",
+            "Se deshace / arruga",
+            "Cola barra, celo ligero; acuarela fina",
+            "Cometas tradicionales y viento flojo"
+          ],
+          [
+            "Plástico (bolsa / lona fina)",
+            "20 – 45 g/m²",
+            "Media (estira en calor)",
+            "Impermeable total",
+            "Cinta americana/embalar; permanente",
+            "Sled o rombo económico escolar"
+          ],
+          [
+            "Tyvek (sobre / pliego)",
+            "42 – 55 g/m²",
+            "Muy alta (fibra)",
+            "Impermeable y lavable",
+            "Cinta doble cara, cola blanca; rotulador",
+            "Mejor vela DIY duradera y pintable"
+          ],
+          [
+            "Poliéster / Nylon ripstop",
+            "35 – 60 g/m²",
+            "Excelente",
+            "Repele agua y UV",
+            "Cinta ripstop o costura",
+            "Deltas/rokkakus de uso continuo"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer una cometa tradicional de rombo paso a paso",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        },
+        {
+          "label": "Planos para hacer una cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        }
+      ]
+    },
+    {
+      "id": "trucos-de-trabajo-con-cada-material",
+      "heading": "3. Detalles prácticos para pegar y reforzar cada vela",
+      "paragraphs": [
+        "Si eliges papel de seda o china por tradición o porque quieres volar en una brisa muy tenue, dobla un pequeño dobladillo de 1 cm alrededor de todo el perímetro pasando un hilo fino por dentro (refuerzo de relinga) y usa muy poca cola en barra para no arrugar el borde. Con bolsas de plástico, corta en sentido limpio sin muescas y evita apretar celo común en zonas calientes porque termina despegándose.",
+        "El Tyvek —esa lámina blanca de polietileno hilado parecida al papel de los sobres de mensajería y trajes de obra— es el gran secreto de los constructores aficionados. No se rasga con facilidad, acepta rotuladores permanentes o pintura acrílica fina sin deformarse y puede unirse cómodamente con cinta de doble cara de buena calidad o cinta ripstop."
+      ],
+      "callout": {
+        "label": "No confundas papel de cocina con seda ni plástico rígido",
+        "text": "Para saber rápido si tienes Tyvek auténtico en casa, intenta rasgar una esquina con los dedos: se estirará y ofrecerá fuerte resistencia fibrosa, mientras que el papel normal se parte al instante."
+      }
+    },
+    {
+      "id": "cuando-pasar-a-ripstop",
+      "heading": "4. Cuándo merece la pena dar el salto a tela ripstop",
+      "paragraphs": [
+        "Si tu intención es crear una cometa para una feria escolar o una única tarde con niños, el plástico reciclado o el papel de seda cumplen sobradamente con coste mínimo. En cambio, si vas a construir una delta de 1,6 metros o una rokkaku pensada para llevar en el maletero varios veranos, invertir en un metro de poliéster ripstop de 40 g/m² te ahorra horas de reparaciones.",
+        "Ten en cuenta también el clima local: en zonas costeras con niebla húmeda o hierba mojada por la mañana, el papel de seda se ablanda en minutos, mientras que el Tyvek y el ripstop mantienen su tensión intacta."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar una vela de ripstop rasgada sin coser",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        },
+        {
+          "label": "Cómo medir y reemplazar una varilla rota",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde se puede conseguir Tyvek barato para hacer una cometa casera?",
+      "answer": "En tiendas de suministros de construcción (láminas ligeras tipo housewrap), papelerías especializadas en sobres blancos irrompibles de gran formato o tiendas de material para cometas en rollos de 1 a 2 metros."
+    },
+    {
+      "question": "¿Qué cinta adhesiva funciona mejor en bolsas de plástico?",
+      "answer": "La cinta adhesiva reforzada con filamentos o la cinta de embalar transparente de buena adherencia aguantan mucho mejor el sol y la tracción que el celo escolar estrecho, que suele despegarse en pocos días."
+    },
+    {
+      "question": "¿Puedo usar papel celofán brillante para una cometa artesanal?",
+      "answer": "No es recomendable para principiantes: aunque queda vistoso a contraluz, resulta más pesado que el papel de seda, se raja de golpe en cuanto sufre una pequeña muesca y produce bastante ruido en el viento."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

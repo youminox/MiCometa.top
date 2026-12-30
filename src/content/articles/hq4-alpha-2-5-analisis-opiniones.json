@@ -1,0 +1,283 @@
+{
+  "id": "tx-47",
+  "slug": "hq4-alpha-2-5-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-traccion-power-kites",
+  "title": "HQ4 Alpha 2.5: Análisis de Power Kite de 4 Líneas",
+  "metaDescription": "Tu primera power kite de cuatro hilos con manijas quad: control de freno, relanzamiento trasero y uso recreativo en buggy o playa.",
+  "primaryKeyword": "hq4 alpha 2.5 analisis",
+  "secondaryKeywords": [
+    "hq4 alpha 2.5 analisis amazon",
+    "hq4 alpha 2.5",
+    "cometas de tracción",
+    "opiniones hq4 alpha 2.5 analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de HQ4 Alpha 2.5 en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "HQ4 Alpha 2.5",
+    "HQ4 Alpha 3.5",
+    "Peter Lynn Hornet 3.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "296 – 300 cm (2,5 m² · AR ~3,6)",
+    "windRange": "10 – 40 km/h (1 – 4 Bft recomendado)",
+    "lines": "Dyneema 200/120 daN · 4 × 20 m",
+    "skillLevel": "Iniciación seria / Adultos 16+",
+    "frame": "Foil celdas abiertas · ripstop poliéster"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La HQ4 Alpha 2.5 es una de las cometas de tracción de 4 líneas más equilibradas para iniciarse en el control real de frenos, aterrizaje autónomo y relanzamiento trasero sin gastar en equipo de competición. Con casi 3 m de envergadura, líneas Dyneema 200/120 daN, manijas quad y kite killers incluidos, cubre desde ocio estático intenso hasta primeros pasos en buggy.",
+  "comparisonTable": {
+    "caption": "HQ4 Alpha 2.5 frente a su hermana de 3,5 m² y la Peter Lynn Hornet 3.0",
+    "headers": [
+      "Especificación",
+      "HQ4 Alpha 2.5",
+      "HQ4 Alpha 3.5",
+      "Peter Lynn Hornet 3.0"
+    ],
+    "rows": [
+      [
+        "Superficie / Clase",
+        "2,5 m² (all-round ágil)",
+        "3,5 m² (tracción adulta)",
+        "3,0 m² (polivalente buggy)"
+      ],
+      [
+        "Envergadura aprox.",
+        "296 – 300 cm",
+        "355 cm (alt. 118 cm)",
+        "~300 cm (AR ~3,0)"
+      ],
+      [
+        "Peso de la vela",
+        "~500 g",
+        "~700 g",
+        "~650 – 750 g (según gen.)"
+      ],
+      [
+        "Líneas incluidas",
+        "Dyneema 200/120 daN · 4×20 m",
+        "Dyneema 200/120 daN · 4×20 m",
+        "Dyneema 200/100 kg · 4×20 m (kit)"
+      ],
+      [
+        "Viento recomendado",
+        "1 – 4 Bft (10 – 40 km/h)",
+        "1 – 4 Bft (8 – 32 km/h)",
+        "2,5 – 7 Bft (12 – 45+ km/h)"
+      ],
+      [
+        "Control / Seguridad",
+        "Manijas quad + kite killers + estaca",
+        "Manijas quad + kite killers + estaca",
+        "Manijas quad o barra + leash"
+      ],
+      [
+        "Precio orientativo",
+        "165 – 230 €/$",
+        "195 – 280 €/$",
+        "210 – 295 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HQ4 Alpha 2.5",
+      "badge": "Equilibrio 4 Líneas",
+      "bestFor": "Adultos principiantes o intermedios que quieren aprender frenos quad y disfrutar tiro real sin verse desbordados",
+      "wingspanSpec": "296 – 300 cm · 2,5 m² · ~500 g",
+      "windRangeSpec": "1 – 4 Bft (8 – 25 mph / 13 – 40 km/h)",
+      "lineSpec": "Dyneema 200/120 daN · 4 × 20 m",
+      "priceRange": "165 – 230 €/$",
+      "keySpecs": [
+        "Ala de celdas abiertas con aspect ratio moderado (~3,6)",
+        "Pack R2F completo: manijas quad, kite killers, estaca y mochila",
+        "Tejido ripstop poliéster robusto frente a impactos en arena o hierba",
+        "Relanzamiento marcha atrás tirando de las dos líneas de freno"
+      ],
+      "pros": [
+        "Giro vivo y respuesta progresiva muy didáctica en los frenos",
+        "Incluye sistema de seguridad de muñeca y estaca de anclaje de serie",
+        "Gran compromiso entre diversión estática y primeros deslizamientos"
+      ],
+      "cons": [
+        "En rachas de 35–40 km/h exige buena postura física y respeto",
+        "Sin arnés, las sesiones largas cansan los antebrazos"
+      ],
+      "analysis": "Dentro de las cuatro líneas económicas de marca contrastada, la Alpha 2.5 acierta en casi todo. Frente a un foil de dos hilos, los frenos traseros permiten detenerla en el borde de la ventana, aterrizarla despacio sobre la arena y darle la vuelta tras un fallo sin caminar cien metros.",
+      "queryES": "HQ4 Alpha 2.5 cometa traccion 4 lineas",
+      "queryUS": "HQ4 Alpha 2.5 R2F Quad Power Kite"
+    },
+    {
+      "name": "HQ4 Alpha 3.5",
+      "badge": "Más Potencia En Brisa",
+      "bestFor": "Pilotos pesados (+75 kg), viento flojo de 10–20 km/h o iniciación en kitebuggy y landboard",
+      "wingspanSpec": "355 × 118 cm · 3,5 m² · ~700 g",
+      "windRangeSpec": "1 – 4 Bft (6 – 20 mph / 10 – 32 km/h)",
+      "lineSpec": "Dyneema 200/120 daN · 4 × 20 m",
+      "priceRange": "195 – 280 €/$",
+      "keySpecs": [
+        "Aspect ratio de 3,60 con buen empuje continuo en la parte baja",
+        "Vela en poliéster ripstop con brida codificada para montaje claro",
+        "Mismo kit completo R2F con manijas quad, kite killers y estaca",
+        "Mayor tracción sostenida para arrastre rodado sobre playa"
+      ],
+      "pros": [
+        "Tira con solvencia desde brisas discretas de 10–14 km/h",
+        "Más estable y predecible en línea recta para rodar en buggy",
+        "Excelente relación superficie-precio en gama de iniciación"
+      ],
+      "cons": [
+        "Giro sensiblemente más lento que la versión 2.5",
+        "Potencia excesiva para iniciarse en estático con viento F4"
+      ],
+      "analysis": "La Alpha 3.5 mantiene exactamente la misma filosofía amable que la 2.5, pero entrega un metro cuadrado adicional que se nota en cuanto el ala cruza la zona de potencia. Es la opción lógica si sueles volar con brisas ligeras de 8 a 18 km/h o ya tienes un buggy esperando motor.",
+      "queryES": "HQ4 Alpha 3.5 cometa traccion 4 lineas",
+      "queryUS": "HQ4 Alpha 3.5 R2F Quad Power Kite"
+    },
+    {
+      "name": "Peter Lynn Hornet 3.0",
+      "badge": "Alternativa Todoterreno",
+      "bestFor": "Quienes buscan máxima tolerancia a ráfagas y construcción duradera para uso frecuente en buggy o nieve",
+      "wingspanSpec": "~300 cm · 3,0 m² · AR ~3,0",
+      "windRangeSpec": "2,5 – 7 Bft (orientativo según peso y disciplina)",
+      "lineSpec": "Dyneema 200/100 kg · 4 × 20 m (en pack RTF)",
+      "priceRange": "210 – 295 €/$",
+      "keySpecs": [
+        "Aspect ratio cercano a 3,0 muy noble en vientos turbulentos",
+        "Brida Dyneema preestirada con anclajes cosidos de alta duración",
+        "Disponible con manijas quad o barra de 4 líneas según versión",
+        "Construcción reforzada pensada para escuelas y uso intensivo"
+      ],
+      "pros": [
+        "Absorbe rachas mejor que perfiles más alargados",
+        "Muy progresiva en el crecimiento hacia buggy y landboard",
+        "Calidad de acabados referente en el sector power kite"
+      ],
+      "cons": [
+        "Precio habitualmente superior al de la HQ4 Alpha",
+        "Confirma que el anuncio incluya líneas y manijas (algunas se venden kite-only)"
+      ],
+      "analysis": "La Hornet 3.0 es el rival histórico directo de la serie Alpha. Su alargamiento ligeramente más contenido la hace aún más imperturbable cuando el viento entra sucio o racheado en campos de interior, y su brida aguanta años de uso sin estirarse ni perder el trimado.",
+      "queryES": "Peter Lynn Hornet 3.0 cometa traccion",
+      "queryUS": "Peter Lynn Hornet 3.0 Power Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-cambia-al-pasar-a-cuatro-lineas",
+      "heading": "Por qué dar el salto a 4 líneas cambia el power kiting",
+      "paragraphs": [
+        "Las dos líneas superiores tiran del borde de ataque y las dos inferiores actúan como frenos en el borde de fuga. Inclinar las muñecas atrás frena la vela, aumenta el empuje en giros o la posa suave en vertical.",
+        "Si cae invertida, tiras de ambos frenos para despegar marcha atrás sin caminar. Y si una racha te supera, soltar las manijas deja la cometa colgada de los kite killers sin tiro."
+      ],
+      "bullets": [
+        "Potencia: 200 daN Dyneema (20 m).",
+        "Freno: 120 daN (20 m) para aterrizaje y reversa.",
+        "Sale trimada de fábrica lista para volar."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Guía de iniciación al power kiting y tracción",
+          "href": "/guia-iniciacion-power-kiting-traccion/"
+        },
+        {
+          "label": "Diferencia entre foil de celdas abiertas y cerradas",
+          "href": "/diferencia-foil-celdas-abiertas-vs-cerradas/"
+        }
+      ]
+    },
+    {
+      "id": "rango-de-viento-y-talla-adecuada",
+      "heading": "Alpha 2.5 vs 3.5 según peso y viento",
+      "paragraphs": [
+        "La Alpha 2.5 vuela desde unos 10 km/h si la mantienes activa en ochos a través de la ventana. Entre 15 y 25 km/h brilla en vuelo estático por su giro vivo y control preciso de frenos sin agotar los brazos en diez minutos.",
+        "Desde 28–35 km/h ya arrastra talones en arena húmeda y exige postura baja. Si sueles volar con brisas suaves de 10–18 km/h, pesas más de 75 kg o buscas rodar en buggy, la versión de 3,5 m² entrega un empuje continuo mucho más práctico."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir el tamaño de cometa de tracción según peso y viento",
+          "href": "/como-elegir-tamano-cometa-traccion-peso-viento/"
+        },
+        {
+          "label": "Ventana de viento en cometas deportivas y de tracción",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    },
+    {
+      "id": "contenido-del-pack-r2f-y-limites-de-uso",
+      "heading": "Qué trae el pack R2F y sus límites reales",
+      "paragraphs": [
+        "Incluye mochila con correas, cuatro líneas Dyneema de 20 m sobre enrollador, manijas quad acolchadas, kite killers de muñeca, estaca metálica y manual. Iguala siempre la longitud de las cuatro cuerdas sobre la arena antes del primer despegue para evitar derivas laterales.",
+        "Al ser de celdas abiertas NO sirve para kitesurf en el agua (si se llena, se hunde y no se relanza): su terreno ideal es playa despejada, pradera, buggy, landboard y snowkite."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cuánto sirve una cometa trainer para empezar en kitesurf",
+          "href": "/kitesurf-para-principiantes-cuanto-sirve-trainer/"
+        },
+        {
+          "label": "Análisis de la HQ Symphony Beach III 1.8",
+          "href": "/hq-symphony-beach-iii-1-8-analisis/"
+        }
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-estrenarla",
+      "heading": "Fallos típicos el primer día",
+      "paragraphs": [
+        "Evita despegar en el centro de la ventana cuando supere los 20 km/h: empieza en el lateral con líneas tensas y el ala bien inflada.",
+        "No sujetes las manijas con rigidez excesiva frenando la cola; relaja muñecas hacia delante para que la vela corra, flexiona rodillas y clava la estaca en ángulo contrario al viento durante las pausas."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de tracción y power kites analizadas",
+          "href": "/mejores-cometas-traccion-power-kites/"
+        },
+        {
+          "label": "Diferencia entre libras, kp y daN en líneas",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: Alpha 2.5, 3.5 o Hornet 3.0",
+    "paragraphs": [
+      "Compra la HQ4 Alpha 2.5 como primera 4 líneas completa y ágil para playa moderada: su relación entre prestaciones, calidad de líneas y seguridad incluida es difícil de igualar.",
+      "Elige la Alpha 3.5 para poco viento o buggy; si vuelas habitualmente en rachas interiores muy sucias y planeas añadir arnés a medio plazo, el extra de la Peter Lynn Hornet 3.0 se nota enseguida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La HQ4 Alpha 2.5 sirve para aprender kitesurf en el agua?",
+      "answer": "No para entrar al mar. Es una cometa foil de celdas abiertas diseñada para tierra, arena y viento estático o buggy; si cae al agua entra líquido por las celdas y no se relanza. Sí ayuda a entrenar en tierra el control de ventana y coordinación de manos antes de tomar clases."
+    },
+    {
+      "question": "¿Qué nivel de fuerza tiene en comparación con una Symphony Beach III 1.8?",
+      "answer": "La diferencia es notable: tiene un 39 % más de superficie y perfil de 4 líneas que aprovecha mejor la potencia en giros. Mientras la Symphony Beach 1.8 se siente recreativa y rápida, la Alpha 2.5 puede arrastrar a un adulto en arena húmeda cuando el viento se acerca a 30 km/h."
+    },
+    {
+      "question": "¿Vienen incluidos los kite killers y la estaca de anclaje?",
+      "answer": "En la versión oficial HQ4 Alpha R2F sí se incluyen manijas quad, líneas Dyneema de 200/120 daN (4 × 20 m), correas de seguridad kite killers, estaca metálica de reposo y bolsa de transporte. Verifica siempre la sigla R2F antes de comprar."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-tamano-cometa-traccion-peso-viento",
+    "diferencia-foil-celdas-abiertas-vs-cerradas",
+    "guia-iniciacion-power-kiting-traccion",
+    "hq-symphony-beach-iii-1-8-analisis"
+  ]
+}

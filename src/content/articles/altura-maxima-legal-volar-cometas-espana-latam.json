@@ -1,0 +1,239 @@
+{
+  "id": "info-93",
+  "slug": "altura-maxima-legal-volar-cometas-espana-latam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Altura Máxima Legal para Volar Cometas en España (AESA), EE. UU. (FAA) y Latam",
+  "metaDescription": "Altura Máxima Legal para Volar Cometas en España (AESA), EE. UU. (FAA) y Latam. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "altura maxima legal volar cometas",
+  "secondaryKeywords": [
+    "altura maxima legal volar cometas guia",
+    "consejos cometas gigantes y parafoil",
+    "altura maxima legal volar cometas paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre altura maxima legal volar cometas.",
+  "amazonBrandsModels": [
+    "Hengda Soft Octopus",
+    "Prism Bora 7"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Referencia habitual: 6 – 35 km/h",
+    "lines": "Techo prudencial recreativo: 60 – 100 m",
+    "skillLevel": "Todos los niveles (normativa aérea)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "5 min",
+  "wordCount": 1009,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En EE. UU., la FAA (14 CFR Part 101) limita las cometas de más de 5 libras a 500 pies (152 m), con aviso ATC pasado los 150 pies y lejos de aeropuertos. En España (AESA) y Latinoamérica no suele existir una cifra estatal única para modelos pequeños, pero se recomienda no rebasar 100 m y respetar servidumbres.",
+  "products": [
+    {
+      "name": "Hengda Soft Octopus 4 m",
+      "badge": "Parafoil de Playa Visible",
+      "bestFor": "Exhibiciones recreativas a baja y media altura (30–60 m) en costas abiertas sin varillas rígidas",
+      "wingspanSpec": "71 × 400 cm (28\" × 157\")",
+      "windRangeSpec": "12 – 35 km/h (F3 – F5)",
+      "lineSpec": "Hilo básico incluido; ideal Dacron 60 – 90 lb (60 – 100 m)",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Diseño textil sin varillas que evita impactos duros si cae",
+        "Colas largas de alta visibilidad cromática desde tierra",
+        "Se mantiene por debajo de límites aéreos con bobinas de 60 – 90 m"
+      ],
+      "pros": [
+        "Peso muy inferior al umbral FAA de 5 libras (2,27 kg)",
+        "Excelente contraste visual para mantener el control a ojo desnudo"
+      ],
+      "cons": [
+        "Requiere al menos 12 km/h sostenidos para inflarse estable",
+        "Conviene sustituir el asa de fábrica por un carrete con freno en rachas"
+      ],
+      "analysis": "Para volar dentro de márgenes legales cómodos sin renunciar al espectáculo en la arena, un pulpo de 4 metros sobre línea de 60 a 90 metros ya genera un ángulo visual imponente a solo 40–65 metros de altura real.",
+      "queryES": "Hengda cometa pulpo gigante 4 metros sin varillas",
+      "queryUS": "Hengda Soft Octopus Kite 4m Frameless"
+    },
+    {
+      "name": "Prism Bora 7",
+      "badge": "Control Estable en Altura",
+      "bestFor": "Vuelos estáticos precisos con carrete limitado y gran estabilidad en brisa costera",
+      "wingspanSpec": "81 × 125 cm (32\" × 49\") + cola larga",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster 80 lb · 91 m (300 ft) en aro",
+      "priceRange": "38 – 52 €/$",
+      "keySpecs": [
+        "Vela ripstop poliéster sin varillas con buena estabilidad UV",
+        "Incluye 91 m de línea, dejando la altura vertical habitual bajo 65 m",
+        "Compacta en bolsa pequeña para transporte diario"
+      ],
+      "pros": [
+        "Longitud de línea de fábrica ya contenida dentro del rango seguro",
+        "Tensión noble y predecible sin cabeceos bruscos cerca del borde"
+      ],
+      "cons": [
+        "Precio superior al de parafoils genéricas de bazar",
+        "No diseñada para elevar adornos pesados ni volar en trenes altos"
+      ],
+      "analysis": "La Bora 7 destaca porque su bobina de 91 metros ofrece una sesión amplia sin acercarse siquiera a los 100 metros verticales, ayudando a cumplir con holgura las recomendaciones de espacio aéreo.",
+      "queryES": "Prism Bora 7 cometa parafoil",
+      "queryUS": "Prism Bora 7 Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-limites-espana-eeuu-latam",
+      "heading": "1. Límites y referencias legales por país",
+      "paragraphs": [
+        "Las cometas recreativas ligeras rara vez tienen un artículo estatal exclusivo que fije una altura exacta. Conviene distinguir la norma obligatoria —como la federal de EE. UU. para equipos pesados— de las servidumbres aeronáuticas y la distancia a aeródromos.",
+        "Esta guía es divulgativa y no constituye asesoramiento legal. Las ordenanzas de playas, parques y municipios pueden fijar restricciones más estrictas que la ley nacional."
+      ],
+      "table": {
+        "caption": "Límites de referencia para cometas cautivas (consultar siempre normativa local)",
+        "headers": [
+          "País / Autoridad",
+          "Altura de referencia",
+          "Distancia a aeropuertos",
+          "Avisos clave"
+        ],
+        "rows": [
+          [
+            "EE. UU. · FAA (Part 101)",
+            "Máx. 152 m (500 ft)",
+            "Mín. 8 km (5 millas)",
+            "Si > 5 lb; aviso ATC 24 h sobre 45 m"
+          ],
+          [
+            "España · AESA",
+            "Ref. prudencial 100 m",
+            "Respetar CTR / aeródromos",
+            "≥ 100 m es obstáculo alto; mirar ordenanzas"
+          ],
+          [
+            "México · AFAC",
+            "Ref. ≤ 60–100 m",
+            "Lejos de aproximaciones",
+            "Prohibido cerca de aeródromos y cables"
+          ],
+          [
+            "Colombia · Aerocivil",
+            "Ref. ≤ 60–100 m",
+            "Fuera de conos aéreos",
+            "Restricción estricta junto a aeropuertos"
+          ],
+          [
+            "Argentina · ANAC",
+            "Ref. ≤ 60–100 m",
+            "Fuera de ATZ / CTR",
+            "Cuidado con aeroclubes e hilo curado"
+          ],
+          [
+            "Chile y Perú · DGAC",
+            "Ref. ≤ 60–100 m",
+            "Lejos de pistas visuales",
+            "En Chile el hilo curado está penado"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cometas pulpo gigantes sin varillas: guía de modelos",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        },
+        {
+          "label": "Cómo anclar cometas gigantes en arena y césped",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    },
+    {
+      "id": "regla-faa-part-101-y-espana-aesa",
+      "heading": "2. Qué establece la FAA (Part 101) y qué aplica en España (AESA)",
+      "paragraphs": [
+        "En EE. UU., 14 CFR Part 101 Subpart B regula cometas de más de 5 libras (2,27 kg): máximo 500 pies sobre el suelo, 500 pies bajo las nubes, visibilidad de 3 millas y al menos 5 millas de cualquier aeropuerto. Sin una estructura cercana de escudo, superar 150 pies exige avisar 24 h antes al control aéreo (ATC). Incluso por debajo de 5 lb, §101.7 prohíbe volar de forma peligrosa.",
+        "En España no existe un techo estatal exclusivo para cometas pequeñas, pero desde 100 metros un cable tenso cuenta como obstáculo de gran altura bajo servidumbres aeronáuticas de AESA y ENAIRE."
+      ],
+      "callout": {
+        "label": "Hilo soltado vs altura real",
+        "text": "Con un ángulo habitual de 45° a 55°, soltar 100 m de hilo coloca la cometa entre 70 y 82 m de altura vertical real, descontando la comba."
+      },
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica básica: sustentación, arrastre y ángulo",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Escala Beaufort aplicada al vuelo de cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "como-estimar-altura-y-marcar-lineas",
+      "heading": "3. Cómo controlar tu altura marcando el carrete",
+      "paragraphs": [
+        "Estimar metros a ojo engaña mucho en playa abierta. Marca la cuerda cada 25 o 30 m con cinta o rotulador de color y frena el carrete al llegar al límite de 90–100 m.",
+        "Recuerda que el hilo tenso es casi invisible para helicópteros de rescate, ultraligeros, parapentes y drones recreativos que operan entre 60 y 120 metros."
+      ],
+      "bullets": [
+        "Usa carrete con freno y marcas visibles a 50 m y 90 m.",
+        "Añade banderines en los primeros 30 m si vuelas una lifter o tren.",
+        "Comprueba aeródromos y zonas de parapente antes de soltar más de 80 m."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué es una cometa piloto (lifter) y cómo eleva adornos",
+          "href": "/que-es-una-cometa-piloto-lifter/"
+        },
+        {
+          "label": "Mejores carretes con rodamientos y freno",
+          "href": "/mejores-carretes-cometas-rodamientos-freno/"
+        }
+      ]
+    },
+    {
+      "id": "festivales-grandes-lineas-y-seguridad",
+      "heading": "4. Permisos en festivales, cables y ordenanzas de playa",
+      "paragraphs": [
+        "Para exhibiciones con cometas de más de 10 m o vuelos sobre 100 m, pide permiso al ayuntamiento y consulta el mapa aéreo oficial (ENAIRE o B4UFLY). En eventos grandes suele emitirse un NOTAM temporal.",
+        "En tierra, evita siempre tendidos eléctricos, catenarias y zonas concurridas: demasiada cuerda amplía el radio de caída si corta el viento o se rompe el hilo."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores líneas e hilos de vuelo para cometas",
+          "href": "/mejores-lineas-hilos-vuelo-cometas/"
+        },
+        {
+          "label": "Mejores cometas gigantes y 3D para playa",
+          "href": "/mejores-cometas-gigantes-3d-playa/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura máxima segura para volar una cometa normal en playa?",
+      "answer": "En la mayoría de países lo más prudente es mantenerse entre 40 y 80 metros reales (nunca más de 100 m), lejos de aeropuertos, bañistas y tendidos eléctricos. Con 60 a 90 metros de línea en ángulo típico obtienes un vuelo vistoso y fácil de recuperar."
+    },
+    {
+      "question": "¿La norma FAA de 500 pies aplica a cometas infantiles ligeras?",
+      "answer": "Los límites específicos y avisos ATC de 14 CFR Part 101 aplican directamente a cometas de más de 5 libras (~2,27 kg). Aun así, la sección §101.7 prohíbe cualquier vuelo peligroso para personas o bienes, sin importar lo pequeña que sea la cometa."
+    },
+    {
+      "question": "¿Por qué no debo soltar 300 metros de hilo aunque mi carrete los traiga?",
+      "answer": "Soltar 300 metros puede elevar la cometa por encima de 150–200 metros, invadiendo espacio aéreo de helicópteros, ultraligeros y drones, además de volver el hilo casi invisible y dificultar mucho el control y el recogido rápido ante una racha."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

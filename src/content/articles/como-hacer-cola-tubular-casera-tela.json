@@ -1,0 +1,218 @@
+{
+  "id": "info-109",
+  "slug": "como-hacer-cola-tubular-casera-tela",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Cómo Calcular y Coser una Cola Tubular de Repuesto para tu Cometa",
+  "metaDescription": "Cómo Calcular y Coser una Cola Tubular de Repuesto para tu Cometa. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como coser cola tubular cometa",
+  "secondaryKeywords": [
+    "como coser cola tubular cometa guia",
+    "consejos carretes, líneas y accesorios",
+    "como coser cola tubular cometa paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como coser cola tubular cometa.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS Reel",
+    "Emma Kites Dyneema"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Largo 3 – 15 m · Ø boca 10 – 25 cm",
+    "windRange": "8 – 35 km/h (2 – 5 Bft)",
+    "lines": "Brida Dyneema 45 – 100 lb + giratorio",
+    "skillLevel": "Bricolaje / Intermedio",
+    "frame": "Nylon o poliéster ripstop 30D–40D"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min",
+  "wordCount": 1055,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fabricar una cola tubular (tube tail) equilibrada, multiplica la envergadura de la cometa por cinco a ocho veces y calcula el diámetro de boca entre 10 y 25 cm según la fuerza de viento. Corta ripstop ligero de 30D–40D, cose una manga cónica con costura francesa, deja salida trasera abierta y sujétala con giratorio para evitar enredos.",
+  "products": [
+    {
+      "name": "Emma Kites ABS 8 inch (incluye versión 8.7\" / 22 cm)",
+      "badge": "Carrete con Rodamiento",
+      "bestFor": "Recoger deltas grandes y cometas con colas tubulares largas bajo tiro constante en playa",
+      "wingspanSpec": "20 – 22 cm (~414 g en 8.7\")",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Vacío o con 155 m (500 ft) Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "Cuerpo ABS resistente a golpes en arena",
+        "Rodamiento de bolas de ranura profunda",
+        "3 modos: libre, antirretorno y bloqueo",
+        "Guía metálica con anillo cerámico"
+      ],
+      "pros": [
+        "Absorbe sin esfuerzo la resistencia extra de una cola tubular de 10 m",
+        "Anillo cerámico que protege la cuerda frente al rozamiento"
+      ],
+      "cons": [
+        "No incluye correa de hombro para cargas muy altas"
+      ],
+      "analysis": "Añadir una cola tubular incrementa de forma notable el arrastre de la cometa en rachas de fuerza 4. Cambiar una bobina plana básica por un carrete con rodamiento y freno de bloqueo te permite recoger con suavidad y sin quemarte las manos.",
+      "queryES": "Emma Kites carrete ABS 8 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    },
+    {
+      "name": "Emma Kites Dyneema 150lb",
+      "badge": "Brida de Sujeción",
+      "bestFor": "Confeccionar las 3 o 4 patas de la brida circular y el cabo de unión hasta el mosquetón",
+      "wingspanSpec": "Carrete de 100 – 300 m · diámetro fino",
+      "windRangeSpec": "Viento moderado a fuerte (F3 – F6)",
+      "lineSpec": "UHMWPE trenzado · 45 – 300 lb (destaca 150 lb)",
+      "priceRange": "18 – 36 €/$",
+      "keySpecs": [
+        "Baja elasticidad para mantener la boca simétrica",
+        "Muy fina y con arrastre mínimo",
+        "Alta resistencia a la abrasión marina"
+      ],
+      "pros": [
+        "No se deforma tras varias sesiones húmedas",
+        "Perfecta para atar nudos cabeza de alondra en colas desmontables"
+      ],
+      "cons": [
+        "Requiere nudos firmes o funda antideslizante al ser fibra resbaladiza"
+      ],
+      "analysis": "Un trozo de Dacron o Dyneema trenzado garantiza que todas las patas de la boca del tubo tengan la misma tensión y que la abertura frontal mantenga forma de círculo perfecto en lugar de plegarse bajo la racha.",
+      "queryES": "Emma Kites Dyneema 150lb linea cometa",
+      "queryUS": "Emma Kites Dyneema 150lb kite line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dimensiones-cola-tubular-segun-cometa",
+      "heading": "1. Fórmula de cálculo: largo y diámetro de boca según envergadura",
+      "paragraphs": [
+        "Una cola tubular (tube tail) estabiliza el guiñeo lateral mediante aire inflado en vez de lastre muerto. Si el diámetro es excesivo en una cometa pequeña la hunde en la primera calma; si es muy corto en una delta gigante apenas frena ni añade presencia en el cielo.",
+        "La regla práctica consiste en multiplicar la envergadura por cinco a ocho veces y elegir un diámetro frontal entre 10 y 25 cm según la fuerza de viento habitual. En largos superiores a cinco metros conviene aplicar un corte cónico ligero de 2:1 hacia la punta para que el tubo ondule con fluidez sin dar latigazos bruscos."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de cometa",
+          "Envergadura",
+          "Largo del tubo",
+          "Ø boca frontal",
+          "Resistencia brida"
+        ],
+        "rows": [
+          [
+            "Delta o diamante infantil",
+            "110–150 cm",
+            "3–5 m",
+            "10–12 cm",
+            "30–50 lb"
+          ],
+          [
+            "Delta recreativa mediana",
+            "160–220 cm",
+            "6–10 m",
+            "12–16 cm",
+            "50–80 lb"
+          ],
+          [
+            "Delta XL o parafoil medio",
+            "230–300 cm",
+            "10–15 m",
+            "18–22 cm",
+            "80–120 lb"
+          ],
+          [
+            "Adorno en línea (line laundry)",
+            "Portante ≥ 150 lb",
+            "12–20 m",
+            "22–28 cm",
+            "120–200 lb"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Qué resistencia de línea usar según envergadura y viento",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Escala Beaufort aplicada al vuelo de cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "materiales-corte-y-patron-ripstop",
+      "heading": "2. Tejidos recomendados y cálculo del patrón plano",
+      "paragraphs": [
+        "El poliéster o nylon ripstop de 30D a 40D (unos 38–50 g/m²) es la mejor elección: repele la humedad marina, resiste el desgarro y evita que las paredes internas se peguen por electricidad estática. Los plásticos de bolsa o telas de algodón absorben agua en playa, pesan demasiado y pierden forma en una tarde.",
+        "Para calcular el ancho de corte antes de coser, multiplica el diámetro de boca por 3,14 y suma 3 cm de margen de costura (1,5 cm por lado). Así, una boca de 15 cm de diámetro requiere una tira de 50 cm de ancho. Si quieres un diseño multicolor de alto contraste, une tramos transversales de 60 a 100 cm antes de cerrar el cilindro largo."
+      ],
+      "bullets": [
+        "Usa hilo de poliéster de núcleo fuerte (V30 o V46) y aguja fina 75/11 o 80/12 para no debilitar el ripstop.",
+        "Deja la salida trasera abierta al 50–70 % del diámetro de entrada o recorta pequeños flecos de 20 cm.",
+        "Refuerza la boca frontal con un dobladillo triple de 2 cm o cinta de dacron."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Qué significan lb, kp y daN en las líneas de vuelo",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "pasos-costura-tubo-y-aro-de-boca",
+      "heading": "3. Costura longitudinal, refuerzo de boca y montaje de brida",
+      "paragraphs": [
+        "Une la tira derecho contra revés con puntada recta de 3 mm a 1,5 cm del borde. A continuación abre la tela, pliega el margen ocultando el canto vivo y pasa una segunda costura paralela (costura francesa) para que el aire interior no deshilache la unión con el uso.",
+        "En la boca frontal realiza un dobladillo de 2 cm; si vuelas en brisas flojas, insertar un fleje flexible o tubo de vinilo fino mantiene el círculo abierto durante los giros. Marca cuatro puntos exactos a 90 grados, añade parches pequeños de dacron y ata cuatro patas iguales de 35 a 45 cm convergentes en un mosquetón giratorio."
+      ],
+      "callout": {
+        "label": "Papel obligatorio del giratorio (swivel)",
+        "text": "Sin esmerillón de rodamiento la cola gira sobre su eje en cada racha hasta retorcer las cuatro patas de brida en un cordón rígido que estrangula la boca. Dimensiona el giratorio para al menos el doble del tiro esperado."
+      }
+    },
+    {
+      "id": "ajuste-campo-y-seguridad-en-vuelo",
+      "heading": "4. Ajuste en campo de vuelo y seguridad",
+      "paragraphs": [
+        "Antes de soltar toda la cuerda, prueba la cola a unos 15 metros de altura. Si serpentea con violencia o baja demasiado el ángulo de la cometa, la boca es demasiado ancha para el viento del día; acórtala o abre más la salida trasera. Si el extremo no se infla, comprueba que no haya una torcedura en el ripstop ni patas de brida desiguales.",
+        "Por seguridad, retira las colas tubulares cuando el viento supere fuerza 5 (más de 30 km/h) en cometas familiares, porque multiplican la carga sobre las varillas inferiores y sobre la línea principal."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra para fijar tu cola",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Análisis de los carretes ABS con freno Emma Kites",
+          "href": "/emma-kites-carrete-abs-freno-rodamientos-analisis/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene cerrar el extremo final de la cola tubular?",
+      "answer": "No. Un tubo cerrado actúa como un paracaídas ciego: dispara el arrastre, colapsa de golpe y puede doblar las varillas. Deja siempre salida abierta al 50–70 % del ancho de entrada para un flujo continuo."
+    },
+    {
+      "question": "¿Sirve pegar la costura con cinta ripstop en vez de coserla?",
+      "answer": "Solo como arreglo rápido de emergencia en campo. Para una costura larga expuesta a sol, humedad y vibración continua, el adhesivo acaba cediendo; una costura francesa con hilo de poliéster dura años."
+    },
+    {
+      "question": "¿Puedo usarla tanto en la cometa como colgada en la línea principal?",
+      "answer": "Sí, añadiendo un nudo prusik o cabeza de alondra con giratorio sobre línea portante de 120–200 lb o más, siempre que la cometa piloto o lifter tenga margen de sustentación sobrado."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "emma-kites-carrete-abs-freno-rodamientos-analisis",
+    "escala-beaufort-explicada-para-cometas"
+  ]
+}

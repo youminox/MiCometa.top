@@ -1,0 +1,297 @@
+{
+  "id": "tx-51",
+  "slug": "hq-yukon-ii-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "HQ Yukon II: Análisis para Vuelo Deportivo y Trucos",
+  "metaDescription": "Revisión técnica de la Yukon II de 165 cm: armazón mixto, comportamiento en brisa moderada y frente a Prism Nexus 2.0.",
+  "primaryKeyword": "hq yukon ii analisis",
+  "secondaryKeywords": [
+    "hq yukon ii analisis amazon",
+    "hq yukon ii",
+    "cometas acrobáticas",
+    "opiniones hq yukon ii analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de HQ Yukon II en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "HQ Yukon II",
+    "Prism Nexus 2.0",
+    "HQ Jive III"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "175 × 80 cm (aprox. 69\")",
+    "windRange": "10 – 49 km/h (2 – 6 Bft)",
+    "lines": "2 × 20 m · Blendline 45 kp / 100 lb",
+    "skillLevel": "Principiante a Intermedio",
+    "frame": "Fibra de vidrio 5 mm + tubos híbridos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "8 min",
+  "wordCount": 1386,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La HQ Yukon II es una acrobática polivalente de 2 líneas hecha para aprender sin romper varillas en cada caída. Combina bordes de ataque en fibra de vidrio de 5 mm con espina y cruceta inferior híbridas, abarca de 2 a 6 Beaufort e incluye líneas Blendline de 20 m listas para volar.",
+  "comparisonTable": {
+    "caption": "HQ Yukon II frente a sus rivales directas de 2 líneas",
+    "headers": [
+      "Modelo",
+      "Envergadura",
+      "Viento",
+      "Armazón",
+      "Líneas",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "HQ Yukon II",
+        "175 × 80 cm (~230 g)",
+        "10–49 km/h (2–6 Bft)",
+        "5 mm vidrio + híbrido",
+        "2×20 m Blendline 45 kp",
+        "60–85 €/$"
+      ],
+      [
+        "Prism Nexus 2.0",
+        "162,5 cm (64\")",
+        "6–35 km/h (4–22 mph)",
+        "Carbono + vidrio",
+        "2×19,8 m Dyneema 90 lb",
+        "85–105 €/$"
+      ],
+      [
+        "HQ Jive III",
+        "188 × 80 cm",
+        "6–38 km/h (2–5 Bft)",
+        "5–6 mm carbono",
+        "2×25 m Dyneema 45 kp",
+        "95–125 €/$"
+      ],
+      [
+        "Prism Jazz 2.0",
+        "145 cm (57\")",
+        "8–40 km/h (5–25 mph)",
+        "Carbono/vidrio",
+        "2×25,9 m poliéster 90 lb",
+        "55–70 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HQ Yukon II",
+      "badge": "Modelo Analizado",
+      "bestFor": "Adultos y jóvenes (12+) que buscan su primera acrobática todoterreno capaz de aguantar brisa fuerte",
+      "wingspanSpec": "175 × 80 cm · ~230 g",
+      "windRangeSpec": "10 – 49 km/h (2 – 6 Bft / 7 – 31 mph)",
+      "lineSpec": "Blendline 45 kp / 100 lb · 2 × 20 m",
+      "priceRange": "60 – 85 €/$",
+      "keySpecs": [
+        "Vela ripstop poliéster con refuerzos HQ",
+        "Bordes de ataque de 5 mm en fibra de vidrio",
+        "Espina (65,5 cm) y cruceta inferior híbridas",
+        "Standoffs macizos de 2 mm (21 cm)"
+      ],
+      "pros": [
+        "Tolera hasta 6 Bft sin cambiar varillas",
+        "Resiste impactos de morro en aprendizaje",
+        "Pack completo con correas, bobinador y funda"
+      ],
+      "cons": [
+        "Exige más brisa que una carbono tipo Jive III",
+        "Las líneas Blendline estiran algo más que Dyneema"
+      ],
+      "analysis": "Invento HQ declara actualmente 175 × 80 cm (algunas fichas antiguas redondean a 165 cm). La mezcla de vidrio en laterales e híbrido en espina y cruceta aporta nobleza en ochos, picados y primeros stalls incluso con rachas costeras.",
+      "queryES": "HQ Yukon II cometa acrobatica 2 lineas",
+      "queryUS": "HQ Yukon II dual line stunt kite"
+    },
+    {
+      "name": "Prism Nexus 2.0",
+      "badge": "Mejor en Brisa Suave",
+      "bestFor": "Pilotos que valoran respuesta viva con poco aire y Dyneema incluido",
+      "wingspanSpec": "162,5 cm (64\") · Bolsa 76 cm",
+      "windRangeSpec": "6 – 35 km/h (4 – 22 mph)",
+      "lineSpec": "Dyneema/Spectra 90 lb · 2 × 19,8 m",
+      "priceRange": "85 – 105 €/$",
+      "keySpecs": [
+        "Carbono pultruido y fibra de vidrio",
+        "Ripstop nylon con laminado Mylar",
+        "Brida turbo de 3 puntos con limitadores",
+        "Funda compacta de viaje"
+      ],
+      "pros": [
+        "Arranca antes con vientos ligeros",
+        "Incluye Dyneema/Spectra de serie",
+        "Tacto muy directo en muñeca"
+      ],
+      "cons": [
+        "Tope de 35 km/h frente a 49 km/h en Yukon II",
+        "Cuesta ~20–25 €/$ más"
+      ],
+      "analysis": "Rival natural de la Yukon II. Brilla en días de 7–14 km/h por el carbono y el Dyneema; la Yukon II resiste mejor las tardes duras de playa y los impactos contra césped compacto.",
+      "queryES": "Prism Nexus 2.0 cometa acrobatica",
+      "queryUS": "Prism Nexus 2.0 dual line stunt kite"
+    },
+    {
+      "name": "HQ Jive III",
+      "badge": "Salto a Freestyle",
+      "bestFor": "Pilotos que ya aterrizan limpio y quieren dominar axel, fade y yo-yo",
+      "wingspanSpec": "188 × 80 cm (aprox. 74\")",
+      "windRangeSpec": "6 – 38 km/h (2 – 5 Bft)",
+      "lineSpec": "Dyneema 45 kp / 100 lb · 2 × 25 m",
+      "priceRange": "95 – 125 €/$",
+      "keySpecs": [
+        "Carbono de 5 mm y tubos híbridos freestyle",
+        "Corte moderno pensado para cuerda floja",
+        "Líneas largas de 25 metros"
+      ],
+      "pros": [
+        "Amplio margen para trucos modernos",
+        "Vuela desde apenas 6 km/h",
+        "Incluye Dyneema de 25 m"
+      ],
+      "cons": [
+        "Más sensible a golpes frontales que el vidrio",
+        "Mayor inversión inicial"
+      ],
+      "analysis": "El escalón superior dentro de HQ. Con 25 m de Dyneema amplía la ventana y desbloquea secuencias modernas cuando ya no estrelles la cometa.",
+      "queryES": "HQ Jive III cometa acrobatica carbono",
+      "queryUS": "HQ Jive III aqua stunt kite"
+    },
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Compacta y Rápida",
+      "bestFor": "Equipaje pequeño y diversión veloz con presupuesto ajustado",
+      "wingspanSpec": "145 cm (57\")",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 90 lb · 2 × 25,9 m",
+      "priceRange": "55 – 70 €/$",
+      "keySpecs": [
+        "Respuesta muy rápida y deportiva",
+        "Cola desmontable incluida",
+        "Armazón vidrio/carbono"
+      ],
+      "pros": [
+        "Precio económico y formato viajero",
+        "Líneas de casi 26 metros"
+      ],
+      "cons": [
+        "Demasiado nerviosa para trucos lentos",
+        "Menor presencia geométrica que 175 cm"
+      ],
+      "analysis": "Ideal para velocidad en poco espacio, aunque la HQ Yukon II resulta más serena y legible cuando aprendes figuras y aterrizajes.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 dual line stunt kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-medidas-reales-yukon-ii",
+      "heading": "Construcción, armazón híbrido y medida real",
+      "paragraphs": [
+        "La ficha vigente de Invento HQ indica 175 cm de envergadura por 80 cm de alto y unos 230 gramos de peso, aunque algunas tiendas antiguas mantienen redondeos de 165 cm (65\"). La clave de la Yukon II está en su armazón mixto bien dosificado: dos bordes de ataque de 117 cm en fibra de vidrio de 5 mm para absorber caídas de lado o aterrizajes forzados, unidos a una cruceta superior de 40 cm en fibra de vidrio, una espina central de 65,5 cm y una cruceta inferior de 115 cm en tubo híbrido carbono-vidrio que aportan rigidez estructural donde más aprieta el viento.",
+        "La vela de poliéster ripstop aguanta sin problema la humedad salina y la abrasión de la arena fina, mientras dos standoffs macizos de fibra de vidrio de 2 mm (21 cm) abren el borde de fuga para estabilizar el perfil y dar nobleza al salir de cada giro. Los conectores HQ de goma resistente facilitan montar y desmontar el armazón en menos de dos minutos sin herramientas."
+      ],
+      "bullets": [
+        "Bordes de ataque: 2 × 117 cm en tubo de fibra de vidrio Ø 5 mm.",
+        "Espina central: 1 × 65,5 cm en tubo híbrido Ø 5 mm.",
+        "Cruceta inferior: 1 × 115 cm en tubo híbrido Ø 5 mm; cruceta superior: 40 cm en vidrio Ø 5 mm.",
+        "Standoffs: 2 × 21 cm en fibra de vidrio maciza Ø 2 mm."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de 2 líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil blanda",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "comportamiento-por-rangos-de-viento",
+      "heading": "Rendimiento de fuerza 2 a fuerza 6 Beaufort",
+      "paragraphs": [
+        "Por debajo de 10 km/h la Yukon II despega si caminas hacia atrás con suavidad, pero sus 230 gramos y los 5 mm de fibra de vidrio ceden terreno frente a la ligereza de la Prism Nexus 2.0 o la HQ Jive III. Su zona dulce real comienza entre 12 y 15 km/h y se mantiene noble, predecible y con buena tensión en muñecas hasta los 35–40 km/h.",
+        "En fuerza 4–5 Beaufort ofrece una tracción deportiva muy entretenida para antebrazos sin llegar a arrastrar a un adulto, dibujando curvas limpias y esquinas bien marcadas. Cuando entren rachas próximas a 45–49 km/h, conviene volar en los bordes laterales de la ventana y evitar picados violentos en pleno centro para cuidar costuras y espina."
+      ],
+      "callout": {
+        "label": "Mejora rápida recomendada",
+        "text": "Las líneas Blendline de 20 m (45 kp / 100 lb) cumplen perfectamente durante el aprendizaje. Cuando ya controles el aterrizaje sin clavar el morro, montar un juego de Dyneema puro de 25 m × 45–55 daN multiplica la nitidez de las órdenes y agranda de inmediato la ventana de vuelo."
+      },
+      "inlineLinks": [
+        {
+          "label": "Ventana de viento explicada para acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        },
+        {
+          "label": "Comparativa de líneas Dyneema, Dacron y Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "yukon-ii-frente-a-prism-nexus-2-0",
+      "heading": "Duelo directo: HQ Yukon II vs Prism Nexus 2.0",
+      "paragraphs": [
+        "La Nexus 2.0 destaca en brisas flojas e irregulares (7–14 km/h) gracias al carbono pultruido, al laminado Mylar en la vela, a las líneas Spectra/Dyneema de serie y a su brida turbo de 3 puntos con limitadores que simplifica el ajuste según la fuerza del día.",
+        "La Yukon II gana donde manda el viento alegre y el terreno duro: escala hasta 49 km/h declarados (frente a 35 km/h en la Nexus 2.0), suele ahorrarte unos 20–25 €/$ en la compra y sus tubos laterales de fibra de vidrio resultan más económicos y fáciles de sustituir si alguna varilla cede tras decenas de impactos."
+      ],
+      "bullets": [
+        "Elige HQ Yukon II para costa con brisa media-fuerte (14–40 km/h) y máxima durabilidad por 60–85 €/$.",
+        "Elige Prism Nexus 2.0 para parques de viento ligero (7–20 km/h) y Dyneema listo desde la caja."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de 2 líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        },
+        {
+          "label": "Guía completa de Invento HQ y HQ4",
+          "href": "/mejores-cometas-invento-hq-hq4/"
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento-y-trucos-posibles",
+      "heading": "Trucos reales que permite y repuestos fáciles",
+      "paragraphs": [
+        "Sin ser una freestyle pura como la Jive III, la Yukon II ejecuta giros cerrados, vuelos rasantes, aterrizajes de dos puntos, stalls, axels y medias vueltas si acompañas cada orden con un paso decidido de cuerda floja. Al finalizar la sesión en la playa, sacude la arena de las fundas laterales antes de plegar la vela y comprueba cada cierto tiempo que ambas líneas sigan igualadas al milímetro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena la HQ Yukon II?",
+    "paragraphs": [
+      "Elige la HQ Yukon II si quieres una acrobática noble, polivalente y duradera para viento medio y fuerte sin saltar aún al precio del carbono integral. Es una compra muy sensata para adultos y jóvenes desde 12 años que quieren progresar más allá del vuelo en ocho durante varias temporadas.",
+      "Solo conviene desviarte hacia la Prism Nexus 2.0 si tu parque rara vez supera los 12 km/h y necesitas Dyneema de serie, o dar el salto directo a la HQ Jive III si ya aterrizas con precisión y tu prioridad absoluta son los trucos modernos de slackline como fade, backspin y yo-yo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la HQ Yukon II para niños menores de 10 años?",
+      "answer": "HQ indica edad mínima de 12 años porque con 4–5 Bft tira y gira rápido. Para menores conviene una delta de una línea o una acrobática compacta."
+    },
+    {
+      "question": "¿Mide 165 cm o 175 cm de envergadura?",
+      "answer": "La ficha oficial vigente de HQ Yukon II declara 175 × 80 cm (69 × 31\"). Algunos comercios conservan 165 cm de tiradas anteriores o medida proyectada."
+    },
+    {
+      "question": "¿Qué repuestos básicos llevar en la bolsa?",
+      "answer": "Una varilla de fibra de vidrio de 5 mm, cinta ripstop adhesiva para pequeños cortes y un par de standoffs de 2 mm cubren casi cualquier imprevisto."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

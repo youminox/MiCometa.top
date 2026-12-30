@@ -1,0 +1,211 @@
+{
+  "id": "info-32",
+  "slug": "truco-backspin-cometa-acrobatica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Guía del Backspin: Cómo Ejecutar Giros Horizontales desde el Fade",
+  "metaDescription": "Guía del Backspin: Cómo Ejecutar Giros Horizontales desde el Fade. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "truco backspin cometa acrobatica",
+  "secondaryKeywords": [
+    "truco backspin cometa acrobatica guia",
+    "consejos cometas acrobáticas",
+    "truco backspin cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre truco backspin cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Ideal 210 – 245 cm (freestyle)",
+    "windRange": "8 – 22 km/h (viento limpio)",
+    "lines": "Dyneema 2 × 25–30 m (40–90 lb)",
+    "skillLevel": "Intermedio a Avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El backspin es un giro horizontal plano que nace desde el fade: con la cometa panza arriba y el morro hacia ti, das un toque seco con una mano seguido de holgura inmediata para que rote sobre su eje. La clave consiste en soltar tensión al instante y emplear una cometa rígida amplia.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Base de Precisión",
+      "bestFor": "Consolidar giros de 2 líneas, aterrizajes de punta y reflejos de holgura antes de pasar a freestyle",
+      "wingspanSpec": "157,5 cm (62 pulgadas)",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Dyneema 2 × 25 m (90 lb incluidas)",
+      "priceRange": "75 – 95 €/$",
+      "keySpecs": [
+        "Armazón híbrido carbono/fibra muy resistente a caídas",
+        "Buena velocidad de giro para practicar coordinaciones básicas",
+        "Incluye líneas, bobinas y correas listas para volar"
+      ],
+      "pros": [
+        "Excelente escuela para asimilar la ventana y frenar en el borde",
+        "Tolerancia alta a errores al aprender los primeros trucos"
+      ],
+      "cons": [
+        "Su menor envergadura dificulta sostener fade y backspin continuos"
+      ],
+      "analysis": "Antes de intentar un backspin limpio necesitas reflejos mecánicos en giros y pérdida de tensión. La Prism Jazz 2.0 sirve como escalón inicial fiable, aunque para encadenar backspins cómodos conviene dar después el salto a una freestyle de más de 210 cm.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Control de Ventana",
+      "bestFor": "Interiorizar el control de dos hilos sin riesgo de romper varillas en impactos",
+      "wingspanSpec": "135 cm (aprox. 53\")",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster 2 × 20 m · 60 lb",
+      "priceRange": "42 – 58 €/$",
+      "keySpecs": [
+        "Cometa foil blanda sin varillas ni montaje",
+        "Muy compacta para viajar y practicar ventana de viento",
+        "Permite ensayar el ritmo derecha-izquierda sin miedo"
+      ],
+      "pros": [
+        "Imposible romper una varilla practicando control inicial",
+        "Muy ágil para aprender a anticipar giros y recuperaciones"
+      ],
+      "cons": [
+        "No puede ejecutar trucos de holgura como fade o backspin por carecer de armazón"
+      ],
+      "analysis": "El backspin es exclusivo de cometas con varillas rígidas. La Synapse 140 entra en juego únicamente como paso previo para dominar los impulsos opuestos y la geometría de la ventana sin dañar carbono caro.",
+      "queryES": "Prism Synapse 140 cometa acrobatica foil",
+      "queryUS": "Prism Synapse 140 Dual Line Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-previos-fade-y-equipo",
+      "heading": "1. Requisitos obligatorios antes del backspin: fade estable y equipo correcto",
+      "paragraphs": [
+        "El backspin no es un truco independiente que se lance en pleno vuelo vertical: siempre arranca desde un fade estable (la cometa acostada boca arriba sobre el aire, con el morro apuntando directamente hacia el piloto y la barriga recibiendo la brisa). Sin un fade relajado y nivelado, cualquier intento de tirón acaba en un giro sucio o en una caída de ala.",
+        "Además, el hardware importa mucho. Las acrobáticas pequeñas (< 170 cm) y las foils sin varillas no conservan la inercia necesaria cuando las líneas quedan flojas. Para sentir el giro sin frustrarte necesitas una cometa freestyle de varillas de entre 210 y 245 cm con líneas finas y lisas de Dyneema/Spectra (de 25 a 30 m) que no creen rozamiento si se cruzan brevemente durante la rotación."
+      ],
+      "table": {
+        "headers": [
+          "Fase del truco",
+          "Posición de la cometa",
+          "Acción en las manos",
+          "Error más frecuente"
+        ],
+        "rows": [
+          [
+            "1. Entrada al fade",
+            "Panza arriba, morro al piloto",
+            "Avanzar ambas manos para dar holgura",
+            "Tirar de más y sacar la cometa del fade"
+          ],
+          [
+            "2. Pulso de giro (pop)",
+            "Alas horizontales, ligera inclinación",
+            "Tirón corto con una mano (no violento)",
+            "Tirar demasiado fuerte o en diagonal"
+          ],
+          [
+            "3. Rotación libre (slack)",
+            "Giro plano de 360° sobre su eje",
+            "Ceder rápidamente ambos brazos adelante",
+            "Mantener la mano atrás y frenar el giro"
+          ],
+          [
+            "4. Salida o cascada",
+            "Morro de nuevo mirando al piloto",
+            "Recuperar tensión o repetir el mismo lado",
+            "Corregir con la mano opuesta a destiempo"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "secuencia-paso-a-paso-primer-backspin",
+      "heading": "2. Paso a paso del primer backspin limpio (sin tirar de los dos brazos)",
+      "paragraphs": [
+        "Elige un día con brisa uniforme de 10 a 16 km/h y camina dos pasos atrás para sostener el fade a unos 8 o 12 metros de altura. Cuando ambas puntas de ala estén completamente planas y la cometa repose sin oscilar, prepara la mano dominante ligeramente atrasada respecto a la otra para marcar el lado del giro.",
+        "Lanza un único golpe corto de muñeca y antebrazo (unos 20–30 cm de recorrido), e inmediatamente después devuelve esa mano hacia delante acompañándola con un paso rápido hacia la cometa. El ala aprovechará el impulso lateral junto con el peso de la cola (tail weight) para completar un giro plano de 360 grados con la panza mirando al cielo."
+      ],
+      "bullets": [
+        "Empieza girando hacia un solo lado hasta que logres diez vueltas consecutivas limpias.",
+        "La línea contraria debe permanecer totalmente suelta durante toda la rotación.",
+        "El backspin ocurre por inercia y holgura: nunca intentes remolcar la cometa a la fuerza durante el giro."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        },
+        {
+          "label": "Mejores cometas de cuatro líneas (quad)",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        }
+      ]
+    },
+    {
+      "id": "errores-comunes-y-como-corregirlos",
+      "heading": "3. Diagnóstico de fallos: por qué se enrolla o se sale del fade",
+      "paragraphs": [
+        "El fallo más extendido entre pilotos intermedios consiste en esperar a ver que la cometa gira antes de adelantar las manos. Si tardas una décima de segundo en soltar tensión, la línea que tiró actúa como un freno de mano, clava el borde de ataque y escupe la cometa fuera del fade hacia abajo.",
+        "Si en cambio el morro se hunde rápido antes de dar media vuelta, probablemente el viento supere los 20 km/h o estés dejando las dos líneas demasiado tensas en la entrada. Da un paso hacia delante justo antes del toque y recuerda que una rotación en cascada (backspin cascade) exige alternar izquierda y derecha en el instante preciso en que las alas recuperan la horizontal."
+      ],
+      "callout": {
+        "label": "No confundas backspin con axel",
+        "text": "En el axel la cometa parte con la panza hacia arriba y las puntas alejándose del piloto antes de voltear; en el backspin ya está acostada con el morro apuntándote directamente desde el fade y gira siempre del revés."
+      }
+    },
+    {
+      "id": "practica-progresiva-y-viento-ideal",
+      "heading": "4. Cómo estructurar la práctica para encadenar múltiples vueltas",
+      "paragraphs": [
+        "Divide las sesiones en bloques cortos de diez minutos: primeros intentos de entrada al fade limpio, luego medio backspin frenando suavemente al volver al centro y finalmente una vuelta entera cayendo otra vez en posición de fade. A partir de ahí, enlazar dos o tres backspins seguidos (multi-backspin) consiste simplemente en volver a golpear la misma línea justo al pasar el borde de ataque frente a tus ojos.",
+        "Si el viento sube por encima de 20 km/h, la presión sobre el intradós complica sostener el slack. Es el momento ideal para pasar a figuras de precisión o cambiar a una vela ventilada."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Ventana de viento en cometas acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer un backspin con una cometa foil sin varillas?",
+      "answer": "No. Las foils flexibles necesitan presión constante en sus líneas para conservar el perfil inflado. En cuanto les das la holgura (slack) imprescindible para un fade o un backspin, las celdas se pliegan y el ala cae sin control."
+    },
+    {
+      "question": "¿Qué longitud y resistencia de líneas conviene usar para el backspin?",
+      "answer": "Lo más habitual son juegos de 25 a 30 metros en Dyneema o Spectra de 40 a 90 lb (aprox. 20 a 40 kg). Las líneas finas y enceradas reducen el arrastre y permiten que el ala gire con menos viento y menos roce si se tocan en el aire."
+    },
+    {
+      "question": "¿Por qué la cometa cae de lado tras dar el tirón de backspin?",
+      "answer": "Porque no das suficiente holgura justo después del pulso o el tirón fue demasiado brusco hacia el pecho. Practica dando un pequeño toque de muñeca y empujando las dos manos hacia delante en un solo movimiento continuo."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}

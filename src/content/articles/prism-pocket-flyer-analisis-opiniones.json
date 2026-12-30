@@ -1,0 +1,239 @@
+{
+  "id": "tx-38",
+  "slug": "prism-pocket-flyer-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cometas-gigantes-parafoil-3d",
+  "title": "Prism Pocket Flyer: Análisis del Micro Parafoil de Bolsillo",
+  "metaDescription": "Todo sobre la micro cometa sin varillas que cabe en la palma de la mano: cuándo vuela bien y en qué supera a copias económicas.",
+  "primaryKeyword": "prism pocket flyer analisis",
+  "secondaryKeywords": [
+    "prism pocket flyer analisis amazon",
+    "prism pocket flyer",
+    "cometas gigantes y parafoil",
+    "opiniones prism pocket flyer analisis"
+  ],
+  "searchIntentSummary": "Análisis comercial en profundidad de Prism Pocket Flyer en Amazon ES/USA.",
+  "amazonBrandsModels": [
+    "Prism Pocket Flyer",
+    "Schildkröt Pocket Kite",
+    "Prism Bora 2"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "53 × 76 cm (21\" × 30\") + cola 2,2 m",
+    "windRange": "6 – 35 km/h (4 – 20 mph / F2 – F5)",
+    "lines": "1 línea · 61 m × 50 lb poliéster",
+    "skillLevel": "Principiante / Todas las edades (8+)",
+    "frame": "Sin varillas (ripstop poliéster)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "9 min",
+  "wordCount": 1375,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Prism Pocket Flyer es una micro cometa blanda de una línea (formato híbrido sled/parafoil de 53 × 76 cm y cola bífida integrada de 2,2 m) que se guarda en una bolsa de 12,7 × 10 × 5 cm y vuela sin montar nada. Frente a copias baratas, sobresale por sus 61 m de poliéster trenzado de 50 lb, un aro enrollador cómodo y estabilidad real entre 6 y 35 km/h.",
+  "comparisonTable": {
+    "caption": "Prism Pocket Flyer comparada con Schildkröt Pocket Kite y Prism Bora 2",
+    "headers": [
+      "Modelo",
+      "Tamaño desplegado",
+      "Paquete cerrado",
+      "Línea incluida",
+      "Enfoque / precio aprox."
+    ],
+    "rows": [
+      [
+        "Prism Pocket Flyer",
+        "76 × 53 cm + cola 221 cm",
+        "12,7 × 10 × 5 cm (~170 g)",
+        "61 m (200 ft) × 50 lb",
+        "Viaje y brisa variada · 24 – 35 €/$"
+      ],
+      [
+        "Schildkröt Pocket Kite (M/L)",
+        "45 × 32 cm (M) / 65 × 45 cm (L)",
+        "~7,5 × 3,5 × 8,5 cm (29 g en M)",
+        "20–30 m × 5 kp poliéster",
+        "Ultracompacta niños 5+ · 8 – 15 €/$"
+      ],
+      [
+        "Prism Bora 2",
+        "Serie 2 pies² (micro foil)",
+        "Funda de bolsillo / mochila",
+        "Poliéster en aro winder",
+        "Parafoil clásico de viaje · 22 – 34 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prism Pocket Flyer (Electric / Inferno / Ultraviolet)",
+      "badge": "Calidad de bolsillo",
+      "bestFor": "Llevar siempre en la guantera, mochila de senderismo o maleta de cabina",
+      "wingspanSpec": "53 cm ancho × 76 cm largo · cola 221 cm",
+      "windRangeSpec": "6 – 35 km/h (2 – 5 Bft)",
+      "lineSpec": "61 m (200 ft) × 50 lb poliéster en aro",
+      "priceRange": "24 – 35 €/$",
+      "keySpecs": [
+        "Diseño íntegramente textil sin varillas ni piezas sueltas",
+        "Cola bífida fija de 2,2 m (87\") que aporta estabilidad y visibilidad",
+        "Empaquetada mide solo 12,7 × 10 × 5 cm (5\" × 4\" × 2\") y pesa ~170 g",
+        "Tejido ripstop poliéster duradero y colores vivos de alto contraste"
+      ],
+      "pros": [
+        "Se despliega en 10 segundos: sacar de la bolsa, enganchar el clip y volar",
+        "Hilo trenzado de 50 lb de excelente calidad frente a cordeles de 5 kp",
+        "Aro enrollador compacto muy manejable tanto para niños como para adultos"
+      ],
+      "cons": [
+        "Más cara que una cometa de bolsillo genérica de supermercado",
+        "No tiene la sustentación de una delta grande en días de aire casi parado"
+      ],
+      "analysis": "A diferencia de las copias que se enrollan como un calcetín cuando cambia la racha, la Pocket Flyer mantiene las celdas abiertas con sorprendente aplomo gracias a la geometría de su brida y a su cola dividida de 2,2 metros. Es el accesorio perfecto para tener a mano en cualquier escapada sin ocupar espacio.",
+      "queryES": "Prism Pocket Flyer cometa bolsillo parafoil",
+      "queryUS": "Prism Pocket Flyer Sled Kite"
+    },
+    {
+      "name": "Schildkröt Pocket Kite (M y L)",
+      "badge": "Más barata y diminuta",
+      "bestFor": "Niños desde 5 años o regalo económico con mosquetón para la mochila",
+      "wingspanSpec": "45 × 32 cm (M) / 65 × 45 cm (L)",
+      "windRangeSpec": "6 – 28 km/h (2 – 4 Bft)",
+      "lineSpec": "20 m (M) o 30 m (L) × 5 kp poliéster",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Bolsa con cremallera, mosquetón y trabilla para cinturón",
+        "Versión M pesa apenas 29 g y mide 7,5 × 3,5 × 8,5 cm cerrada",
+        "Ripstop poliéster ligero sin varillas",
+        "Marca alemana con más de un siglo en ocio exterior"
+      ],
+      "pros": [
+        "Precio muy bajo y peso pluma ideal para enganchar al pantalón o mochila",
+        "Adecuada desde 5 años con tracción mínima"
+      ],
+      "cons": [
+        "Hilo de 5 kp y 20–30 m se queda corto en playas ventosas",
+        "En vientos > 25 km/h tiende a oscilar más que la Prism Pocket Flyer"
+      ],
+      "analysis": "La Schildkröt Pocket Kite es la opción de impulso perfecta para excursiones familiares ligeras o como primer contacto de niños pequeños. Si buscas vuelo serio con 60 metros de hilo suelto y aguante hasta 35 km/h, la Prism justifica ampliamente la diferencia de precio.",
+      "queryES": "Schildkrot Pocket Kite cometa bolsillo",
+      "queryUS": "Schildkrot Pocket Kite"
+    },
+    {
+      "name": "Prism Bora 2",
+      "badge": "Alternativa parafoil pura",
+      "bestFor": "Quienes prefieren un perfil parafoil más clásico dentro de la misma marca",
+      "wingspanSpec": "Vela de 2 pies² (micro parafoil)",
+      "windRangeSpec": "10 – 40 km/h (2 – 5 Bft)",
+      "lineSpec": "Poliéster trenzado en aro winder",
+      "priceRange": "22 – 34 €/$",
+      "keySpecs": [
+        "Parte de la célebre familia Bora (tallas 2, 5 y 7 pies²)",
+        "Celdas blandas sin armazón rígido y cola fluida larga",
+        "Funda compacta pensada para viajes y guantera",
+        "Compatible con brisas costeras sostenidas"
+      ],
+      "pros": [
+        "Muy resistente a golpes frontales en arena y roca",
+        "Excelente comportamiento cuando la brisa sube a fuerza 4–5"
+      ],
+      "cons": [
+        "Disponibilidad más variable que la Pocket Flyer o las Bora 5 y 7",
+        "Pide algo más de viento limpio para inflarse bien al inicio"
+      ],
+      "analysis": "Dentro de la propia familia Prism, la Bora 2 ofrece una sensación algo más parecida a un pequeño ala inflable, mientras que la Pocket Flyer añade facilidad de arranque en parques y un conjunto todavía más sencillo de guardar en cualquier bolsillo amplio.",
+      "queryES": "Prism Bora cometa parafoil bolsillo",
+      "queryUS": "Prism Bora 2 Parafoil Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-y-en-que-supera-a-copias",
+      "heading": "Qué hace diferente a la Prism Pocket Flyer frente a copias de 6 euros",
+      "paragraphs": [
+        "El mercado está lleno de mini cometas blandas de bajo coste que prometen caber en un llavero y terminan girando en espiral nada más tocar el aire. En una vela tan pequeña (53 cm de ancho), cualquier costura torcida de medio centímetro o un punto de brida asimétrico desestabiliza el vuelo porque apenas hay masa para amortiguar turbulencias.",
+        "Prism resuelve ese reto aplicando tolerancias de fabricación heredadas de sus cometas deportivas: bridas alineadas simétricamente, una cola bífida larga de 221 cm integrada para no perderla en el bolso y una línea real de poliéster trenzado de 50 lb (22,5 kg) sobre un aro winder que gira sin enredos. Es esa combinación la que permite soltar los 61 metros completos cuando la brisa se mantiene constante."
+      ],
+      "bullets": [
+        "Cero montaje: ni varillas que perder en la hierba ni conectores de plástico que se parten.",
+        "Cola integrada de 2,2 m: actúa como estabilizador continuo y multiplica la visibilidad contra el cielo.",
+        "Empaque de 12,7 × 10 × 5 cm: cabe en el bolsillo de un abrigo, guantera o mochila de día."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Aerodinámica básica: cómo vuela una cometa",
+          "href": "/aerodinamica-cometas-como-vuelan-sustentacion/"
+        },
+        {
+          "label": "Mejores cometas delta para viento suave",
+          "href": "/mejores-cometas-delta-viento-suave/"
+        }
+      ]
+    },
+    {
+      "id": "rango-de-viento-real-y-uso-en-viaje",
+      "heading": "Cuándo vuela bien (y cuándo se queda corta)",
+      "paragraphs": [
+        "El fabricante declara un rango de 4 a 20 mph (6–35 km/h), aunque en la práctica su punto dulce aparece entre 12 y 28 km/h (fuerza 3 a 4 en la escala Beaufort). En parques urbanos rodeados de árboles con aire entrecortado de 7–9 km/h, la tela necesita que la acompañes con un par de pasos atrás o tirones rítmicos hasta superar las turbulencias bajas.",
+        "En playas despejadas, miradores costeros o praderas abiertas de montaña, despliega un carácter comodísimo: se sostiene sola durante horas con tracción muy ligera, de modo que un niño de 8 años puede sostener el aro sin fatiga y un adulto puede disfrutarla mientras camina o descansa."
+      ],
+      "callout": {
+        "label": "Cuidado con el agua y la arena húmeda",
+        "text": "Aunque el ripstop poliéster aguanta salpicaduras sin estropearse, recuerda secar la cometa al aire libre antes de volver a comprimirla en su pequeña bolsa cerrada para evitar olores o deterioro del recubrimiento."
+      },
+      "inlineLinks": [
+        {
+          "label": "Guía de cometas pulpo gigantes sin varillas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        }
+      ]
+    },
+    {
+      "id": "limite-carga-y-comparacion-con-tallas-mayores",
+      "heading": "Qué esperar en tamaño visual y capacidad de elevación",
+      "paragraphs": [
+        "Con 76 × 53 cm no esperes levantar accesorios de línea ni competir en impacto visual con una delta XL de 200 cm o un pulpo gigante. Si tu objetivo es colgar molinillos o una pequeña cámara de acción en el hilo, necesitas dar el salto a una cometa piloto o una Bora 7 (124 × 81 cm con línea de 80 lb).",
+        "Donde la Pocket Flyer brilla sin rival es como segunda cometa de emergencia: la que siempre viaja contigo en la maleta, el coche o la mochila de camping porque nunca estorba y jamás rompe una varilla."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo anclar cometas gigantes en arena y césped",
+          "href": "/como-volar-cometas-gigantes-anclaje-estaca/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué micro cometa de bolsillo comprar según tu uso",
+    "paragraphs": [
+      "Elige la Prism Pocket Flyer si quieres una cometa irrompible de viaje que vuele de verdad con 61 metros de línea decente, buen acabado textil y estabilidad fiable en viento costero de 12 a 30 km/h. Es una inversión única que resiste años de uso casual en mochila o guantera sin dar dolores de cabeza.",
+      "Quédate con la Schildkröt Pocket Kite (M o L) si buscas gastar menos de 15 €/$ para un detalle infantil desde 5 años en brisas suaves. En cambio, si viajas en familia con niños pequeños y quieres más presencia en el cielo con menos viento mínimo, una delta plegable ligera o una Prism Bora 5 ampliarán todavía más tu margen de días aprovechables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede quitar la cola de 2,2 m de la Prism Pocket Flyer?",
+      "answer": "No. La cola bífida viene cosida de forma permanente al borde de fuga, precisamente para garantizar que no se extravíe y que la cometa conserve siempre su equilibrio aerodinámico en rachas irregulares."
+    },
+    {
+      "question": "¿Sirve para llevar como equipaje de mano en avión?",
+      "answer": "Sí. Sin varillas rígidas ni piezas metálicas puntiagudas y con un tamaño cerrado de 12,7 × 10 × 5 cm (~170 g), entra sin problema en cualquier bolsillo de cabina o riñonera."
+    },
+    {
+      "question": "¿Vuela bien con niños menores de 8 años?",
+      "answer": "Aunque la ficha recomienda 8+ por los 61 m de hilo incluidos, con supervisión adulta y soltando solo 15–20 m de línea en brisa suave (10–18 km/h) un niño de 5 a 7 años la maneja con mucha comodidad."
+    }
+  ],
+  "relatedSlugs": [
+    "aerodinamica-cometas-como-vuelan-sustentacion",
+    "cometas-pulpo-gigantes-sin-varillas",
+    "como-volar-cometas-gigantes-anclaje-estaca",
+    "mejores-cometas-delta-viento-suave"
+  ]
+}

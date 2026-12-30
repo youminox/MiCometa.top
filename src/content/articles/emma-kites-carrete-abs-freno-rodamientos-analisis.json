@@ -1,0 +1,274 @@
+{
+  "id": "tx-66",
+  "slug": "emma-kites-carrete-abs-freno-rodamientos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "carretes-lineas-accesorios",
+  "title": "Carretes ABS con Freno y Rodamientos Emma Kites: Qué Tamaño Elegir",
+  "metaDescription": "Guía práctica de los carretes Emma Kites de 8, 9.5 y 10.6 pulgadas con bloqueo antirretorno y qué longitud de Dacron o Kevlar admiten.",
+  "primaryKeyword": "carrete abs freno rodamientos cometa emma kites",
+  "secondaryKeywords": [
+    "carrete abs freno rodamientos cometa emma kites amazon",
+    "emma kites abs 8 inch",
+    "carretes, líneas y accesorios",
+    "opiniones carrete abs freno rodamientos cometa emma kites"
+  ],
+  "searchIntentSummary": "Comparativa comercial de la subcategoría carrete abs freno rodamientos cometa emma kites con modelos reales.",
+  "amazonBrandsModels": [
+    "Emma Kites ABS 8 inch",
+    "Emma Kites ABS 9.5 inch",
+    "Emma Kites ABS 10.6 inch"
+  ],
+  "kiteSpecBadge": {
+    "wingspan": "Diámetro 20 – 27 cm (8\" – 10.6\")",
+    "windRange": "Viento suave a fuerte (F2 – F6)",
+    "lines": "Dacron / Kevlar / UHMWPE",
+    "skillLevel": "Familiar a Avanzado",
+    "frame": "ABS alto impacto + rodamientos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min",
+  "wordCount": 1278,
+  "requiresImage": true,
+  "image": "/images/articles/emma-kites-carrete-abs-freno-rodamientos-analisis.webp",
+  "imageAlt": "Carrete negro mate Emma Kites de plástico ABS con rodamientos de acero y bloqueo antirretorno apoyado sobre tarima de madera con arena",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El tamaño de carrete Emma Kites depende del grosor de línea y la tracción de la cometa. El de 8 a 8.7 pulgadas (20–22 cm) encaja en deltas familiares y pulpos de 4 m con Dacron de 60 a 120 lb. El de 9.5 pulgadas (24 cm) da mayor palanca para deltas XL; y el de 10.6 pulgadas (27 cm) con guía omnidireccional está pensado para líneas de 150 a 300 lb en pulpos gigantes.",
+  "comparisonTable": {
+    "caption": "Comparativa de tamaños de carretes ABS con freno y rodamientos Emma Kites",
+    "headers": [
+      "Modelo / diámetro",
+      "Bloqueo y guía",
+      "Capacidad Dacron",
+      "Cometa ideal",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Emma Kites ABS 8\" (8.7\" / 22 cm)",
+        "Trinquete 3 modos + anillo cerámico",
+        "150 – 300 m (60 – 120 lb)",
+        "Deltas familiares y pulpo 4 m",
+        "18 – 28 €/$"
+      ],
+      [
+        "Emma Kites ABS 9.5\" (24 cm)",
+        "Antirretorno + rodamientos sellados",
+        "200 – 400 m (100 – 180 lb)",
+        "Deltas XL y parafoils medios",
+        "28 – 42 €/$"
+      ],
+      [
+        "Emma Kites ABS 10.6\" (27 cm)",
+        "Antirretorno + guía omnidireccional",
+        "300 – 500 m (150 – 300 lb)",
+        "Pulpos 8–12 m y show kites",
+        "45 – 75 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Emma Kites ABS 8 inch (incluye versión 8.7\" / 22 cm)",
+      "badge": "Más Polivalente",
+      "bestFor": "Mejorar la bobina de deltas familiares y pulpos de 4 m",
+      "wingspanSpec": "20 – 22 cm (~414 g en 8.7\")",
+      "windRangeSpec": "Uso universal F2 – F5",
+      "lineSpec": "Vacío o con 155 m (500 ft) Dacron 120 lb",
+      "priceRange": "18 – 28 €/$",
+      "keySpecs": [
+        "ABS resistente a golpes",
+        "Rodamiento de bolas ranura profunda",
+        "3 modos: libre, antirretorno y bloqueo",
+        "Guía metálica con anillo cerámico"
+      ],
+      "pros": [
+        "Cómodo para jóvenes 10+ y adultos",
+        "Anillo cerámico que evita deshilachados",
+        "Buen equilibrio peso-capacidad"
+      ],
+      "cons": [
+        "Justo para más de 250 m de Dacron 200 lb",
+        "Sin correa de hombro incluida"
+      ],
+      "analysis": "La serie de 8 a 8.7 pulgadas es el salto más rentable desde una bobina plana. Su variante de 8.7\" (garganta de 3 × 2.7 cm) aloja 155 m de Dacron trenzado de 120 lb sin apuros y gira suave con brisa fuerte.",
+      "queryES": "Emma Kites carrete ABS 8 pulgadas cometa",
+      "queryUS": "Emma Kites 8.7 inch ABS lockable kite reel winder"
+    },
+    {
+      "name": "Emma Kites ABS 9.5 inch (24 cm)",
+      "badge": "Equilibrio Playa",
+      "bestFor": "Adultos con deltas XL, parafoils medianos o brisa costera",
+      "wingspanSpec": "24 cm (9.5\")",
+      "windRangeSpec": "F3 – F5",
+      "lineSpec": "Dacron 100 – 180 lb o Kevlar fino",
+      "priceRange": "28 – 42 €/$",
+      "keySpecs": [
+        "Mayor palanca en manivela",
+        "ABS grueso con rodamientos de acero",
+        "Bloqueo antirretorno a una mano",
+        "Ranura central profunda"
+      ],
+      "pros": [
+        "Recoge más hilo por vuelta que el de 8\"",
+        "Agarre amplio compatible con guantes",
+        "Buen punto intermedio sin pesar demasiado"
+      ],
+      "cons": [
+        "Grande para niños menores de 10 años",
+        "La versión vacía pide comprar cuerda aparte"
+      ],
+      "analysis": "Subir a 9.5 pulgadas reduce la fatiga de muñeca cuando la vela tira en rachas de 25 km/h. Admite con holgura 250 a 350 metros de Dacron medio o mayores tiradas de Kevlar fino.",
+      "queryES": "Emma Kites carrete ABS 9.5 pulgadas freno rodamientos",
+      "queryUS": "Emma Kites 9.5 inch ABS kite reel winder ball bearing"
+    },
+    {
+      "name": "Emma Kites ABS 10.6 inch (27 cm)",
+      "badge": "Alta Capacidad",
+      "bestFor": "Pulpos de 8 a 12 m, cometas lifter y vuelo adulto ventoso",
+      "wingspanSpec": "26.9 cm (10.6\") × 3.7 cm",
+      "windRangeSpec": "F3 – F6",
+      "lineSpec": "Dacron 150 – 300 lb o equivalente",
+      "priceRange": "45 – 75 €/$",
+      "keySpecs": [
+        "ABS alto impacto con piezas de aluminio",
+        "Rodamientos sellados inoxidables",
+        "Guía omnidireccional giratoria",
+        "Trinquete reforzado para carga continua"
+      ],
+      "pros": [
+        "Recogida rápida por su gran perímetro",
+        "Guía giratoria que evita rozamiento lateral",
+        "Reserva amplia para líneas sobre 150 m"
+      ],
+      "cons": [
+        "Pesado para sostener a pulso horas seguidas",
+        "Excesivo para cometas infantiles"
+      ],
+      "analysis": "El 10.6 pulgadas es el tope práctico en cuerpo ABS antes de saltar a modelos metálicos de magnesio de más de 100 €/$. Su guía giratoria acompaña el ángulo del viento y protege el bobinado bajo carga.",
+      "queryES": "Emma Kites carrete ABS 10.6 pulgadas rodamientos",
+      "queryUS": "Emma Kites 10.6 inch large kite reel ball bearing"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-rodamientos-freno",
+      "heading": "Diferencia entre bobina simple y carrete ABS con rodamientos",
+      "paragraphs": [
+        "Con velas mayores de 160 cm o viento de 20 km/h, un winder plano de plástico se enreda con facilidad, marca la piel de los dedos y agota los antebrazos al recoger cien metros en contra de las rachas. La diferencia frente a un carrete circular ergonómico se nota en los primeros cinco minutos de playa.",
+        "Los carretes Emma Kites en ABS de alto impacto resuelven estos tres problemas mediante rodamientos sellados de bolas (giro uniforme sin holgura), un selector de trinquete antirretorno que frena cualquier tirón inesperado y una guía de salida con anillo cerámico o aluminio que ordena la cuerda evitando mellas por fricción."
+      ],
+      "bullets": [
+        "Giro libre: pensado para soltar hilo con rapidez en despegues limpios o rachas constantes.",
+        "Antirretorno: recoges con la manivela sin perder metros cuando el viento tira con fuerza hacia fuera.",
+        "Bloqueo total: inmoviliza la rueda por completo al descansar, hacer fotos o atar un cabo de seguridad."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo elegir grosor de línea según envergadura",
+          "href": "/como-elegir-grosor-linea-segun-envergadura/"
+        },
+        {
+          "label": "Qué significan lb, kp y daN en los hilos",
+          "href": "/diferencia-libras-lb-kp-dan-lineas-cometa/"
+        }
+      ]
+    },
+    {
+      "id": "capacidad-dacron-vs-kevlar",
+      "heading": "Cuánto Dacron, Kevlar o Dyneema cabe en cada diámetro",
+      "paragraphs": [
+        "A igual resistencia de rotura, el hilo trenzado de Dacron es bastante más grueso y esponjoso que una línea de Kevlar o UHMWPE (Dyneema). Por ese motivo conviene dejar siempre entre 5 y 8 milímetros libres hasta el borde exterior del tambor: llenar hasta el tope provoca que las espiras se salgan hacia los lados y se enganchen alrededor del eje de los rodamientos.",
+        "Para ocio familiar, deltas grandes y pulpos de 4 a 8 m, el Dacron sigue siendo la opción más recomendable dentro de estos carretes porque ofrece cierto agarre en la mano y menor riesgo de corte ante rozaduras accidentales. El Kevlar y el UHMWPE fino quedan mejor reservados para adultos con experiencia que vuelen con guantes protectores."
+      ],
+      "table": {
+        "caption": "Capacidad orientativa dejando margen de seguridad",
+        "headers": [
+          "Carrete",
+          "Dacron 60 – 100 lb",
+          "Dacron 150 – 250 lb",
+          "Kevlar / UHMWPE"
+        ],
+        "rows": [
+          [
+            "8\" – 8.7\" ABS",
+            "200 – 300 m",
+            "100 – 155 m (120 lb)",
+            "300 – 500 m"
+          ],
+          [
+            "9.5\" ABS",
+            "300 – 450 m",
+            "180 – 260 m",
+            "450 – 700 m"
+          ],
+          [
+            "10.6\" ABS",
+            "Más de 500 m",
+            "260 – 400 m",
+            "Más de 800 m"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Comparativa Dyneema vs Dacron vs Kevlar",
+          "href": "/linea-dyneema-vs-dacron-vs-kevlar/"
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento-arena-salitre",
+      "heading": "Cuidado frente a la arena y el salitre de playa",
+      "paragraphs": [
+        "La arena muy fina es el mayor desgaste mecánico para cualquier eje giratorio con bolas. Apoya siempre el carrete sobre una mochila, bolsa o toalla al desenrollar en lugar de tumbarlo directamente en la orilla, y evita dejar que la cuerda arrastre arena mojada hacia el interior del anillo cerámico.",
+        "Tras varios días de playa, desenrolla los últimos metros húmedos para que sequen a la sombra, limpia la guía de salida y el dentado del trinquete con un paño húmedo en agua dulce y evita aplicar aceites espesos o grasas densas que retienen polvo salino. Al bobinar una línea nueva en casa, repártela de izquierda a derecha con tensión suave para que salga uniforme en el próximo despegue."
+      ],
+      "callout": {
+        "label": "Fijación segura al tambor",
+        "text": "Da una vuelta doble firme alrededor del eje central antes de empezar a bobinar y remata el extremo exterior con un lazo bien apretado para enlazar la brida mediante nudo cabeza de alondra."
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer el nudo cabeza de alondra",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        },
+        {
+          "label": "Guía de cometas pulpo gigantes sin varillas",
+          "href": "/cometas-pulpo-gigantes-sin-varillas/"
+        }
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tamaño de Emma Kites comprar según tu cometa y presupuesto",
+    "paragraphs": [
+      "Elige 8 a 8.7 pulgadas (20–22 cm) si quieres un carrete ágil para toda la familia, fácil de llevar en mochila y pensado para deltas de 140 a 180 cm, diamantes modernos o pulpos ligeros de 4 m. El pack que ya trae 155 m de Dacron trenzado de 120 lb blanco con motas rojas te ahorra bobinar en casa y hace que el hilo se vea mucho mejor sobre la arena evitando tropiezos.",
+      "Sube a 9.5 pulgadas (24 cm) si vuelas deltas XL o parafoils medianos en costa abierta con frecuencia, o directamente a 10.6 pulgadas (27 cm) cuando planees incorporar un pulpo de 8 a 12 m o superar los 150 lb de resistencia. Recuerda revisar la fuerza del viento antes de desplegar: por encima de fuerza 5 en la escala Beaufort, unos guantes ligeros hacen que frenar un tambor grande sea mucho más seguro y cómodo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un carrete ABS circular para cometas acrobáticas de 2 líneas?",
+      "answer": "No. Están diseñados solo para cometas de una línea. Las acrobáticas requieren enrolladores dobles planos y correas o barra con longitudes iguales."
+    },
+    {
+      "question": "¿Qué aporta el anillo cerámico o la guía omnidireccional?",
+      "answer": "Impiden que el hilo roce el plástico ABS al trabajar en ángulo, reduciendo fricción, calor y desgaste en el Dacron."
+    },
+    {
+      "question": "¿Es mejor comprarlo vacío o con hilo incluido?",
+      "answer": "Si no tienes línea buena, el set con 155 m de Dacron 120 lb resulta más barato. Si ya usas resistencias específicas, elige el carrete vacío."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-grosor-linea-segun-envergadura",
+    "diferencia-libras-lb-kp-dan-lineas-cometa",
+    "escala-beaufort-explicada-para-cometas",
+    "linea-dyneema-vs-dacron-vs-kevlar"
+  ]
+}

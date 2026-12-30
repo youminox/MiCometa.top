@@ -1,0 +1,225 @@
+{
+  "id": "info-122",
+  "slug": "como-hacer-cometa-caja-box-kite-casera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fabricacion-mantenimiento-cultura",
+  "title": "Planos de Cometa de Caja (Box Kite) Casera con Varillas Ligeras",
+  "metaDescription": "Planos de Cometa de Caja (Box Kite) Casera con Varillas Ligeras. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "como hacer cometa de caja box kite",
+  "secondaryKeywords": [
+    "como hacer cometa de caja box kite guia",
+    "consejos fabricación y mantenimiento de cometas",
+    "como hacer cometa de caja box kite paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre como hacer cometa de caja box kite.",
+  "amazonBrandsModels": [
+    "9KM DWLIFE Carbon Tubes",
+    "9KM DWLIFE Ripstop Tape"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "12 – 38 km/h (F3 – F5)",
+    "lines": "1 línea · 50 – 100 lb (22 – 45 kp)",
+    "skillLevel": "Bricolaje intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min",
+  "wordCount": 1019,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cometa de caja clásica (box kite) de 90 cm de altura utiliza cuatro largueros de carbono de 90 cm, dos celdas cuadradas de 30 × 30 cm con bandas de tela ripstop de 25 cm y cuatro crucetas interiores de 42,4 cm. Su estructura celular ofrece gran estabilidad en viento medio y fuerte sin necesitar cola.",
+  "products": [
+    {
+      "name": "9KM DWLIFE Carbon Tubes",
+      "badge": "Armazón rígido ligero",
+      "bestFor": "Cuatro largueros de 90 cm y crucetas diagonales sin flexión excesiva",
+      "wingspanSpec": "4 mm / 5 mm OD · Longitud 1000 mm",
+      "windRangeSpec": "Viento moderado a fuerte (12 – 38 km/h)",
+      "lineSpec": "5 mm OD recomendado en caja de 90 cm",
+      "priceRange": "14 – 28 €/$",
+      "keySpecs": [
+        "Tubos huecos de carbono de 100 cm recortables a 90 cm",
+        "Mayor rigidez estructural que el pino o la fibra barata",
+        "Ahorro notable de peso para despegar desde 12 km/h"
+      ],
+      "pros": [
+        "Mantiene las celdas cuadradas perfectamente tensas bajo rachas",
+        "Evita combar los largueros en viento de fuerza 5"
+      ],
+      "cons": [
+        "Requiere sierra fina y cinta adhesiva al cortar para no astillar",
+        "Conviene tapar las puntas con goma o vinilo"
+      ],
+      "analysis": "En una cometa celular la geometría lo es todo: si las esquinas ceden con las rachas, el aparato gira sobre su eje. Estos tubos de 1000 mm de 9KM DWLIFE permiten sacar los cuatro largueros y recortar las diagonales exactas de 42,4 cm con muy poco peso.",
+      "queryES": "9KM DWLIFE tubos fibra carbono 1000mm 5mm",
+      "queryUS": "9KM DWLIFE Carbon Fiber Tubes 1000mm 5mm"
+    },
+    {
+      "name": "9KM DWLIFE Ripstop Tape",
+      "badge": "Bolsillos y refuerzos",
+      "bestFor": "Fijar los esquineros de las celdas y reforzar las uniones de las crucetas",
+      "wingspanSpec": "Ancho 5 cm × 10 m",
+      "windRangeSpec": "Resistente a UV y humedad",
+      "lineSpec": "Cinta adhesiva ripstop",
+      "priceRange": "9 – 18 €/$",
+      "keySpecs": [
+        "Adhesivo duradero para tela de poliéster o nylon ripstop",
+        "Refuerza costuras y pasos de varilla en minutos",
+        "Sirve también como kit de reparación en campo"
+      ],
+      "pros": [
+        "Facilita armar las bandas sin máquina de coser industrial",
+        "Corte limpio y peso despreciable"
+      ],
+      "cons": [
+        "No sustituye costuras dobles en modelos gigantes de más de 150 cm",
+        "La superficie debe estar seca y sin polvo antes de pegar"
+      ],
+      "analysis": "En una box kite las cuatro esquinas de cada banda soportan la máxima tensión de las crucetas. Un doble parche de cinta ripstop evita que las varillas perforen la tela cuando el aire empuja de golpe.",
+      "queryES": "9KM DWLIFE cinta ripstop cometa 5cm",
+      "queryUS": "9KM DWLIFE Ripstop Repair Tape 5cm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "planos-exactos-box-kite-90cm",
+      "heading": "1. Planos y tabla de corte para una box kite clásica de 90 × 30 cm",
+      "paragraphs": [
+        "Inventada por Lawrence Hargrave a finales del siglo XIX, la cometa de caja sigue siendo una de las arquitecturas más estables para viento moderado y fuerte. Sus dos anillos cerrados de tela separados por un hueco central trabajan juntos: la celda delantera genera sustentación y la trasera actúa como timón tridimensional que corrige al instante cualquier cabeceo.",
+        "La proporción clásica más fiable mantiene el ancho de la celda en torno a un tercio de la altura total: 90 cm de largo con sección cuadrada de 30 × 30 cm y cuatro crucetas diagonales exactas de 42,4 cm."
+      ],
+      "table": {
+        "headers": [
+          "Elemento",
+          "Medida exacta (modelo 90 cm)",
+          "Cantidad",
+          "Material / Notas"
+        ],
+        "rows": [
+          [
+            "Largueros longitudinales",
+            "90 cm (900 mm)",
+            "4 piezas",
+            "Tubo de carbono 4 o 5 mm OD"
+          ],
+          [
+            "Crucetas interiores (en X)",
+            "42,4 cm (424 mm) exactos",
+            "4 piezas",
+            "Carbono 4 mm OD o haya 5 mm"
+          ],
+          [
+            "Bandas de tela (celdas)",
+            "122 cm × 28 cm (final 120 × 25 cm)",
+            "2 tiras",
+            "Ripstop 35–42 g/m² (incluye solapa)"
+          ],
+          [
+            "Hueco central abierto",
+            "40 cm de separación",
+            "1 espacio",
+            "25 + 40 + 25 = 90 cm totales"
+          ],
+          [
+            "Brida de tiro (2 puntos)",
+            "Superior 55 cm · Inferior 75 cm",
+            "1 juego",
+            "Dacron 60–90 lb sin elasticidad"
+          ],
+          [
+            "Vela proyectada efectiva",
+            "~0,30 m² (2 celdas × 30 × 25 cm)",
+            "—",
+            "Peso total objetivo: 160–210 g"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo hacer una cometa delta casera",
+          "href": "/como-hacer-cometa-delta-casera-planos/"
+        },
+        {
+          "label": "Cometa tradicional de rombo paso a paso",
+          "href": "/como-hacer-cometa-tradicional-rombo-paso-a-paso/"
+        }
+      ]
+    },
+    {
+      "id": "construccion-celdas-y-bolsillos",
+      "heading": "2. Confección de las dos bandas de tela y fundas de esquina",
+      "paragraphs": [
+        "Corta dos tiras idénticas de ripstop de 122 × 28 cm y dobladilla 1,5 cm en ambos bordes largos (quedarán 25 cm netos) para evitar que la tela se deshilache en fuerza 4. Cierra cada tira solapando 2 cm con costura doble o cinta de refuerzo para formar dos cilindros exactos de 120 cm de perímetro.",
+        "Con el anillo plano, marca los cuatro cuartos cada 30 cm y cose túneles interiores de 1,5 cm de ancho donde deslizarán los cuatro largueros de 90 cm. Refuerza con doble parche de cinta ripstop las esquinas exactas donde se apoyarán las puntas de las crucetas para evitar perforaciones."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reparar y reforzar vela ripstop",
+          "href": "/como-reparar-rasgadura-vela-ripstop/"
+        }
+      ]
+    },
+    {
+      "id": "montaje-crucetas-y-geometria-brida",
+      "heading": "3. Montaje de las crucetas diagonales y atado de la brida",
+      "paragraphs": [
+        "Desliza los cuatro largueros manteniendo las puntas alineadas y coloca dos crucetas cruzadas en X dentro de cada celda usando tapones ranurados de goma o muescas envueltas en tubo termorretráctil para tensar la tela como un tambor.",
+        "Ata la brida sobre una sola arista (el larguero delantero): un cabo de 55 cm al borde frontal y otro de 75 cm justo detrás de la celda delantera. Únelos en una lazada con nudo de ocho para enganchar la línea principal mediante cabeza de alondra."
+      ],
+      "callout": {
+        "label": "Ajuste fino de la brida",
+        "text": "Adelantar el punto de tiro entre 1 y 2 cm reduce el empuje y sube el ángulo de vuelo; retrasarlo demasiado en viento fuerte provoca oscilaciones laterales."
+      },
+      "inlineLinks": [
+        {
+          "label": "Nudo cabeza de alondra paso a paso",
+          "href": "/nudo-cabeza-de-alondra-cometas/"
+        }
+      ]
+    },
+    {
+      "id": "despegue-viento-ideal-y-ajustes",
+      "heading": "4. Viento recomendado, primer despegue y corrección de giros",
+      "paragraphs": [
+        "Esta box kite trabaja mejor entre 12 y 38 km/h (fuerza 3 a 5 Beaufort) con Dacron trenzado de 50 a 100 lb. Apóyala ligeramente inclinada de cara al viento con 15 metros de línea tensa y tira suavemente: sube casi en vertical sin necesidad de cola.",
+        "Si en vuelo tiende a girar en círculo hacia un lado, revisa el paralelismo de los cuatro largueros y comprueba que ninguna cruceta tuerza las celdas. Para playas muy ventosas conviene usar tubos de carbono de 5 o 6 mm."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Cómo reemplazar o elegir varillas de carbono",
+          "href": "/como-reemplazar-varilla-rota-cometa/"
+        },
+        {
+          "label": "Escala Beaufort explicada para cometas",
+          "href": "/escala-beaufort-explicada-para-cometas/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una cometa de caja casera necesita cola para estabilizarse?",
+      "answer": "No. La segunda celda trasera cumple exactamente la función aerodinámica de una cola, manteniendo el eje alineado con el viento incluso en rachas de 35 km/h sin añadir cintas."
+    },
+    {
+      "question": "¿Qué varillas baratas sirven si no quiero comprar tubos de carbono?",
+      "answer": "Los listones redondos de pino sin nudos o fibra de vidrio hueca de 6 mm funcionan bien en viento medio de 16 a 30 km/h, aunque añaden peso y obligan a esperar algo más de brisa para despegar."
+    },
+    {
+      "question": "¿Puedo hacer las bandas con bolsa de plástico o papel kraft en vez de ripstop?",
+      "answer": "Sí para una prueba escolar en brisa suave (10–18 km/h), usando cinta adhesiva de filamento en las esquinas. Para vuelos repetidos en playa o campo abierto, el poliéster ripstop dura años sin rasgarse."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-cometa-delta-casera-planos",
+    "como-hacer-cometa-tradicional-rombo-paso-a-paso",
+    "como-reemplazar-varilla-rota-cometa",
+    "como-reparar-rasgadura-vela-ripstop"
+  ]
+}

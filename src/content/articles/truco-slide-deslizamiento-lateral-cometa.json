@@ -1,0 +1,233 @@
+{
+  "id": "info-35",
+  "slug": "truco-slide-deslizamiento-lateral-cometa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cometas-acrobaticas-deportivas",
+  "title": "Cómo Hacer un Side Slide o Deslizamiento Lateral Limpio",
+  "metaDescription": "Cómo Hacer un Side Slide o Deslizamiento Lateral Limpio. Guía técnica en español con tabla de datos reales, consejos de seguridad, equipo recomendado y preguntas frecuentes.",
+  "primaryKeyword": "side slide cometa acrobatica",
+  "secondaryKeywords": [
+    "side slide cometa acrobatica guia",
+    "consejos cometas acrobáticas",
+    "side slide cometa acrobatica paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y práctica sobre side slide cometa acrobatica.",
+  "amazonBrandsModels": [
+    "Prism Synapse 140",
+    "Prism Jazz 2.0"
+  ],
+  "kiteSpecBadge": {
+    "windRange": "Óptimo para aprender: 6 – 16 km/h (F2 – F3)",
+    "lines": "Dyneema 2 líneas (20–25 m) o 4 líneas quad",
+    "skillLevel": "Intermedio (requiere dominar el stall)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "5 min",
+  "wordCount": 937,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El side slide o deslizamiento lateral consiste en mantener la cometa horizontal y en pérdida controlada mientras flota de costado por la ventana de viento. Se ejecuta en brisa suave mediante un giro descendente seguido de paso hacia delante para dar holgura (slack), frenando la caída con microcorrecciones constantes de dedos en cada mano.",
+  "products": [
+    {
+      "name": "Prism Jazz 2.0",
+      "badge": "Rígida Para Práctica",
+      "bestFor": "Iniciarse en giros limpios, aterrizajes laterales y primeros intentos de pérdida controlada en dos líneas",
+      "wingspanSpec": "140 × 61 cm (55\") · ~110 g",
+      "windRangeSpec": "8 – 40 km/h (5 – 25 mph)",
+      "lineSpec": "Poliéster 50 lb · 2 × 23 m (75 ft)",
+      "priceRange": "55 – 75 €/$",
+      "keySpecs": [
+        "Armazón híbrido carbono/fibra ligero con buena respuesta",
+        "Vuela rápida en viento medio y soporta caídas de aprendizaje",
+        "Compatible con mejora a Dyneema fino para mayor precisión"
+      ],
+      "pros": [
+        "Excelente escuela para pasar de giros básicos a trucos",
+        "Más precisa que un foil para leer cuándo se nivela el ala"
+      ],
+      "cons": [
+        "Por su tamaño compacto el side slide exige movimientos más finos",
+        "Los trucos slackline sostenidos salen más fáciles en deltas de 2+ m"
+      ],
+      "analysis": "Aprender el side slide en un delta compacto como el Jazz 2.0 es más retador que en una cometa freestyle grande (2,2 m), pero te entrena la sensibilidad de las puntas de los dedos desde el principio.",
+      "queryES": "Prism Jazz 2.0 cometa acrobatica",
+      "queryUS": "Prism Jazz 2.0 Dual Line Stunt Kite"
+    },
+    {
+      "name": "Prism Synapse 140",
+      "badge": "Complemento Foil",
+      "bestFor": "Practicar el control de los bordes de la ventana de viento sin miedo a romper varillas al principio",
+      "wingspanSpec": "135 × 53 cm (53\") · ~155 g",
+      "windRangeSpec": "10 – 40 km/h (6 – 25 mph)",
+      "lineSpec": "Poliéster 80 lb · 2 × 18 m",
+      "priceRange": "38 – 55 €/$",
+      "keySpecs": [
+        "Parafoil de dos líneas sin varillas ideal para viajar",
+        "Muy estable en los extremos de la ventana de viento",
+        "Se guarda en bolsa compacta con enrollador incluido"
+      ],
+      "pros": [
+        "Indestructible frente a picados aprendiendo el borde lateral",
+        "Excelente para interiorizar lectura de ventana y rachas"
+      ],
+      "cons": [
+        "No sostiene una pérdida horizontal limpia (side slide) como un delta rígido",
+        "Sensación de presión menos precisa para trucos freestyle"
+      ],
+      "analysis": "Conviene ser honesto: el side slide técnico es territorio de cometas rígidas de 2 líneas (delta) o quad de 4 líneas. La Synapse 140 resulta excelente como paso previo para entender la ventana y los frenados sin romper nada.",
+      "queryES": "Prism Synapse 140 cometa acrobatica foil",
+      "queryUS": "Prism Synapse 140 Parafoil Stunt Kite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-aerodinamica-del-side-slide",
+      "heading": "1. Qué ocurre físicamente durante un side slide en 2 y 4 líneas",
+      "paragraphs": [
+        "El side slide es probablemente el truco que parece más simple desde el público y el que más calma exige al piloto. Cuando una cometa acrobática vuela normal, el aire fluye de morro a cola generando sustentación. En un deslizamiento lateral rompes esa corriente frontal (stall o pérdida), inclinas suavemente el ala paralela al horizonte y dejas que la vela «derrape» de punta a punta a una altura fija.",
+        "La dificultad radica en equilibrar el viento real: si das demasiada tensión, la cometa acelera y sale volando hacia delante; si sueltas demasiado, el morro se hunde y cae de lado. En una cometa de cuatro líneas el truco resulta mucho más cómodo porque las líneas de freno controlan directamente la actitud del ala, mientras en dos líneas se consigue únicamente con holgura medida y pasos de pies."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro",
+          "Cometa rígida 2 líneas",
+          "Cometa 4 líneas (Quad)",
+          "Foil blando 2 líneas"
+        ],
+        "rows": [
+          [
+            "Dificultad del side slide",
+            "Media-alta (timing fino)",
+            "Baja-media (muy intuitivo)",
+            "No indicado (se desinfla)"
+          ],
+          [
+            "Viento ideal aprendizaje",
+            "6 – 14 km/h (laminar)",
+            "8 – 20 km/h",
+            "Solo lectura de borde"
+          ],
+          [
+            "Control de morro",
+            "Avance / retroceso del piloto",
+            "Inclinación directa de muñecas",
+            "Tensión continua obligatoria"
+          ],
+          [
+            "Tamaño que lo facilita",
+            "200 – 240 cm (mejor inercia)",
+            "Envergadura estándar quad",
+            "N/A"
+          ],
+          [
+            "Línea recomendada",
+            "Dyneema fino (20 – 25 m)",
+            "Dyneema 4 líneas (20 – 25 m)",
+            "Línea estándar de serie"
+          ]
+        ]
+      },
+      "inlineLinks": [
+        {
+          "label": "Cómo volar una cometa acrobática de dos líneas",
+          "href": "/como-volar-cometa-acrobatica-dos-lineas/"
+        },
+        {
+          "label": "Cometa acrobática rígida vs foil: diferencias",
+          "href": "/cometa-acrobatica-rigida-vs-foil/"
+        }
+      ]
+    },
+    {
+      "id": "secuencia-paso-a-paso-dos-lineas",
+      "heading": "2. Paso a paso para ejecutar el side slide en dos líneas",
+      "paragraphs": [
+        "Elige brisa suave y constante (6–14 km/h) y sitúate cerca del borde lateral de la ventana, donde el empuje es bajo.",
+        "Gira hacia abajo y da un paso adelante justo al nivelar el ala en horizontal. Con esa holgura la vela flota en pérdida; mantén las manos quietas y aplica microtoques de pocos centímetros con los dedos."
+      ],
+      "bullets": [
+        "Preparación: vuelo horizontal en brisa laminar.",
+        "Giro y pérdida: picado o snap stall + paso adelante.",
+        "Nivelación: corrige solo el ala que suba.",
+        "Salida: paso atrás firme y tensión pareja."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Ventana de viento en cometas acrobáticas",
+          "href": "/ventana-de-viento-cometas-acrobaticas/"
+        },
+        {
+          "label": "Mejores cometas para trucos freestyle y slackline",
+          "href": "/mejores-cometas-trucos-freestyle-slackline/"
+        }
+      ]
+    },
+    {
+      "id": "fallos-tipicos-y-como-corregirlos",
+      "heading": "3. Errores habituales que arruinan el deslizamiento lateral",
+      "paragraphs": [
+        "El fallo más común es corregir 15 cm en vez de 2 cm, provocando un vuelco lateral brusco. También fracasa en la zona de potencia con viento fuerte, donde avanzar no basta para frenar.",
+        "Iguala siempre ambas líneas antes de despegar: unos centímetros de desfase fuerzan una corrección constante."
+      ],
+      "callout": {
+        "label": "Truco en calma casi total",
+        "text": "Con líneas cortas (6–10 m) y viento mínimo, caminar despacio hacia atrás con pasos parejos permite deslizar en 360°."
+      },
+      "inlineLinks": [
+        {
+          "label": "Análisis de la Prism Jazz 2.0",
+          "href": "/prism-jazz-2-0-cometa-acrobatica-analisis/"
+        },
+        {
+          "label": "Mejores cometas acrobáticas de dos líneas",
+          "href": "/mejores-cometas-acrobaticas-dos-lineas/"
+        }
+      ]
+    },
+    {
+      "id": "variante-en-cuatro-lineas-y-progresion",
+      "heading": "4. Cómo progresar: cambios de dirección y side slide en quad",
+      "paragraphs": [
+        "Cuando deslices dos o tres metros limpio, frena el avance, cambia el ángulo y desliza de vuelta sin perder flotación: ese pulso prepara el half-axel.",
+        "Si buscas volar de costado o quieto en cualquier punto, prueba una cometa de cuatro líneas quad, donde el side slide es el movimiento base."
+      ],
+      "inlineLinks": [
+        {
+          "label": "Mejores cometas de cuatro líneas quad",
+          "href": "/mejores-cometas-cuatro-lineas-quad/"
+        },
+        {
+          "label": "Análisis de la Prism Synapse 140",
+          "href": "/prism-synapse-140-analisis-opiniones/"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no me sale el side slide con viento fuerte?",
+      "answer": "En viento fuerte la sustentación y el empuje superan tu capacidad para reducir tensión caminando hacia delante. El side slide limpio se aprende mejor en el rango bajo de viento de la cometa (habitualmente 6 a 14 km/h) y cerca del borde lateral de la ventana."
+    },
+    {
+      "question": "¿Sirve una cometa acrobática pequeña de 135–140 cm para aprenderlo?",
+      "answer": "Sí es posible, pero requiere reflejos mucho más rápidos porque tiene poca inercia rotacional. Las deltas de 200 a 240 cm flotan más lento en pérdida y perdonan mucho mejor los microajustes al aprender."
+    },
+    {
+      "question": "¿Se puede hacer un side slide con hilo de poliéster?",
+      "answer": "Con poliéster elástico cuesta más percibir los pequeños tirones de equilibrio y responder a tiempo. Cambiar a líneas Dyneema finas y perfectamente igualadas facilita muchísimo tanto el stall inicial como la estabilidad lateral."
+    }
+  ],
+  "relatedSlugs": [
+    "cometa-acrobatica-rigida-vs-foil",
+    "como-volar-cometa-acrobatica-dos-lineas",
+    "mejores-cometas-acrobaticas-dos-lineas",
+    "mejores-cometas-cuatro-lineas-quad"
+  ]
+}
