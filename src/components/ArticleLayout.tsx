@@ -175,7 +175,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                 : "rounded-[2rem] border border-[#100d0c]/12 bg-[#100d0c] p-7 sm:p-12 text-[#ece0d8]"
             }
           >
-            <div className={hasPhoto ? "lg:col-span-7 space-y-4" : "max-w-4xl space-y-4"}>
+            <div className={hasPhoto ? "min-w-0 lg:col-span-7 space-y-4" : "max-w-4xl space-y-4"}>
               <div className="flex flex-wrap items-center gap-2">
                 <span
                   className={
@@ -245,7 +245,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             </div>
 
             {hasPhoto && article.image && (
-              <div className="lg:col-span-5">
+              <div className="min-w-0 lg:col-span-5">
                 <div className="overflow-hidden rounded-[1.5rem] border border-[#100d0c]/10 bg-[#ece0d8]">
                   <img
                     src={article.image}
@@ -484,7 +484,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             </div>
 
             {/* Sidebar */}
-            <aside className="space-y-6 lg:col-span-4">
+            <aside className="min-w-0 space-y-6 lg:col-span-4">
               <div className="sticky top-24 space-y-6">
                 {tocItems.length > 0 && (
                   <nav aria-label="Tabla de contenidos" className="rounded-[1.5rem] border border-[#100d0c]/15 bg-white p-5">

@@ -8,7 +8,7 @@
   --cobalt: #0a2a9c;
   --ochre: #7a4a00;
   --stage: #e0d4ce;
-  --pad: clamp(20px, 2.8vw, 48px);
+  --pad: clamp(16px, 4.2vw, 48px);
 }
 
 html {
@@ -47,14 +47,17 @@ h3 {
   border-radius: 4px;
 }
 
+@layer components {
 .wrap {
   width: 100%;
   max-width: 1320px;
   margin-inline: auto;
   padding-inline: var(--pad);
 }
+}
 
 /* Ravel exact CTA buttons */
+@layer components {
 .btn {
   display: inline-flex;
   align-items: center;
@@ -71,12 +74,16 @@ h3 {
   text-decoration: none;
   transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.25s ease;
 }
+}
 
+@layer components {
 .btn:hover {
   transform: scale(1.04);
   background: var(--red-hover);
 }
+}
 
+@layer components {
 .more {
   display: inline-block;
   padding: 10px 0 4px;
@@ -87,10 +94,13 @@ h3 {
   text-decoration: none;
   transition: color 0.2s ease, border-color 0.2s ease;
 }
+}
 
+@layer components {
 .more:hover {
   color: var(--red);
   border-bottom-color: var(--red);
+}
 }
 
 /* Nav */
