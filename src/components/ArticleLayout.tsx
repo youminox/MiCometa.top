@@ -3,7 +3,42 @@ import type { ArticleCardDTO, ArticleData } from "@/lib/types";
 import { SUBTYPE_LABELS } from "@/lib/types";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
+import type { ArticleTable } from "@/lib/types";
+
+const PURE_PRICE_HEADER_RE = /^(precio|coste|price)\b/i;
+const COMBINED_PRICE_HEADER_RE = /\s*\/\s*(precio|coste|price)[^/]*$/i;
+
+function sanitizeComparisonTable(table: ArticleTable): ArticleTable {
+  const keptIndices: number[] = [];
+  const cleanedHeaders: string[] = [];
+
+  table.headers.forEach((h, idx) => {
+    const trimmed = h.trim();
+    if (PURE_PRICE_HEADER_RE.test(trimmed)) return;
+    keptIndices.push(idx);
+    cleanedHeaders.push(trimmed.replace(COMBINED_PRICE_HEADER_RE, "").trim());
+  });
+
+  const cleanedRows = table.rows.map((row) =>
+    keptIndices.map((colIdx) => {
+      const cell = String(row[colIdx] ?? "");
+      if (COMBINED_PRICE_HEADER_RE.test(table.headers[colIdx] || "")) {
+        return cell
+          .replace(/\s*·\s*[^·]*[€$][^·]*/g, "")
+          .replace(/\s*·\s*Stock limitado/gi, "")
+          .trim();
+      }
+      return cell;
+    })
+  );
+
+  return {
+    ...table,
+    headers: cleanedHeaders,
+    rows: cleanedRows,
+  };
+}
 
 interface ArticleLayoutProps {
   article: ArticleData;
@@ -238,57 +273,58 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
           <div className="mt-10 grid gap-10 lg:grid-cols-12">
             {/* Main Column */}
             <div className="min-w-0 space-y-10 lg:col-span-8">
-              {/* Top Comparison Table */}
-              {article.comparisonTable && (
-                <section id="tabla-comparativa" className="scroll-mt-24 space-y-3">
-                  <h2 className="text-2xl sm:text-3xl font-black tracking-[-0.04em]">
-                    {article.comparisonTable.caption || "Tabla comparativa técnica"}
-                  </h2>
-                  <div className="overflow-x-auto rounded-[1.25rem] border border-[#100d0c]/15 bg-white">
-                    <table className="w-full min-w-[600px] border-collapse text-left text-sm">
-                      <thead className="bg-[#100d0c] text-[#ece0d8]">
-                        <tr>
-                          {article.comparisonTable.headers.map((h) => (
-                            <th key={h} className="px-4 py-3 font-mono text-xs uppercase tracking-wide">
-                              {h}
-                            </th>
-                          ))}
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-[#100d0c]/10">
-                        {article.comparisonTable.rows.map((row, rIdx) => (
-                          <tr key={rIdx} className="hover:bg-[#faf6f3]">
-                            {row.map((cell, cIdx) => (
-                              <td
-                                key={cIdx}
-                                className={`px-4 py-3 ${cIdx === 0 ? "font-bold text-[#100d0c]" : "text-[#100d0c]/85"}`}
-                              >
-                                {cell}
-                              </td>
+              {/* Top Comparison Table (sanitized: zero static price columns) */}
+              {article.comparisonTable && (() => {
+                const safeTable = sanitizeComparisonTable(article.comparisonTable);
+                if (safeTable.headers.length === 0) return null;
+                return (
+                  <section id="tabla-comparativa" className="scroll-mt-24 space-y-3">
+                    <h2 className="text-2xl sm:text-3xl font-black tracking-[-0.04em]">
+                      {safeTable.caption || "Tabla comparativa técnica"}
+                    </h2>
+                    <div className="overflow-x-auto rounded-[1.25rem] border border-[#100d0c]/15 bg-white">
+                      <table className="w-full min-w-[600px] border-collapse text-left text-sm">
+                        <thead className="bg-[#100d0c] text-[#ece0d8]">
+                          <tr>
+                            {safeTable.headers.map((h) => (
+                              <th key={h} className="px-4 py-3 font-mono text-xs uppercase tracking-wide">
+                                {h}
+                              </th>
                             ))}
                           </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                </section>
-              )}
+                        </thead>
+                        <tbody className="divide-y divide-[#100d0c]/10">
+                          {safeTable.rows.map((row, rIdx) => (
+                            <tr key={rIdx} className="hover:bg-[#faf6f3]">
+                              {row.map((cell, cIdx) => (
+                                <td
+                                  key={cIdx}
+                                  className={`px-4 py-3 ${cIdx === 0 ? "font-bold text-[#100d0c]" : "text-[#100d0c]/85"}`}
+                                >
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </section>
+                );
+              })()}
 
               {/* Products for Transactional Articles */}
               {article.type === "transactional" && article.products && article.products.length > 0 && (
-                <section id="analisis-modelos" className="scroll-mt-24 space-y-5">
-                  <h2 className="text-2xl sm:text-3xl font-black tracking-[-0.04em]">
-                    {article.transactionalSubtype === "single-product"
-                      ? "Análisis técnico y comparativa directa en Amazon"
-                      : "Los mejores modelos reales analizados en Amazon"}
-                  </h2>
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard
-                      key={`${prod.name}-${idx}`}
-                      product={prod}
-                      rank={article.transactionalSubtype === "single-product" ? undefined : idx + 1}
-                    />
-                  ))}
+                <section id="analisis-modelos" className="scroll-mt-24">
+                  <AmazonLiveComparisonBlock
+                    products={article.products}
+                    showRanks={article.transactionalSubtype !== "single-product"}
+                    heading={
+                      article.transactionalSubtype === "single-product"
+                        ? "Análisis técnico y comparativa directa en Amazon"
+                        : "Los mejores modelos reales analizados en Amazon"
+                    }
+                  />
                 </section>
               )}
 
@@ -387,13 +423,12 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
 
               {/* Contextual Amazon Card for Informational Articles */}
               {article.type === "informational" && article.products && article.products.length > 0 && (
-                <section id="equipo-recomendado" className="scroll-mt-24 space-y-4">
-                  <h2 className="text-2xl sm:text-3xl font-black tracking-[-0.04em]">
-                    Equipo recomendado en Amazon para esta guía
-                  </h2>
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard key={`${prod.name}-${idx}`} product={prod} compact />
-                  ))}
+                <section id="equipo-recomendado" className="scroll-mt-24">
+                  <AmazonLiveComparisonBlock
+                    products={article.products}
+                    compact
+                    heading="Equipo recomendado en Amazon para esta guía"
+                  />
                 </section>
               )}
 

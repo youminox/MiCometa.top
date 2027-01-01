@@ -11,6 +11,17 @@ import {
   type WindOption,
 } from "@/lib/kite-recommender-data";
 import { RECOMMENDER_TAB_EVENT, type RecommenderTab } from "@/lib/chat-constants";
+import {
+  detectUserAmazonRegion,
+  REGION_EVENT,
+  type AmazonRegion,
+} from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  formatAmazonFetchedAt,
+  resolveLiveProduct,
+  type AmazonBundleResult,
+} from "@/lib/amazon-creators-client";
 import AmazonButton from "@/components/AmazonButton";
 
 interface Props {
@@ -24,6 +35,20 @@ export default function KiteRecommenderSuite({ publishedSlugs = [] }: Props) {
   const [spot, setSpot] = useState<SpotOption>("playa");
   const [budget, setBudget] = useState<BudgetOption>("medio");
   const [windSpeedInput, setWindSpeedInput] = useState<number>(18);
+  const [region, setRegion] = useState<AmazonRegion>("ES");
+  const [liveBundle, setLiveBundle] = useState<AmazonBundleResult | null>(null);
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onReg = (e: Event) => {
+      const custom = e as CustomEvent<AmazonRegion>;
+      if (custom.detail === "ES" || custom.detail === "US") {
+        setRegion(custom.detail);
+      }
+    };
+    window.addEventListener(REGION_EVENT, onReg);
+    return () => window.removeEventListener(REGION_EVENT, onReg);
+  }, []);
 
   useEffect(() => {
     const onTab = (e: Event) => {
@@ -39,6 +64,25 @@ export default function KiteRecommenderSuite({ publishedSlugs = [] }: Props) {
     () => scoreRecommendations(experience, wind, spot, budget),
     [experience, wind, spot, budget]
   );
+
+  const picksQueriesKey = useMemo(() => picks.map((p) => p.queryES).join("||"), [picks]);
+
+  useEffect(() => {
+    let cancelled = false;
+    if (region !== "ES" || picks.length === 0) {
+      setLiveBundle(null);
+      return;
+    }
+    fetchAmazonBundle({
+      searchQueries: picks.map((p) => p.queryES),
+      country: "ES",
+    }).then((res) => {
+      if (!cancelled) setLiveBundle(res);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [region, picksQueriesKey, picks]);
 
   const lineCalc = useMemo(() => {
     const v = Math.max(2, Math.min(60, Number.isFinite(windSpeedInput) ? windSpeedInput : 18));
@@ -209,31 +253,80 @@ export default function KiteRecommenderSuite({ publishedSlugs = [] }: Props) {
             <div className="space-y-4 lg:col-span-7">
               {picks.map((item, idx) => {
                 const canLinkGuide = publishedSet.has(item.guideSlug);
+                const { primary: live } = resolveLiveProduct(
+                  { queryES: item.queryES },
+                  region === "ES" ? liveBundle : null
+                );
+                const showLivePrice = region === "ES" && Boolean(live?.price_display);
+                const liveImg =
+                  region === "ES" ? live?.image_medium_url || live?.image_large_url || null : null;
+                const fetchedLabel =
+                  showLivePrice && live?.fetched_at ? formatAmazonFetchedAt(live.fetched_at) : "";
+
                 return (
                   <article
                     key={item.id}
                     className="rounded-[1.5rem] border border-[#100d0c]/15 bg-white p-6 shadow-sm transition-all hover:border-[#c8101a]/50"
                   >
                     <div className="flex flex-wrap items-start justify-between gap-4">
-                      <div>
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#100d0c] font-mono text-xs font-bold text-[#ece0d8]">
-                            {idx + 1}
-                          </span>
-                          <span className="rounded-full bg-[#c8101a]/12 px-2.5 py-0.5 font-mono text-[11px] font-bold uppercase text-[#c8101a]">
-                            {item.badge}
-                          </span>
-                          <span className="rounded-full bg-[#ece0d8] px-2.5 py-0.5 font-mono text-[11px] font-bold text-[#100d0c]">
-                            {item.priceRange}
-                          </span>
+                      <div className="flex items-start gap-4">
+                        {liveImg && (
+                          <div className="flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#100d0c]/10 bg-white p-2">
+                            <img
+                              src={liveImg}
+                              alt={item.name}
+                              loading="lazy"
+                              className="max-h-full max-w-full object-contain"
+                            />
+                          </div>
+                        )}
+                        <div>
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#100d0c] font-mono text-xs font-bold text-[#ece0d8]">
+                              {idx + 1}
+                            </span>
+                            <span className="rounded-full bg-[#c8101a]/12 px-2.5 py-0.5 font-mono text-[11px] font-bold uppercase text-[#c8101a]">
+                              {item.badge}
+                            </span>
+                            {showLivePrice && live?.in_stock && !live?.is_out_of_stock && (
+                              <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 font-mono text-[11px] font-bold text-emerald-800">
+                                ✓ En stock
+                              </span>
+                            )}
+                          </div>
+                          <h3 className="mt-2 text-2xl font-black tracking-[-0.03em] text-[#100d0c]">
+                            {item.name}
+                          </h3>
+                          {showLivePrice && live && !live.is_out_of_stock && (
+                            <div className="mt-1.5 flex flex-wrap items-baseline gap-2">
+                              <span className="text-lg font-black text-[#100d0c]">
+                                {live.price_display}
+                              </span>
+                              {live.list_price_display &&
+                                live.list_price_display !== live.price_display && (
+                                  <span className="text-xs font-semibold text-[#100d0c]/45 line-through">
+                                    {live.list_price_display}
+                                  </span>
+                                )}
+                              {live.savings_percentage && live.savings_percentage > 0 && (
+                                <span className="rounded-full bg-emerald-600 px-2 py-0.5 font-mono text-[10px] font-bold text-white">
+                                  -{live.savings_percentage}%
+                                </span>
+                              )}
+                            </div>
+                          )}
+                          {region === "ES" && live?.is_out_of_stock && (
+                            <p className="mt-1 text-xs font-bold text-amber-800">
+                              ⚠ Temporalmente sin stock en Amazon.es
+                            </p>
+                          )}
                         </div>
-                        <h3 className="mt-2 text-2xl font-black tracking-[-0.03em] text-[#100d0c]">
-                          {item.name}
-                        </h3>
                       </div>
                       <AmazonButton
                         queryES={item.queryES}
                         queryUS={item.queryUS}
+                        asinES={live?.asin}
+                        directUrl={region === "ES" ? live?.detail_page_url : null}
                         label="Ver en Amazon"
                       />
                     </div>
@@ -261,6 +354,11 @@ export default function KiteRecommenderSuite({ publishedSlugs = [] }: Props) {
                         </Link>
                       )}
                     </div>
+                    {fetchedLabel && (
+                      <p className="mt-3 text-[11px] text-[#100d0c]/55">
+                        Precio Amazon.es consultado el {fetchedLabel}. Sujeto a cambios.
+                      </p>
+                    )}
                   </article>
                 );
               })}

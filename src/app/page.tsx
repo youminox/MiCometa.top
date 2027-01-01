@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelKiteScrollFilm from "@/components/home/RavelKiteScrollFilm";
 import RavelKiteShowcaseSection from "@/components/home/RavelKiteShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import KiteRecommenderSuite from "@/components/KiteRecommenderSuite";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Kite Recommender + Beaufort Line Calculator */}
       <KiteRecommenderSuite publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon Flagship Showcase (ES Creators API + Strict Hybrid Mode) */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 4. Visual Gallery — Strictly ONLY transactional articles with verified WebP photos (< 100 KB) */}
       {featuredWithPhotos.length > 0 && (
